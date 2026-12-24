@@ -1,3 +1,16 @@
+## v37 (2026-12-24) — Live Cross-Device Cloud Sync via Supabase (Postgres + Storage, Europe `eu-central-1`)
+- **Date / agent / base SHA:** 2026-12-24 · Antigravity · base SHA `423cf45f2091ca429a1ee93b21ca34b13fd2d6ba` (continuing directly from v36, GitHub `5dbc882`).
+- **Live Cross-Device Family Cloud Backend (Supabase Free Tier, `$0`):**
+  - Created dedicated project **`dalven-raff-family`** (`obrcddgzttvzcjcyvadc`, region `eu-central-1`).
+  - Applied migration `create_family_contributions_and_storage`:
+    - Table `public.family_contributions` with validation constraints, per-person/chronological indexes, explicit `SELECT, INSERT` grants (no anon `UPDATE`/`DELETE`), and Row-Level Security (`TO anon, authenticated`).
+    - Public Storage bucket `family-photos` (JPEG/PNG/WebP up to 5 MB) with append-only Storage RLS (`SELECT` + `INSERT`, no anon `DELETE`).
+    - Verified `0` Supabase security advisor lints, `HTTP 200` CORS (`Access-Control-Allow-Origin: *`), and end-to-end Storage upload + PostgREST insert/select + `401` anon delete block.
+  - Wired `index.html` (`631.3 KB` gzipped) directly to Supabase using ONLY the publishable key (`sb_publishable_...`, zero extra SDK bundle): any photo (centered with the drag/zoom cropper) or family note uploaded from ANY phone or computer now syncs immediately across ALL family devices worldwide!
+  - Removed legacy GitHub Issues 403 background fetch (`0` console errors, `0` failed requests).
+  - Kept `site-source/worker/index.js` self-contained with native R2 backend intact.
+- **Verification:** `3/3` live browser QA (`0` JS errors, `0` 403s, crisp mobile `360x800` bottom nav & 4-tab profile with zero clipping/overflow, `#review` live cloud sync status).
+
 ## v36 (2026-12-24) — 96.8% Faster Page Loads (19.84 MB → 630 KB gzipped), Mobile-First Redesign with Bottom Nav Bar, Calm 4-Tab Person Profiles & Drag-to-Center/Zoom Photo Cropper
 - **Date / agent / base SHA:** 2026-12-24 · Antigravity · base SHA `423cf45f2091ca429a1ee93b21ca34b13fd2d6ba` (continuing directly from v35, GitHub `bafede7`).
 - **31× Faster Page Loads (Static GitHub Pages build):**

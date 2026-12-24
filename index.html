@@ -1864,12 +1864,68 @@ const url=URL.createObjectURL(new Blob(['\ufeff'+s],{type:'text/plain;charset=ut
 addEventListener('hashchange',show);filter();show();document.documentElement.classList.add('on');
 </script><script>const offline=location.protocol==='file:'||location.hostname.endsWith('github.io')||location.hostname==='localhost'||location.hostname==='127.0.0.1';
 let entries=[];
+const SB_URL='https://obrcddgzttvzcjcyvadc.supabase.co',SB_KEY='sb_publishable_zN3wU4vO-5PTOi9q4hXg4Q_Dr36gVzE';
+const SB_HDR={'apikey':SB_KEY,'Authorization':'Bearer '+SB_KEY};
+function mapSbRow(r){
+  const ts=Date.parse(r.created_at)||Date.now();
+  return {
+    id:r.id,
+    person:r.person_id,
+    kind:r.kind||'note',
+    text:r.author_name?(r.author_name+' · '+(r.body||'')):(r.body||''),
+    name:r.photo_path?r.photo_path.split('/').pop():'',
+    file:r.photo_url||'',
+    date:ts,
+    changed:ts,
+    state:'accepted'
+  };
+}
 async function api(action){
  if(offline){
- let data=JSON.parse(localStorage.getItem('family6')||'[]');
- if(action){if(action.id){let item=data.find(v=>v.id===action.id);item.state=action.state;item.changed=Date.now()}else data.unshift({...action,id:crypto.randomUUID(),date:Date.now(),changed:Date.now(),state:'accepted'});
- localStorage.setItem('family6',JSON.stringify(data))}
- return data
+  if(action&&!action.id){
+    let photoPath=null,photoUrl=null;
+    const person=String(action.person||'s').replace(/[^a-z0-9]/g,'')||'s';
+    const isPhoto=action.kind==='photo'||(typeof action.file==='string'&&action.file.startsWith('data:image/'));
+    if(isPhoto&&typeof action.file==='string'&&action.file.startsWith('data:image/')){
+      const blob=await (await fetch(action.file)).blob();
+      const mime=blob.type||'image/jpeg';
+      const ext=mime.includes('png')?'png':(mime.includes('webp')?'webp':'jpg');
+      photoPath=person+'/'+crypto.randomUUID()+'.'+ext;
+      const up=await fetch(SB_URL+'/storage/v1/object/family-photos/'+photoPath,{
+        method:'POST',
+        headers:{...SB_HDR,'Content-Type':mime,'x-upsert':'false'},
+        body:blob
+      });
+      if(!up.ok){const err=Error('upload');err.status=up.status;throw err}
+      photoUrl=SB_URL+'/storage/v1/object/public/family-photos/'+photoPath;
+    }
+    const author=(document.getElementById('v35AuthorName')?.value||'').trim().slice(0,120);
+    const payload={
+      person_id:person,
+      kind:photoUrl?'photo':'note',
+      author_name:author,
+      body:String(action.text||'').trim().slice(0,6000),
+      photo_path:photoPath,
+      photo_url:photoUrl
+    };
+    const ins=await fetch(SB_URL+'/rest/v1/family_contributions',{
+      method:'POST',
+      headers:{...SB_HDR,'Content-Type':'application/json','Prefer':'return=representation'},
+      body:JSON.stringify(payload)
+    });
+    if(!ins.ok){const err=Error('insert');err.status=ins.status;throw err}
+    if(document.getElementById('v35AuthorName'))document.getElementById('v35AuthorName').value='';
+  }
+  try{
+    const res=await fetch(SB_URL+'/rest/v1/family_contributions?select=*&order=created_at.desc&limit=500',{headers:SB_HDR,cache:'no-store'});
+    if(!res.ok)throw Error('fetch');
+    const rows=await res.json();
+    const mapped=Array.isArray(rows)?rows.map(mapSbRow):[];
+    try{localStorage.setItem('family6_cloud_cache',JSON.stringify(mapped))}catch(_){}
+    return mapped;
+  }catch(_){
+    return JSON.parse(localStorage.getItem('family6_cloud_cache')||'[]');
+  }
  }
  let r=await fetch('/records',action?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(action)}:{cache:'no-store'});
  if(!r.ok){const err=Error();err.status=r.status;throw err}return r.json()
@@ -1965,7 +2021,7 @@ async function preparePhoto(f){
 
 async function refresh(action){
  entries=await api(action);$('queue').replaceChildren();all('.approved').forEach(e=>e.remove());const approvedPhotos={};
- $('status').textContent=(offline?(en?"Stored in this browser only":"\u05e9\u05de\u05d9\u05e8\u05d4 \u05d1\u05d3\u05e4\u05d3\u05e4\u05df \u05d6\u05d4 \u05d1\u05dc\u05d1\u05d3"):(en?"Private site storage":"\u05d0\u05d7\u05e1\u05d5\u05df \u05e4\u05e8\u05d8\u05d9 \u05d1\u05d0\u05ea\u05e8"))+' · '+entries.length+(en?" proposals \u00b7 ":" \u05d4\u05e6\u05e2\u05d5\u05ea \u00b7 ")+entries.filter(v=>v.state==='accepted').length+(en?" approved additions":" \u05ea\u05d5\u05e1\u05e4\u05d5\u05ea \u05de\u05d0\u05d5\u05e9\u05e8\u05d5\u05ea");
+ $('status').textContent=(offline?(en?"Live synced in Family Cloud":"\u05de\u05e1\u05d5\u05e0\u05db\u05e8\u05df \u05d7\u05d9 \u05d1\u05e2\u05e0\u05df \u05d4\u05de\u05e9\u05e4\u05d7\u05ea\u05d9"):(en?"Private site storage":"\u05d0\u05d7\u05e1\u05d5\u05df \u05e4\u05e8\u05d8\u05d9 \u05d1\u05d0\u05ea\u05e8"))+' · '+entries.length+(en?" proposals \u00b7 ":" \u05d4\u05e6\u05e2\u05d5\u05ea \u00b7 ")+entries.filter(v=>v.state==='accepted').length+(en?" approved additions":" \u05ea\u05d5\u05e1\u05e4\u05d5\u05ea \u05de\u05d0\u05d5\u05e9\u05e8\u05d5\u05ea");
  function display(parent,v){
  let box=element(parent,'article','');box.className='box story';box.style.overflowWrap='anywhere';
  element(box,'a',lookup[v.person][0]+' · '+new Date(v.date).toLocaleString((en?'en-US':'he-IL'))).href='#p-'+v.person;
@@ -1979,7 +2035,7 @@ async function refresh(action){
  if(v.state==='accepted'&&v.kind==='photo'&&v.file&&$('photo-grid-'+v.person)){
   const g=$('photo-grid-'+v.person),f=photoFigure(g,offline?v.file:'/photos/'+v.id,v.text||photoText('תמונה משפחתית מאושרת','Approved family photo'),null,null);f.classList.add('approved');approvedPhotos[v.person]=(approvedPhotos[v.person]||0)+1;
  }else if(v.state==='accepted'){let a=display($('p-'+v.person),v);a.classList.add('approved');a.prepend((en?"Approved addition \u00b7 ":"\u05ea\u05d5\u05e1\u05e4\u05ea \u05e9\u05d0\u05d5\u05e9\u05e8\u05d4 \u00b7 ")+new Date(v.changed).toLocaleString((en?'en-US':'he-IL'))+' · ')}
- if(offline||window.familyOwner===true) for(let [state,title] of [['accepted',(en?"Approve for profile":"\u05d0\u05d9\u05e9\u05d5\u05e8 \u05dc\u05db\u05e8\u05d8\u05d9\u05e1")],['rejected',(en?"Reject":"\u05d3\u05d7\u05d9\u05d9\u05d4")]])if(v.state!==state){
+ if(window.familyOwner===true) for(let [state,title] of [['accepted',(en?"Approve for profile":"\u05d0\u05d9\u05e9\u05d5\u05e8 \u05dc\u05db\u05e8\u05d8\u05d9\u05e1")],['rejected',(en?"Reject":"\u05d3\u05d7\u05d9\u05d9\u05d4")]])if(v.state!==state){
  let b=element(box,'button',title);b.className='btn';b.onclick=()=>refresh({id:v.id,state}).catch(()=>alert((en?"Update failed":"\u05d4\u05e2\u05d3\u05db\u05d5\u05df \u05e0\u05db\u05e9\u05dc")))}
  }
  for(const id of photoCounts.keys())photoStatus(id,approvedPhotos[id]||0);
@@ -4262,7 +4318,7 @@ const conflict39={frein:["תאריכי לידה סותרים: בבקשת פלו�
   filterTimelineAndSync();
   setupAnimatedAtlas();
   onHashActivate();
-  fetchCloudFamilyNotes(false);
+  // Supabase handles live cloud sync
 })();
 
 
