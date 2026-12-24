@@ -1,3 +1,10 @@
+## v38 (2026-12-24) — 14 family portraits from Google Photos (39 → 53 of 191 profiles)
+- **Date / agent / base SHA:** 2026-12-24 · Grok Bot · base SHA `ee534b1` (v37), at Shneur's request.
+- **Added portraits:** `s` שניאור, `b9` חסי, `n9x0` אלי, `f` אפריים, `a` פריידל, `n0x2` שמולי, `n0x3` עטי, `n0x4` מוישי, `n0x7` שירה, `tzvi` צבי, `kal` קלמן, `haya` חיהלה, `n3x5` שניאור קעניג, `n5x0` גאיה. Square head-and-shoulders crops, WebP (208–400 px, 7–35 KB each) in `assets/img/`.
+- **Mechanism:** profiles with a `.mast` header got the portrait in place of the initials medal (same markup as existing mast portraits); profiles without a `.mast` (b9, n9x0, n0x2, n0x3, n0x4, n0x7, n3x5, n5x0) got an `archivedPortraits` entry + `portraitAssets` file, so the photo shows in the profile's photo panel and in tree nodes via `profilePic33`.
+- **Skipped (ambiguous / wrong person):** n0x1 מנחם (two men), n0x5 נתני (girls in photo), n0x6 הדסי (two girls), n0x9 בובר (unclear), neh נחמה דינה (young girl with cake), b1 יניב, n1x0 יונתן, b4 ליאור, n4x1 איתם, b7 מושקא, n7x1 חנוך (group shots where the person cannot be identified with confidence).
+- **Tests:** all 5 inline scripts pass `node --check`; headless Chrome: all 14 images load (naturalWidth > 0), 0 page errors, 0 failed requests; tree nodes show the new portraits.
+
 ## v37 (2026-12-24) — Live Cross-Device Cloud Sync via Supabase (Postgres + Storage, Europe `eu-central-1`)
 - **Date / agent / base SHA:** 2026-12-24 · Antigravity · base SHA `423cf45f2091ca429a1ee93b21ca34b13fd2d6ba` (continuing directly from v36, GitHub `5dbc882`).
 - **Live Cross-Device Family Cloud Backend (Supabase Free Tier, `$0`):**
