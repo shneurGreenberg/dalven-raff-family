@@ -462,5 +462,21 @@
   ],
   "old": [
     "josdalven"
+  ],
+  "maxrein": [
+    "benrein",
+    "annamiller"
+  ],
+  "sheldonrein": [
+    "maxrein",
+    "celiarein"
+  ],
+  "charlotterein": [
+    "maxrein",
+    "celiarein"
+  ],
+  "richdalven": [
+    "joe",
+    "ruthnewton"
   ]
 }

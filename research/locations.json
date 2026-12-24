@@ -212,7 +212,13 @@
     "date_label": "1913",
     "people": [
       "ch",
-      "c0"
+      "c0",
+      "gershondalven",
+      "sop",
+      "morrishazan",
+      "amel",
+      "freddubin",
+      "lewismason"
     ],
     "note_he": "צ׳רלס שמע יוונית בבית, אנגלית בבית הספר ויידיש בלימודי היהדות. מתתיה התיישב בשכונה אחרי שהיגר ב־1913.",
     "note_en": "Charles heard Greek at home, English at school and Yiddish in religious classes. Matathia settled here after emigrating in 1913.",
@@ -581,7 +587,9 @@
     "date_label": "1928 · 1962",
     "people": [
       "ster",
-      "joe"
+      "joe",
+      "ruthnewton",
+      "richdalven"
     ],
     "note_he": "במפתח הקבורה אסתר ויוסף דלוון מופיעים במספרי חלקה עוקבים. הקרבה בין הקברים אינה הוכחת קרבה משפחתית.",
     "note_en": "The burial index lists Esther and Joseph Dalven in consecutive plots. Proximity does not prove kinship.",
@@ -669,7 +677,8 @@
     "people": [
       "mey",
       "smr",
-      "hne"
+      "hne",
+      "rivewasserman"
     ],
     "note_he": "רישום פטירה מתעתיק פומבי מציין שמערעל רפאלוביץ מהעיירה, שמו עשוי להתאים לאבי מאיר. אין עדיין מסמך הקושר אותו למאיר.",
     "note_en": "Public death-register transcription identifies a Smerelis Rafalovich of this town as a compelling candidate for Meyer’s father, not yet linked.",
@@ -847,7 +856,9 @@
     "people": [
       "ch",
       "ro",
-      "is"
+      "is",
+      "ruthnewton",
+      "richdalven"
     ],
     "note_he": "מפקד 1950 המקורי (ED 24-1696) מתעד את צ׳רלס (בן 39, סוכן ציוד משרדי), רוז (בת 39, בקטריולוגית במשרד הבריאות) ובנם פול איי (ישראל, בן 4) בדירה 2F.",
     "note_en": "Original 1950 U.S. census (ED 24-1696) records Charles (39, stationery supply salesman), Rose (39, bacteriologist, Dept of Health) and son Paul I. (Israel, 4) in Apt 2F.",
@@ -882,7 +893,9 @@
     "name_en": "1956 65th Street · Dr. Joseph Dalven MD office (1950)",
     "date_label": "1950",
     "people": [
-      "joe"
+      "joe",
+      "ruthnewton",
+      "richdalven"
     ],
     "note_he": "ביתו ומרפאתו העצמאית של ד״ר ג׳וזף דלוון (אחיו של צ׳רלס) במפקד 1950 (ED 24-2950, עמ׳ 5), שני בתים מהמשפחה הרומניוטית Mike & Celia Matza.",
     "note_en": "Home and private general-practice office of Dr. Joseph Dalven MD (Charles’s brother) in the 1950 Census (ED 24-2950, p. 5), two doors from Romaniote neighbors Mike & Celia Matza.",
@@ -903,7 +916,8 @@
       "hymsenter",
       "jensculler",
       "benrein",
-      "annamiller"
+      "annamiller",
+      "maxrein"
     ],
     "note_he": "כתובת הכלה פלורה רות ריין ומקום טקס נישואיה לברנרד סנטר ב־29.3.1914 (תעודה #3770), בחופת אביו חיים סנטר.",
     "note_en": "Residence of bride Flora Ruth Rein and venue of her 29 Mar 1914 marriage to Bernard Senter (cert #3770), officiated by groom’s father Hyman Senter.",
@@ -921,7 +935,10 @@
     "people": [
       "hymsenter",
       "jensculler",
-      "bsenter"
+      "bsenter",
+      "maxrein",
+      "benrein",
+      "annamiller"
     ],
     "note_he": "כתובתו ומעמדו הרשמי של חיים סנטר (אבי ברנרד ועורך החופה) בתעודת הנישואין #3770 מ־29.3.1914 בלואר איסט סייד, מנהטן.",
     "note_en": "Official station and residence of Hyman Senter (Bernard’s father and wedding officiant) on 29 Mar 1914 marriage cert #3770, Lower East Side, Manhattan.",
@@ -940,7 +957,9 @@
       "old",
       "josdalven",
       "ster",
-      "joe"
+      "joe",
+      "ruthnewton",
+      "richdalven"
     ],
     "note_he": "הכתובת המשותפת בלונג איילנד סיטי המופיעה הן בתעודת הפטירה של ישראל דלוון (7.4.1929, #10438) והן בתעודת הנישואין של בנו ד״ר ג׳וזף דלוון (3.7.1929, #10042).",
     "note_en": "Shared Long Island City address appearing verbatim on both Israel Dalven’s death cert (7 Apr 1929, #10438) and son Dr. Joseph Dalven MD’s marriage cert (3 Jul 1929, #10042).",
@@ -959,7 +978,9 @@
       "c3",
       "jes",
       "rg",
-      "joe"
+      "joe",
+      "ruthnewton",
+      "richdalven"
     ],
     "note_he": "ביתו של ליאון קולצ׳מירו ב־2037 64th St ומרפאת אחיינו ד״ר ג׳וזף דלוון ב־6301 Bay Parkway (תעודת פטירה #12463, 9.6.1933).",
     "note_en": "Leon Colchamiro’s home at 2037 64th St. and nephew Dr. Joseph Dalven MD’s medical office at 6301 Bay Parkway (Brooklyn death cert #12463, 9 Jun 1933).",
@@ -997,7 +1018,8 @@
     "people": [
       "bsenter",
       "hymsenter",
-      "et"
+      "et",
+      "isadorsenter"
     ],
     "note_he": "כתובתו של ברנרד סנטר בעלון הממשלתי הרשמי של מלחמת העולם הראשונה (7.10.1918) כקרוב המשפחה (NOK) של הטוראי Isador Senter מברוקלין שנפל בקרב.",
     "note_en": "Bernard Senter's Brooklyn address in The Official U.S. Bulletin (7 Oct 1918) as next-of-kin for Pvt. Isador Senter of Brooklyn, Killed in Action in WWI.",
@@ -1017,7 +1039,13 @@
       "c7",
       "jes",
       "mat",
-      "ster"
+      "ster",
+      "gershondalven",
+      "sop",
+      "morrishazan",
+      "amel",
+      "freddubin",
+      "lewismason"
     ],
     "note_he": "יעד ההגעה במניפסט האונייה S.S. Moltke (5.12.1903, גיליון 49) עבור Elie Matathia (אליאס קולצ׳מירו, גיל 18, אורג מיואנינה) וגיסו ואחותו Issak & Hanoula Coen — אצל Jos. Negrin.",
     "note_en": "Arrival destination on the 5 Dec 1903 S.S. Moltke manifest (Sheet 49) for Elie Matathia (Elias Colchamiro, 18, weaver from Janina) and his sister & brother-in-law Hanoula & Issak Coen — joining Jos. Negrin.",
@@ -1035,7 +1063,8 @@
     "people": [
       "hymsenter",
       "bsenter",
-      "et"
+      "et",
+      "isadorsenter"
     ],
     "note_he": "חלקת אגודת יוצאי שאצק (Path A13L, Gate 13, Map 264, מאספת, קווינס): Herman (Hyman) Senter (קבר 6, 22.12.1926) טמון שני קברים בלבד מחלל WWI Isidore Senter (קבר 8, 10.4.1921, NOK ברנרד סנטר), לצד Gussie, Helen ו־Meyer Senter.",
     "note_en": "Shatsk Landsmanshaft plot (Path A13L, Gate 13, Map 264, Maspeth, Queens): Herman (Hyman) Senter (Grave 6, 22 Dec 1926) lies just two graves from WWI KIA Isidore Senter (Grave 8, 10 Apr 1921, NOK Bernard Senter), alongside Gussie, Helen, and Meyer Senter.",
@@ -1053,10 +1082,114 @@
     "people": [
       "frein",
       "benrein",
-      "annamiller"
+      "annamiller",
+      "maxrein",
+      "celiarein",
+      "sheldonrein",
+      "charlotterein"
     ],
     "note_he": "מפקד 1950 המקורי (Kings ED 24-3329 גיליון 1 שורות 8–10): מקס ריין (אחיה של פלורה סנטר, בן 58, יליד רוסיה, עובד בעסקי אופטיקה), רעייתו סיליה (62) ובנם שלדון (24).",
     "note_en": "Original 1950 Census (Kings ED 24-3329 Sheet 1 lines 8–10): Max Rein (brother of Flora Senter, 58, Russia, Retail & Wholesale optical goods), wife Celia (62), and son Sheldon (24).",
+    "extra_fields": [
+      0
+    ]
+  },
+  {
+    "index": 62,
+    "longitude": -122.2585,
+    "latitude": 37.8719,
+    "name_he": "ברקלי, קליפורניה · UC Berkeley — ד״ר ריצ׳רד דלוון (1980–1990)",
+    "name_en": "Berkeley, California · UC Berkeley — Dr. Richard Dalven (1980–1990)",
+    "date_label": "1980",
+    "people": [
+      "richdalven",
+      "joe",
+      "ruthnewton",
+      "ch"
+    ],
+    "note_he": "אוניברסיטת קליפורניה בברקלי והמעבדה הלאומית לורנס ברקלי: מקום מחקרו והוראתו של ד״ר ריצ׳רד דלוון (בנם של ד״ר יוסף ורות דלוון ובן דודו של ישראל דלוון), פיזיקאי מצב מוצק ומחבר Introduction to Applied Solid State Physics (1980).",
+    "note_en": "UC Berkeley and Lawrence Berkeley National Laboratory: academic home of Dr. Richard Dalven (son of Dr. Joseph & Ruth Dalven, first cousin of Israel Dalven), solid-state physicist and author of Introduction to Applied Solid State Physics (1980).",
+    "extra_fields": [
+      0
+    ]
+  },
+  {
+    "index": 63,
+    "longitude": -73.8304,
+    "latitude": 40.7365,
+    "name_he": "בית העלמין Mount Hebron · חלקת FRIENDSHIP & TRUTH (מועמדים, 1952–2000)",
+    "name_en": "Mount Hebron Cemetery · FRIENDSHIP & TRUTH Plot (Leads, 1952–2000)",
+    "date_label": "1952",
+    "people": [
+      "sop",
+      "morrishazan",
+      "amel",
+      "freddubin",
+      "lewismason"
+    ],
+    "note_he": "בית העלמין Mount Hebron בפלאשינג, קווינס: חלקת האגודה הרומניוטית/ספרדית FRIENDSHIP & TRUTH כוללת קברי מועמדים (ללא אימות) עבור Sophie Hazan (1952) ו־Morris Hazan (1956/1958/1973), וכן מועמד Fred Dubin (2000).",
+    "note_en": "Mount Hebron Cemetery, Flushing, Queens: the Sephardic/Romaniote FRIENDSHIP & TRUTH society holds unverified candidate burials for Sophie Hazan (1952) and Morris Hazan (1956/1958/1973), alongside candidate Fred Dubin (2000).",
+    "extra_fields": [
+      2
+    ]
+  },
+  {
+    "index": 64,
+    "longitude": -73.6981,
+    "latitude": 40.8257,
+    "name_he": "107 Main St ותיכון פורט וושינגטון · חנות Meyer Raff ומילדרד ראף (1927–1938)",
+    "name_en": "107 Main St & Port Washington HS · Meyer Raff's Store & Mildred Raff (1927–1938)",
+    "date_label": "1927",
+    "people": [
+      "mey",
+      "ann",
+      "mild",
+      "donvogel",
+      "av",
+      "cal",
+      "ethelraff"
+    ],
+    "note_he": "רחוב מיין בפורט וושינגטון, לונג איילנד: מודעת Firemen's Day של Meyer Raff's Department Store (pwfdhistory.com), Raff's Apparel Shop Inc. (107 Main St), ושנתון תיכון פורט וושינגטון The Portmeek (1927) המתעד את מילדרד ראף.",
+    "note_en": "Main Street, Port Washington, Long Island: vintage Firemen's Day ad for Meyer Raff's Department Store (pwfdhistory.com), Raff's Apparel Shop Inc. (107 Main St), and Port Washington High School's 1927 yearbook The Portmeek recording Mildred Raff.",
+    "extra_fields": [
+      0
+    ]
+  },
+  {
+    "index": 65,
+    "longitude": 24.332,
+    "latitude": 55.932,
+    "name_he": "גגוברוסטאס ויער ז׳אדייקיאי, ליטא · ריבה לאה רפאלוביץ׳ ווסרמן? (1876–1941)",
+    "name_en": "Gegobrostas & Žadeikiai Forest, Lithuania · Rive Leah Rafalovich Wasserman? (1876–1941)",
+    "date_label": "1876",
+    "people": [
+      "rivewasserman",
+      "smr",
+      "hne",
+      "mey"
+    ],
+    "note_he": "גגוברוסטאס (ליד פומפנאי, ליטא): מקום לידתה (~1876) של ריבה לאה רפאלוביץ׳ ווסרמן (מועמדת לאחות מאיר ראף, בתם של שמערעל חיים וגנה גיטה גרונט; KRA I-140/1/1 עמ׳ 372), שנרצחה בשואה ביער ז׳אדייקיאי ב־26.8.1941.",
+    "note_en": "Gegobrostas (near Pumpėnai, Lithuania): birthplace (~1876) of candidate sister Rive Leah Rafalovich Wasserman (d/o Shmerel Chaim & Gena Gita Grunt; KRA I-140/1/1 p.372), murdered in the Holocaust at Žadeikiai Forest on 26 Aug 1941.",
+    "extra_fields": [
+      2
+    ]
+  },
+  {
+    "index": 66,
+    "longitude": -74.0752,
+    "latitude": 40.9495,
+    "name_he": "JCC of Paramus / Congregation Beth Tikvah · אבן הפינה ויארצייט דלוון (1958)",
+    "name_en": "JCC of Paramus / Congregation Beth Tikvah · Groundbreaking & Dalven Yahrzeit (1958)",
+    "date_label": "1958",
+    "people": [
+      "ch",
+      "ro",
+      "ster",
+      "is",
+      "lo"
+    ],
+    "note_he": "המרכז היהודי של פראמוס (ניו ג׳רזי): טקס הנחת אבן הפינה התקיים ב־4.5.1958. מר וגב׳ צ׳רלס דלוון רשומים בין המייסדים המוקדמים, ואמו אסתר דלוון מונצחת בלוחות היארצייט של בית הכנסת.",
+    "note_en": "Jewish Community Center of Paramus (New Jersey): groundbreaking held 4 May 1958. Mr. & Mrs. Charles Dalven are listed among early founding members, and his mother Esther Dalven is commemorated in synagogue yahrzeit bulletins.",
     "extra_fields": [
       0
     ]

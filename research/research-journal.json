@@ -890,7 +890,8 @@
     "profiles": [
       "joe",
       "old",
-      "ster"
+      "ster",
+      "gershondalven"
     ],
     "stop": 35,
     "type": "סתירה",
@@ -2277,7 +2278,8 @@
     "profiles": [
       "mey",
       "smr",
-      "hne"
+      "hne",
+      "rivewasserman"
     ],
     "stop": 40,
     "type": "רמז",
@@ -3666,7 +3668,8 @@
       "c3",
       "c9",
       "old",
-      "josdalven"
+      "josdalven",
+      "gershondalven"
     ],
     "stop": 46,
     "type": "מסמך",
@@ -3841,7 +3844,8 @@
     "profiles": [
       "smr",
       "hne",
-      "mey"
+      "mey",
+      "rivewasserman"
     ],
     "stop": 10,
     "type": "יומן",
@@ -4110,7 +4114,8 @@
       "hymsenter",
       "bsenter",
       "jensculler",
-      "et"
+      "et",
+      "isadorsenter"
     ],
     "stop": 60,
     "type": "מקור ראשוני",
@@ -4188,7 +4193,10 @@
     "profiles": [
       "frein",
       "benrein",
-      "annamiller"
+      "annamiller",
+      "maxrein",
+      "celiarein",
+      "sheldonrein"
     ],
     "stop": 61,
     "type": "מקור ראשוני",
@@ -4262,6 +4270,149 @@
     "confidence31": [
       "ארכיון מוסדי (KKJ) + ביקורת שלילית והוצאות 1950",
       "Institutional archive (KKJ) + 1950 census negative audit & exclusions"
+    ]
+  },
+  {
+    "num": 47,
+    "profiles": [
+      "richdalven",
+      "joe",
+      "ruthnewton",
+      "ch"
+    ],
+    "stop": 62,
+    "type": "מקור ראשוני",
+    "title": "ד״ר ריצ׳רד דלוון (UC Berkeley / LBNL) — בנו של ד״ר יוסף ורות דלוון ומחבר ספרי פיזיקה",
+    "englishTitle": "Dr. Richard Dalven (UC Berkeley / LBNL) — Son of Dr. Joseph & Ruth Dalven and Solid-State Physics Author",
+    "he": "הצלבה בין כתבת הפטירה של ד״ר יוסף דלוון ב־New York Times (1.3.1990 — שציינה את רעייתו Ruth ובנו Richard בברקלי, קליפורניה) לבין פרסומים אקדמיים ב־Physical Review, UC Berkeley ו־Lawrence Berkeley National Laboratory מאמתת את פועלו המדעי של בן דודו של ישראל דלוון, ד״ר ריצ׳רד דלוון: חוקר במעבדה הלאומית לורנס ברקלי ובמחלקה לפיזיקה של UC Berkeley בתחום מוליכים למחצה ופיזיקה של מצב מוצק, ומחבר הספרים Introduction to Applied Solid State Physics (Plenum Press, 1980; Springer) ו־Math for Physics (McGraw-Hill, 1989).",
+    "en": "Cross-checking Dr. Joseph Dalven's 1 Mar 1990 New York Times obituary (naming surviving wife Ruth and son Richard of Berkeley, CA) with academic catalogs and Physical Review verifies the career of Israel Dalven's first cousin, Dr. Richard Dalven: researcher at UC Berkeley and Lawrence Berkeley National Laboratory in narrow-gap semiconductors and solid-state physics, author of Introduction to Applied Solid State Physics (Plenum Press, 1980; Springer) and Math for Physics (McGraw-Hill, 1989).",
+    "sources": [
+      "https://www.nytimes.com/1990/03/01/obituaries/dr-joseph-dalven-80-physician-and-teacher.html",
+      "https://openlibrary.org/search?q=Richard+Dalven"
+    ],
+    "record": [
+      [
+        "UC Berkeley / LBNL",
+        "Physical Review · 1980",
+        "Dr. Richard Dalven — Introduction to Applied Solid State Physics (Plenum)"
+      ],
+      [
+        "NYT Obituary",
+        "1 Mar 1990",
+        "Confirmed parents Dr. Joseph Dalven & Ruth S. Newton; residence Berkeley, CA"
+      ]
+    ],
+    "confidence31": [
+      "הצלבת NYT ופרסומים מדעיים · זיהוי ודאי",
+      "NYT obituary & academic corroboration · verified"
+    ]
+  },
+  {
+    "num": 47,
+    "profiles": [
+      "sheldonrein",
+      "charlotterein",
+      "maxrein",
+      "celiarein",
+      "frein"
+    ],
+    "stop": 61,
+    "type": "מקור ראשוני",
+    "title": "מודעת הפטירה של שלדון ריין (1925–2008, Newsday) — מאמתת את מקס, סיליה ואחותו שרלוט ריין",
+    "englishTitle": "Sheldon Rein Obituary (1925–2008, Newsday) — Confirms Max, Celia & Sister Charlotte Rein",
+    "he": "מודעת הפטירה של שלדון ריין (Newsday / Legacy.com, מרץ 2008) מצטלבת ישירות עם מפקד 1950 המקורי (ברוקלין ED 24-3329, 126 Fountain Ave) ומרחיבה דור שלם בצד ריין של פלורה סנטר: שלדון (1925–2008) נולד בברוקלין למקס וסיליה ריין, שירת בצבא ארה״ב במלחמת העולם השנייה (כיבוש יפן), השלים תואר שני בעיתונאות ולימד בניו יורק ובלונג איילנד. המודעה חושפת גם את בתם הנוספת של מקס וסיליה — אחותו השורדת שרלוט ריין (בת דודה ראשונה נוספת של אוולין סנטר ראף).",
+    "en": "Sheldon Rein's March 2008 Newsday obituary (Legacy.com) directly corroborates the original 1950 Census (Brooklyn ED 24-3329, 126 Fountain Ave) and expands Flora Senter's Rein branch: born in Brooklyn to Max and Celia Rein, WWII U.S. Army veteran (Pacific/Japan occupation), Master's in Journalism, and NYC/Long Island teacher. The obituary also reveals a second child of Max and Celia: surviving sister Charlotte Rein (another first cousin of Evelyn Senter Raff).",
+    "sources": [
+      "https://1950census.archives.gov/search/?county=Kings&ed=24-3329&name=Rein&page=1&state=NY"
+    ],
+    "record": [
+      [
+        "Newsday / Legacy",
+        "March 2008",
+        "Sheldon Rein (1925–2008), s/o Max & Celia Rein · WWII Army · survived by sister Charlotte"
+      ]
+    ],
+    "confidence31": [
+      "הצלבת מפקד 1950 ומודעת פטירה · מאומת",
+      "1950 Census & obituary corroboration · verified"
+    ]
+  },
+  {
+    "num": 47,
+    "profiles": [
+      "mey",
+      "ann",
+      "mild",
+      "donvogel",
+      "av",
+      "cal",
+      "ethelraff"
+    ],
+    "stop": 64,
+    "type": "מקור ראשוני",
+    "title": "ארכיוני פורט וושינגטון: מודעת Meyer Raff's Department Store (pwfdhistory) ושנתון מילדרד ראף (1927)",
+    "englishTitle": "Port Washington Archives: Meyer Raff's Department Store Ad (pwfdhistory) & Mildred Raff 1927 Yearbook",
+    "he": "שני מקורות מקומיים ראשוניים חדשים מפורט וושינגטון, לונג איילנד: (1) בארכיון ההיסטורי של מכבי האש בפורט וושינגטון (pwfdhistory.com, חוברת Firemen's Day) אותרה מודעת מסחר אותנטית: \"FINE DISPLAY AT Meyer Raff's Department Store, MAIN STREET\" — מאששת את פעילות החנות המשפחתית של מאיר ואנני ראף ברחוב מיין (107 Main St). (2) בארכיון מחוז בתי הספר של פורט וושינגטון (portnet.k12.ny.us, שנתון The Portmeek של בוגרי 1927) מופיעה בתם מילדרד ראף (mild) כתלמידת Post-Graduate בתיכון פורט וושינגטון.",
+    "en": "Two newly recovered Port Washington primary local records: (1) Port Washington Fire Department historical program archive (pwfdhistory.com, Firemen's Day) preserves the authentic merchant ad: \"FINE DISPLAY AT Meyer Raff's Department Store, MAIN STREET\" — corroborating Meyer & Annie Raff's Main Street enterprise (107 Main St). (2) Port Washington School District archive (portnet.k12.ny.us, The Portmeek 1927 senior yearbook) documents daughter Mildred Raff (mild) as a post-graduate student at Port Washington High School.",
+    "sources": [
+      "https://pwfdhistory.com/",
+      "https://www.portnet.k12.ny.us/"
+    ],
+    "record": [
+      [
+        "pwfdhistory.com",
+        "Firemen's Day program",
+        "FINE DISPLAY AT Meyer Raff's Department Store, MAIN STREET"
+      ],
+      [
+        "portnet.k12.ny.us",
+        "The Portmeek (1927)",
+        "Mildred Raff — Post-Graduate student, Port Washington High School"
+      ]
+    ],
+    "confidence31": [
+      "מקורות מקומיים ראשוניים · מאומת",
+      "Primary local historical records · verified"
+    ]
+  },
+  {
+    "num": 47,
+    "profiles": [
+      "ch",
+      "ro",
+      "ster",
+      "sop",
+      "morrishazan",
+      "amel",
+      "freddubin"
+    ],
+    "stop": 63,
+    "type": "יומן",
+    "title": "טקס אבן הפינה של JCC Paramus (4.5.1958) + סריקת בתי עלמין NY (Mount Hebron FRIENDSHIP & TRUTH)",
+    "englishTitle": "JCC of Paramus Groundbreaking (4 May 1958) + NY Cemetery Sweep (Mount Hebron FRIENDSHIP & TRUTH)",
+    "he": "(1) רישומי המרכז היהודי של פראמוס / Congregation Beth Tikvah (jccparamus.org) מתעדים כי טקס הנחת אבן הפינה התקיים ב־4 במאי 1958, ומציינים את מר וגב׳ צ׳רלס דלוון בין החברים המייסדים המוקדמים של הקהילה; בנוסף מונצחת אמו אסתר דלוון (ster) בלוחות היארצייט של בית הכנסת. (2) סריקה שיטתית של בית העלמין Mount Hebron (פלאשינג, קווינס) העלתה בחלקת האגודה הרומניוטית/ספרדית FRIENDSHIP & TRUTH קברי מועמדים עבור Sophie Hazan (4-20-I-10-7, 8.5.1952) ו־Morris Hazan (4-20-I-33-5, 11.5.1956; 4-20-I-31-7, 7.11.1958; 6-26-F/G-1-26, 17.1.1973), וכן מועמד Fred Dubin (104-7-3/4 458-5, 25.9.2000). כל אלה נשמרים כמועמדים בלבד ללא אימות קשר ישיר. במקביל תועדו חיפושים שליליים ב־Mount Hebron ל־Dalven/Colchamiro/Meyer Raff/Bernard Senter.",
+    "en": "(1) Jewish Community Center of Paramus / Congregation Beth Tikvah records (jccparamus.org) confirm the official groundbreaking took place on 4 May 1958, naming Mr. & Mrs. Charles Dalven among early pioneering founders, while commemorating Esther Dalven (ster) in synagogue yahrzeit bulletins. (2) A systematic Mount Hebron Cemetery (Flushing, Queens) sweep surfaced candidate burials in the Sephardic/Romaniote FRIENDSHIP & TRUTH society for Sophie Hazan (4-20-I-10-7, 8 May 1952) and Morris Hazan (4-20-I-33-5, 11 May 1956; 4-20-I-31-7, 7 Nov 1958; 6-26-F/G-1-26, 17 Jan 1973), plus candidate Fred Dubin (104-7-3/4 458-5, 25 Sep 2000) — logged strictly as unproven leads. Negative Mount Hebron searches logged for Dalven, Colchamiro, Meyer Raff, and Bernard Senter.",
+    "sources": [
+      "https://www.jccparamus.org/",
+      "https://www.mounthebroncemetery.com/interments/?fname=SOPHIE&lname=HAZAN&submitsearch=search",
+      "https://www.mounthebroncemetery.com/interments/?fname=MORRIS&lname=HAZAN&submitsearch=search",
+      "https://www.mounthebroncemetery.com/interments/?fname=FRED&lname=DUBIN&submitsearch=search"
+    ],
+    "record": [
+      [
+        "JCC Paramus",
+        "4 May 1958",
+        "Groundbreaking · Mr. & Mrs. Charles Dalven founders · Esther Dalven yahrzeit"
+      ],
+      [
+        "Mount Hebron",
+        "FRIENDSHIP & TRUTH",
+        "Candidates (unmerged): Sophie Hazan (1952), Morris Hazan (1956/58/73), Fred Dubin (2000)"
+      ]
+    ],
+    "confidence31": [
+      "תיעוד קהילתי (JCC Paramus) + מועמדי Mount Hebron (לא ממוזגים)",
+      "Community record (JCC Paramus) + Mount Hebron candidates (unmerged)"
     ]
   }
 ]

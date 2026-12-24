@@ -123,7 +123,8 @@
     "branch": "dalven",
     "profiles": [
       "old",
-      "joe"
+      "joe",
+      "gershondalven"
     ],
     "left": [
       "ישראל דלוון",
@@ -368,7 +369,8 @@
       "mey",
       "smr",
       "hne",
-      "ann"
+      "ann",
+      "rivewasserman"
     ],
     "left": [
       "מאיר ראף / רפולוביץ׳",
@@ -666,7 +668,8 @@
     "profiles": [
       "mey",
       "smr",
-      "hne"
+      "hne",
+      "rivewasserman"
     ],
     "left": [
       "מאיר ראף / ראפולוביץ",
@@ -699,7 +702,8 @@
     "profiles": [
       "mey",
       "smr",
-      "hne"
+      "hne",
+      "rivewasserman"
     ],
     "left": [
       "שמערעל, אבי מאיר לפי העדות",
@@ -1019,7 +1023,8 @@
     "profiles": [
       "mey",
       "smr",
-      "hne"
+      "hne",
+      "rivewasserman"
     ],
     "left": [
       "מאיר ראף / רפאלוביץ׳",
@@ -1051,7 +1056,8 @@
     "branch": "raff",
     "profiles": [
       "bsenter",
-      "frein"
+      "frein",
+      "maxrein"
     ],
     "left": [
       "ברנרד סנטר",
@@ -1160,7 +1166,8 @@
     "profiles": [
       "mey",
       "hne",
-      "smr"
+      "smr",
+      "rivewasserman"
     ],
     "he": "פער שם אמו של מאיר ראף: המסורת המשפחתית מסרה Hene, ואילו ברשומת בקשת ה־SS-5 במפתח NUMIDENT של מאיר (דצמבר 1936, NARA NUMIDENT ref 65228017663) נרשם Mildred (שם נעורים UNKNOWN), לצד האב Samuel Raff ומקום הלידה Kovno. שני השמות נשמרים במפורש עד לבדיקת פנקסי פומפנאי.",
     "en": "Discrepancy in Meyer Raff’s mother’s given name: family testimony gives Hene, whereas Meyer’s Dec 1936 SS-5 application index record (NARA NUMIDENT ref 65228017663) records Mildred (maiden name UNKNOWN) alongside father Samuel Raff and birthplace Kovno. Both preserved pending Pumpėnai records.",
@@ -1232,7 +1239,8 @@
     "branch": "dalven",
     "profiles": [
       "old",
-      "josdalven"
+      "josdalven",
+      "gershondalven"
     ],
     "he": "מועמד חזק לאח (או אח־למחצה) של ישראל דלוון: תעודת פטירה ברונקס #8374 (14.8.1943, 300 DPI) של Gershon Dalven, גיל 68 (יליד ~1875 יוון), רוכל, 22 שנה בארה״ב, 201 Marcy Pl, אלמן מ־Sarrina, אביו Joseph Dalven (זהה לאבי ישראל!), אמו Jennie Dalven (יוון), מוסרת בתו Eleanor Dalven, קבור בהר הכרמל באגודת Brotherhood of Janina (חלקה 2-8-3-4-26). נשמר כקשר אפשרי עד להוכחת אחאות ישירה.",
     "en": "Strong candidate brother (or half-brother) of Israel Dalven: Bronx death cert #8374 (14 Aug 1943, 300 DPI) for Gershon Dalven, age 68 (b. ~1875 Greece), peddler, 22 yrs in U.S., 201 Marcy Pl., widower of Sarrina, father Joseph Dalven (matching Israel’s father!), mother Jennie Dalven (Greece), informant daughter Eleanor Dalven, buried Mt. Carmel Brotherhood of Janina (plot 2-8-3-4-26). Kept in possible ties pending direct sibling proof.",
@@ -1340,7 +1348,8 @@
     "profiles": [
       "smr",
       "hne",
-      "mey"
+      "mey",
+      "rivewasserman"
     ],
     "he": "המועמד החזק ביותר עד כה להורי מאיר ראף (שמערעל והנה): באשכול הארכיוני של פומפנאי/גגוברסטאס (LVIA 1817/1/223 + KRA/I-140 + WikiTree Rafalovich-1/2 & Grunt-6) מתועדים Shmerel Chaim Rafalovich ו־Gena Gita לבית Grunt (כאשר Gena / Гена היא התעתיק הרוסי התקני לשם הנה!), הוריה של Rive Leah Rafalovich Wasserman (ילידת ~1876 גגוברסטאס), ולצדם תינוק Smerelis Rafalovicius (בן 6 שבועות, 30.10.1937, בן Kasriel ו־Taube Kremeraite בפומפנאי) שנקרא ע״ש שמערעל שנפטר ב־1932. טרם ממוזג ל־parents עד שתיבדק רשומת לידת מאיר (1884) ב־LVIA 1226/1/2051 / FHL 2205128/3–4.",
     "en": "Strongest archival candidate yet for Meyer Raff's parents (Smerel & Hene): the Pumpėnai/Gegobrostas cluster (LVIA 1817/1/223 + KRA/I-140 + WikiTree Rafalovich-1/2 & Grunt-6) documents Shmerel Chaim Rafalovich and Gena Gita née Grunt (Russian Гена = standard transliteration of Yiddish Hene!), parents of Rive Leah Rafalovich Wasserman (b. ~1876 Gegobrostas), alongside 1937 infant Smerelis Rafalovicius (son of Kasriel & Taube Kremeraite in Pumpėnai, named after the elder Smerelis d. 1932). Kept unmerged pending Meyer's 1884 birth entry in LVIA 1226/1/2051 / FHL 2205128/3–4.",
@@ -1474,7 +1483,8 @@
     "profiles": [
       "hymsenter",
       "bsenter",
-      "jensculler"
+      "jensculler",
+      "isadorsenter"
     ],
     "he": "הצלבת Mount Zion Cemetery — אגודת SHATZKER (Path A13L, Gate 13, Map 264): Herman (Hyman) Senter (id=7856027, קבר 6, 22.12.1926, תואם לברונקס #8866) טמון שני קברים בלבד מ־Isidore Senter (id=7840306, קבר 8, 10.4.1921 — חלל WWI שברנרד סנטר ב־5306 Third Ave היה קרוב משפחתו הרשום!), לצד Gussie (1944), Helen (1941) ו־Meyer (1933) באותה חלקה. מחזק מאוד את הזיקה לשאצק, אך טרם הוכח ישירות שזהו חיים שחיתן את ברנרד ב־1914 — ולכן נשמר ללא מיזוג ל־parents.",
     "en": "Mount Zion Cemetery — SHATZKER Society cluster (Path A13L, Gate 13, Map 264): Herman (Hyman) Senter (id=7856027, Grave 6, 22 Dec 1926, matching Bronx #8866) is buried just two graves from Isidore Senter (id=7840306, Grave 8, 10 Apr 1921 — WWI KIA whose next-of-kin was Bernard Senter at 5306 Third Ave!), alongside Gussie (1944), Helen (1941), and Meyer (1933). Strongly corroborates the Shatsk link; kept unmerged pending direct proof linking 1926 Hyman to 1914 officiant Hyman.",
@@ -1509,7 +1519,8 @@
     "profiles": [
       "mey",
       "smr",
-      "hne"
+      "hne",
+      "rivewasserman"
     ],
     "he": "כיוון משני מ־Mount Zion Cemetery (אגודת PONEVISH — פוניבז׳, מחוז פומפנאי): Fanny Raff (id=7829644, 20.1.1918) ו־Liba Raff (id=7865026, 19.6.1930) בשביל 15L-ROAD-182, לצד מפתח LitvakSIG לראשי משפחות ובניהם בפומפנאי 1876 (KRA I-215/1/2). כיווני מחקר בלבד, לא זיהוי מוכח.",
     "en": "Collateral Mount Zion Cemetery lead (PONEVISH society — Panevėžys district of Pumpėnai): Fanny Raff (id=7829644, 20 Jan 1918) and Liba Raff (id=7865026, 19 Jun 1930) in Path 15L-ROAD-182, paired with LitvakSIG's 1876 Pumpėnai Heads of Households & Sons index (KRA I-215/1/2). Research leads only, unproven.",
@@ -1534,6 +1545,73 @@
       "https://www.litvaksig.org/information-and-tools/online-journal/kaunas-catalog-m-to-r",
       "https://www.mountzioncemetery.com/interment/?id=7829644",
       "https://www.mountzioncemetery.com/interment/?id=7865026"
+    ],
+    "previews": []
+  },
+  {
+    "id": "mount-hebron-hazan-dubin-leads",
+    "branch": "dalven",
+    "profiles": [
+      "sop",
+      "morrishazan",
+      "amel",
+      "freddubin"
+    ],
+    "he": "מועמדי קבורה בבית העלמין Mount Hebron (פלאשינג, קווינס): בחלקת האגודה הרומניוטית/ספרדית FRIENDSHIP & TRUTH מופיעים Sophie Hazan (4-20-I-10-7, 8.5.1952) ו־Morris Hazan (1956/1958/1973), ובחלקה 104-7-3/4 458-5 מופיע Fred Dubin (25.9.2000). נשמרים ככיווני מחקר בלבד עד לאימות באמצעות תעודות פטירה או תצלומי מצבות.",
+    "en": "Candidate Mount Hebron Cemetery burials (Flushing, Queens): in the Sephardic/Romaniote FRIENDSHIP & TRUTH society appear Sophie Hazan (4-20-I-10-7, 8 May 1952) and Morris Hazan (1956/1958/1973), and in 104-7-3/4 458-5 appears Fred Dubin (25 Sep 2000). Kept strictly as unverified research leads pending death certificates or headstone photos.",
+    "confidence": "כיוון קבורה באגודה תואמת · ללא אימות",
+    "left": [
+      "סופי ואמיליה דלוון",
+      "Sophie & Amelia Dalven",
+      "sop"
+    ],
+    "right": [
+      [
+        "Mount Hebron FRIENDSHIP & TRUTH (Hazan) · Fred Dubin (2000)",
+        "Mount Hebron FRIENDSHIP & TRUTH (Hazan) · Fred Dubin (2000)",
+        null
+      ]
+    ],
+    "relationship": [
+      "מועמדי קבורה לקרובים דרך נישואין",
+      "Candidate burials for collateral in-laws"
+    ],
+    "sources": [
+      "https://www.mounthebroncemetery.com/interments/?fname=SOPHIE&lname=HAZAN&submitsearch=search",
+      "https://www.mounthebroncemetery.com/interments/?fname=FRED&lname=DUBIN&submitsearch=search"
+    ],
+    "previews": []
+  },
+  {
+    "id": "jcc-paramus-dalven-founders",
+    "branch": "dalven",
+    "profiles": [
+      "ch",
+      "ro",
+      "ster",
+      "is"
+    ],
+    "he": "ארכיון JCC of Paramus / Congregation Beth Tikvah (4.5.1958): מתעד את מר וגב׳ צ׳רלס דלוון בין המייסדים הראשונים של המרכז היהודי בפראמוס, וכן מנציח את אמו אסתר דלוון (ster) בעלוני היארצייט של הקהילה.",
+    "en": "JCC of Paramus / Congregation Beth Tikvah archives (4 May 1958 groundbreaking): record Mr. & Mrs. Charles Dalven among the congregation's early pioneering founders and commemorate Charles's mother Esther Dalven (ster) in synagogue yahrzeit bulletins.",
+    "confidence": "תיעוד קהילתי תואם · מאומת",
+    "left": [
+      "צ׳רלס, רוז ואסתר דלוון",
+      "Charles, Rose & Esther Dalven",
+      "ch"
+    ],
+    "right": [
+      [
+        "JCC of Paramus · אבן פינה 4.5.1958 ולוח יארצייט",
+        "JCC of Paramus · 4 May 1958 Groundbreaking & Yahrzeit",
+        null
+      ]
+    ],
+    "relationship": [
+      "תיעוד קהילתי בפראמוס, ניו ג׳רזי",
+      "Paramus NJ communal record"
+    ],
+    "sources": [
+      "https://www.jccparamus.org/"
     ],
     "previews": []
   }

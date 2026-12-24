@@ -62,7 +62,8 @@
     "h": 51,
     "profiles": [
       "old",
-      "joe"
+      "joe",
+      "gershondalven"
     ],
     "he": "גרשון דלוון, 1943",
     "en": "Gershon Dalven, 1943",
@@ -665,7 +666,8 @@
     "h": 1443,
     "profiles": [
       "old",
-      "josdalven"
+      "josdalven",
+      "gershondalven"
     ],
     "he": "תעודת הפטירה המקורית של גרשון דלוון (ברונקס, 14.8.1943, #8374 — מועמד לאח של ישראל)",
     "en": "Primary Bronx death certificate: Gershon Dalven (14 Aug 1943, #8374 — candidate brother of Israel)",
@@ -776,7 +778,8 @@
       "c7",
       "jes",
       "mat",
-      "ster"
+      "ster",
+      "w7"
     ],
     "he": "מניפסט האונייה S.S. Moltke — אליאס מתתיה (קולצ׳מירו) וחנוּלה כהן (5.12.1903)",
     "en": "S.S. Moltke Ship Manifest — Elie Matathia (Elias Colchamiro) & Hanoula Coen (5 Dec 1903)",
@@ -816,7 +819,10 @@
     "profiles": [
       "frein",
       "benrein",
-      "annamiller"
+      "annamiller",
+      "maxrein",
+      "celiarein",
+      "sheldonrein"
     ],
     "he": "מפקד 1950 המקורי — מקס ריין, סיליה ובנם שלדון (ברוקלין, ED 24-3329 גיליון 1)",
     "en": "Original 1950 Census — Max Rein, Celia & son Sheldon (Brooklyn, ED 24-3329 Sheet 1)",

@@ -2,7 +2,7 @@
   "project_id": "appgprj_6b2bea2b2d648191824524ceb9bf4801",
   "live_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site",
   "audience": "public (unchanged; existing owner authorization)",
-  "version": 34,
+  "version": 35,
   "version_id": "appgprj_6b2bea2b2d648191824524ceb9bf4801~appgver_c0e49957d3f88191b98fa0fffe5ad3bc",
   "commit_sha": "423cf45f2091ca429a1ee93b21ca34b13fd2d6ba",
   "deployment_id": "appgdep_6b2cfca712208191a8102ed8fb2123b6",
@@ -48,15 +48,21 @@
     "v34_worker_validation": "passed",
     "v34_inline_js_syntax": "passed (all 5 embedded <script> blocks)",
     "v34_ui_upgrade": "Replaced old radial tree in #kin with interactive Pan+Zoom+Trackpad-Pinch+Wheel tree (0 empty nodes, 0 overlaps); added instant bilingual search autocomplete (#query & #kin); upgraded Animated Journey Atlas (#atlas) with branch route arcs & Tour Player; filtered Koenig out of displayed Map & Timeline (preserving all 177 profiles & 117 parent links); enforced AAA contrast & modern animations site-wide.",
-    "v34_live_qa": "passed (0 console errors across all routes; #kin old radial hidden & new Pan/Zoom/Pinch tree verified with wheel zoom 92%->178%, drag pan dx=120 dy=60, 0 overlaps, 0 empty circles, MIN_SCALE 0.16 Fit-All; #people & #kin autocomplete 8 matches; #atlas 21 animated curved routes, 0 Koenig stops, Koenig removed from journey dropdown; #time 0 Koenig in scrubber 1/57 & list; #p-frein Pretoria p.128 & 1950 Max Rein scans verified; 360x800 & 390x844 HE/EN zero horizontal overflow)"
+    "v34_live_qa": "passed (0 console errors across all routes; #kin old radial hidden & new Pan/Zoom/Pinch tree verified with wheel zoom 92%->178%, drag pan dx=120 dy=60, 0 overlaps, 0 empty circles, MIN_SCALE 0.16 Fit-All; #people & #kin autocomplete 8 matches; #atlas 21 animated curved routes, 0 Koenig stops, Koenig removed from journey dropdown; #time 0 Koenig in scrubber 1/57 & list; #p-frein Pretoria p.128 & 1950 Max Rein scans verified; 360x800 & 390x844 HE/EN zero horizontal overflow)",
+    "v35_build": "passed",
+    "v35_worker_validation": "passed",
+    "v35_inline_js_syntax": "passed (all 5 embedded <script> blocks)",
+    "v35_ui_upgrade": "Added 14 collateral/extended relative profiles (177->191) with verified-only parents (117->121) and strict ? separation for unproven candidates; built interactive Sunburst Fan Chart (Slices, 270°/360°, zero empty slots, pan/zoom/pinch, hover HUD) alongside Pedigree/Descendants/Chronicle; added Extended Family Strip (spouses, siblings, cousins, ? leads); enriched Map (#atlas) with 5 new stops (67 total, 56 non-Koenig core stops) and per-stop Relatives Grid; enabled open no-approval instant family notes & photo uploads in Worker + GitHub Pages + live GitHub Issues Cloud Sync (family-note label) + JSON export.",
+    "v35_live_qa": "passed (0 uncaught JS errors; #kin Fan Chart 29 slices across 6 jewel-tone rings, 0 empty placeholders, 270/360 toggle, wheel zoom & drag pan, HUD & hint zero overlap; #p-bsenter 6 extended chips incl. Pvt. Isador Senter?, #p-isadorsenter 3 chips, #p-joe 22 chips, #p-maxrein 8 chips, #p-richdalven 8 chips; #atlas 56/56 non-Koenig core stops incl. Berkeley CA with 5 stop relative cards & 48 animated routes; #time scrubber 1/60 starting 1840 Ioannina with 0 Koenig; #home .guide15 AAA contrast verified; #p-maxrein instant no-approval note live immediately + Cloud/WhatsApp/JSON share bar + #review Open Family Wall banner; 360x800 HE & 390x844 EN zero horizontal overflow including Fan Chart mode)",
+    "v35_sites_deployment": "not_deployed_to_chatgpt_sites (no authorized Sites access; full v35 handoff ZIP + unified patch provided against base SHA 423cf45f2091ca429a1ee93b21ca34b13fd2d6ba; deployed live to GitHub Pages https://shneurgreenberg.github.io/dalven-raff-family/)"
   },
   "counts": {
-    "people": 177,
-    "journal_records": 137,
-    "timeline_events": 62,
-    "map_stops": 62,
+    "people": 191,
+    "journal_records": 141,
+    "timeline_events": 65,
+    "map_stops": 67,
     "document_previews": 42,
-    "possible_ties": 43,
+    "possible_ties": 45,
     "album_images": 30
   },
   "priority": [
@@ -120,6 +126,6 @@
   "base_version": 30,
   "base_commit_sha": "423cf45f2091ca429a1ee93b21ca34b13fd2d6ba",
   "deployment_status": "succeeded",
-  "updated_at_utc": "2026-12-24T12:50:00Z",
-  "imported_handoff_revision": 34
+  "updated_at_utc": "2026-12-24T13:32:00Z",
+  "imported_handoff_revision": 35
 }

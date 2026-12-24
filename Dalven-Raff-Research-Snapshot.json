@@ -3,7 +3,7 @@
     "project_id": "appgprj_6b2bea2b2d648191824524ceb9bf4801",
     "live_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site",
     "audience": "public (unchanged; existing owner authorization)",
-    "version": 34,
+    "version": 35,
     "version_id": "appgprj_6b2bea2b2d648191824524ceb9bf4801~appgver_c0e49957d3f88191b98fa0fffe5ad3bc",
     "commit_sha": "423cf45f2091ca429a1ee93b21ca34b13fd2d6ba",
     "deployment_id": "appgdep_6b2cfca712208191a8102ed8fb2123b6",
@@ -49,15 +49,21 @@
       "v34_worker_validation": "passed",
       "v34_inline_js_syntax": "passed (all 5 embedded <script> blocks)",
       "v34_ui_upgrade": "Replaced old radial tree in #kin with interactive Pan+Zoom+Trackpad-Pinch+Wheel tree (0 empty nodes, 0 overlaps); added instant bilingual search autocomplete (#query & #kin); upgraded Animated Journey Atlas (#atlas) with branch route arcs & Tour Player; filtered Koenig out of displayed Map & Timeline (preserving all 177 profiles & 117 parent links); enforced AAA contrast & modern animations site-wide.",
-      "v34_live_qa": "passed (0 console errors across all routes; #kin old radial hidden & new Pan/Zoom/Pinch tree verified with wheel zoom 92%->178%, drag pan dx=120 dy=60, 0 overlaps, 0 empty circles, MIN_SCALE 0.16 Fit-All; #people & #kin autocomplete 8 matches; #atlas 21 animated curved routes, 0 Koenig stops, Koenig removed from journey dropdown; #time 0 Koenig in scrubber 1/57 & list; #p-frein Pretoria p.128 & 1950 Max Rein scans verified; 360x800 & 390x844 HE/EN zero horizontal overflow)"
+      "v34_live_qa": "passed (0 console errors across all routes; #kin old radial hidden & new Pan/Zoom/Pinch tree verified with wheel zoom 92%->178%, drag pan dx=120 dy=60, 0 overlaps, 0 empty circles, MIN_SCALE 0.16 Fit-All; #people & #kin autocomplete 8 matches; #atlas 21 animated curved routes, 0 Koenig stops, Koenig removed from journey dropdown; #time 0 Koenig in scrubber 1/57 & list; #p-frein Pretoria p.128 & 1950 Max Rein scans verified; 360x800 & 390x844 HE/EN zero horizontal overflow)",
+      "v35_build": "passed",
+      "v35_worker_validation": "passed",
+      "v35_inline_js_syntax": "passed (all 5 embedded <script> blocks)",
+      "v35_ui_upgrade": "Added 14 collateral/extended relative profiles (177->191) with verified-only parents (117->121) and strict ? separation for unproven candidates; built interactive Sunburst Fan Chart (Slices, 270°/360°, zero empty slots, pan/zoom/pinch, hover HUD) alongside Pedigree/Descendants/Chronicle; added Extended Family Strip (spouses, siblings, cousins, ? leads); enriched Map (#atlas) with 5 new stops (67 total, 56 non-Koenig core stops) and per-stop Relatives Grid; enabled open no-approval instant family notes & photo uploads in Worker + GitHub Pages + live GitHub Issues Cloud Sync (family-note label) + JSON export.",
+      "v35_live_qa": "passed (0 uncaught JS errors; #kin Fan Chart 29 slices across 6 jewel-tone rings, 0 empty placeholders, 270/360 toggle, wheel zoom & drag pan, HUD & hint zero overlap; #p-bsenter 6 extended chips incl. Pvt. Isador Senter?, #p-isadorsenter 3 chips, #p-joe 22 chips, #p-maxrein 8 chips, #p-richdalven 8 chips; #atlas 56/56 non-Koenig core stops incl. Berkeley CA with 5 stop relative cards & 48 animated routes; #time scrubber 1/60 starting 1840 Ioannina with 0 Koenig; #home .guide15 AAA contrast verified; #p-maxrein instant no-approval note live immediately + Cloud/WhatsApp/JSON share bar + #review Open Family Wall banner; 360x800 HE & 390x844 EN zero horizontal overflow including Fan Chart mode)",
+      "v35_sites_deployment": "not_deployed_to_chatgpt_sites (no authorized Sites access; full v35 handoff ZIP + unified patch provided against base SHA 423cf45f2091ca429a1ee93b21ca34b13fd2d6ba; deployed live to GitHub Pages https://shneurgreenberg.github.io/dalven-raff-family/)"
     },
     "counts": {
-      "people": 177,
-      "journal_records": 137,
-      "timeline_events": 62,
-      "map_stops": 62,
+      "people": 191,
+      "journal_records": 141,
+      "timeline_events": 65,
+      "map_stops": 67,
       "document_previews": 42,
-      "possible_ties": 43,
+      "possible_ties": 45,
       "album_images": 30
     },
     "priority": [
@@ -121,8 +127,8 @@
     "base_version": 30,
     "base_commit_sha": "423cf45f2091ca429a1ee93b21ca34b13fd2d6ba",
     "deployment_status": "succeeded",
-    "updated_at_utc": "2026-12-24T12:50:00Z",
-    "imported_handoff_revision": 34
+    "updated_at_utc": "2026-12-24T13:32:00Z",
+    "imported_handoff_revision": 35
   },
   "people": [
     {
@@ -384,7 +390,7 @@
       "subtitle_he": "צ׳רלס · ניו יורק וניו ג׳רזי",
       "subtitle_en": "Charles · New York and New Jersey",
       "aliases": "Charles Yosel Dalven יהושע צ׳רלס יוסולה",
-      "story_he": "צ׳רלס גדל בלואר איסט סייד במנהטן בבית דובר יוונית. בבית הספר הציבורי למד באנגלית, ובלימודי היהדות אחר הצהריים לימדו ביידיש. בנו סיפר כמה קשה היה לילד שלא הבין את שפת המורים.//§השם שהתברר בעת כתיבת הכתובה|במשפחה כינו אותו יוסולה. כשנשאל אם שמו יוסף השיב שזה שמו של אחיו. ישראל אף השתמש לזמן מה בשם ״ישראל בן ישי״. בן דוד מבוגר של צ׳רלס סיפר ששניהם נקראו על שם סבם יהושע. גם בכיתוב המשפחתי מתחת לתמונה הוא נקרא יהושע. לא נמצא אישור לשם נוסף אברהם.//צ׳רלס ורוז גידלו את פול ולואיס. עץ המשתמשים מציין לידה בסביבות 1910 ופטירה ב־16 בדצמבר 1975 בפרמוס שבניו ג׳רזי. תאריכים אלו עדיין דורשים אימות עצמאי.//רשומת SSA Death Master File מתעדת את לידתו ב־24 ביוני 1910 ופטירתו בדצמבר 1975. מדריך הטלפון של ברוקלין 1938–1939 מציב את Chas Dalven בכתובת 2172 60th St, ומפקד 1950 המקורי (ED 24-1696, 4.4.1950) מתעד אותו ב־140 Ocean Parkway, Apt 2F כסוכן ציוד משרדי (Stationery supply salesman / jobber) לצד רוז ובנם פול איי (בן 4).",
+      "story_he": "צ׳רלס גדל בלואר איסט סייד במנהטן בבית דובר יוונית. בבית הספר הציבורי למד באנגלית, ובלימודי היהדות אחר הצהריים לימדו ביידיש. בנו סיפר כמה קשה היה לילד שלא הבין את שפת המורים.//§השם שהתברר בעת כתיבת הכתובה|במשפחה כינו אותו יוסולה. כשנשאל אם שמו יוסף השיב שזה שמו של אחיו. ישראל אף השתמש לזמן מה בשם ״ישראל בן ישי״. בן דוד מבוגר של צ׳רלס סיפר ששניהם נקראו על שם סבם יהושע. גם בכיתוב המשפחתי מתחת לתמונה הוא נקרא יהושע. לא נמצא אישור לשם נוסף אברהם.//צ׳רלס ורוז גידלו את פול ולואיס. עץ המשתמשים מציין לידה בסביבות 1910 ופטירה ב־16 בדצמבר 1975 בפרמוס שבניו ג׳רזי. תאריכים אלו עדיין דורשים אימות עצמאי.//רשומת SSA Death Master File מתעדת את לידתו ב־24 ביוני 1910 ופטירתו בדצמבר 1975. מדריך הטלפון של ברוקלין 1938–1939 מציב את Chas Dalven בכתובת 2172 60th St, ומפקד 1950 המקורי (ED 24-1696, 4.4.1950) מתעד אותו ב־140 Ocean Parkway, Apt 2F כסוכן ציוד משרדי (Stationery supply salesman / jobber) לצד רוז ובנם פול איי (בן 4).//עדכון v35: לפי ארכיון JCC of Paramus / Congregation Beth Tikvah, טקס הנחת אבן הפינה התקיים ב־4.5.1958, ומר וגב׳ צ׳רלס דלוון מופיעים בין החברים המייסדים. אמו אסתר דלוון מונצחת בלוחות היארצייט של בית הכנסת.",
       "branch": "דלוון",
       "source_summary": "Ancestry · צ׳רלס דלוון, עץ משתמשים",
       "open_question": "האם נשמר צילום המצבה או מסמך הנישואין של צ׳רלס ורוז?",
@@ -392,13 +398,13 @@
         "יהושע דלוון",
         "צ׳רלס · ניו יורק וניו ג׳רזי",
         "Charles Yosel Dalven יהושע צ׳רלס יוסולה",
-        "צ׳רלס גדל בלואר איסט סייד במנהטן בבית דובר יוונית. בבית הספר הציבורי למד באנגלית, ובלימודי היהדות אחר הצהריים לימדו ביידיש. בנו סיפר כמה קשה היה לילד שלא הבין את שפת המורים.//§השם שהתברר בעת כתיבת הכתובה|במשפחה כינו אותו יוסולה. כשנשאל אם שמו יוסף השיב שזה שמו של אחיו. ישראל אף השתמש לזמן מה בשם ״ישראל בן ישי״. בן דוד מבוגר של צ׳רלס סיפר ששניהם נקראו על שם סבם יהושע. גם בכיתוב המשפחתי מתחת לתמונה הוא נקרא יהושע. לא נמצא אישור לשם נוסף אברהם.//צ׳רלס ורוז גידלו את פול ולואיס. עץ המשתמשים מציין לידה בסביבות 1910 ופטירה ב־16 בדצמבר 1975 בפרמוס שבניו ג׳רזי. תאריכים אלו עדיין דורשים אימות עצמאי.//רשומת SSA Death Master File מתעדת את לידתו ב־24 ביוני 1910 ופטירתו בדצמבר 1975. מדריך הטלפון של ברוקלין 1938–1939 מציב את Chas Dalven בכתובת 2172 60th St, ומפקד 1950 המקורי (ED 24-1696, 4.4.1950) מתעד אותו ב־140 Ocean Parkway, Apt 2F כסוכן ציוד משרדי (Stationery supply salesman / jobber) לצד רוז ובנם פול איי (בן 4).",
+        "צ׳רלס גדל בלואר איסט סייד במנהטן בבית דובר יוונית. בבית הספר הציבורי למד באנגלית, ובלימודי היהדות אחר הצהריים לימדו ביידיש. בנו סיפר כמה קשה היה לילד שלא הבין את שפת המורים.//§השם שהתברר בעת כתיבת הכתובה|במשפחה כינו אותו יוסולה. כשנשאל אם שמו יוסף השיב שזה שמו של אחיו. ישראל אף השתמש לזמן מה בשם ״ישראל בן ישי״. בן דוד מבוגר של צ׳רלס סיפר ששניהם נקראו על שם סבם יהושע. גם בכיתוב המשפחתי מתחת לתמונה הוא נקרא יהושע. לא נמצא אישור לשם נוסף אברהם.//צ׳רלס ורוז גידלו את פול ולואיס. עץ המשתמשים מציין לידה בסביבות 1910 ופטירה ב־16 בדצמבר 1975 בפרמוס שבניו ג׳רזי. תאריכים אלו עדיין דורשים אימות עצמאי.//רשומת SSA Death Master File מתעדת את לידתו ב־24 ביוני 1910 ופטירתו בדצמבר 1975. מדריך הטלפון של ברוקלין 1938–1939 מציב את Chas Dalven בכתובת 2172 60th St, ומפקד 1950 המקורי (ED 24-1696, 4.4.1950) מתעד אותו ב־140 Ocean Parkway, Apt 2F כסוכן ציוד משרדי (Stationery supply salesman / jobber) לצד רוז ובנם פול איי (בן 4).//עדכון v35: לפי ארכיון JCC of Paramus / Congregation Beth Tikvah, טקס הנחת אבן הפינה התקיים ב־4.5.1958, ומר וגב׳ צ׳רלס דלוון מופיעים בין החברים המייסדים. אמו אסתר דלוון מונצחת בלוחות היארצייט של בית הכנסת.",
         "דלוון",
         "Ancestry · צ׳רלס דלוון, עץ משתמשים",
         "האם נשמר צילום המצבה או מסמך הנישואין של צ׳רלס ורוז?",
         "Charles Dalven",
         "Charles grew up speaking Greek on Manhattan’s Lower East Side. English was the language of public school.  Charles and Rose raised Paul and Louis. Dates from online family trees need confirmation.",
-        "Everyone Family tree → Dalven branch Charles Dalven · יהושע דלוון Charles · New York and New Jersey Path from שניאור     Israel / Paul Dalven · ישראל דלוון  Here Charles grew up in a Greek-speaking household on Manhattan’s Lower East Side. His public school taught in English and his afternoon Jewish classes in Yiddish. His son described the difficulty of being a child who could not understand his teachers. The name on the marriage contract His family called him Yosoula. Asked whether he was Joseph, he answered that Joseph was his brother. Israel even used Israel ben Yishai for a while. An older cousin explained that he and Charles had both been named after their grandfather Yehoshua. The family photograph also says Yehoshua. No evidence confirms an additional name Abraham. Charles and Rose raised Paul and Louis. A user tree places his birth around 1910 and his death on 16 December 1975 in Paramus, New Jersey. Both dates require independent verification. Family album Charles and Rose Dalven · 44 Read profile → Evidence and sources School project by מענדי קעניג · view original page    Ancestry · Charles Dalven, user tree Research questions Is there a photograph of Charles’s gravestone or marriage record? Add a memory or correction Family of Charles Parents   Partner Rose Dalven · שושנה רייזל דלוון Children Israel / Paul Dalven · ישראל דלוון  Siblings Rae Dalven · רחל דלוון Joseph Dalven · יוסף דלוון     Relatives are listed according to available sources. Some details of the family in Greece come from user trees and the community booklet."
+        "Everyone Family tree → Dalven branch Charles Dalven · יהושע דלוון Charles · New York and New Jersey Path from שניאור     Israel / Paul Dalven · ישראל דלוון  Here Charles grew up in a Greek-speaking household on Manhattan’s Lower East Side. His public school taught in English and his afternoon Jewish classes in Yiddish. His son described the difficulty of being a child who could not understand his teachers. The name on the marriage contract His family called him Yosoula. Asked whether he was Joseph, he answered that Joseph was his brother. Israel even used Israel ben Yishai for a while. An older cousin explained that he and Charles had both been named after their grandfather Yehoshua. The family photograph also says Yehoshua. No evidence confirms an additional name Abraham. Charles and Rose raised Paul and Louis. A user tree places his birth around 1910 and his death on 16 December 1975 in Paramus, New Jersey. Both dates require independent verification. Family album Charles and Rose Dalven · 44 Read profile → Evidence and sources School project by מענדי קעניג · view original page    Ancestry · Charles Dalven, user tree Research questions Is there a photograph of Charles’s gravestone or marriage record? Add a memory or correction Family of Charles Parents   Partner Rose Dalven · שושנה רייזל דלוון Children Israel / Paul Dalven · ישראל דלוון  Siblings Rae Dalven · רחל דלוון Joseph Dalven · יוסף דלוון     Relatives are listed according to available sources. Some details of the family in Greece come from user trees and the community booklet. v35 update: JCC of Paramus / Congregation Beth Tikvah archives confirm the groundbreaking took place on 4 May 1958, listing Mr. & Mrs. Charles Dalven among early founders and commemorating Esther Dalven in synagogue yahrzeit bulletins."
       ]
     },
     {
@@ -511,7 +517,7 @@
       "subtitle_he": "ד״ר ג׳וזף דלוון · אחיו של צ׳רלס · רופא משפחה בברוקלין",
       "subtitle_en": "Dr. Joseph Dalven MD · Charles’s brother · Brooklyn physician",
       "aliases": "Iosif Joseph Dalven מפקד 1950 המקורי (Kings County ED 24-2950, גיליון 3 / עמ׳ 5, שורות 15–17, 1.4.1950) מתעד את ד״ר ג׳וזף דלוון בכתובת 1956 65th Street בברוקלין — בן 50, יליד יוון, מתאזרח, רופא משפחה בעל מרפאה עצמאית (General Practitioner Doctor, own office), לצד רעייתו רות (46, NY; נישאו ב־3.7.1929 בברוקלין, תעודה #10042, לבית Ruth S. Newton) ובנם ריצ׳רד (18, סטודנט שנה א׳ בקולג׳). הבחנת GPS: זהו אחיו של צ׳רלס — נפרד משמו־הזהה הוותיק יותר Joseph Dalian שנישא ל־Esther Daniel ב־7.3.1914 (מנהטן #7076) ונפטר בגיל 37 ב־13.11.1928 (ברוקלין #22679).",
-      "story_he": "הבן הבכור שנסע עם אסתר ורחל ב־1909. השם Iosif הפך ל־Joseph. לפי הביוגרפיה של אחותו, שיבוש כתיב שמו בבית הספר התקבע כשם המשפחה. זיכרונו של ישראל על אח בשם יוסף סייע להבחין בינו ובין יהושע.//תעודת הנישואין המקורית (ברוקלין, 3.7.1929, #10042, בחתימת Joseph Dalven M.D.) מאמתת גיל 31, רופא, כתובת 4309 - 47 Ave L. I. City, מקום לידה Preza [Preveza], Greece, הורים Israel ו־Esther Colchamiro, ונישואין ל־Ruth S. Newton (בת William ו־Agnes Warren, ילידת Ogdensburg NY). בתעודת הפטירה של דודו ליאון קולצ׳מירו (ברוקלין, 9.6.1933, #12463) חתם ד״ר ג׳וזף דלוון כרופא המטפל מכתובת מרפאתו 6301 Bay Parkway, Brooklyn. כמו כן הוצאה סופית תעודת הנישואין של בן־השם Joseph Dalian (מנהטן, 7.3.1914, #7076 — בן Moiz ו־Simha Souva).//עדכון v33: הספדו ב־New York Times (1.3.1990, 'Dr. Joseph Dalven, 90; Led Home for the Aged') ותיעוד מלחמת העולם ה־2 מתעדים את שירותו כקפטן וראש מחלקת מחלות מדבקות ב־306th Station Hospital ו־35 שנות הנהלת Sephardic Home בברוקלין; בעץ colchamiro.net נזכרת גם רעייתו השנייה Josephine Schwartz.",
+      "story_he": "הבן הבכור שנסע עם אסתר ורחל ב־1909. השם Iosif הפך ל־Joseph. לפי הביוגרפיה של אחותו, שיבוש כתיב שמו בבית הספר התקבע כשם המשפחה. זיכרונו של ישראל על אח בשם יוסף סייע להבחין בינו ובין יהושע.//תעודת הנישואין המקורית (ברוקלין, 3.7.1929, #10042, בחתימת Joseph Dalven M.D.) מאמתת גיל 31, רופא, כתובת 4309 - 47 Ave L. I. City, מקום לידה Preza [Preveza], Greece, הורים Israel ו־Esther Colchamiro, ונישואין ל־Ruth S. Newton (בת William ו־Agnes Warren, ילידת Ogdensburg NY). בתעודת הפטירה של דודו ליאון קולצ׳מירו (ברוקלין, 9.6.1933, #12463) חתם ד״ר ג׳וזף דלוון כרופא המטפל מכתובת מרפאתו 6301 Bay Parkway, Brooklyn. כמו כן הוצאה סופית תעודת הנישואין של בן־השם Joseph Dalian (מנהטן, 7.3.1914, #7076 — בן Moiz ו־Simha Souva).//עדכון v33: הספדו ב־New York Times (1.3.1990, 'Dr. Joseph Dalven, 90; Led Home for the Aged') ותיעוד מלחמת העולם ה־2 מתעדים את שירותו כקפטן וראש מחלקת מחלות מדבקות ב־306th Station Hospital ו־35 שנות הנהלת Sephardic Home בברוקלין; בעץ colchamiro.net נזכרת גם רעייתו השנייה Josephine Schwartz.//עדכון v35: בנו ד״ר ריצ׳רד דלוון (richdalven) הוא פיזיקאי נודע במצב מוצק ב־UC Berkeley / Lawrence Berkeley Laboratory ומחבר Introduction to Applied Solid State Physics (1980).",
       "branch": "דלוון",
       "source_summary": "אלני בזה · סקירה ביוגרפית על ריי דלוון ועל ההגירה מיוון Ancestry · צ׳רלס דלוון, עץ משתמשים",
       "open_question": "באיזה בית ספר למד לאחר ההגירה?",
@@ -519,13 +525,13 @@
         "יוסף דלוון",
         "ד״ר ג׳וזף דלוון · אחיו של צ׳רלס · רופא משפחה בברוקלין",
         "Iosif Joseph Dalven מפקד 1950 המקורי (Kings County ED 24-2950, גיליון 3 / עמ׳ 5, שורות 15–17, 1.4.1950) מתעד את ד״ר ג׳וזף דלוון בכתובת 1956 65th Street בברוקלין — בן 50, יליד יוון, מתאזרח, רופא משפחה בעל מרפאה עצמאית (General Practitioner Doctor, own office), לצד רעייתו רות (46, NY; נישאו ב־3.7.1929 בברוקלין, תעודה #10042, לבית Ruth S. Newton) ובנם ריצ׳רד (18, סטודנט שנה א׳ בקולג׳). הבחנת GPS: זהו אחיו של צ׳רלס — נפרד משמו־הזהה הוותיק יותר Joseph Dalian שנישא ל־Esther Daniel ב־7.3.1914 (מנהטן #7076) ונפטר בגיל 37 ב־13.11.1928 (ברוקלין #22679).",
-        "הבן הבכור שנסע עם אסתר ורחל ב־1909. השם Iosif הפך ל־Joseph. לפי הביוגרפיה של אחותו, שיבוש כתיב שמו בבית הספר התקבע כשם המשפחה. זיכרונו של ישראל על אח בשם יוסף סייע להבחין בינו ובין יהושע.//תעודת הנישואין המקורית (ברוקלין, 3.7.1929, #10042, בחתימת Joseph Dalven M.D.) מאמתת גיל 31, רופא, כתובת 4309 - 47 Ave L. I. City, מקום לידה Preza [Preveza], Greece, הורים Israel ו־Esther Colchamiro, ונישואין ל־Ruth S. Newton (בת William ו־Agnes Warren, ילידת Ogdensburg NY). בתעודת הפטירה של דודו ליאון קולצ׳מירו (ברוקלין, 9.6.1933, #12463) חתם ד״ר ג׳וזף דלוון כרופא המטפל מכתובת מרפאתו 6301 Bay Parkway, Brooklyn. כמו כן הוצאה סופית תעודת הנישואין של בן־השם Joseph Dalian (מנהטן, 7.3.1914, #7076 — בן Moiz ו־Simha Souva).//עדכון v33: הספדו ב־New York Times (1.3.1990, 'Dr. Joseph Dalven, 90; Led Home for the Aged') ותיעוד מלחמת העולם ה־2 מתעדים את שירותו כקפטן וראש מחלקת מחלות מדבקות ב־306th Station Hospital ו־35 שנות הנהלת Sephardic Home בברוקלין; בעץ colchamiro.net נזכרת גם רעייתו השנייה Josephine Schwartz.",
+        "הבן הבכור שנסע עם אסתר ורחל ב־1909. השם Iosif הפך ל־Joseph. לפי הביוגרפיה של אחותו, שיבוש כתיב שמו בבית הספר התקבע כשם המשפחה. זיכרונו של ישראל על אח בשם יוסף סייע להבחין בינו ובין יהושע.//תעודת הנישואין המקורית (ברוקלין, 3.7.1929, #10042, בחתימת Joseph Dalven M.D.) מאמתת גיל 31, רופא, כתובת 4309 - 47 Ave L. I. City, מקום לידה Preza [Preveza], Greece, הורים Israel ו־Esther Colchamiro, ונישואין ל־Ruth S. Newton (בת William ו־Agnes Warren, ילידת Ogdensburg NY). בתעודת הפטירה של דודו ליאון קולצ׳מירו (ברוקלין, 9.6.1933, #12463) חתם ד״ר ג׳וזף דלוון כרופא המטפל מכתובת מרפאתו 6301 Bay Parkway, Brooklyn. כמו כן הוצאה סופית תעודת הנישואין של בן־השם Joseph Dalian (מנהטן, 7.3.1914, #7076 — בן Moiz ו־Simha Souva).//עדכון v33: הספדו ב־New York Times (1.3.1990, 'Dr. Joseph Dalven, 90; Led Home for the Aged') ותיעוד מלחמת העולם ה־2 מתעדים את שירותו כקפטן וראש מחלקת מחלות מדבקות ב־306th Station Hospital ו־35 שנות הנהלת Sephardic Home בברוקלין; בעץ colchamiro.net נזכרת גם רעייתו השנייה Josephine Schwartz.//עדכון v35: בנו ד״ר ריצ׳רד דלוון (richdalven) הוא פיזיקאי נודע במצב מוצק ב־UC Berkeley / Lawrence Berkeley Laboratory ומחבר Introduction to Applied Solid State Physics (1980).",
         "דלוון",
         "אלני בזה · סקירה ביוגרפית על ריי דלוון ועל ההגירה מיוון Ancestry · צ׳רלס דלוון, עץ משתמשים",
         "באיזה בית ספר למד לאחר ההגירה?",
         "Joseph Dalven",
         "The eldest son sailed with Esther and Rachel in 1909. Iosif became Joseph. His sister’s biography links the surname change to his school.",
-        "Everyone Family tree → יד Dalven branch · verification needed Joseph Dalven · יוסף דלוון Iosif · Charles’s brother Path from שניאור     Israel / Paul Dalven · ישראל דלוון  Charles Dalven · יהושע דלוון  Here The eldest son travelled with Esther and Rachel in 1909. Iosif became Joseph. His sister’s biography says a school misspelling stuck as the family surname. Israel’s recollection of a brother named Joseph helped distinguish him from Yehoshua. Evidence and sources School project by מענדי קעניג · view original page  Eleni B. · biography of Rae Dalven and migration from Greece Ancestry · Charles Dalven, user tree Research questions Which school did he attend after immigration? Add a memory or correction Family of Joseph Parents   Siblings Charles Dalven · יהושע דלוון Rae Dalven · רחל דלוון     Primary Brooklyn marriage certificate #10042 (3 Jul 1929, signed Joseph Dalven M.D.) confirms age 31, physician, 4309 47th Ave. L. I. City, born Preveza, Greece, parents Israel & Esther Colchamiro, married Ruth S. Newton (daughter of William & Agnes Warren, b. Ogdensburg NY). He also signed uncle Leon Colchamiro’s 9 Jun 1933 Brooklyn death certificate #12463 as attending physician from 6301 Bay Parkway, Brooklyn. Namesake Joseph Dalian (Manhattan marriage #7076, 7 Mar 1914, son of Moiz & Simha Souva) is definitively excluded. v33 update: New York Times obituary (1 Mar 1990, 'Dr. Joseph Dalven, 90; Led Home for the Aged') and WWII records confirm his service as Capt. / Chief of Communicable Disease, 306th Station Hospital, and 35 years leading Brooklyn's Sephardic Home; colchamiro.net also notes second wife Josephine Schwartz."
+        "Everyone Family tree → יד Dalven branch · verification needed Joseph Dalven · יוסף דלוון Iosif · Charles’s brother Path from שניאור     Israel / Paul Dalven · ישראל דלוון  Charles Dalven · יהושע דלוון  Here The eldest son travelled with Esther and Rachel in 1909. Iosif became Joseph. His sister’s biography says a school misspelling stuck as the family surname. Israel’s recollection of a brother named Joseph helped distinguish him from Yehoshua. Evidence and sources School project by מענדי קעניג · view original page  Eleni B. · biography of Rae Dalven and migration from Greece Ancestry · Charles Dalven, user tree Research questions Which school did he attend after immigration? Add a memory or correction Family of Joseph Parents   Siblings Charles Dalven · יהושע דלוון Rae Dalven · רחל דלוון     Primary Brooklyn marriage certificate #10042 (3 Jul 1929, signed Joseph Dalven M.D.) confirms age 31, physician, 4309 47th Ave. L. I. City, born Preveza, Greece, parents Israel & Esther Colchamiro, married Ruth S. Newton (daughter of William & Agnes Warren, b. Ogdensburg NY). He also signed uncle Leon Colchamiro’s 9 Jun 1933 Brooklyn death certificate #12463 as attending physician from 6301 Bay Parkway, Brooklyn. Namesake Joseph Dalian (Manhattan marriage #7076, 7 Mar 1914, son of Moiz & Simha Souva) is definitively excluded. v33 update: New York Times obituary (1 Mar 1990, 'Dr. Joseph Dalven, 90; Led Home for the Aged') and WWII records confirm his service as Capt. / Chief of Communicable Disease, 306th Station Hospital, and 35 years leading Brooklyn's Sephardic Home; colchamiro.net also notes second wife Josephine Schwartz. v35 update: His son Dr. Richard Dalven (richdalven) is a noted solid-state physicist at UC Berkeley / LBNL and author of Introduction to Applied Solid State Physics (1980)."
       ]
     },
     {
@@ -3557,7 +3563,7 @@
       "subtitle_he": "Raff",
       "subtitle_en": "Raff",
       "aliases": "עדות משפחתית באנגלית שנמסרה לפרויקט • ודאות בינונית בקשרי המשפחה, פרטים היסטוריים טעונים מסמך.",
-      "story_he": "בן Smerel ו־Hene וכהן לפי העדות. נולד בתחילת שנות ה־1880 באזור קובנה בליטא תחת שלטון רוסי. שם המשפחה נמסר כ־Rafoloviz. הגיע לאמריקה בסביבות 1900 והתגורר בפורט וושינגטון בלונג איילנד. לפי העדות נישא לאנני ב־1907.//פריצת דרך ב־NARA RG 47 NUMIDENT (רשומת בקשת SS-5 מדצמבר 1936 במפתח NUMIDENT, ref 65228017663, AAD dt=3433 rid=4805606): תאריך לידה מדויק 15 במאי 1884, מקום לידה Kovno (קובנה, מקודד ברה״מ), אב Samuel Raff (ייתכן שהשם שימש במקום שמריהו/Smerel; לא הוכח), ואם Mildred (שם נעורים UNKNOWN — מתועד במפורש לצד המסורת המשפחתית Hene מבלי לדרוס אותה).  בנוסף, בקטלוג הארכיון האזורי בקובנה (KRA, LitvakSIG) אותרו מספרי התיקים המדויקים של פומפנאי: רשימת משפחות 1876 (I-215/1/3), רשימת משפחות 1887 (I-215/1/4) וספר הדרכונים 1900 (I-215/1/1).",
+      "story_he": "בן Smerel ו־Hene וכהן לפי העדות. נולד בתחילת שנות ה־1880 באזור קובנה בליטא תחת שלטון רוסי. שם המשפחה נמסר כ־Rafoloviz. הגיע לאמריקה בסביבות 1900 והתגורר בפורט וושינגטון בלונג איילנד. לפי העדות נישא לאנני ב־1907.//פריצת דרך ב־NARA RG 47 NUMIDENT (רשומת בקשת SS-5 מדצמבר 1936 במפתח NUMIDENT, ref 65228017663, AAD dt=3433 rid=4805606): תאריך לידה מדויק 15 במאי 1884, מקום לידה Kovno (קובנה, מקודד ברה״מ), אב Samuel Raff (ייתכן שהשם שימש במקום שמריהו/Smerel; לא הוכח), ואם Mildred (שם נעורים UNKNOWN — מתועד במפורש לצד המסורת המשפחתית Hene מבלי לדרוס אותה).  בנוסף, בקטלוג הארכיון האזורי בקובנה (KRA, LitvakSIG) אותרו מספרי התיקים המדויקים של פומפנאי: רשימת משפחות 1876 (I-215/1/3), רשימת משפחות 1887 (I-215/1/4) וספר הדרכונים 1900 (I-215/1/1).//עדכון v35: בארכיון מכבי האש של פורט וושינגטון (pwfdhistory.com) אותרה מודעה היסטורית: FINE DISPLAY AT Meyer Raff's Department Store, MAIN STREET.",
       "branch": "According to a family member, Meyer was a Kohen, son of Smerel and Hene. Born in the early 1880s near Kovno (Kaunas), Lithuania, then under Russian rule, he used the name Rafoloviz. He came to America around 1900 and settled in Port Washington, Long Island. The family dates his marriage to Annie to 1907.",
       "source_summary": "מאיר ראף Myer Kovno Kaunas Rafolovich Rafolowitz",
       "open_question": "According to a family member, Meyer was a Kohen, son of Smerel and Hene. Born in the early 1880s near Kovno (Kaunas), Lithuania, then under Russian rule, he used the name Rafoloviz. He came to America around 1900 and settled in Port Washington, Long Island. The family dates his marriage to Annie to 1907.",
@@ -3565,13 +3571,13 @@
         "Meyer Raff",
         "Raff",
         "עדות משפחתית באנגלית שנמסרה לפרויקט • ודאות בינונית בקשרי המשפחה, פרטים היסטוריים טעונים מסמך.",
-        "בן Smerel ו־Hene וכהן לפי העדות. נולד בתחילת שנות ה־1880 באזור קובנה בליטא תחת שלטון רוסי. שם המשפחה נמסר כ־Rafoloviz. הגיע לאמריקה בסביבות 1900 והתגורר בפורט וושינגטון בלונג איילנד. לפי העדות נישא לאנני ב־1907.//פריצת דרך ב־NARA RG 47 NUMIDENT (רשומת בקשת SS-5 מדצמבר 1936 במפתח NUMIDENT, ref 65228017663, AAD dt=3433 rid=4805606): תאריך לידה מדויק 15 במאי 1884, מקום לידה Kovno (קובנה, מקודד ברה״מ), אב Samuel Raff (ייתכן שהשם שימש במקום שמריהו/Smerel; לא הוכח), ואם Mildred (שם נעורים UNKNOWN — מתועד במפורש לצד המסורת המשפחתית Hene מבלי לדרוס אותה).  בנוסף, בקטלוג הארכיון האזורי בקובנה (KRA, LitvakSIG) אותרו מספרי התיקים המדויקים של פומפנאי: רשימת משפחות 1876 (I-215/1/3), רשימת משפחות 1887 (I-215/1/4) וספר הדרכונים 1900 (I-215/1/1).",
+        "בן Smerel ו־Hene וכהן לפי העדות. נולד בתחילת שנות ה־1880 באזור קובנה בליטא תחת שלטון רוסי. שם המשפחה נמסר כ־Rafoloviz. הגיע לאמריקה בסביבות 1900 והתגורר בפורט וושינגטון בלונג איילנד. לפי העדות נישא לאנני ב־1907.//פריצת דרך ב־NARA RG 47 NUMIDENT (רשומת בקשת SS-5 מדצמבר 1936 במפתח NUMIDENT, ref 65228017663, AAD dt=3433 rid=4805606): תאריך לידה מדויק 15 במאי 1884, מקום לידה Kovno (קובנה, מקודד ברה״מ), אב Samuel Raff (ייתכן שהשם שימש במקום שמריהו/Smerel; לא הוכח), ואם Mildred (שם נעורים UNKNOWN — מתועד במפורש לצד המסורת המשפחתית Hene מבלי לדרוס אותה).  בנוסף, בקטלוג הארכיון האזורי בקובנה (KRA, LitvakSIG) אותרו מספרי התיקים המדויקים של פומפנאי: רשימת משפחות 1876 (I-215/1/3), רשימת משפחות 1887 (I-215/1/4) וספר הדרכונים 1900 (I-215/1/1).//עדכון v35: בארכיון מכבי האש של פורט וושינגטון (pwfdhistory.com) אותרה מודעה היסטורית: FINE DISPLAY AT Meyer Raff's Department Store, MAIN STREET.",
         "According to a family member, Meyer was a Kohen, son of Smerel and Hene. Born in the early 1880s near Kovno (Kaunas), Lithuania, then under Russian rule, he used the name Rafoloviz. He came to America around 1900 and settled in Port Washington, Long Island. The family dates his marriage to Annie to 1907.",
         "מאיר ראף Myer Kovno Kaunas Rafolovich Rafolowitz",
         "According to a family member, Meyer was a Kohen, son of Smerel and Hene. Born in the early 1880s near Kovno (Kaunas), Lithuania, then under Russian rule, he used the name Rafoloviz. He came to America around 1900 and settled in Port Washington, Long Island. The family dates his marriage to Annie to 1907.",
         "Everyone  Family tree →  According to a family member, Meyer was a Kohen, son of Smerel and Hene. Born in the early 1880s near Kovno (Kaunas), Lithuania, then under Russian rule, he used the name Rafoloviz. He came to America around 1900 and settled in Port Washington, Long Island. The family dates his marriage to Annie to 1907. Family testimony supplied to the project in English · moderate confidence in relationships. Historical details need records. Add a memory or correction Parents   Partner  Children    Port Washington, New York · 1938 · original directory scans. Page 127 prints 11 Bayview Av for lawyers Abraham and Calvin Raff and for Myer (Anna) Raff. Meyer’s apparel shop is at 107 Main St. The street index on page 158 places Myer (Anna) at 111. Its numbering skips from 9 to 12, favouring 111, but the printed discrepancy remains unresolved. The reverse index on page 209 connects 2389-J to Abraham. All three indexes are one source. Confidence in the readings is high. They do not prove parentage or property ownership.     Next · Meryl reportedly has the family album. Compare original pages, photo backs and documents. The 1907 wedding is corroborated by a contemporary newspaper. The civil certificate, immigration, naturalization and census entries remain unconfirmed. Also search Rafolowitz and Rafolovich. The village is unknown.",
         "מפתח אוסף Charles Wysong בספריית פורט וושינגטון מזכיר את Meyer Raff ברשימת קבלות על תשלומים לעסקים, קופסה 3, תיק 15, עמ׳ 10–11. התיק מכסה את 1905–1924. האזכור ודאי, אך הקבלה עצמה לא נבדקה. אין כאן תאריך אישי, הוכחה שזה בעל חנות הבגדים או זיהוי אשתו. יש לחפש בקבלה שם מסחרי, כתובת ותאריך ולהשוות למדריך מ־1938.",
-        "The Port Washington Public Library guide to the Charles Wysong collection lists Meyer Raff among payment receipts, box 3, folder 15, pp. 10–11. The folder covers 1905–1924. The name is clear, but the receipt itself has not been examined. The date of this transaction, identity with the clothing shop proprietor and spouse are unconfirmed. Compare the receipt’s trade name, address and date with the 1938 directory. Major NARA RG 47 NUMIDENT breakthrough (Dec 1936 SS-5 application index record, ref 65228017663, AAD dt=3433 rid=4805606): exact DOB May 15, 1884, birthplace Kovno (coded Soviet Union), father Samuel Raff (possibly corresponding to Smerel/Shmaryahu; unproved), mother Mildred (maiden name UNKNOWN — preserved alongside family testimony Hene without overwriting it).  Also located exact Kaunas Regional State Archive (KRA) Pumpėnai call numbers: 1876 Family List (I-215/1/3), 1887 Family List (I-215/1/4), and 1900 Passport Book (I-215/1/1).",
+        "The Port Washington Public Library guide to the Charles Wysong collection lists Meyer Raff among payment receipts, box 3, folder 15, pp. 10–11. The folder covers 1905–1924. The name is clear, but the receipt itself has not been examined. The date of this transaction, identity with the clothing shop proprietor and spouse are unconfirmed. Compare the receipt’s trade name, address and date with the 1938 directory. Major NARA RG 47 NUMIDENT breakthrough (Dec 1936 SS-5 application index record, ref 65228017663, AAD dt=3433 rid=4805606): exact DOB May 15, 1884, birthplace Kovno (coded Soviet Union), father Samuel Raff (possibly corresponding to Smerel/Shmaryahu; unproved), mother Mildred (maiden name UNKNOWN — preserved alongside family testimony Hene without overwriting it).  Also located exact Kaunas Regional State Archive (KRA) Pumpėnai call numbers: 1876 Family List (I-215/1/3), 1887 Family List (I-215/1/4), and 1900 Passport Book (I-215/1/1). v35 update: Port Washington Fire Dept. historical archives (pwfdhistory.com) preserve a vintage Firemen's Day display ad: 'Meyer Raff's Department Store, MAIN STREET'.",
         "כיוון מחקר בלבד. העדות מזכירה כפר באזור קובנה ולא מזהה את העיר כמקום מגורים. בקטלוג העיר של LitvakSIG מופיעים רשימות משפחה ורוויזיה באוסף I-61, מצאי 1, עם כיסוי נרחב בשנים 1893–1908, וכן במצאי 2 רשימות מתפללים משנת 1885 בתיק 5928 ורשימת מס מ־1899 בתיק 6468. באוסף F 219, מצאי 1, יש העתקים נבחרים של מסמכי לידה ונישואים. אלה הפניות קטלוגיות. טרם זוהתה רשומה המחברת את Meyer או Myer אל Smerel או Shmaryahu ואל Hene. יש לאתר את היישוב במסמך אמריקאי ולהצליב את שמות שני ההורים ברישום לידה מקומי. Major NARA RG 47 NUMIDENT breakthrough (Dec 1936 SS-5 application index record, ref 65228017663, AAD dt=3433 rid=4805606): exact DOB May 15, 1884, birthplace Kovno (coded Soviet Union), father Samuel Raff (possibly corresponding to Smerel/Shmaryahu; unproved), mother Mildred (maiden name UNKNOWN — preserved alongside family testimony Hene without overwriting it).  Also located exact Kaunas Regional State Archive (KRA) Pumpėnai call numbers: 1876 Family List (I-215/1/3), 1887 Family List (I-215/1/4), and 1900 Passport Book (I-215/1/1).",
         "Research lead only. The family account describes a village near Kovno and does not place the family in the city. The LitvakSIG city catalogue lists family and revision lists in fond I-61, inventory 1, with broad coverage for 1893–1908. Inventory 2 includes synagogue attendance lists for 1885 in file 5928 and a tax list for 1899 in file 6468. Fond F 219, inventory 1, contains selected copies of birth and marriage documents. These are catalogue references. No entry has been identified linking Meyer or Myer to Smerel or Shmaryahu and Hene. First establish a locality from a US record, then compare both parents’ names in a local birth register."
       ]
@@ -3650,7 +3656,7 @@
       "subtitle_he": "ראף · נישאה ל־Donald Vogel (1936)",
       "subtitle_en": "Raff · m. Donald Vogel (1936)",
       "aliases": "עדות משפחתית באנגלית שנמסרה לפרויקט • ודאות בינונית בקשרי המשפחה, פרטים היסטוריים טעונים מסמך. מפתח הנישואין הרשמי של ארכיון עיריית ניו יורק (NYC Open Data j62e-7maa) מתעד את נישואיה של מילדרד ראף ל־Donald Vogel ביום 26 באוגוסט 1936 במנהטן, תעודה מס׳ 20942.",
-      "story_he": "לפי עדות המשפחה בתם של Meyer ואנני ואחותם של Abram וקלווין. לא זוהתה ברשומות המדריך שנבדקו.//תעודת הנישואין המקורית במנהטן (#20942, 26.8.1936, מלון Park Central, הרב י. סרצ׳ק) מאמתת במלואה את מילדרד כבתם של Meyer Raff ו־Annie Smith, בת 26, ילידת Port Washington NY ומתגוררת ב־111 Bayview Ave, Port Washington, שנישאה למורה Donald Vogel (בן 33, יליד W. Prussia, Poland, בן Marcus ו־Rose Feldheim, מ־115 E. Mosholu Pkwy).",
+      "story_he": "לפי עדות המשפחה בתם של Meyer ואנני ואחותם של Abram וקלווין. לא זוהתה ברשומות המדריך שנבדקו.//תעודת הנישואין המקורית במנהטן (#20942, 26.8.1936, מלון Park Central, הרב י. סרצ׳ק) מאמתת במלואה את מילדרד כבתם של Meyer Raff ו־Annie Smith, בת 26, ילידת Port Washington NY ומתגוררת ב־111 Bayview Ave, Port Washington, שנישאה למורה Donald Vogel (בן 33, יליד W. Prussia, Poland, בן Marcus ו־Rose Feldheim, מ־115 E. Mosholu Pkwy).//עדכון v35: שנתון תיכון פורט וושינגטון The Portmeek (1927, portnet.k12.ny.us) מתעד את מילדרד ראף כתלמידת Post-Graduate בתיכון פורט וושינגטון.",
       "branch": "A family member names her as Meyer and Annie’s daughter and sister of Abram and Calvin. She was not identified in the directory entries examined.",
       "source_summary": "A family member names her as Meyer and Annie’s daughter and sister of Abram and Calvin. She was not identified in the directory entries examined.",
       "open_question": "Everyone  Family tree →  A family member names her as Meyer and Annie’s daughter and sister of Abram and Calvin. She was not identified in the directory entries examined. Family testimony supplied to the project in English · moderate confidence in relationships. Historical details need records. Add a memory or correction Parents   Siblings  ",
@@ -3658,7 +3664,7 @@
         "Mildred Raff",
         "ראף · נישאה ל־Donald Vogel (1936)",
         "עדות משפחתית באנגלית שנמסרה לפרויקט • ודאות בינונית בקשרי המשפחה, פרטים היסטוריים טעונים מסמך. מפתח הנישואין הרשמי של ארכיון עיריית ניו יורק (NYC Open Data j62e-7maa) מתעד את נישואיה של מילדרד ראף ל־Donald Vogel ביום 26 באוגוסט 1936 במנהטן, תעודה מס׳ 20942.",
-        "לפי עדות המשפחה בתם של Meyer ואנני ואחותם של Abram וקלווין. לא זוהתה ברשומות המדריך שנבדקו.//תעודת הנישואין המקורית במנהטן (#20942, 26.8.1936, מלון Park Central, הרב י. סרצ׳ק) מאמתת במלואה את מילדרד כבתם של Meyer Raff ו־Annie Smith, בת 26, ילידת Port Washington NY ומתגוררת ב־111 Bayview Ave, Port Washington, שנישאה למורה Donald Vogel (בן 33, יליד W. Prussia, Poland, בן Marcus ו־Rose Feldheim, מ־115 E. Mosholu Pkwy).",
+        "לפי עדות המשפחה בתם של Meyer ואנני ואחותם של Abram וקלווין. לא זוהתה ברשומות המדריך שנבדקו.//תעודת הנישואין המקורית במנהטן (#20942, 26.8.1936, מלון Park Central, הרב י. סרצ׳ק) מאמתת במלואה את מילדרד כבתם של Meyer Raff ו־Annie Smith, בת 26, ילידת Port Washington NY ומתגוררת ב־111 Bayview Ave, Port Washington, שנישאה למורה Donald Vogel (בן 33, יליד W. Prussia, Poland, בן Marcus ו־Rose Feldheim, מ־115 E. Mosholu Pkwy).//עדכון v35: שנתון תיכון פורט וושינגטון The Portmeek (1927, portnet.k12.ny.us) מתעד את מילדרד ראף כתלמידת Post-Graduate בתיכון פורט וושינגטון.",
         "A family member names her as Meyer and Annie’s daughter and sister of Abram and Calvin. She was not identified in the directory entries examined.",
         "A family member names her as Meyer and Annie’s daughter and sister of Abram and Calvin. She was not identified in the directory entries examined.",
         "Everyone  Family tree →  A family member names her as Meyer and Annie’s daughter and sister of Abram and Calvin. She was not identified in the directory entries examined. Family testimony supplied to the project in English · moderate confidence in relationships. Historical details need records. Add a memory or correction Parents   Siblings  "
@@ -4361,6 +4367,370 @@
         "Verified father of Israel Dalven (husband of Esther Colchamiro). His name Joseph (born in Greece) is recorded on Israel Dalven’s primary Manhattan death certificate (7 Apr 1929, #10438). Israel’s identity as our ancestor is fully corroborated: his usual residence 43-09 47 Avenue, Long Island City matches word-for-word his son Dr. Joseph Dalven M.D.’s residence on his marriage certificate three months later (3 Jul 1929, #10042), burial was at Mt. Carmel Cemetery via Louis Diamond (252 Broome St., same undertaker as brother-in-law Leon Colchamiro), and the undertaker was employed by Mrs. Dalven (wife). His wife’s maiden name (Israel’s mother, born in Greece) was left blank on the certificate.",
         "Verified father of Israel Dalven (husband of Esther Colchamiro). His name Joseph (born in Greece) is recorded on Israel Dalven’s primary Manhattan death certificate (7 Apr 1929, #10438). Israel’s identity as our ancestor is fully corroborated: his usual residence 43-09 47 Avenue, Long Island City matches word-for-word his son Dr. Joseph Dalven M.D.’s residence on his marriage certificate three months later (3 Jul 1929, #10042), burial was at Mt. Carmel Cemetery via Louis Diamond (252 Broome St., same undertaker as brother-in-law Leon Colchamiro), and the undertaker was employed by Mrs. Dalven (wife). His wife’s maiden name (Israel’s mother, born in Greece) was left blank on the certificate."
       ]
+    },
+    {
+      "id": "maxrein",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-maxrein",
+      "name_he": "מקס אדוארד ריין",
+      "name_en": "Max Edward Rein",
+      "subtitle_he": "אחיה של פלורה סנטר · 1891 – אחרי 1950 · ברוקלין",
+      "subtitle_en": "Brother of Flora Senter · 1891 – post-1950 · Brooklyn",
+      "aliases": "Max Rein Max Edward Rein Rinkewicz 126 Fountain Ave optical goods",
+      "story_he": "אחיה המאומת של פלורה (פריידה) רינקביץ׳־סנטר ובנם של בנימין ריין ואנה מילר. תעודת הנישואין שלו בברוקלין (22.2.1923, #2410) לסיליה כהן מפרטת את שמות הוריו Benjamin Rein ו־Anna Miller — ופותרת את שם הנעורים של אם פלורה. ב־1927 שימש מקס כעד חתום בבקשת ההתאזרחות של גיסו ברנרד סנטר (#76483). במפקד 1950 המקורי (ברוקלין ED 24-3329 גיליון 1 שורות 8–10, 126 Fountain Ave קומה 3) הוא רשום בן 58, יליד רוסיה, עובד כשליח בענף האופטיקה (Retail & Wholesale optical goods — אותו ענף של גיסו ברנרד סנטר), עם רעייתו סיליה ובנם שלדון.",
+      "branch": "ראף",
+      "source_summary": "תעודת נישואין ברוקלין #2410 (1923) · תיק התאזרחות ברנרד סנטר #76483 (1927) · מפקד 1950 ברוקלין ED 24-3329",
+      "open_question": "איתור תעודת פטירה וקבורה של מקס וסיליה ריין ומניפסט ההגעה של מקס.",
+      "raw_lookup_fields": [
+        "מקס אדוארד ריין",
+        "אחיה של פלורה סנטר · 1891 – אחרי 1950 · ברוקלין",
+        "Max Rein Max Edward Rein Rinkewicz 126 Fountain Ave optical goods",
+        "אחיה המאומת של פלורה (פריידה) רינקביץ׳־סנטר ובנם של בנימין ריין ואנה מילר. תעודת הנישואין שלו בברוקלין (22.2.1923, #2410) לסיליה כהן מפרטת את שמות הוריו Benjamin Rein ו־Anna Miller — ופותרת את שם הנעורים של אם פלורה. ב־1927 שימש מקס כעד חתום בבקשת ההתאזרחות של גיסו ברנרד סנטר (#76483). במפקד 1950 המקורי (ברוקלין ED 24-3329 גיליון 1 שורות 8–10, 126 Fountain Ave קומה 3) הוא רשום בן 58, יליד רוסיה, עובד כשליח בענף האופטיקה (Retail & Wholesale optical goods — אותו ענף של גיסו ברנרד סנטר), עם רעייתו סיליה ובנם שלדון.",
+        "ראף",
+        "תעודת נישואין ברוקלין #2410 (1923) · תיק התאזרחות ברנרד סנטר #76483 (1927) · מפקד 1950 ברוקלין ED 24-3329",
+        "איתור תעודת פטירה וקבורה של מקס וסיליה ריין ומניפסט ההגעה של מקס.",
+        "מקס אדוארד ריין Max Edward Rein",
+        "מקס אדוארד ריין",
+        "Verified brother of Flora (Freide) Rinkewicz Senter and son of Benjamin Rein and Anna Miller. His Brooklyn marriage certificate (22 Feb 1923, #2410) to Celia Cohen lists parents Benjamin Rein and Anna Miller, solving Flora's mother's maiden name. In 1927 he signed as witness on brother-in-law Bernard Senter's naturalization petition (#76483). Verified in the original 1950 U.S. Census (Brooklyn ED 24-3329 Sheet 1 lines 8–10, 126 Fountain Ave 3rd fl.), age 58, Russia, messenger in retail & wholesale optical goods, with wife Celia and son Sheldon.",
+        "Verified brother of Flora (Freide) Rinkewicz Senter and son of Benjamin Rein and Anna Miller. His Brooklyn marriage certificate (22 Feb 1923, #2410) to Celia Cohen lists parents Benjamin Rein and Anna Miller, solving Flora's mother's maiden name. In 1927 he signed as witness on brother-in-law Bernard Senter's naturalization petition (#76483). Verified in the original 1950 U.S. Census (Brooklyn ED 24-3329 Sheet 1 lines 8–10, 126 Fountain Ave 3rd fl.), age 58, Russia, messenger in retail & wholesale optical goods, with wife Celia and son Sheldon."
+      ]
+    },
+    {
+      "id": "celiarein",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-celiarein",
+      "name_he": "סיליה כהן ריין",
+      "name_en": "Celia Cohen Rein",
+      "subtitle_he": "אשתו של מקס אדוארד ריין · נישאו ב־1923 · ברוקלין",
+      "subtitle_en": "Wife of Max Edward Rein · married 1923 · Brooklyn",
+      "aliases": "Celia Cohen Rein 126 Fountain Ave Brooklyn",
+      "story_he": "רעייתו של מקס אדוארד ריין (אחיה של פלורה סנטר). נישאו בברוקלין ב־22 בפברואר 1923 (תעודה #2410). במפקד 1950 המקורי (ברוקלין ED 24-3329 גיליון 1, 126 Fountain Ave) רשומה בגיל 62, ילידת רוסיה ומתאזרחת, לצד בעלה מקס ובנם שלדון. אמו של שלדון ריין (1925–2008) ושל שרלוט ריין.",
+      "branch": "ראף",
+      "source_summary": "תעודת נישואין ברוקלין #2410 (1923) · מפקד 1950 ברוקלין ED 24-3329 · מודעת פטירה שלדון ריין (Newsday, 2008)",
+      "open_question": "שמות הוריה של סיליה כהן ותאריך פטירתה.",
+      "raw_lookup_fields": [
+        "סיליה כהן ריין",
+        "אשתו של מקס אדוארד ריין · נישאו ב־1923 · ברוקלין",
+        "Celia Cohen Rein 126 Fountain Ave Brooklyn",
+        "רעייתו של מקס אדוארד ריין (אחיה של פלורה סנטר). נישאו בברוקלין ב־22 בפברואר 1923 (תעודה #2410). במפקד 1950 המקורי (ברוקלין ED 24-3329 גיליון 1, 126 Fountain Ave) רשומה בגיל 62, ילידת רוסיה ומתאזרחת, לצד בעלה מקס ובנם שלדון. אמו של שלדון ריין (1925–2008) ושל שרלוט ריין.",
+        "ראף",
+        "תעודת נישואין ברוקלין #2410 (1923) · מפקד 1950 ברוקלין ED 24-3329 · מודעת פטירה שלדון ריין (Newsday, 2008)",
+        "שמות הוריה של סיליה כהן ותאריך פטירתה.",
+        "סיליה כהן ריין Celia Cohen Rein",
+        "סיליה כהן ריין",
+        "Wife of Max Edward Rein (brother of Flora Senter). Married in Brooklyn on 22 Feb 1923 (#2410). Documented in the original 1950 Census (Brooklyn ED 24-3329 Sheet 1, 126 Fountain Ave), age 62, born in Russia, naturalized, with husband Max and son Sheldon. Mother of Sheldon Rein (1925–2008) and Charlotte Rein.",
+        "Wife of Max Edward Rein (brother of Flora Senter). Married in Brooklyn on 22 Feb 1923 (#2410). Documented in the original 1950 Census (Brooklyn ED 24-3329 Sheet 1, 126 Fountain Ave), age 62, born in Russia, naturalized, with husband Max and son Sheldon. Mother of Sheldon Rein (1925–2008) and Charlotte Rein."
+      ]
+    },
+    {
+      "id": "sheldonrein",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-sheldonrein",
+      "name_he": "שלדון ריין",
+      "name_en": "Sheldon Rein",
+      "subtitle_he": "בן מקס וסיליה ריין · בן דודה של אוולין סנטר · 1925–2008",
+      "subtitle_en": "Son of Max & Celia Rein · Evelyn Senter's first cousin · 1925–2008",
+      "aliases": "Sheldon Rein Brooklyn Long Island Newsday WWII",
+      "story_he": "בנם של מקס אדוארד וסיליה ריין ובן דודה הראשון של אוולין סנטר ראף. במפקד 1950 המקורי (126 Fountain Ave, ברוקלין, ED 24-3329 גיליון 1 שורה 10) רשום בן 24, יליד ניו יורק. לפי מודעת הפטירה שלו ב־Newsday (מרץ 2008, Legacy.com), נולד בברוקלין למקס וסיליה ריין, שירת בצבא ארה״ב במלחמת העולם השנייה בזירה הפסיפית (כיבוש יפן), השלים תואר שני בעיתונאות ולימד בבתי ספר בניו יורק ובלונג איילנד (הפקות מוזיקליות ולימוד נהיגה). הותיר אחריו את אחותו שרלוט ואחיינים.",
+      "branch": "ראף",
+      "source_summary": "מפקד 1950 ברוקלין ED 24-3329 · מודעת פטירה Newsday / Legacy.com (מרץ 2008)",
+      "open_question": "איתור מקום קבורתו ותמונת משפחה משותפת עם בני הדודים לבית סנטר.",
+      "raw_lookup_fields": [
+        "שלדון ריין",
+        "בן מקס וסיליה ריין · בן דודה של אוולין סנטר · 1925–2008",
+        "Sheldon Rein Brooklyn Long Island Newsday WWII",
+        "בנם של מקס אדוארד וסיליה ריין ובן דודה הראשון של אוולין סנטר ראף. במפקד 1950 המקורי (126 Fountain Ave, ברוקלין, ED 24-3329 גיליון 1 שורה 10) רשום בן 24, יליד ניו יורק. לפי מודעת הפטירה שלו ב־Newsday (מרץ 2008, Legacy.com), נולד בברוקלין למקס וסיליה ריין, שירת בצבא ארה״ב במלחמת העולם השנייה בזירה הפסיפית (כיבוש יפן), השלים תואר שני בעיתונאות ולימד בבתי ספר בניו יורק ובלונג איילנד (הפקות מוזיקליות ולימוד נהיגה). הותיר אחריו את אחותו שרלוט ואחיינים.",
+        "ראף",
+        "מפקד 1950 ברוקלין ED 24-3329 · מודעת פטירה Newsday / Legacy.com (מרץ 2008)",
+        "איתור מקום קבורתו ותמונת משפחה משותפת עם בני הדודים לבית סנטר.",
+        "שלדון ריין Sheldon Rein",
+        "שלדון ריין",
+        "Son of Max Edward and Celia Rein and first cousin of Evelyn Senter Raff. Listed in the original 1950 Census (126 Fountain Ave, Brooklyn, ED 24-3329 Sheet 1 line 10), age 24, born in NY. According to his March 2008 Newsday obituary (Legacy.com), he was born in Brooklyn to Max and Celia Rein, served in the U.S. Army during WWII in the Pacific theater (occupation of Japan), earned a Master's degree in Journalism, and taught in NYC and Long Island schools (school musicals and driver education). Survived by sister Charlotte and nephews.",
+        "Son of Max Edward and Celia Rein and first cousin of Evelyn Senter Raff. Listed in the original 1950 Census (126 Fountain Ave, Brooklyn, ED 24-3329 Sheet 1 line 10), age 24, born in NY. According to his March 2008 Newsday obituary (Legacy.com), he was born in Brooklyn to Max and Celia Rein, served in the U.S. Army during WWII in the Pacific theater (occupation of Japan), earned a Master's degree in Journalism, and taught in NYC and Long Island schools (school musicals and driver education). Survived by sister Charlotte and nephews."
+      ]
+    },
+    {
+      "id": "charlotterein",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-charlotterein",
+      "name_he": "שרלוט ריין",
+      "name_en": "Charlotte Rein",
+      "subtitle_he": "בת מקס וסיליה ריין · אחותו של שלדון ריין · בת דודת אוולין",
+      "subtitle_en": "Daughter of Max & Celia Rein · sister of Sheldon Rein · Evelyn's cousin",
+      "aliases": "Charlotte Rein Brooklyn Long Island",
+      "story_he": "בתם של מקס אדוארד וסיליה (כהן) ריין, אחותו של שלדון ריין (1925–2008) ובת דודתה הראשונה של אוולין סנטר ראף. מתועדת כאחותו השורדת במודעת הפטירה של שלדון ריין ב־Newsday (מרץ 2008). לא נכללו פרטים פרטיים מודרניים.",
+      "branch": "ראף",
+      "source_summary": "מודעת פטירה שלדון ריין (Newsday / Legacy.com, מרץ 2008)",
+      "open_question": "שם משפחה לאחר נישואין (לצורכי תיעוד היסטורי בלבד).",
+      "raw_lookup_fields": [
+        "שרלוט ריין",
+        "בת מקס וסיליה ריין · אחותו של שלדון ריין · בת דודת אוולין",
+        "Charlotte Rein Brooklyn Long Island",
+        "בתם של מקס אדוארד וסיליה (כהן) ריין, אחותו של שלדון ריין (1925–2008) ובת דודתה הראשונה של אוולין סנטר ראף. מתועדת כאחותו השורדת במודעת הפטירה של שלדון ריין ב־Newsday (מרץ 2008). לא נכללו פרטים פרטיים מודרניים.",
+        "ראף",
+        "מודעת פטירה שלדון ריין (Newsday / Legacy.com, מרץ 2008)",
+        "שם משפחה לאחר נישואין (לצורכי תיעוד היסטורי בלבד).",
+        "שרלוט ריין Charlotte Rein",
+        "שרלוט ריין",
+        "Daughter of Max Edward and Celia (Cohen) Rein, sister of Sheldon Rein (1925–2008), and first cousin of Evelyn Senter Raff. Documented as surviving sister in Sheldon Rein's March 2008 Newsday obituary. Modern private details omitted.",
+        "Daughter of Max Edward and Celia (Cohen) Rein, sister of Sheldon Rein (1925–2008), and first cousin of Evelyn Senter Raff. Documented as surviving sister in Sheldon Rein's March 2008 Newsday obituary. Modern private details omitted."
+      ]
+    },
+    {
+      "id": "ethelraff",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-ethelraff",
+      "name_he": "אתל לֶפֶּל ראף",
+      "name_en": "Ethel Leppel Raff",
+      "subtitle_he": "רעייתו של קלווין ראף · נישאו באוקטובר 1952",
+      "subtitle_en": "Wife of Calvin Raff · married October 1952",
+      "aliases": "Ethel Leppel Raff Calvin Raff New York",
+      "story_he": "רעייתו של עו״ד קלווין ראף (אחיו הצעיר של אברהם ראף ובנם של מאיר ואנני ראף מפורט וושינגטון). נישאו באוקטובר 1952 בניו יורק (מפתח רישומי נישואין NYC, אוקטובר 1952).",
+      "branch": "ראף",
+      "source_summary": "מפתח נישואין NYC (אוקטובר 1952) · תיק ענף ראף פורט וושינגטון",
+      "open_question": "פרטי ילדיהם והמשך ענף קלווין ואתל ראף.",
+      "raw_lookup_fields": [
+        "אתל לֶפֶּל ראף",
+        "רעייתו של קלווין ראף · נישאו באוקטובר 1952",
+        "Ethel Leppel Raff Calvin Raff New York",
+        "רעייתו של עו״ד קלווין ראף (אחיו הצעיר של אברהם ראף ובנם של מאיר ואנני ראף מפורט וושינגטון). נישאו באוקטובר 1952 בניו יורק (מפתח רישומי נישואין NYC, אוקטובר 1952).",
+        "ראף",
+        "מפתח נישואין NYC (אוקטובר 1952) · תיק ענף ראף פורט וושינגטון",
+        "פרטי ילדיהם והמשך ענף קלווין ואתל ראף.",
+        "אתל לֶפֶּל ראף Ethel Leppel Raff",
+        "אתל לֶפֶּל ראף",
+        "Wife of attorney Calvin Raff (younger brother of Abram Raff and son of Meyer and Annie Raff of Port Washington). Married in October 1952 in New York (NYC marriage index, Oct 1952).",
+        "Wife of attorney Calvin Raff (younger brother of Abram Raff and son of Meyer and Annie Raff of Port Washington). Married in October 1952 in New York (NYC marriage index, Oct 1952)."
+      ]
+    },
+    {
+      "id": "donvogel",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-donvogel",
+      "name_he": "דונלד ווגל",
+      "name_en": "Donald Vogel",
+      "subtitle_he": "בעלה של מילדרד ראף · נישאו ב־1936 · פורט וושינגטון",
+      "subtitle_en": "Husband of Mildred Raff · married 1936 · Port Washington",
+      "aliases": "Donald Vogel Mildred Raff Port Washington Nassau",
+      "story_he": "בעלה של מילדרד ראף (אחותם של אברהם וקלווין ראף ובתם של מאיר ואנני ראף). נישאו בשנת 1936 (מתועד בארכיון עיתוני פורט וושינגטון / נאסאו). בסריקת מפקד 1950 ב־Queens נשלל בן־השם Donald Vogel הרווק (ED 41-761).",
+      "branch": "ראף",
+      "source_summary": "ארכיון פורט וושינגטון (1936) · ביקורת מפקד 1950",
+      "open_question": "איתור משק הבית של דונלד ומילדרד ווגל במפקד 1940/1950.",
+      "raw_lookup_fields": [
+        "דונלד ווגל",
+        "בעלה של מילדרד ראף · נישאו ב־1936 · פורט וושינגטון",
+        "Donald Vogel Mildred Raff Port Washington Nassau",
+        "בעלה של מילדרד ראף (אחותם של אברהם וקלווין ראף ובתם של מאיר ואנני ראף). נישאו בשנת 1936 (מתועד בארכיון עיתוני פורט וושינגטון / נאסאו). בסריקת מפקד 1950 ב־Queens נשלל בן־השם Donald Vogel הרווק (ED 41-761).",
+        "ראף",
+        "ארכיון פורט וושינגטון (1936) · ביקורת מפקד 1950",
+        "איתור משק הבית של דונלד ומילדרד ווגל במפקד 1940/1950.",
+        "דונלד ווגל Donald Vogel",
+        "דונלד ווגל",
+        "Husband of Mildred Raff (sister of Abram and Calvin Raff, daughter of Meyer and Annie Raff). Married in 1936 (Port Washington / Nassau records). Unmarried namesake Donald Vogel in Queens (1950 Census ED 41-761) was explicitly excluded.",
+        "Husband of Mildred Raff (sister of Abram and Calvin Raff, daughter of Meyer and Annie Raff). Married in 1936 (Port Washington / Nassau records). Unmarried namesake Donald Vogel in Queens (1950 Census ED 41-761) was explicitly excluded."
+      ]
+    },
+    {
+      "id": "ruthnewton",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-ruthnewton",
+      "name_he": "רות ניוטון דלוון",
+      "name_en": "Ruth S. Newton Dalven",
+      "subtitle_he": "רעייתו של ד״ר יוסף דלוון · אמו של ד״ר ריצ׳רד דלוון",
+      "subtitle_en": "Wife of Dr. Joseph Dalven · mother of Dr. Richard Dalven",
+      "aliases": "Ruth S Newton Ruth Dalven Brooklyn Ocean Parkway",
+      "story_he": "רעייתו של ד״ר יוסף (ג׳וזף) דלוון (אחיו של צ׳רלס דלוון ורופא המשפחה המוכר בברוקלין). מתועדת כאשתו בכתבת הפטירה של ד״ר יוסף דלוון ב־New York Times (1.3.1990) וברישומי ניו יורק. אמו של הפיזיקאי ד״ר ריצ׳רד דלוון.",
+      "branch": "דלוון",
+      "source_summary": "כתבת פטירה ד״ר יוסף דלוון (New York Times, 1.3.1990)",
+      "open_question": "אימות שנת לידה ומקום קבורה של רות דלוון.",
+      "raw_lookup_fields": [
+        "רות ניוטון דלוון",
+        "רעייתו של ד״ר יוסף דלוון · אמו של ד״ר ריצ׳רד דלוון",
+        "Ruth S Newton Ruth Dalven Brooklyn Ocean Parkway",
+        "רעייתו של ד״ר יוסף (ג׳וזף) דלוון (אחיו של צ׳רלס דלוון ורופא המשפחה המוכר בברוקלין). מתועדת כאשתו בכתבת הפטירה של ד״ר יוסף דלוון ב־New York Times (1.3.1990) וברישומי ניו יורק. אמו של הפיזיקאי ד״ר ריצ׳רד דלוון.",
+        "דלוון",
+        "כתבת פטירה ד״ר יוסף דלוון (New York Times, 1.3.1990)",
+        "אימות שנת לידה ומקום קבורה של רות דלוון.",
+        "רות ניוטון דלוון Ruth S. Newton Dalven",
+        "רות ניוטון דלוון",
+        "Wife of Dr. Joseph Dalven (brother of Charles Dalven and prominent Brooklyn physician). Documented as his surviving wife in Dr. Joseph Dalven's New York Times obituary (1 Mar 1990). Mother of physicist Dr. Richard Dalven.",
+        "Wife of Dr. Joseph Dalven (brother of Charles Dalven and prominent Brooklyn physician). Documented as his surviving wife in Dr. Joseph Dalven's New York Times obituary (1 Mar 1990). Mother of physicist Dr. Richard Dalven."
+      ]
+    },
+    {
+      "id": "richdalven",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-richdalven",
+      "name_he": "ד״ר ריצ׳רד דלוון",
+      "name_en": "Dr. Richard Dalven",
+      "subtitle_he": "בן ד״ר יוסף ורות דלוון · פיזיקאי ב־UC Berkeley · בן דוד ישראל דלוון",
+      "subtitle_en": "Son of Dr. Joseph & Ruth Dalven · UC Berkeley physicist · cousin of Israel Dalven",
+      "aliases": "Richard Dalven Berkeley LBNL solid state physics Plenum Press",
+      "story_he": "בנם של ד״ר יוסף ורות (ניוטון) דלוון, אחיינם של צ׳רלס וריי דלוון ובן דודו הראשון של ישראל (פול) דלוון. נזכר כבן המתגורר בברקלי, קליפורניה בכתבת הפטירה של אביו ב־New York Times (1.3.1990). פיזיקאי בעל שם עולמי בפיזיקה של מצב מוצק ומוליכים למחצה באוניברסיטת קליפורניה בברקלי וב־Lawrence Berkeley National Laboratory. חיבר את ספר הלימוד המוכר Introduction to Applied Solid State Physics (Plenum Press, 1980; Springer) המבוסס על הרצאותיו בברקלי, וכן את Math for Physics (McGraw-Hill, 1989) ועשרות מאמרים ב־Physical Review.",
+      "branch": "דלוון",
+      "source_summary": "כתבת פטירה NYT (1.3.1990) · פרסומים מדעיים UC Berkeley / Physical Review / Plenum Press (1980)",
+      "open_question": "חיבור לזיכרונות או כתבים משפחתיים נוספים של ענף ד״ר יוסף וריצ׳רד דלוון.",
+      "raw_lookup_fields": [
+        "ד״ר ריצ׳רד דלוון",
+        "בן ד״ר יוסף ורות דלוון · פיזיקאי ב־UC Berkeley · בן דוד ישראל דלוון",
+        "Richard Dalven Berkeley LBNL solid state physics Plenum Press",
+        "בנם של ד״ר יוסף ורות (ניוטון) דלוון, אחיינם של צ׳רלס וריי דלוון ובן דודו הראשון של ישראל (פול) דלוון. נזכר כבן המתגורר בברקלי, קליפורניה בכתבת הפטירה של אביו ב־New York Times (1.3.1990). פיזיקאי בעל שם עולמי בפיזיקה של מצב מוצק ומוליכים למחצה באוניברסיטת קליפורניה בברקלי וב־Lawrence Berkeley National Laboratory. חיבר את ספר הלימוד המוכר Introduction to Applied Solid State Physics (Plenum Press, 1980; Springer) המבוסס על הרצאותיו בברקלי, וכן את Math for Physics (McGraw-Hill, 1989) ועשרות מאמרים ב־Physical Review.",
+        "דלוון",
+        "כתבת פטירה NYT (1.3.1990) · פרסומים מדעיים UC Berkeley / Physical Review / Plenum Press (1980)",
+        "חיבור לזיכרונות או כתבים משפחתיים נוספים של ענף ד״ר יוסף וריצ׳רד דלוון.",
+        "ד״ר ריצ׳רד דלוון Dr. Richard Dalven",
+        "ד״ר ריצ׳רד דלוון",
+        "Son of Dr. Joseph and Ruth (Newton) Dalven, nephew of Charles and Rae Dalven, and first cousin of Israel (Paul) Dalven. Named as surviving son in Berkeley, CA in his father's New York Times obituary (1 Mar 1990). Renowned solid-state physicist at UC Berkeley and Lawrence Berkeley National Laboratory; author of Introduction to Applied Solid State Physics (Plenum Press, 1980; Springer), based on his Berkeley graduate lectures, Math for Physics (McGraw-Hill, 1989), and numerous Physical Review papers.",
+        "Son of Dr. Joseph and Ruth (Newton) Dalven, nephew of Charles and Rae Dalven, and first cousin of Israel (Paul) Dalven. Named as surviving son in Berkeley, CA in his father's New York Times obituary (1 Mar 1990). Renowned solid-state physicist at UC Berkeley and Lawrence Berkeley National Laboratory; author of Introduction to Applied Solid State Physics (Plenum Press, 1980; Springer), based on his Berkeley graduate lectures, Math for Physics (McGraw-Hill, 1989), and numerous Physical Review papers."
+      ]
+    },
+    {
+      "id": "morrishazan",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-morrishazan",
+      "name_he": "מוריס חזן",
+      "name_en": "Morris Hazan",
+      "subtitle_he": "בעלה של סופי (שמחה) דלוון · קהילת יוצאי יואנינה בניו יורק",
+      "subtitle_en": "Husband of Sophie (Simcha) Dalven · Janina community in New York",
+      "aliases": "Morris Hazan Sophie Dalven Janina Friendship and Truth",
+      "story_he": "בעלה של סופי (שמחה) דלוון (אחותם של צ׳רלס, ריי, יוסף ואמיליה דלוון). מתועד בעץ המשפחה colchamiro.net ובמסורת הקהילה הרומניוטית. בסריקת בית העלמין Mount Hebron (פלאשינג, קווינס) אותרו כמה קברי Morris Hazan ו־Sophie Hazan בחלקת האגודה הרומניוטית/ספרדית FRIENDSHIP & TRUTH (1952, 1956, 1958, 1973) — שמורים כמועמדים בלבד עד לבדיקת תעודת פטירה או מצבה.",
+      "branch": "דלוון",
+      "source_summary": "עץ colchamiro.net · סריקת Mount Hebron Cemetery (FRIENDSHIP & TRUTH)",
+      "open_question": "זיהוי מדויק של מועדי פטירה וקבורה של סופי ומוריס חזן ושמות ילדיהם.",
+      "raw_lookup_fields": [
+        "מוריס חזן",
+        "בעלה של סופי (שמחה) דלוון · קהילת יוצאי יואנינה בניו יורק",
+        "Morris Hazan Sophie Dalven Janina Friendship and Truth",
+        "בעלה של סופי (שמחה) דלוון (אחותם של צ׳רלס, ריי, יוסף ואמיליה דלוון). מתועד בעץ המשפחה colchamiro.net ובמסורת הקהילה הרומניוטית. בסריקת בית העלמין Mount Hebron (פלאשינג, קווינס) אותרו כמה קברי Morris Hazan ו־Sophie Hazan בחלקת האגודה הרומניוטית/ספרדית FRIENDSHIP & TRUTH (1952, 1956, 1958, 1973) — שמורים כמועמדים בלבד עד לבדיקת תעודת פטירה או מצבה.",
+        "דלוון",
+        "עץ colchamiro.net · סריקת Mount Hebron Cemetery (FRIENDSHIP & TRUTH)",
+        "זיהוי מדויק של מועדי פטירה וקבורה של סופי ומוריס חזן ושמות ילדיהם.",
+        "מוריס חזן Morris Hazan",
+        "מוריס חזן",
+        "Husband of Sophie (Simcha) Dalven (sister of Charles, Rae, Joseph, and Amelia Dalven). Documented in the colchamiro.net family tree and Romaniote community records. A Mount Hebron Cemetery sweep found candidate Sophie Hazan (1952) and Morris Hazan (1956/1958/1973) burials in the FRIENDSHIP & TRUTH society — retained strictly as unmerged leads pending death certificates.",
+        "Husband of Sophie (Simcha) Dalven (sister of Charles, Rae, Joseph, and Amelia Dalven). Documented in the colchamiro.net family tree and Romaniote community records. A Mount Hebron Cemetery sweep found candidate Sophie Hazan (1952) and Morris Hazan (1956/1958/1973) burials in the FRIENDSHIP & TRUTH society — retained strictly as unmerged leads pending death certificates."
+      ]
+    },
+    {
+      "id": "freddubin",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-freddubin",
+      "name_he": "פרד דובין",
+      "name_en": "Fred Dubin",
+      "subtitle_he": "בעלה של אמיליה דלוון · נישאו ב־1941",
+      "subtitle_en": "Husband of Amelia Dalven · married 1941",
+      "aliases": "Fred Dubin Amelia Dalven 1941 New York",
+      "story_he": "בעלה של אמיליה דלוון (אחותו הצעירה של צ׳רלס דלוון). נישאו בשנת 1941 לפי עץ colchamiro.net ומפתחות ניו יורק. בסריקת בית העלמין Mount Hebron אותר קבר מועמד בשם Fred Dubin (25.9.2000, חלקה 104-7-3/4 458-5) — שמור ככיוון חיפוש בלבד ללא אימות קשר ישיר.",
+      "branch": "דלוון",
+      "source_summary": "עץ colchamiro.net · סריקת Mount Hebron Cemetery",
+      "open_question": "אימות תעודת הנישואין מ־1941 ושמות ילדים אם היו.",
+      "raw_lookup_fields": [
+        "פרד דובין",
+        "בעלה של אמיליה דלוון · נישאו ב־1941",
+        "Fred Dubin Amelia Dalven 1941 New York",
+        "בעלה של אמיליה דלוון (אחותו הצעירה של צ׳רלס דלוון). נישאו בשנת 1941 לפי עץ colchamiro.net ומפתחות ניו יורק. בסריקת בית העלמין Mount Hebron אותר קבר מועמד בשם Fred Dubin (25.9.2000, חלקה 104-7-3/4 458-5) — שמור ככיוון חיפוש בלבד ללא אימות קשר ישיר.",
+        "דלוון",
+        "עץ colchamiro.net · סריקת Mount Hebron Cemetery",
+        "אימות תעודת הנישואין מ־1941 ושמות ילדים אם היו.",
+        "פרד דובין Fred Dubin",
+        "פרד דובין",
+        "Husband of Amelia Dalven (youngest sister of Charles Dalven); married in 1941 per colchamiro.net and NY records. A Mount Hebron Cemetery burial for Fred Dubin (25 Sep 2000, 104-7-3/4 458-5) is logged strictly as an unproven lead.",
+        "Husband of Amelia Dalven (youngest sister of Charles Dalven); married in 1941 per colchamiro.net and NY records. A Mount Hebron Cemetery burial for Fred Dubin (25 Sep 2000, 104-7-3/4 458-5) is logged strictly as an unproven lead."
+      ]
+    },
+    {
+      "id": "lewismason",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-lewismason",
+      "name_he": "לואיס מייסון",
+      "name_en": "Lewis Mason",
+      "subtitle_he": "בן זוגה של אמיליה דלוון · ענף דלוון ניו יורק",
+      "subtitle_en": "Partner/husband of Amelia Dalven · Dalven branch New York",
+      "aliases": "Lewis Mason Amelia Dalven New York",
+      "story_he": "בן זוגה המאוחר של אמיליה דלוון (1912–1979, אחותם של צ׳רלס, ריי, יוסף וסופי דלוון), כפי שמתועד במסמכי המשפחה ובעץ colchamiro.net.",
+      "branch": "דלוון",
+      "source_summary": "עץ colchamiro.net ותיעוד משפחתי",
+      "open_question": "תאריך נישואין ומסמכי מפקד/פטירה של אמיליה ולואיס מייסון.",
+      "raw_lookup_fields": [
+        "לואיס מייסון",
+        "בן זוגה של אמיליה דלוון · ענף דלוון ניו יורק",
+        "Lewis Mason Amelia Dalven New York",
+        "בן זוגה המאוחר של אמיליה דלוון (1912–1979, אחותם של צ׳רלס, ריי, יוסף וסופי דלוון), כפי שמתועד במסמכי המשפחה ובעץ colchamiro.net.",
+        "דלוון",
+        "עץ colchamiro.net ותיעוד משפחתי",
+        "תאריך נישואין ומסמכי מפקד/פטירה של אמיליה ולואיס מייסון.",
+        "לואיס מייסון Lewis Mason",
+        "לואיס מייסון",
+        "Later husband/partner of Amelia Dalven (1912–1979, sister of Charles, Rae, Joseph, and Sophie Dalven), recorded in family notes and the colchamiro.net tree.",
+        "Later husband/partner of Amelia Dalven (1912–1979, sister of Charles, Rae, Joseph, and Sophie Dalven), recorded in family notes and the colchamiro.net tree."
+      ]
+    },
+    {
+      "id": "isadorsenter",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-isadorsenter",
+      "name_he": "טוראי איזידור סנטר?",
+      "name_en": "Pvt. Isador (Isidore) Senter?",
+      "subtitle_he": "חלל WWI (1918) · NOK ברנרד סנטר · Mount Zion SHATZKER קבר 8",
+      "subtitle_en": "WWI KIA (1918) · NOK Bernard Senter · Mount Zion SHATZKER Grave 8",
+      "aliases": "Isador Senter Isidore Senter 5306 Third Ave Brooklyn SHATZKER Mount Zion WWI",
+      "story_he": "חייל אמריקאי שנפל בקרב במלחמת העולם הראשונה (1918, צרפת). בעלון הממשלתי הרשמי של ארה״ב מ־7.10.1918 נרשם קרוב המשפחה (Next of Kin) שלו: Bernard Senter, 5306 Third Ave, Brooklyn — בדיוק ברנרד סנטר שלנו! מופיע גם ב־NYS Military Museum Roll of Honor. ב־10.4.1921 הוחזר מאירופה ונטמן בבית העלמין Mount Zion (מאספת, קווינס) בחלקת אגודת יוצאי שאצק SHATZKER (Path A13L, Gate 13, קבר 8, id=7840306) — שני קברים בלבד מ־Herman/Hyman Senter (קבר 6, id=7856027)! סביר מאוד שהיה אחיו של ברנרד ובנו של חיים, אך נשמר עם סימן שאלה (?) ללא מיזוג ל־parents עד לאיתור כרטיס גיוס או תעודת לידה.",
+      "branch": "ראף",
+      "source_summary": "Official U.S. Bulletin (7.10.1918) · NYS Military Museum Roll of Honor · Mount Zion Cemetery id=7840306 (SHATZKER)",
+      "open_question": "אימות מדויק של קרבת הדם לברנרד ולחיים סנטר באמצעות תיק צבאי WWI / כרטיס גיוס 1917.",
+      "raw_lookup_fields": [
+        "טוראי איזידור סנטר?",
+        "חלל WWI (1918) · NOK ברנרד סנטר · Mount Zion SHATZKER קבר 8",
+        "Isador Senter Isidore Senter 5306 Third Ave Brooklyn SHATZKER Mount Zion WWI",
+        "חייל אמריקאי שנפל בקרב במלחמת העולם הראשונה (1918, צרפת). בעלון הממשלתי הרשמי של ארה״ב מ־7.10.1918 נרשם קרוב המשפחה (Next of Kin) שלו: Bernard Senter, 5306 Third Ave, Brooklyn — בדיוק ברנרד סנטר שלנו! מופיע גם ב־NYS Military Museum Roll of Honor. ב־10.4.1921 הוחזר מאירופה ונטמן בבית העלמין Mount Zion (מאספת, קווינס) בחלקת אגודת יוצאי שאצק SHATZKER (Path A13L, Gate 13, קבר 8, id=7840306) — שני קברים בלבד מ־Herman/Hyman Senter (קבר 6, id=7856027)! סביר מאוד שהיה אחיו של ברנרד ובנו של חיים, אך נשמר עם סימן שאלה (?) ללא מיזוג ל־parents עד לאיתור כרטיס גיוס או תעודת לידה.",
+        "ראף",
+        "Official U.S. Bulletin (7.10.1918) · NYS Military Museum Roll of Honor · Mount Zion Cemetery id=7840306 (SHATZKER)",
+        "אימות מדויק של קרבת הדם לברנרד ולחיים סנטר באמצעות תיק צבאי WWI / כרטיס גיוס 1917.",
+        "טוראי איזידור סנטר? Pvt. Isador (Isidore) Senter?",
+        "טוראי איזידור סנטר?",
+        "U.S. Army soldier killed in action in France during WWI (1918). The 7 Oct 1918 Official U.S. Bulletin listed his Next of Kin as Bernard Senter, 5306 Third Ave, Brooklyn — our exact Bernard Senter! Confirmed in the NYS Military Museum Roll of Honor. Repatriated and buried 10 Apr 1921 at Mount Zion Cemetery (Maspeth, Queens) in the SHATZKER Society plot (Path A13L, Gate 13, Grave 8, id=7840306) — just two graves from Herman/Hyman Senter (Grave 6, id=7856027)! Strongly probable brother of Bernard; kept marked (?) and unmerged in parents pending draft card or birth record.",
+        "U.S. Army soldier killed in action in France during WWI (1918). The 7 Oct 1918 Official U.S. Bulletin listed his Next of Kin as Bernard Senter, 5306 Third Ave, Brooklyn — our exact Bernard Senter! Confirmed in the NYS Military Museum Roll of Honor. Repatriated and buried 10 Apr 1921 at Mount Zion Cemetery (Maspeth, Queens) in the SHATZKER Society plot (Path A13L, Gate 13, Grave 8, id=7840306) — just two graves from Herman/Hyman Senter (Grave 6, id=7856027)! Strongly probable brother of Bernard; kept marked (?) and unmerged in parents pending draft card or birth record."
+      ]
+    },
+    {
+      "id": "gershondalven",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-gershondalven",
+      "name_he": "גרשון דלוון?",
+      "name_en": "Gershon Dalven?",
+      "subtitle_he": "מועמד לאחיו של ישראל דלוון · ~1875–1943 · ברונקס #8374",
+      "subtitle_en": "Candidate brother of Israel Dalven · ~1875–1943 · Bronx #8374",
+      "aliases": "Gershon Dalven Joseph Dalven Bronx 8374 Greece",
+      "story_he": "נפטר בברונקס ב־14 באוגוסט 1943 (תעודת פטירה מקורית #8374 המוצגת באתר). בתעודה נרשם כי נולד ביוון ושם אביו היה Joseph — התאמה בולטת לישראל דלוון (old), שאף הוא נולד ביוון ושם אביו היה Joseph Dalven (josdalven). למרות ההתאמה החזקה, אין עדיין מסמך ישיר הקובע כי מדובר באחיו הביולוגי של ישראל, ולכן הוא נשמר ככרטיס מועמד מסויג (?) מחוץ לגרף ההורות המאומת.",
+      "branch": "דלוון",
+      "source_summary": "תעודת פטירה ברונקס #8374 (14.8.1943, מקור ראשוני מוטמע באתר)",
+      "open_question": "אימות שם אמו, אשתו וילדיו וקשר הדם הישיר לישראל דלוון.",
+      "raw_lookup_fields": [
+        "גרשון דלוון?",
+        "מועמד לאחיו של ישראל דלוון · ~1875–1943 · ברונקס #8374",
+        "Gershon Dalven Joseph Dalven Bronx 8374 Greece",
+        "נפטר בברונקס ב־14 באוגוסט 1943 (תעודת פטירה מקורית #8374 המוצגת באתר). בתעודה נרשם כי נולד ביוון ושם אביו היה Joseph — התאמה בולטת לישראל דלוון (old), שאף הוא נולד ביוון ושם אביו היה Joseph Dalven (josdalven). למרות ההתאמה החזקה, אין עדיין מסמך ישיר הקובע כי מדובר באחיו הביולוגי של ישראל, ולכן הוא נשמר ככרטיס מועמד מסויג (?) מחוץ לגרף ההורות המאומת.",
+        "דלוון",
+        "תעודת פטירה ברונקס #8374 (14.8.1943, מקור ראשוני מוטמע באתר)",
+        "אימות שם אמו, אשתו וילדיו וקשר הדם הישיר לישראל דלוון.",
+        "גרשון דלוון? Gershon Dalven?",
+        "גרשון דלוון?",
+        "Died in the Bronx on 14 Aug 1943 (primary death certificate #8374 embedded on this site). His certificate records birthplace Greece and father Joseph — a striking match to our Israel Dalven (old), also born in Greece to father Joseph Dalven (josdalven). Retained strictly as a provisional (?) candidate outside the verified parents graph pending direct proof of sibling kinship.",
+        "Died in the Bronx on 14 Aug 1943 (primary death certificate #8374 embedded on this site). His certificate records birthplace Greece and father Joseph — a striking match to our Israel Dalven (old), also born in Greece to father Joseph Dalven (josdalven). Retained strictly as a provisional (?) candidate outside the verified parents graph pending direct proof of sibling kinship."
+      ]
+    },
+    {
+      "id": "rivewasserman",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-rivewasserman",
+      "name_he": "ריבה לאה רפאלוביץ׳ ווסרמן?",
+      "name_en": "Rive Leah Rafalovich Wasserman?",
+      "subtitle_he": "מועמדת לאחות מאיר ראף · גגוברוסטאס ~1876 – 26.8.1941 (שואה)",
+      "subtitle_en": "Candidate sister of Meyer Raff · Gegobrostas ~1876 – 26 Aug 1941 (Holocaust)",
+      "aliases": "Rive Leah Rafalovich Wasserman Shmerel Chaim Gena Gita Grunt Pumpenai Gegobrostas Zadeikiai",
+      "story_he": "מועמדת משמעותית ביותר לאחותו של מאיר ראף (mey) בליטא: לפי מאגרי LitvakSIG ו־WikiTree (KRA/I-140/1/1 עמ׳ 372, I-140/1/2 עמ׳ 209 ודרכון ליטאי פנימי 2260/329160), נולדה סביב 1876 בגגוברוסטאס / פומפנאי כבתם של שמערעל חיים רפאלוביץ׳ (Shmerel Chaim Rafalovich) וגנה גיטה לבית גרונט (Gena Gita Grunt — השם הרוסי Гена מקביל לשם היידיש Hene/הנה!). נרצחה בשואה ב־26 באוגוסט 1941 ביער ז׳אדייקיאי (Žadeikiai Forest). נשמרת עם סימן שאלה (?) מחוץ ל־parents עד לאימות ישיר של לידת מאיר ראף בתיק LVIA 1226/1/2051 או רשימות פומפנאי 1876 (KRA I-215/1/2).",
+      "branch": "ראף",
+      "source_summary": "LitvakSIG / WikiTree (KRA I-140/1/1 p.372, Passport 2260/329160) · יד ושם / יער ז׳אדייקיאי (1941)",
+      "open_question": "אימות ישיר ב־LVIA 1226/1/2051 ורשימת פומפנאי 1876 (KRA I-215/1/2) כי שמערעל וגנה גיטה הם הורי מאיר ראף שלנו.",
+      "raw_lookup_fields": [
+        "ריבה לאה רפאלוביץ׳ ווסרמן?",
+        "מועמדת לאחות מאיר ראף · גגוברוסטאס ~1876 – 26.8.1941 (שואה)",
+        "Rive Leah Rafalovich Wasserman Shmerel Chaim Gena Gita Grunt Pumpenai Gegobrostas Zadeikiai",
+        "מועמדת משמעותית ביותר לאחותו של מאיר ראף (mey) בליטא: לפי מאגרי LitvakSIG ו־WikiTree (KRA/I-140/1/1 עמ׳ 372, I-140/1/2 עמ׳ 209 ודרכון ליטאי פנימי 2260/329160), נולדה סביב 1876 בגגוברוסטאס / פומפנאי כבתם של שמערעל חיים רפאלוביץ׳ (Shmerel Chaim Rafalovich) וגנה גיטה לבית גרונט (Gena Gita Grunt — השם הרוסי Гена מקביל לשם היידיש Hene/הנה!). נרצחה בשואה ב־26 באוגוסט 1941 ביער ז׳אדייקיאי (Žadeikiai Forest). נשמרת עם סימן שאלה (?) מחוץ ל־parents עד לאימות ישיר של לידת מאיר ראף בתיק LVIA 1226/1/2051 או רשימות פומפנאי 1876 (KRA I-215/1/2).",
+        "ראף",
+        "LitvakSIG / WikiTree (KRA I-140/1/1 p.372, Passport 2260/329160) · יד ושם / יער ז׳אדייקיאי (1941)",
+        "אימות ישיר ב־LVIA 1226/1/2051 ורשימת פומפנאי 1876 (KRA I-215/1/2) כי שמערעל וגנה גיטה הם הורי מאיר ראף שלנו.",
+        "ריבה לאה רפאלוביץ׳ ווסרמן? Rive Leah Rafalovich Wasserman?",
+        "ריבה לאה רפאלוביץ׳ ווסרמן?",
+        "Major candidate sister of Meyer Raff (mey) in Lithuania: per LitvakSIG and WikiTree citations (KRA/I-140/1/1 p.372, I-140/1/2 p.209, Lithuanian Internal Passport 2260/329160), born ~1876 in Gegobrostas / Pumpėnai as daughter of Shmerel Chaim Rafalovich and Gena Gita Grunt (Russian Гена corresponds to Yiddish Hene!). Murdered in the Holocaust on 26 Aug 1941 at Žadeikiai Forest. Retained with (?) outside verified parents until Meyer Raff's birth is directly verified in LVIA 1226/1/2051 or 1876 Pumpėnai lists (KRA I-215/1/2).",
+        "Major candidate sister of Meyer Raff (mey) in Lithuania: per LitvakSIG and WikiTree citations (KRA/I-140/1/1 p.372, I-140/1/2 p.209, Lithuanian Internal Passport 2260/329160), born ~1876 in Gegobrostas / Pumpėnai as daughter of Shmerel Chaim Rafalovich and Gena Gita Grunt (Russian Гена corresponds to Yiddish Hene!). Murdered in the Holocaust on 26 Aug 1941 at Žadeikiai Forest. Retained with (?) outside verified parents until Meyer Raff's birth is directly verified in LVIA 1226/1/2051 or 1876 Pumpėnai lists (KRA I-215/1/2)."
+      ]
     }
   ],
   "parents": {
@@ -4827,6 +5197,22 @@
     ],
     "old": [
       "josdalven"
+    ],
+    "maxrein": [
+      "benrein",
+      "annamiller"
+    ],
+    "sheldonrein": [
+      "maxrein",
+      "celiarein"
+    ],
+    "charlotterein": [
+      "maxrein",
+      "celiarein"
+    ],
+    "richdalven": [
+      "joe",
+      "ruthnewton"
     ]
   },
   "possible_ties": [
@@ -4954,7 +5340,8 @@
       "branch": "dalven",
       "profiles": [
         "old",
-        "joe"
+        "joe",
+        "gershondalven"
       ],
       "left": [
         "ישראל דלוון",
@@ -5199,7 +5586,8 @@
         "mey",
         "smr",
         "hne",
-        "ann"
+        "ann",
+        "rivewasserman"
       ],
       "left": [
         "מאיר ראף / רפולוביץ׳",
@@ -5497,7 +5885,8 @@
       "profiles": [
         "mey",
         "smr",
-        "hne"
+        "hne",
+        "rivewasserman"
       ],
       "left": [
         "מאיר ראף / ראפולוביץ",
@@ -5530,7 +5919,8 @@
       "profiles": [
         "mey",
         "smr",
-        "hne"
+        "hne",
+        "rivewasserman"
       ],
       "left": [
         "שמערעל, אבי מאיר לפי העדות",
@@ -5850,7 +6240,8 @@
       "profiles": [
         "mey",
         "smr",
-        "hne"
+        "hne",
+        "rivewasserman"
       ],
       "left": [
         "מאיר ראף / רפאלוביץ׳",
@@ -5882,7 +6273,8 @@
       "branch": "raff",
       "profiles": [
         "bsenter",
-        "frein"
+        "frein",
+        "maxrein"
       ],
       "left": [
         "ברנרד סנטר",
@@ -5991,7 +6383,8 @@
       "profiles": [
         "mey",
         "hne",
-        "smr"
+        "smr",
+        "rivewasserman"
       ],
       "he": "פער שם אמו של מאיר ראף: המסורת המשפחתית מסרה Hene, ואילו ברשומת בקשת ה־SS-5 במפתח NUMIDENT של מאיר (דצמבר 1936, NARA NUMIDENT ref 65228017663) נרשם Mildred (שם נעורים UNKNOWN), לצד האב Samuel Raff ומקום הלידה Kovno. שני השמות נשמרים במפורש עד לבדיקת פנקסי פומפנאי.",
       "en": "Discrepancy in Meyer Raff’s mother’s given name: family testimony gives Hene, whereas Meyer’s Dec 1936 SS-5 application index record (NARA NUMIDENT ref 65228017663) records Mildred (maiden name UNKNOWN) alongside father Samuel Raff and birthplace Kovno. Both preserved pending Pumpėnai records.",
@@ -6063,7 +6456,8 @@
       "branch": "dalven",
       "profiles": [
         "old",
-        "josdalven"
+        "josdalven",
+        "gershondalven"
       ],
       "he": "מועמד חזק לאח (או אח־למחצה) של ישראל דלוון: תעודת פטירה ברונקס #8374 (14.8.1943, 300 DPI) של Gershon Dalven, גיל 68 (יליד ~1875 יוון), רוכל, 22 שנה בארה״ב, 201 Marcy Pl, אלמן מ־Sarrina, אביו Joseph Dalven (זהה לאבי ישראל!), אמו Jennie Dalven (יוון), מוסרת בתו Eleanor Dalven, קבור בהר הכרמל באגודת Brotherhood of Janina (חלקה 2-8-3-4-26). נשמר כקשר אפשרי עד להוכחת אחאות ישירה.",
       "en": "Strong candidate brother (or half-brother) of Israel Dalven: Bronx death cert #8374 (14 Aug 1943, 300 DPI) for Gershon Dalven, age 68 (b. ~1875 Greece), peddler, 22 yrs in U.S., 201 Marcy Pl., widower of Sarrina, father Joseph Dalven (matching Israel’s father!), mother Jennie Dalven (Greece), informant daughter Eleanor Dalven, buried Mt. Carmel Brotherhood of Janina (plot 2-8-3-4-26). Kept in possible ties pending direct sibling proof.",
@@ -6171,7 +6565,8 @@
       "profiles": [
         "smr",
         "hne",
-        "mey"
+        "mey",
+        "rivewasserman"
       ],
       "he": "המועמד החזק ביותר עד כה להורי מאיר ראף (שמערעל והנה): באשכול הארכיוני של פומפנאי/גגוברסטאס (LVIA 1817/1/223 + KRA/I-140 + WikiTree Rafalovich-1/2 & Grunt-6) מתועדים Shmerel Chaim Rafalovich ו־Gena Gita לבית Grunt (כאשר Gena / Гена היא התעתיק הרוסי התקני לשם הנה!), הוריה של Rive Leah Rafalovich Wasserman (ילידת ~1876 גגוברסטאס), ולצדם תינוק Smerelis Rafalovicius (בן 6 שבועות, 30.10.1937, בן Kasriel ו־Taube Kremeraite בפומפנאי) שנקרא ע״ש שמערעל שנפטר ב־1932. טרם ממוזג ל־parents עד שתיבדק רשומת לידת מאיר (1884) ב־LVIA 1226/1/2051 / FHL 2205128/3–4.",
       "en": "Strongest archival candidate yet for Meyer Raff's parents (Smerel & Hene): the Pumpėnai/Gegobrostas cluster (LVIA 1817/1/223 + KRA/I-140 + WikiTree Rafalovich-1/2 & Grunt-6) documents Shmerel Chaim Rafalovich and Gena Gita née Grunt (Russian Гена = standard transliteration of Yiddish Hene!), parents of Rive Leah Rafalovich Wasserman (b. ~1876 Gegobrostas), alongside 1937 infant Smerelis Rafalovicius (son of Kasriel & Taube Kremeraite in Pumpėnai, named after the elder Smerelis d. 1932). Kept unmerged pending Meyer's 1884 birth entry in LVIA 1226/1/2051 / FHL 2205128/3–4.",
@@ -6305,7 +6700,8 @@
       "profiles": [
         "hymsenter",
         "bsenter",
-        "jensculler"
+        "jensculler",
+        "isadorsenter"
       ],
       "he": "הצלבת Mount Zion Cemetery — אגודת SHATZKER (Path A13L, Gate 13, Map 264): Herman (Hyman) Senter (id=7856027, קבר 6, 22.12.1926, תואם לברונקס #8866) טמון שני קברים בלבד מ־Isidore Senter (id=7840306, קבר 8, 10.4.1921 — חלל WWI שברנרד סנטר ב־5306 Third Ave היה קרוב משפחתו הרשום!), לצד Gussie (1944), Helen (1941) ו־Meyer (1933) באותה חלקה. מחזק מאוד את הזיקה לשאצק, אך טרם הוכח ישירות שזהו חיים שחיתן את ברנרד ב־1914 — ולכן נשמר ללא מיזוג ל־parents.",
       "en": "Mount Zion Cemetery — SHATZKER Society cluster (Path A13L, Gate 13, Map 264): Herman (Hyman) Senter (id=7856027, Grave 6, 22 Dec 1926, matching Bronx #8866) is buried just two graves from Isidore Senter (id=7840306, Grave 8, 10 Apr 1921 — WWI KIA whose next-of-kin was Bernard Senter at 5306 Third Ave!), alongside Gussie (1944), Helen (1941), and Meyer (1933). Strongly corroborates the Shatsk link; kept unmerged pending direct proof linking 1926 Hyman to 1914 officiant Hyman.",
@@ -6340,7 +6736,8 @@
       "profiles": [
         "mey",
         "smr",
-        "hne"
+        "hne",
+        "rivewasserman"
       ],
       "he": "כיוון משני מ־Mount Zion Cemetery (אגודת PONEVISH — פוניבז׳, מחוז פומפנאי): Fanny Raff (id=7829644, 20.1.1918) ו־Liba Raff (id=7865026, 19.6.1930) בשביל 15L-ROAD-182, לצד מפתח LitvakSIG לראשי משפחות ובניהם בפומפנאי 1876 (KRA I-215/1/2). כיווני מחקר בלבד, לא זיהוי מוכח.",
       "en": "Collateral Mount Zion Cemetery lead (PONEVISH society — Panevėžys district of Pumpėnai): Fanny Raff (id=7829644, 20 Jan 1918) and Liba Raff (id=7865026, 19 Jun 1930) in Path 15L-ROAD-182, paired with LitvakSIG's 1876 Pumpėnai Heads of Households & Sons index (KRA I-215/1/2). Research leads only, unproven.",
@@ -6365,6 +6762,73 @@
         "https://www.litvaksig.org/information-and-tools/online-journal/kaunas-catalog-m-to-r",
         "https://www.mountzioncemetery.com/interment/?id=7829644",
         "https://www.mountzioncemetery.com/interment/?id=7865026"
+      ],
+      "previews": []
+    },
+    {
+      "id": "mount-hebron-hazan-dubin-leads",
+      "branch": "dalven",
+      "profiles": [
+        "sop",
+        "morrishazan",
+        "amel",
+        "freddubin"
+      ],
+      "he": "מועמדי קבורה בבית העלמין Mount Hebron (פלאשינג, קווינס): בחלקת האגודה הרומניוטית/ספרדית FRIENDSHIP & TRUTH מופיעים Sophie Hazan (4-20-I-10-7, 8.5.1952) ו־Morris Hazan (1956/1958/1973), ובחלקה 104-7-3/4 458-5 מופיע Fred Dubin (25.9.2000). נשמרים ככיווני מחקר בלבד עד לאימות באמצעות תעודות פטירה או תצלומי מצבות.",
+      "en": "Candidate Mount Hebron Cemetery burials (Flushing, Queens): in the Sephardic/Romaniote FRIENDSHIP & TRUTH society appear Sophie Hazan (4-20-I-10-7, 8 May 1952) and Morris Hazan (1956/1958/1973), and in 104-7-3/4 458-5 appears Fred Dubin (25 Sep 2000). Kept strictly as unverified research leads pending death certificates or headstone photos.",
+      "confidence": "כיוון קבורה באגודה תואמת · ללא אימות",
+      "left": [
+        "סופי ואמיליה דלוון",
+        "Sophie & Amelia Dalven",
+        "sop"
+      ],
+      "right": [
+        [
+          "Mount Hebron FRIENDSHIP & TRUTH (Hazan) · Fred Dubin (2000)",
+          "Mount Hebron FRIENDSHIP & TRUTH (Hazan) · Fred Dubin (2000)",
+          null
+        ]
+      ],
+      "relationship": [
+        "מועמדי קבורה לקרובים דרך נישואין",
+        "Candidate burials for collateral in-laws"
+      ],
+      "sources": [
+        "https://www.mounthebroncemetery.com/interments/?fname=SOPHIE&lname=HAZAN&submitsearch=search",
+        "https://www.mounthebroncemetery.com/interments/?fname=FRED&lname=DUBIN&submitsearch=search"
+      ],
+      "previews": []
+    },
+    {
+      "id": "jcc-paramus-dalven-founders",
+      "branch": "dalven",
+      "profiles": [
+        "ch",
+        "ro",
+        "ster",
+        "is"
+      ],
+      "he": "ארכיון JCC of Paramus / Congregation Beth Tikvah (4.5.1958): מתעד את מר וגב׳ צ׳רלס דלוון בין המייסדים הראשונים של המרכז היהודי בפראמוס, וכן מנציח את אמו אסתר דלוון (ster) בעלוני היארצייט של הקהילה.",
+      "en": "JCC of Paramus / Congregation Beth Tikvah archives (4 May 1958 groundbreaking): record Mr. & Mrs. Charles Dalven among the congregation's early pioneering founders and commemorate Charles's mother Esther Dalven (ster) in synagogue yahrzeit bulletins.",
+      "confidence": "תיעוד קהילתי תואם · מאומת",
+      "left": [
+        "צ׳רלס, רוז ואסתר דלוון",
+        "Charles, Rose & Esther Dalven",
+        "ch"
+      ],
+      "right": [
+        [
+          "JCC of Paramus · אבן פינה 4.5.1958 ולוח יארצייט",
+          "JCC of Paramus · 4 May 1958 Groundbreaking & Yahrzeit",
+          null
+        ]
+      ],
+      "relationship": [
+        "תיעוד קהילתי בפראמוס, ניו ג׳רזי",
+        "Paramus NJ communal record"
+      ],
+      "sources": [
+        "https://www.jccparamus.org/"
       ],
       "previews": []
     }
@@ -7288,7 +7752,8 @@
       "profiles": [
         "joe",
         "old",
-        "ster"
+        "ster",
+        "gershondalven"
       ],
       "stop": 35,
       "type": "סתירה",
@@ -8675,7 +9140,8 @@
       "profiles": [
         "mey",
         "smr",
-        "hne"
+        "hne",
+        "rivewasserman"
       ],
       "stop": 40,
       "type": "רמז",
@@ -10064,7 +10530,8 @@
         "c3",
         "c9",
         "old",
-        "josdalven"
+        "josdalven",
+        "gershondalven"
       ],
       "stop": 46,
       "type": "מסמך",
@@ -10239,7 +10706,8 @@
       "profiles": [
         "smr",
         "hne",
-        "mey"
+        "mey",
+        "rivewasserman"
       ],
       "stop": 10,
       "type": "יומן",
@@ -10508,7 +10976,8 @@
         "hymsenter",
         "bsenter",
         "jensculler",
-        "et"
+        "et",
+        "isadorsenter"
       ],
       "stop": 60,
       "type": "מקור ראשוני",
@@ -10586,7 +11055,10 @@
       "profiles": [
         "frein",
         "benrein",
-        "annamiller"
+        "annamiller",
+        "maxrein",
+        "celiarein",
+        "sheldonrein"
       ],
       "stop": 61,
       "type": "מקור ראשוני",
@@ -10660,6 +11132,149 @@
       "confidence31": [
         "ארכיון מוסדי (KKJ) + ביקורת שלילית והוצאות 1950",
         "Institutional archive (KKJ) + 1950 census negative audit & exclusions"
+      ]
+    },
+    {
+      "num": 47,
+      "profiles": [
+        "richdalven",
+        "joe",
+        "ruthnewton",
+        "ch"
+      ],
+      "stop": 62,
+      "type": "מקור ראשוני",
+      "title": "ד״ר ריצ׳רד דלוון (UC Berkeley / LBNL) — בנו של ד״ר יוסף ורות דלוון ומחבר ספרי פיזיקה",
+      "englishTitle": "Dr. Richard Dalven (UC Berkeley / LBNL) — Son of Dr. Joseph & Ruth Dalven and Solid-State Physics Author",
+      "he": "הצלבה בין כתבת הפטירה של ד״ר יוסף דלוון ב־New York Times (1.3.1990 — שציינה את רעייתו Ruth ובנו Richard בברקלי, קליפורניה) לבין פרסומים אקדמיים ב־Physical Review, UC Berkeley ו־Lawrence Berkeley National Laboratory מאמתת את פועלו המדעי של בן דודו של ישראל דלוון, ד״ר ריצ׳רד דלוון: חוקר במעבדה הלאומית לורנס ברקלי ובמחלקה לפיזיקה של UC Berkeley בתחום מוליכים למחצה ופיזיקה של מצב מוצק, ומחבר הספרים Introduction to Applied Solid State Physics (Plenum Press, 1980; Springer) ו־Math for Physics (McGraw-Hill, 1989).",
+      "en": "Cross-checking Dr. Joseph Dalven's 1 Mar 1990 New York Times obituary (naming surviving wife Ruth and son Richard of Berkeley, CA) with academic catalogs and Physical Review verifies the career of Israel Dalven's first cousin, Dr. Richard Dalven: researcher at UC Berkeley and Lawrence Berkeley National Laboratory in narrow-gap semiconductors and solid-state physics, author of Introduction to Applied Solid State Physics (Plenum Press, 1980; Springer) and Math for Physics (McGraw-Hill, 1989).",
+      "sources": [
+        "https://www.nytimes.com/1990/03/01/obituaries/dr-joseph-dalven-80-physician-and-teacher.html",
+        "https://openlibrary.org/search?q=Richard+Dalven"
+      ],
+      "record": [
+        [
+          "UC Berkeley / LBNL",
+          "Physical Review · 1980",
+          "Dr. Richard Dalven — Introduction to Applied Solid State Physics (Plenum)"
+        ],
+        [
+          "NYT Obituary",
+          "1 Mar 1990",
+          "Confirmed parents Dr. Joseph Dalven & Ruth S. Newton; residence Berkeley, CA"
+        ]
+      ],
+      "confidence31": [
+        "הצלבת NYT ופרסומים מדעיים · זיהוי ודאי",
+        "NYT obituary & academic corroboration · verified"
+      ]
+    },
+    {
+      "num": 47,
+      "profiles": [
+        "sheldonrein",
+        "charlotterein",
+        "maxrein",
+        "celiarein",
+        "frein"
+      ],
+      "stop": 61,
+      "type": "מקור ראשוני",
+      "title": "מודעת הפטירה של שלדון ריין (1925–2008, Newsday) — מאמתת את מקס, סיליה ואחותו שרלוט ריין",
+      "englishTitle": "Sheldon Rein Obituary (1925–2008, Newsday) — Confirms Max, Celia & Sister Charlotte Rein",
+      "he": "מודעת הפטירה של שלדון ריין (Newsday / Legacy.com, מרץ 2008) מצטלבת ישירות עם מפקד 1950 המקורי (ברוקלין ED 24-3329, 126 Fountain Ave) ומרחיבה דור שלם בצד ריין של פלורה סנטר: שלדון (1925–2008) נולד בברוקלין למקס וסיליה ריין, שירת בצבא ארה״ב במלחמת העולם השנייה (כיבוש יפן), השלים תואר שני בעיתונאות ולימד בניו יורק ובלונג איילנד. המודעה חושפת גם את בתם הנוספת של מקס וסיליה — אחותו השורדת שרלוט ריין (בת דודה ראשונה נוספת של אוולין סנטר ראף).",
+      "en": "Sheldon Rein's March 2008 Newsday obituary (Legacy.com) directly corroborates the original 1950 Census (Brooklyn ED 24-3329, 126 Fountain Ave) and expands Flora Senter's Rein branch: born in Brooklyn to Max and Celia Rein, WWII U.S. Army veteran (Pacific/Japan occupation), Master's in Journalism, and NYC/Long Island teacher. The obituary also reveals a second child of Max and Celia: surviving sister Charlotte Rein (another first cousin of Evelyn Senter Raff).",
+      "sources": [
+        "https://1950census.archives.gov/search/?county=Kings&ed=24-3329&name=Rein&page=1&state=NY"
+      ],
+      "record": [
+        [
+          "Newsday / Legacy",
+          "March 2008",
+          "Sheldon Rein (1925–2008), s/o Max & Celia Rein · WWII Army · survived by sister Charlotte"
+        ]
+      ],
+      "confidence31": [
+        "הצלבת מפקד 1950 ומודעת פטירה · מאומת",
+        "1950 Census & obituary corroboration · verified"
+      ]
+    },
+    {
+      "num": 47,
+      "profiles": [
+        "mey",
+        "ann",
+        "mild",
+        "donvogel",
+        "av",
+        "cal",
+        "ethelraff"
+      ],
+      "stop": 64,
+      "type": "מקור ראשוני",
+      "title": "ארכיוני פורט וושינגטון: מודעת Meyer Raff's Department Store (pwfdhistory) ושנתון מילדרד ראף (1927)",
+      "englishTitle": "Port Washington Archives: Meyer Raff's Department Store Ad (pwfdhistory) & Mildred Raff 1927 Yearbook",
+      "he": "שני מקורות מקומיים ראשוניים חדשים מפורט וושינגטון, לונג איילנד: (1) בארכיון ההיסטורי של מכבי האש בפורט וושינגטון (pwfdhistory.com, חוברת Firemen's Day) אותרה מודעת מסחר אותנטית: \"FINE DISPLAY AT Meyer Raff's Department Store, MAIN STREET\" — מאששת את פעילות החנות המשפחתית של מאיר ואנני ראף ברחוב מיין (107 Main St). (2) בארכיון מחוז בתי הספר של פורט וושינגטון (portnet.k12.ny.us, שנתון The Portmeek של בוגרי 1927) מופיעה בתם מילדרד ראף (mild) כתלמידת Post-Graduate בתיכון פורט וושינגטון.",
+      "en": "Two newly recovered Port Washington primary local records: (1) Port Washington Fire Department historical program archive (pwfdhistory.com, Firemen's Day) preserves the authentic merchant ad: \"FINE DISPLAY AT Meyer Raff's Department Store, MAIN STREET\" — corroborating Meyer & Annie Raff's Main Street enterprise (107 Main St). (2) Port Washington School District archive (portnet.k12.ny.us, The Portmeek 1927 senior yearbook) documents daughter Mildred Raff (mild) as a post-graduate student at Port Washington High School.",
+      "sources": [
+        "https://pwfdhistory.com/",
+        "https://www.portnet.k12.ny.us/"
+      ],
+      "record": [
+        [
+          "pwfdhistory.com",
+          "Firemen's Day program",
+          "FINE DISPLAY AT Meyer Raff's Department Store, MAIN STREET"
+        ],
+        [
+          "portnet.k12.ny.us",
+          "The Portmeek (1927)",
+          "Mildred Raff — Post-Graduate student, Port Washington High School"
+        ]
+      ],
+      "confidence31": [
+        "מקורות מקומיים ראשוניים · מאומת",
+        "Primary local historical records · verified"
+      ]
+    },
+    {
+      "num": 47,
+      "profiles": [
+        "ch",
+        "ro",
+        "ster",
+        "sop",
+        "morrishazan",
+        "amel",
+        "freddubin"
+      ],
+      "stop": 63,
+      "type": "יומן",
+      "title": "טקס אבן הפינה של JCC Paramus (4.5.1958) + סריקת בתי עלמין NY (Mount Hebron FRIENDSHIP & TRUTH)",
+      "englishTitle": "JCC of Paramus Groundbreaking (4 May 1958) + NY Cemetery Sweep (Mount Hebron FRIENDSHIP & TRUTH)",
+      "he": "(1) רישומי המרכז היהודי של פראמוס / Congregation Beth Tikvah (jccparamus.org) מתעדים כי טקס הנחת אבן הפינה התקיים ב־4 במאי 1958, ומציינים את מר וגב׳ צ׳רלס דלוון בין החברים המייסדים המוקדמים של הקהילה; בנוסף מונצחת אמו אסתר דלוון (ster) בלוחות היארצייט של בית הכנסת. (2) סריקה שיטתית של בית העלמין Mount Hebron (פלאשינג, קווינס) העלתה בחלקת האגודה הרומניוטית/ספרדית FRIENDSHIP & TRUTH קברי מועמדים עבור Sophie Hazan (4-20-I-10-7, 8.5.1952) ו־Morris Hazan (4-20-I-33-5, 11.5.1956; 4-20-I-31-7, 7.11.1958; 6-26-F/G-1-26, 17.1.1973), וכן מועמד Fred Dubin (104-7-3/4 458-5, 25.9.2000). כל אלה נשמרים כמועמדים בלבד ללא אימות קשר ישיר. במקביל תועדו חיפושים שליליים ב־Mount Hebron ל־Dalven/Colchamiro/Meyer Raff/Bernard Senter.",
+      "en": "(1) Jewish Community Center of Paramus / Congregation Beth Tikvah records (jccparamus.org) confirm the official groundbreaking took place on 4 May 1958, naming Mr. & Mrs. Charles Dalven among early pioneering founders, while commemorating Esther Dalven (ster) in synagogue yahrzeit bulletins. (2) A systematic Mount Hebron Cemetery (Flushing, Queens) sweep surfaced candidate burials in the Sephardic/Romaniote FRIENDSHIP & TRUTH society for Sophie Hazan (4-20-I-10-7, 8 May 1952) and Morris Hazan (4-20-I-33-5, 11 May 1956; 4-20-I-31-7, 7 Nov 1958; 6-26-F/G-1-26, 17 Jan 1973), plus candidate Fred Dubin (104-7-3/4 458-5, 25 Sep 2000) — logged strictly as unproven leads. Negative Mount Hebron searches logged for Dalven, Colchamiro, Meyer Raff, and Bernard Senter.",
+      "sources": [
+        "https://www.jccparamus.org/",
+        "https://www.mounthebroncemetery.com/interments/?fname=SOPHIE&lname=HAZAN&submitsearch=search",
+        "https://www.mounthebroncemetery.com/interments/?fname=MORRIS&lname=HAZAN&submitsearch=search",
+        "https://www.mounthebroncemetery.com/interments/?fname=FRED&lname=DUBIN&submitsearch=search"
+      ],
+      "record": [
+        [
+          "JCC Paramus",
+          "4 May 1958",
+          "Groundbreaking · Mr. & Mrs. Charles Dalven founders · Esther Dalven yahrzeit"
+        ],
+        [
+          "Mount Hebron",
+          "FRIENDSHIP & TRUTH",
+          "Candidates (unmerged): Sophie Hazan (1952), Morris Hazan (1956/58/73), Fred Dubin (2000)"
+        ]
+      ],
+      "confidence31": [
+        "תיעוד קהילתי (JCC Paramus) + מועמדי Mount Hebron (לא ממוזגים)",
+        "Community record (JCC Paramus) + Mount Hebron candidates (unmerged)"
       ]
     }
   ],
@@ -10877,7 +11492,13 @@
       "date_label": "1913",
       "people": [
         "ch",
-        "c0"
+        "c0",
+        "gershondalven",
+        "sop",
+        "morrishazan",
+        "amel",
+        "freddubin",
+        "lewismason"
       ],
       "note_he": "צ׳רלס שמע יוונית בבית, אנגלית בבית הספר ויידיש בלימודי היהדות. מתתיה התיישב בשכונה אחרי שהיגר ב־1913.",
       "note_en": "Charles heard Greek at home, English at school and Yiddish in religious classes. Matathia settled here after emigrating in 1913.",
@@ -11246,7 +11867,9 @@
       "date_label": "1928 · 1962",
       "people": [
         "ster",
-        "joe"
+        "joe",
+        "ruthnewton",
+        "richdalven"
       ],
       "note_he": "במפתח הקבורה אסתר ויוסף דלוון מופיעים במספרי חלקה עוקבים. הקרבה בין הקברים אינה הוכחת קרבה משפחתית.",
       "note_en": "The burial index lists Esther and Joseph Dalven in consecutive plots. Proximity does not prove kinship.",
@@ -11334,7 +11957,8 @@
       "people": [
         "mey",
         "smr",
-        "hne"
+        "hne",
+        "rivewasserman"
       ],
       "note_he": "רישום פטירה מתעתיק פומבי מציין שמערעל רפאלוביץ מהעיירה, שמו עשוי להתאים לאבי מאיר. אין עדיין מסמך הקושר אותו למאיר.",
       "note_en": "Public death-register transcription identifies a Smerelis Rafalovich of this town as a compelling candidate for Meyer’s father, not yet linked.",
@@ -11512,7 +12136,9 @@
       "people": [
         "ch",
         "ro",
-        "is"
+        "is",
+        "ruthnewton",
+        "richdalven"
       ],
       "note_he": "מפקד 1950 המקורי (ED 24-1696) מתעד את צ׳רלס (בן 39, סוכן ציוד משרדי), רוז (בת 39, בקטריולוגית במשרד הבריאות) ובנם פול איי (ישראל, בן 4) בדירה 2F.",
       "note_en": "Original 1950 U.S. census (ED 24-1696) records Charles (39, stationery supply salesman), Rose (39, bacteriologist, Dept of Health) and son Paul I. (Israel, 4) in Apt 2F.",
@@ -11547,7 +12173,9 @@
       "name_en": "1956 65th Street · Dr. Joseph Dalven MD office (1950)",
       "date_label": "1950",
       "people": [
-        "joe"
+        "joe",
+        "ruthnewton",
+        "richdalven"
       ],
       "note_he": "ביתו ומרפאתו העצמאית של ד״ר ג׳וזף דלוון (אחיו של צ׳רלס) במפקד 1950 (ED 24-2950, עמ׳ 5), שני בתים מהמשפחה הרומניוטית Mike & Celia Matza.",
       "note_en": "Home and private general-practice office of Dr. Joseph Dalven MD (Charles’s brother) in the 1950 Census (ED 24-2950, p. 5), two doors from Romaniote neighbors Mike & Celia Matza.",
@@ -11568,7 +12196,8 @@
         "hymsenter",
         "jensculler",
         "benrein",
-        "annamiller"
+        "annamiller",
+        "maxrein"
       ],
       "note_he": "כתובת הכלה פלורה רות ריין ומקום טקס נישואיה לברנרד סנטר ב־29.3.1914 (תעודה #3770), בחופת אביו חיים סנטר.",
       "note_en": "Residence of bride Flora Ruth Rein and venue of her 29 Mar 1914 marriage to Bernard Senter (cert #3770), officiated by groom’s father Hyman Senter.",
@@ -11586,7 +12215,10 @@
       "people": [
         "hymsenter",
         "jensculler",
-        "bsenter"
+        "bsenter",
+        "maxrein",
+        "benrein",
+        "annamiller"
       ],
       "note_he": "כתובתו ומעמדו הרשמי של חיים סנטר (אבי ברנרד ועורך החופה) בתעודת הנישואין #3770 מ־29.3.1914 בלואר איסט סייד, מנהטן.",
       "note_en": "Official station and residence of Hyman Senter (Bernard’s father and wedding officiant) on 29 Mar 1914 marriage cert #3770, Lower East Side, Manhattan.",
@@ -11605,7 +12237,9 @@
         "old",
         "josdalven",
         "ster",
-        "joe"
+        "joe",
+        "ruthnewton",
+        "richdalven"
       ],
       "note_he": "הכתובת המשותפת בלונג איילנד סיטי המופיעה הן בתעודת הפטירה של ישראל דלוון (7.4.1929, #10438) והן בתעודת הנישואין של בנו ד״ר ג׳וזף דלוון (3.7.1929, #10042).",
       "note_en": "Shared Long Island City address appearing verbatim on both Israel Dalven’s death cert (7 Apr 1929, #10438) and son Dr. Joseph Dalven MD’s marriage cert (3 Jul 1929, #10042).",
@@ -11624,7 +12258,9 @@
         "c3",
         "jes",
         "rg",
-        "joe"
+        "joe",
+        "ruthnewton",
+        "richdalven"
       ],
       "note_he": "ביתו של ליאון קולצ׳מירו ב־2037 64th St ומרפאת אחיינו ד״ר ג׳וזף דלוון ב־6301 Bay Parkway (תעודת פטירה #12463, 9.6.1933).",
       "note_en": "Leon Colchamiro’s home at 2037 64th St. and nephew Dr. Joseph Dalven MD’s medical office at 6301 Bay Parkway (Brooklyn death cert #12463, 9 Jun 1933).",
@@ -11662,7 +12298,8 @@
       "people": [
         "bsenter",
         "hymsenter",
-        "et"
+        "et",
+        "isadorsenter"
       ],
       "note_he": "כתובתו של ברנרד סנטר בעלון הממשלתי הרשמי של מלחמת העולם הראשונה (7.10.1918) כקרוב המשפחה (NOK) של הטוראי Isador Senter מברוקלין שנפל בקרב.",
       "note_en": "Bernard Senter's Brooklyn address in The Official U.S. Bulletin (7 Oct 1918) as next-of-kin for Pvt. Isador Senter of Brooklyn, Killed in Action in WWI.",
@@ -11682,7 +12319,13 @@
         "c7",
         "jes",
         "mat",
-        "ster"
+        "ster",
+        "gershondalven",
+        "sop",
+        "morrishazan",
+        "amel",
+        "freddubin",
+        "lewismason"
       ],
       "note_he": "יעד ההגעה במניפסט האונייה S.S. Moltke (5.12.1903, גיליון 49) עבור Elie Matathia (אליאס קולצ׳מירו, גיל 18, אורג מיואנינה) וגיסו ואחותו Issak & Hanoula Coen — אצל Jos. Negrin.",
       "note_en": "Arrival destination on the 5 Dec 1903 S.S. Moltke manifest (Sheet 49) for Elie Matathia (Elias Colchamiro, 18, weaver from Janina) and his sister & brother-in-law Hanoula & Issak Coen — joining Jos. Negrin.",
@@ -11700,7 +12343,8 @@
       "people": [
         "hymsenter",
         "bsenter",
-        "et"
+        "et",
+        "isadorsenter"
       ],
       "note_he": "חלקת אגודת יוצאי שאצק (Path A13L, Gate 13, Map 264, מאספת, קווינס): Herman (Hyman) Senter (קבר 6, 22.12.1926) טמון שני קברים בלבד מחלל WWI Isidore Senter (קבר 8, 10.4.1921, NOK ברנרד סנטר), לצד Gussie, Helen ו־Meyer Senter.",
       "note_en": "Shatsk Landsmanshaft plot (Path A13L, Gate 13, Map 264, Maspeth, Queens): Herman (Hyman) Senter (Grave 6, 22 Dec 1926) lies just two graves from WWI KIA Isidore Senter (Grave 8, 10 Apr 1921, NOK Bernard Senter), alongside Gussie, Helen, and Meyer Senter.",
@@ -11718,10 +12362,114 @@
       "people": [
         "frein",
         "benrein",
-        "annamiller"
+        "annamiller",
+        "maxrein",
+        "celiarein",
+        "sheldonrein",
+        "charlotterein"
       ],
       "note_he": "מפקד 1950 המקורי (Kings ED 24-3329 גיליון 1 שורות 8–10): מקס ריין (אחיה של פלורה סנטר, בן 58, יליד רוסיה, עובד בעסקי אופטיקה), רעייתו סיליה (62) ובנם שלדון (24).",
       "note_en": "Original 1950 Census (Kings ED 24-3329 Sheet 1 lines 8–10): Max Rein (brother of Flora Senter, 58, Russia, Retail & Wholesale optical goods), wife Celia (62), and son Sheldon (24).",
+      "extra_fields": [
+        0
+      ]
+    },
+    {
+      "index": 62,
+      "longitude": -122.2585,
+      "latitude": 37.8719,
+      "name_he": "ברקלי, קליפורניה · UC Berkeley — ד״ר ריצ׳רד דלוון (1980–1990)",
+      "name_en": "Berkeley, California · UC Berkeley — Dr. Richard Dalven (1980–1990)",
+      "date_label": "1980",
+      "people": [
+        "richdalven",
+        "joe",
+        "ruthnewton",
+        "ch"
+      ],
+      "note_he": "אוניברסיטת קליפורניה בברקלי והמעבדה הלאומית לורנס ברקלי: מקום מחקרו והוראתו של ד״ר ריצ׳רד דלוון (בנם של ד״ר יוסף ורות דלוון ובן דודו של ישראל דלוון), פיזיקאי מצב מוצק ומחבר Introduction to Applied Solid State Physics (1980).",
+      "note_en": "UC Berkeley and Lawrence Berkeley National Laboratory: academic home of Dr. Richard Dalven (son of Dr. Joseph & Ruth Dalven, first cousin of Israel Dalven), solid-state physicist and author of Introduction to Applied Solid State Physics (1980).",
+      "extra_fields": [
+        0
+      ]
+    },
+    {
+      "index": 63,
+      "longitude": -73.8304,
+      "latitude": 40.7365,
+      "name_he": "בית העלמין Mount Hebron · חלקת FRIENDSHIP & TRUTH (מועמדים, 1952–2000)",
+      "name_en": "Mount Hebron Cemetery · FRIENDSHIP & TRUTH Plot (Leads, 1952–2000)",
+      "date_label": "1952",
+      "people": [
+        "sop",
+        "morrishazan",
+        "amel",
+        "freddubin",
+        "lewismason"
+      ],
+      "note_he": "בית העלמין Mount Hebron בפלאשינג, קווינס: חלקת האגודה הרומניוטית/ספרדית FRIENDSHIP & TRUTH כוללת קברי מועמדים (ללא אימות) עבור Sophie Hazan (1952) ו־Morris Hazan (1956/1958/1973), וכן מועמד Fred Dubin (2000).",
+      "note_en": "Mount Hebron Cemetery, Flushing, Queens: the Sephardic/Romaniote FRIENDSHIP & TRUTH society holds unverified candidate burials for Sophie Hazan (1952) and Morris Hazan (1956/1958/1973), alongside candidate Fred Dubin (2000).",
+      "extra_fields": [
+        2
+      ]
+    },
+    {
+      "index": 64,
+      "longitude": -73.6981,
+      "latitude": 40.8257,
+      "name_he": "107 Main St ותיכון פורט וושינגטון · חנות Meyer Raff ומילדרד ראף (1927–1938)",
+      "name_en": "107 Main St & Port Washington HS · Meyer Raff's Store & Mildred Raff (1927–1938)",
+      "date_label": "1927",
+      "people": [
+        "mey",
+        "ann",
+        "mild",
+        "donvogel",
+        "av",
+        "cal",
+        "ethelraff"
+      ],
+      "note_he": "רחוב מיין בפורט וושינגטון, לונג איילנד: מודעת Firemen's Day של Meyer Raff's Department Store (pwfdhistory.com), Raff's Apparel Shop Inc. (107 Main St), ושנתון תיכון פורט וושינגטון The Portmeek (1927) המתעד את מילדרד ראף.",
+      "note_en": "Main Street, Port Washington, Long Island: vintage Firemen's Day ad for Meyer Raff's Department Store (pwfdhistory.com), Raff's Apparel Shop Inc. (107 Main St), and Port Washington High School's 1927 yearbook The Portmeek recording Mildred Raff.",
+      "extra_fields": [
+        0
+      ]
+    },
+    {
+      "index": 65,
+      "longitude": 24.332,
+      "latitude": 55.932,
+      "name_he": "גגוברוסטאס ויער ז׳אדייקיאי, ליטא · ריבה לאה רפאלוביץ׳ ווסרמן? (1876–1941)",
+      "name_en": "Gegobrostas & Žadeikiai Forest, Lithuania · Rive Leah Rafalovich Wasserman? (1876–1941)",
+      "date_label": "1876",
+      "people": [
+        "rivewasserman",
+        "smr",
+        "hne",
+        "mey"
+      ],
+      "note_he": "גגוברוסטאס (ליד פומפנאי, ליטא): מקום לידתה (~1876) של ריבה לאה רפאלוביץ׳ ווסרמן (מועמדת לאחות מאיר ראף, בתם של שמערעל חיים וגנה גיטה גרונט; KRA I-140/1/1 עמ׳ 372), שנרצחה בשואה ביער ז׳אדייקיאי ב־26.8.1941.",
+      "note_en": "Gegobrostas (near Pumpėnai, Lithuania): birthplace (~1876) of candidate sister Rive Leah Rafalovich Wasserman (d/o Shmerel Chaim & Gena Gita Grunt; KRA I-140/1/1 p.372), murdered in the Holocaust at Žadeikiai Forest on 26 Aug 1941.",
+      "extra_fields": [
+        2
+      ]
+    },
+    {
+      "index": 66,
+      "longitude": -74.0752,
+      "latitude": 40.9495,
+      "name_he": "JCC of Paramus / Congregation Beth Tikvah · אבן הפינה ויארצייט דלוון (1958)",
+      "name_en": "JCC of Paramus / Congregation Beth Tikvah · Groundbreaking & Dalven Yahrzeit (1958)",
+      "date_label": "1958",
+      "people": [
+        "ch",
+        "ro",
+        "ster",
+        "is",
+        "lo"
+      ],
+      "note_he": "המרכז היהודי של פראמוס (ניו ג׳רזי): טקס הנחת אבן הפינה התקיים ב־4.5.1958. מר וגב׳ צ׳רלס דלוון רשומים בין המייסדים המוקדמים, ואמו אסתר דלוון מונצחת בלוחות היארצייט של בית הכנסת.",
+      "note_en": "Jewish Community Center of Paramus (New Jersey): groundbreaking held 4 May 1958. Mr. & Mrs. Charles Dalven are listed among early founding members, and his mother Esther Dalven is commemorated in synagogue yahrzeit bulletins.",
       "extra_fields": [
         0
       ]
@@ -11942,6 +12690,16 @@
       "description_he": "מקור חתום, מס׳ 76483; מפרט את לידתו והילדים.",
       "description_en": "Signed original, petition 76483; records birthplace and children.",
       "original_insert_before": "1929"
+    },
+    {
+      "profile_or_view": "p-mild",
+      "date_he": "1927",
+      "date_en": "1927",
+      "title_he": "מילדרד ראף בשנתון פורט וושינגטון ו־Meyer Raff's Department Store",
+      "title_en": "Mildred Raff in Port Washington 1927 Yearbook & Meyer Raff's Dept. Store",
+      "description_he": "שנתון תיכון פורט וושינגטון The Portmeek (1927) מתעד את מילדרד ראף כתלמידת Post-Graduate, וארכיון מכבי האש (pwfdhistory.com) משמר מודעה של Meyer Raff's Department Store ברחוב מיין.",
+      "description_en": "Port Washington High School's 1927 yearbook The Portmeek documents Mildred Raff, while Firemen's Day archives (pwfdhistory.com) preserve an ad for Meyer Raff's Department Store on Main Street.",
+      "original_insert_before": "1928"
     },
     {
       "profile_or_view": "p-old",
@@ -12170,6 +12928,16 @@
       "original_insert_before": "1973"
     },
     {
+      "profile_or_view": "p-ch",
+      "date_he": "1958",
+      "date_en": "1958",
+      "title_he": "הנחת אבן הפינה של ה־JCC בפראמוס — צ׳רלס ורוז דלוון בין המייסדים",
+      "title_en": "JCC of Paramus Groundbreaking (4 May 1958) — Charles & Rose Dalven Founders",
+      "description_he": "ב־4 במאי 1958 הונחה אבן הפינה של המרכז היהודי בפראמוס (Congregation Beth Tikvah). מר וגב׳ צ׳רלס דלוון רשומים בין המייסדים המוקדמים ואסתר דלוון מונצחת בלוח היארצייט.",
+      "description_en": "On 4 May 1958 the Jewish Community Center of Paramus broke ground; Mr. & Mrs. Charles Dalven are recorded among early founding members and Esther Dalven is commemorated in yahrzeit bulletins.",
+      "original_insert_before": "1960"
+    },
+    {
       "profile_or_view": "p-ster",
       "date_he": "1962",
       "date_en": "1962",
@@ -12206,6 +12974,16 @@
       "title_en": "Brooklyn · licence 10951",
       "description_he": "מריל ראף ופול דלוון. השנה היא שנת הנפקת הרישיון.",
       "description_en": "מריל ראף ופול דלוון. השנה היא שנת הנפקת הרישיון."
+    },
+    {
+      "profile_or_view": "p-richdalven",
+      "date_he": "1980",
+      "date_en": "1980",
+      "title_he": "ד״ר ריצ׳רד דלוון (UC Berkeley) מפרסם את ספר הפיזיקה במצב מוצק",
+      "title_en": "Dr. Richard Dalven (UC Berkeley) Publishes Applied Solid State Physics",
+      "description_he": "ד״ר ריצ׳רד דלוון, בנם של ד״ר יוסף ורות דלוון וחוקר במעבדה הלאומית לורנס ברקלי (UC Berkeley), מפרסם ב־Plenum Press את ספרו Introduction to Applied Solid State Physics.",
+      "description_en": "Dr. Richard Dalven, son of Dr. Joseph & Ruth Dalven and physicist at UC Berkeley / LBNL, publishes Introduction to Applied Solid State Physics with Plenum Press.",
+      "original_insert_before": "1985"
     },
     {
       "profile_or_view": "p-dev",
@@ -12391,7 +13169,8 @@
       "h": 51,
       "profiles": [
         "old",
-        "joe"
+        "joe",
+        "gershondalven"
       ],
       "he": "גרשון דלוון, 1943",
       "en": "Gershon Dalven, 1943",
@@ -12994,7 +13773,8 @@
       "h": 1443,
       "profiles": [
         "old",
-        "josdalven"
+        "josdalven",
+        "gershondalven"
       ],
       "he": "תעודת הפטירה המקורית של גרשון דלוון (ברונקס, 14.8.1943, #8374 — מועמד לאח של ישראל)",
       "en": "Primary Bronx death certificate: Gershon Dalven (14 Aug 1943, #8374 — candidate brother of Israel)",
@@ -13105,7 +13885,8 @@
         "c7",
         "jes",
         "mat",
-        "ster"
+        "ster",
+        "w7"
       ],
       "he": "מניפסט האונייה S.S. Moltke — אליאס מתתיה (קולצ׳מירו) וחנוּלה כהן (5.12.1903)",
       "en": "S.S. Moltke Ship Manifest — Elie Matathia (Elias Colchamiro) & Hanoula Coen (5 Dec 1903)",
@@ -13145,7 +13926,10 @@
       "profiles": [
         "frein",
         "benrein",
-        "annamiller"
+        "annamiller",
+        "maxrein",
+        "celiarein",
+        "sheldonrein"
       ],
       "he": "מפקד 1950 המקורי — מקס ריין, סיליה ובנם שלדון (ברוקלין, ED 24-3329 גיליון 1)",
       "en": "Original 1950 Census — Max Rein, Celia & son Sheldon (Brooklyn, ED 24-3329 Sheet 1)",
