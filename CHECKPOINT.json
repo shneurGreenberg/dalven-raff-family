@@ -2,7 +2,7 @@
   "project_id": "appgprj_6b2bea2b2d648191824524ceb9bf4801",
   "live_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site",
   "audience": "public (unchanged; existing owner authorization)",
-  "version": 41,
+  "version": 42,
   "version_id": "appgprj_6b2bea2b2d648191824524ceb9bf4801~appgver_c0e49957d3f88191b98fa0fffe5ad3bc",
   "commit_sha": "423cf45f2091ca429a1ee93b21ca34b13fd2d6ba",
   "deployment_id": "appgdep_6b2cfca712208191a8102ed8fb2123b6",
@@ -71,15 +71,19 @@
     "v41_build": "passed (221 profiles, 54 portraits, 145 parent links reaching Gen -7, 156 journal entries, 52 visual previews incl. 1950 Staten Island Census & 1904 S.S. St. Paul List M, 56 ties, 77 map stops / 66 core stops, 77 timeline events, 166 lazy media assets + Supabase sync)",
     "v41_worker_validation": "passed",
     "v41_inline_js_syntax": "passed (all 5 embedded <script> blocks in worker & static)",
-    "v41_live_qa": "passed 4/4 (0 console errors, 0 broken images; #p-sim v41 callout + 1950 Staten Island Census thumbnail & enlargement modal verified; #p-zalmanlust Yad Vashem #791364 & #p-bsenter 1904 S.S. St. Paul List M scan verified; #atlas 66/66 core stops incl. Lomazy & Staten Island with 0 Koenig; mobile 360x800 bottom nav crisp & 0 horizontal overflow)"
+    "v41_live_qa": "passed 4/4 (0 console errors, 0 broken images; #p-sim v41 callout + 1950 Staten Island Census thumbnail & enlargement modal verified; #p-zalmanlust Yad Vashem #791364 & #p-bsenter 1904 S.S. St. Paul List M scan verified; #atlas 66/66 core stops incl. Lomazy & Staten Island with 0 Koenig; mobile 360x800 bottom nav crisp & 0 horizontal overflow)",
+    "v42_build": "passed (222 profiles [+1 Gen -6 Jankel Mlinarski], 54 portraits, 146 verified/chart parent links [+1 annamiller->jankelmlin], 160 journal entries, 54 visual previews incl. 1902 S.S. Pretoria List 12 & Ellis Island BSI, 58 ties, 78 map stops / 67 core stops incl. Gomel Belarus, 80 timeline events, 168 lazy media assets + Supabase sync)",
+    "v42_worker_validation": "passed",
+    "v42_inline_js_syntax": "passed (all 5 embedded <script> blocks in worker & static)",
+    "v42_live_qa": "passed 4/4 (0 console errors, 0 broken images; #p-frein v42 callout + 1902 S.S. Pretoria List 12 & Ellis Island BSI scans + enlargement modals verified; #p-frein Tree & #kin Gen -6 show Jankel Mlinarski as verified father of Anna Miller; #p-jankelmlin HE/EN verified; #p-goldielust #549861 Gomel & #p-marteidel 1930-1971 verified; #atlas 67/67 core stops incl. Gomel with 0 Koenig; mobile 360x800 bottom nav & 0 overflow)"
   },
   "counts": {
-    "people": 221,
-    "journal_records": 156,
-    "timeline_events": 77,
-    "map_stops": 77,
-    "document_previews": 52,
-    "possible_ties": 56,
+    "people": 222,
+    "journal_records": 160,
+    "timeline_events": 80,
+    "map_stops": 78,
+    "document_previews": 54,
+    "possible_ties": 58,
     "album_images": 30
   },
   "priority": [
@@ -94,7 +98,19 @@
       "id": "GREENBERG-BIALA-01",
       "status": "open",
       "priority": "highest",
-      "next": "v41 BREAKTHROUGHS: (1) Verified Samuel Greenberg death 6 Sep 2002 (NARA dt=3402 rid=5003064, ZIP 10310 Staten Island) & full 1950 Census at 90 St. Marks Pl. (ED 43-3 Sh.19 L.14-18: Samuel 34 Poland, Doris 32 NY, Sheila 5, Murray I. 3 [Sample Line 17!], Claire R. 1); (2) Yad Vashem PoT #791364 submitted by Samuel Greenberg for uncle Zalman Lustigman reveals ancestral town Łomazy (b. 1890, parents Yitzkhak & Malie Feige)! Next: (a) Check 1930 & 1940 U.S. Census for Frank/Ephraim & Frances Greenberg (NYC/Staten Island/Brooklyn/Bronx/Baltimore) + Samuel Greenberg naturalization (EDNY/SDNY/Richmond County, naturalized by 1950!); (b) Check JRI-Poland & Szukaj w Archiwach (Archiwum Państwowe w Lublinie) for Łomazy, Biała Podlaska, Piszczac & Sławatycze Jewish vital records (since Geneteka lacks mojż. indexes for those towns); (c) Retry Gesher Galicia (search.geshergalicia.org timed out 3x) for Drohobych Erlich/Topel/Estain!"
+      "next": "v42 BREAKTHROUGH: Mapped 20,950+ free online Polish State Archives (Lublin) scans on szukajwarchiwach.gov.pl! Next (v43 #1): READ the actual digitized scans of Biała Podlaska 1911 B/M/D (Unit #7112536, 97 scans — Samuel Greenberg 12 Jun 1911 birth act!), Biała Podlaska 1891–1915 Rabbinic Marriages (#30180515, 226 scans — Ephraim & Fraidel Leah!), Łomazy 1890–1895 Births (#2189718, 329 scans — Zalman 1890 & Golda 1895!), and Łomazy 1853–1895 Marriages (#2189699, 453 scans — Yitzchok Lustigman & Mollie Faiga Topel!) to directly extract Ephraim/Frank's age/father & Yitzchok Lustigman's father (lust0)!"
+    },
+    {
+      "id": "SENTER-AUG-01",
+      "status": "open",
+      "priority": "highest",
+      "next": "HISTORIC v42 BREAKTHROUGH: Found Freide Rinkewicz (10), Mottel (9, Max Rein), Chane (40, hospitalized!), & Gen -6 father Jankel Mlinarski (59, Młynarski=Miller!) on 1902 S.S. Pretoria List 12 (T715 Roll 270 p.129 L.9-12) + Ellis Island BSI (p.142 L.60-61: 'Jankel Mlinarski & G-Son') going to son-in-law Hirsch Rothstein! Verified jankelmlin -> annamiller! Next (v43 #2): Trace Jankel Mlinarski/Miller (b.~1843), Hirsch/Harry Rothstein (NYC 1902 son-in-law -> reveals Anna Miller's sister & mother's name!), & Benjamin/Anna Rein in 1905 NY State & 1910 US Censuses + NYC death certs (1918 #9388, 1923 #2179, 1946 #11877). Augustów 1890-91 confirmed absent from Szukaj online (check JRI-Poland/Suwałki)."
+    },
+    {
+      "id": "GREENBERG-US-NAT-01",
+      "status": "open",
+      "priority": "high",
+      "next": "v42 verified Dr. Martin Eidelman (3 Jun 1930 – 27 Mar 1971 Silver Spring MD, NUMIDENT rid=291772/1352225), transcribed BOTH scanned June 1978 Yad Vashem PoTs by Samuel Greenberg (#791364 Zalman & #549861 Golda Peled/Paley in Gomel, Belarus, from 829 Forest Ave. SI 10310), and excluded Sol/Zelda Topel (rid=8863387) & Efroim Greenberg (1907, rid=4860424). Next (v43 #3): Locate Samuel Greenberg's naturalization (<Apr 1950, EDNY/SDNY/Richmond Co.), 1930/1940 Census for Frank & Frances Greenberg & Doris Rosenthal (b.~1917-18 NY), and integrate Grandmother Doris Rosenthal's side when shared."
     },
     {
       "id": "LUSTIGMAN-FOIA-01",
@@ -106,7 +122,7 @@
       "id": "GREENBERG-HOLOCAUST-01",
       "status": "open",
       "priority": "high",
-      "next": "v41 found Yad Vashem PoT #791364 (Zalman Lustigman, Łomazy -> Kovel, submitted by Samuel Greenberg!), Biała Podlaska card file #10888604 (Rafał Frydman b. 15 Jun 1897 Janowska 29, spouse Chaja, deported 26 Sep 1942), Elbaum leads (#1529252 Łomazy & #10973166/78 Grabanowska 5), and Łomazy Blumenkrantz (#8504240/36). Next: check scanned PoT images on Yad Vashem for #791364 (Samuel's 1950s/1990s address & signature!), verify Chaja's maiden name on #10888604, check CEMLA Buenos Aires for Yosef Greenberg, and integrate Grandmother Doris (Dvora) Rosenthal's family branch once shared."
+      "next": "v42 inspected BOTH scanned PoTs (#791364 & newly discovered #549861 Golda Peled/Paley née Lustigman b.~1895 Łomazy -> Gomel, Belarus) submitted June 1978 by Samuel Greenberg (829 Forest Ave. SI 10310) & confirmed 0 additional family PoTs across 88 Samuel Greenberg hits. Next: check #10888604 Chaja Frydman's maiden name, check CEMLA Buenos Aires for Yosef Greenberg, and inspect Sefer Lomaz (JewishGen) for Grinberg/Blumenkranc/Lustigman."
     },
     {
       "id": "RAFF-PUMP-01",
@@ -119,12 +135,6 @@
       "status": "open",
       "priority": "high",
       "next": "MAJOR v34 BREAKTHROUGH: Mount Zion Cemetery SHATZKER Society (A13L-13-264) buries Herman/Hyman Senter (id=7856027, Grave 6, 22 Dec 1926, matching Bronx #8866 view/5737003) just two graves from WWI KIA Isidore Senter (id=7840306, Grave 8, 10 Apr 1921, NOK Bernard Senter at 5306 Third Ave!), plus Gussie (1944, 7894940), Helen (1941, 7889937), Meyer (1933, 7872589). Pull Isidore Senter WWI abstract & 1920 Census (5306 Third Ave & 838 Hewitt Pl) to confirm direct proof linking 1926 Hyman to 1914 officiant Hyman (view/8602220)."
-    },
-    {
-      "id": "SENTER-AUG-01",
-      "status": "open",
-      "priority": "high",
-      "next": "Located 1902 S.S. Pretoria manifest (T715 Roll 270 p.128, Hamburg 10 Apr -> NY 24 Apr 1902, Archive.org); scan Lists 1–53+ to spot Freide Rinkewicz personal line. 1950 Census verified brother Max Rein (58, optical goods), Celia (62) & son Sheldon (24) at 126 Fountain Ave Brooklyn (ED 24-3329 sh.1). Next: inspect NYC Anna Rein death candidates (1923 #2179, 1918 #9388, 1946 #11877) and JRI-Poland Augustów/Suwałki."
     },
     {
       "id": "WEISSMAN-1915",
@@ -161,8 +171,8 @@
   "base_version": 30,
   "base_commit_sha": "423cf45f2091ca429a1ee93b21ca34b13fd2d6ba",
   "deployment_status": "succeeded",
-  "updated_at_utc": "2026-12-24T18:08:00Z",
-  "imported_handoff_revision": 41,
+  "updated_at_utc": "2026-12-24T18:45:00Z",
+  "imported_handoff_revision": 42,
   "supabase": {
     "project_id": "obrcddgzttvzcjcyvadc",
     "name": "dalven-raff-family",

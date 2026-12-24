@@ -2049,5 +2049,92 @@
       ]
     ],
     "previews": []
+  },
+  {
+    "id": "pretoria-1902-hirsch-rothstein-inlaw",
+    "branch": "senter",
+    "profiles": [
+      "jankelmlin",
+      "annamiller",
+      "frein",
+      "maxrein"
+    ],
+    "he": "במניפסט S.S. Pretoria (24.4.1902, List 12 עמ׳ 129 שורות 9–10) נרשם כי יענקל מלינרסקי (59) נסע אל חתנו בניו יורק — 'son in law Hirsch Rothstein'! כיוון שיענקל מלינרסקי הוכח כאבי אנה (חנה) מילר רינקביץ׳, הרישום מצביע על בת נוספת של יענקל (אחותה של אנה מילר, דודתה של פלורה סנטר!) שנשאה את הירש רוטשטיין והתגוררה בניו יורק כבר ב־1902!",
+    "en": "On the 24 Apr 1902 S.S. Pretoria manifest (List 12 p.129 Lines 9–10), Jankel Mlinarski (59) is recorded joining his 'son in law Hirsch Rothstein' in New York! Since Jankel Mlinarski is proved as Anna (Chana) Miller Rinkewicz's father, this points to a sister of Anna Miller (aunt of Flora Senter!) married to Hirsch Rothstein in NYC by 1902!",
+    "confidence": "מניפסט S.S. Pretoria 1902 (מקור ראשוני) · קרוב משפחה חדש לבדיקה ב־1905/1910",
+    "left": [
+      "יענקל מלינרסקי ואנה (חנה) מילר",
+      "Jankel Mlinarski & Anna (Chana) Miller",
+      "jankelmlin"
+    ],
+    "right": [
+      [
+        "חתן המשפחה Hirsch Rothstein (ניו יורק, 1902)",
+        "Son-in-law Hirsch Rothstein (New York, 1902)",
+        null
+      ]
+    ],
+    "relationship": [
+      "גיס/דוד חדש מצד מילר (1902)",
+      "Newly discovered Miller-side in-law (1902)"
+    ],
+    "sources": [
+      "https://archive.org/details/passengercrewlis0270unit"
+    ],
+    "sourceNames": [
+      [
+        "S.S. Pretoria 1902 List 12 p.129 (n209)",
+        "S.S. Pretoria 1902 List 12 p.129 (n209)"
+      ]
+    ],
+    "previews": [
+      "freide_pretoria1902_list12"
+    ]
+  },
+  {
+    "id": "lomazy-biala-szukaj-vital-targets",
+    "branch": "greenberg",
+    "profiles": [
+      "sim",
+      "zalmanlust",
+      "goldielust",
+      "yitzlust",
+      "ef",
+      "fraidellust"
+    ],
+    "he": "שתי יחידות סרוקות אונליין בחינם בארכיון המדינה בלובלין (Szukaj w Archiwach) הצפויות להכיל את תעודות הלידה והנישואין המקוריות של המשפחה: (1) ביאלה פודלסקה 1911 (יחידה 7112536, 97 סריקות — לידת שמחה יוסף 12.6.1911!) ונישואין 1891–1915 (30180515); (2) לומאז׳ 1890–1895 (יחידה 2189718, 329 סריקות — לידות זלמן 1890 וגולדה 1895!) ונישואין 1853–1895 (2189699).",
+    "en": "Two free digitized Polish State Archives books (Lublin / Szukaj w Archiwach) directly target our family's original Polish vital acts: (1) Biała Podlaska 1911 (Unit 7112536, 97 scans — Samuel Greenberg's 12 Jun 1911 birth!) & 1891–1915 Marriages (30180515); (2) Łomazy 1890–1895 Births (Unit 2189718, 329 scans — Zalman 1890 & Golda 1895!) & 1853–1895 Marriages (2189699).",
+    "confidence": "סריקות ארכיון פולין זמינות אונליין · יעד מס׳ 1 לסבב הבא",
+    "left": [
+      "שמחה יוסף, זלמן וגולדה (ביאלה ולומאז׳)",
+      "Samuel, Zalman & Golda (Biała & Łomazy)",
+      "sim"
+    ],
+    "right": [
+      [
+        "ספרי הלידה הסרוקים 1911 (#7112536) ו־1890–95 (#2189718)",
+        "Digitized 1911 (#7112536) & 1890–95 (#2189718) Birth Books",
+        null
+      ]
+    ],
+    "relationship": [
+      "פנקסי לידה מקוריים זמינים לקריאה",
+      "Original Polish birth books ready to inspect"
+    ],
+    "sources": [
+      "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/7112536",
+      "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/2189718"
+    ],
+    "sourceNames": [
+      [
+        "Szukaj — ביאלה פודלסקה 1911 (#7112536)",
+        "Szukaj — Biała Podlaska 1911 (#7112536)"
+      ],
+      [
+        "Szukaj — לומאז׳ 1890–1895 (#2189718)",
+        "Szukaj — Łomazy 1890–1895 (#2189718)"
+      ]
+    ],
+    "previews": []
   }
 ]

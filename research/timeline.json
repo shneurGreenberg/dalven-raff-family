@@ -29,6 +29,16 @@
     "description_en": "לידת ישולה בן מתתיה לפי תולדות הקהילה."
   },
   {
+    "profile_or_view": "p-jankelmlin",
+    "date_he": "1843?",
+    "date_en": "1843?",
+    "title_he": "לידת יענקל מלינרסקי (מילר · דור 6) — אבי חנה (אנה) מילר רינקביץ׳",
+    "title_en": "Birth of Jankel Mlinarski (Miller · Gen -6) — Father of Chana (Anna) Miller Rinkewicz",
+    "description_he": "לפי מניפסט האונייה S.S. Pretoria (24.4.1902, List 12 עמ׳ 129 שורה 9) ופרוטוקול אליס איילנד (עמ׳ 142 שורה 60: \"Jankel Mlinarski & G-Son\"), יענקל מלינרסקי היה בן 59 ב־1902 (יליד ~1843) — אביה של אנה מילר וסבם של פלורה סנטר ומקס ריין!",
+    "description_en": "Per the 24 Apr 1902 S.S. Pretoria manifest (List 12 p.129 L.9) and Ellis Island BSI (p.142 L.60: \"Jankel Mlinarski & G-Son\"), Jankel Mlinarski was age 59 in 1902 (b. c. 1843) — verified father of Anna Miller and grandfather of Flora Senter & Max Rein!",
+    "original_insert_before": "1846"
+  },
+  {
     "profile_or_view": "p-mosheblum",
     "date_he": "1846",
     "date_en": "1846",
@@ -96,6 +106,16 @@
     "description_he": "תאריך לפי בקשת ההתאזרחות המקורית: 15 באוקטובר 1891.",
     "description_en": "Original naturalization petition: 15 October 1891.",
     "original_insert_before": "1903"
+  },
+  {
+    "profile_or_view": "p-goldielust",
+    "date_he": "1895?",
+    "date_en": "1895?",
+    "title_he": "לידת גולדה פלד/פאליי לבית לוסטיגמן בלומאז׳ (← הומל, בלארוס)",
+    "title_en": "Birth of Golda Peled/Paley née Lustigman in Łomazy (→ Gomel, Belarus)",
+    "description_he": "דף העד השני שמסר סבא שמחה יוסף ביד ושם (#549861, יוני 1978) מתעד את דודתו גולדה פלד/פאליי (בת יצחק ומאליע פייגע), ילידת ~1895 בלומאז׳ ותושבת הומל (Gomel).",
+    "description_en": "Grandfather Samuel Greenberg's second Yad Vashem Page of Testimony (#549861, June 1978) documents aunt Golda Peled/Paley (d/o Yitzkhak & Malie Feige), born c. 1895 in Łomazy and resident of Gomel, Belarus.",
+    "original_insert_before": "1896"
   },
   {
     "profile_or_view": "p-metopel",
@@ -607,6 +627,16 @@
     "title_en": "Brooklyn · licence 10951",
     "description_he": "מריל ראף ופול דלוון. השנה היא שנת הנפקת הרישיון.",
     "description_en": "מריל ראף ופול דלוון. השנה היא שנת הנפקת הרישיון."
+  },
+  {
+    "profile_or_view": "p-sim",
+    "date_he": "1978",
+    "date_en": "1978",
+    "title_he": "סבא שמחה יוסף מוסר שני דפי עד ביד ושם (סיון תשל״ח · 829 Forest Ave., סטטן איילנד)",
+    "title_en": "Grandfather Samuel Greenberg Submits 2 Yad Vashem Pages of Testimony (June 1978 · 829 Forest Ave.)",
+    "description_he": "בסיון תשל״ח (יוני 1978) חתם שמחה יוסף גרינברג ב־829 Forest Ave., Staten Island על שני דפי עד (#791364 לזלמן לוסטיגמן בקובל ו־#549861 לגולדה פלד/פאליי בהומל) בתקווה לברר אם נותרו בחיים.",
+    "description_en": "In Sivan 5738 (June 1978) Samuel Greenberg signed two Pages of Testimony from 829 Forest Ave., Staten Island (#791364 for Zalman Lustigman in Kovel & #549861 for Golda Peled/Paley in Gomel), writing \"please investigate if dead or alive\".",
+    "original_insert_before": "1980"
   },
   {
     "profile_or_view": "p-richdalven",

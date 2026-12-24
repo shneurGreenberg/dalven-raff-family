@@ -1394,5 +1394,25 @@
     "extra_fields": [
       0
     ]
+  },
+  {
+    "index": 77,
+    "longitude": 30.9754,
+    "latitude": 52.4345,
+    "name_he": "הומל (Gomel), בלארוס · גולדה פלד/פאליי לבית לוסטיגמן (יד ושם #549861)",
+    "name_en": "Gomel, Belarus · Golda Peled/Paley née Lustigman (Yad Vashem #549861)",
+    "date_label": "1940",
+    "people": [
+      "goldielust",
+      "yitzlust",
+      "mollietopel",
+      "sim",
+      "fraidellust"
+    ],
+    "note_he": "הומל (Gomel, בלארוס / 'Goval, Russia' בתרשים 2): דף העד ביד ושם (#549861) שמסר אחיינה שמחה יוסף גרינברג ביוני 1978 מתעד את דודתו גולדה פלד/פאליי לבית לוסטיגמן (ילידת ~1895 לומאז׳, בת יצחק ומאליע פייגע), אם סוניה מ־Juilliard, כתושבת הומל!",
+    "note_en": "Gomel, Belarus (written 'Goval, Russia' on Chart 2): Yad Vashem Page of Testimony #549861 submitted by nephew Samuel Greenberg in June 1978 records his aunt Golda Peled/Paley née Lustigman (b. ~1895 Łomazy to Yitzkhak & Malie Feige, mother of Juilliard alumna Sonia) in Gomel!",
+    "extra_fields": [
+      1
+    ]
   }
 ]

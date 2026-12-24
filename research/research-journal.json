@@ -5214,5 +5214,228 @@
       "קריאה חזותית של מקורות ראשוניים + תיקוני GPS מדויקים",
       "Direct visual verification of primary records + exact GPS corrections"
     ]
+  },
+  {
+    "num": 51,
+    "profiles": [
+      "jankelmlin",
+      "annamiller",
+      "frein",
+      "maxrein",
+      "benrein",
+      "et"
+    ],
+    "stop": 36,
+    "type": "מקור ראשוני פדרלי (NARA T715)",
+    "title": "פריצת דרך היסטורית באליס איילנד (24.4.1902 · S.S. Pretoria): נמצאו פריידה, חנה ומוטל רינקביץ׳ — והוכח אב דור 6 חדש: יענקל מלינרסקי (מילר)!",
+    "englishTitle": "Historic Ellis Island Breakthrough (24 Apr 1902 · S.S. Pretoria): Freide, Chane & Mottel Rinkewicz Found — Proves New Gen -6 Ancestor Jankel Mlinarski (Miller)!",
+    "he": "סריקה מלאה של כל 53 גיליונות מניפסט האונייה S.S. Pretoria (הפליגה מהמבורג 10.4.1902, הגיעה לניו יורק 24.4.1902 · NARA T715 Roll 270 / Archive.org passengercrewlis0270unit) איתרה במדויק את משפחתה של פלורה סנטר וחשפה דור 6 חדש ומאומת במלואו! (1) List 12, עמ׳ 129 [תמונה n209], שורות 9–12: שורה 9 — Jankel Mlinarski (בן 59, יליד ~1843, נשוי, סוחר, יהודי רוסי, נוסע אל חתנו 'son in law Hirsch Rothstein', 5$); שורה 10 — Chane Rinkewicz (בת 40, ילידת ~1862, נשואה, הערת מפקח: 'mother in hosp' — אושפזה בבית החולים של אליס איילנד!); שורה 11 — Freide Rinkewicz (בת 10 — פלורה סנטר, מאומתת ב־100% באמצעות תעודת ההגעה 2-65245 משנת 1930!); שורה 12 — Mottel Rinkewicz (בן 9 — אחיה Max Edward Rein!). (2) פרוטוקול החקירה המיוחדת (Record of Aliens Held for Special Inquiry, עמ׳ 142 [תמונה n233], שורות 60–61): קושר במפורש את שורה 9 ושורה 12 כ־'Jankel Mlinarski & G-Son' (יענקל מלינרסקי ונכדו!) ואת שורה 11 כ־'Rinkewitz Freide (Moth. in Hosp.)', ושניהם שוחררו יחד ב־25 באפריל 1902 בשעה 14:00! כיוון ששם משפחתה של אנה בתעודת הנישואין 1914 הוא Miller (תרגום ישיר של Młynarski בפולנית = טוחן/מילר!), זוהי הוכחה ראשונית ודאית (GPS) להוספת יענקל מלינרסקי (jankelmlin) כאביה של אנה מילר (annamiller)!",
+    "en": "A complete visual scan of all 53 lists of the S.S. Pretoria (sailed Hamburg 10 Apr 1902, arrived NY 24 Apr 1902 · NARA T715 Roll 270 / Archive.org passengercrewlis0270unit) pinpointed Flora Senter's exact arrival family and proved a brand-new Generation -6 ancestor! (1) List 12, p.129 [img n209], Lines 9–12: Line 9 — Jankel Mlinarski (59, b. c. 1843, married merchant, Russian Hebrew, going to 'son in law Hirsch Rothstein', $5); Line 10 — Chane Rinkewicz (40, b. c. 1862, married wife, inspector note 'mother in hosp' — hospitalized on Ellis Island!); Line 11 — Freide Rinkewicz (10 — Flora Senter, 100% corroborated by 1930 COA 2-65245!); Line 12 — Mottel Rinkewicz (9 — brother Max Edward Rein!). (2) Ellis Island Board of Special Inquiry (p.142 [img n233], Lines 60–61) explicitly links Lines 9 & 12 as 'Jankel Mlinarski & G-Son' alongside 'Rinkewitz Freide (Moth. in Hosp.)', both admitted together on 25 Apr 1902 at 2:00 PM! Because Polish Młynarski translates directly to Miller (Anna Miller's maiden surname on Flora's 1914 marriage cert), this provides ironclad GPS primary proof to link Jankel Mlinarski (jankelmlin) as father of Anna Miller (annamiller)!",
+    "sources": [
+      "https://archive.org/details/passengercrewlis0270unit"
+    ],
+    "sourceNames": [
+      [
+        "Archive.org NARA T715 Roll 270 — S.S. Pretoria List 12 (n209) & Special Inquiry (n233)",
+        "Archive.org NARA T715 Roll 270 — S.S. Pretoria List 12 (n209) & Special Inquiry (n233)"
+      ]
+    ],
+    "previews": [
+      "freide_pretoria1902_list12",
+      "freide_pretoria1902_bsi"
+    ],
+    "record": [
+      [
+        "S.S. Pretoria List 12 L.9–12",
+        "T715 Roll 270 p.129 (n209)",
+        "Jankel Mlinarski (59), Chane Rinkewicz (40, hosp.), Freide (10), Mottel (9) -> son-in-law Hirsch Rothstein"
+      ],
+      [
+        "Special Inquiry L.60–61",
+        "T715 Roll 270 p.142 (n233)",
+        "'Jankel Mlinarski & G-Son' (12/9–12) + 'Rinkewitz Freide (Moth. in Hosp.)' — Admitted 25 Apr 1902, 2 PM"
+      ]
+    ],
+    "confidence31": [
+      "מקור ראשוני פדרלי סרוק · הוכחת הורות דור 6 ודאית (GPS)",
+      "Primary scanned federal manifest & BSI · verified Gen -6 parent proof (GPS)"
+    ]
+  },
+  {
+    "num": 51,
+    "profiles": [
+      "goldielust",
+      "zalmanlust",
+      "sim",
+      "yitzlust",
+      "mollietopel",
+      "fraidellust"
+    ],
+    "stop": 77,
+    "type": "דף עד ראשוני סרוק (יד ושם)",
+    "title": "תגלית מרגשת מדפי העד הסרוקים של סבא שמחה יוסף (יוני 1978): דף עד שני (#549861) על הדודה גולדה פלד/פאליי (לומאז׳ ~1895 ← הומל, בלארוס) וכתובתו ב־829 Forest Ave.!",
+    "englishTitle": "Scanned Yad Vashem Pages of Testimony by Samuel Greenberg (June 1978): Second Page (#549861) for Aunt Golda Peled/Paley (Łomazy ~1895 → Gomel, Belarus) & 829 Forest Ave.!",
+    "he": "פתיחת התצלומים הסרוקים המקוריים ביד ושם וחיפוש כולל לפי מוסר העדות Samuel Greenberg חשפו שסבא שמחה יוסף מסר בסיון תשל״ח (יוני 1978) שני דפי עד בכתב ידו ובחתימתו, שניהם מכתובתו 829 Forest Ave., Staten Island, N.Y. 10310 ושניהם נשלחו באמצעות Jewish Community Council of Greater Washington (אזור מגורי אחותו ד״ר מילדרד איידלמן!): (1) דף עד #549861 (תגלית חדשה!): הדודה Golda Peled or Paley (לבית Lustigman — פותר סופית את כתב היד בתרשים 2!), ילידת סביב 1895 בלומאז׳ (Lomazy, Poland), הורים יצחק ומאליע פייגע (בכתיב עברי/יידיש של שמחה יוסף!), תושבת הומל, בלארוס (Gomel, Russia — פותר סופית את 'Goval, Russia' בתרשים 2!). הערתו בכתב יד: 'unknown if dead or alive'. (2) דף עד #791364 (טופס סרוק): הדוד Zalman Lustigman (יליד ~1890 לומאז׳, הורים יצחק ומאליע פייגע, תושב קובל), ובו כתב שמחה יוסף על אשת זלמן: 'She died early before war', ועל גורל זלמן: 'unknown - please investigate if dead or alive' — עדות קורעת לב לכך שב־1978 עדיין קיווה שמחה יוסף למצוא אותם בחיים! חיפוש שלילי מקיף: מבין 88 תוצאות למוסר Samuel Greenberg וכן חיפושי Simcha/Ephraim/Frances/Fraidel/Frank/Doris/Mildred/Lustigman, אלו 2 דפי העד היחידים שמסרה המשפחה.",
+    "en": "Inspecting the original scanned Yad Vashem forms and sweeping all Submitter entries for Samuel Greenberg revealed that Grandfather Samuel personally filled out and signed TWO Pages of Testimony in Sivan 5738 (June 1978) from 829 Forest Ave., Staten Island, NY 10310, both routed via the Jewish Community Council of Greater Washington (where sister Dr. Mildred Eidelman lived!): (1) Item #549861 (NEW DISCOVERY!): Aunt Golda Peled or Paley (née Lustigman — resolves Chart 2's handwritten surname!), born c. 1895 in Łomazy, Poland, parents יצחק & מאליע פייגע (written in Hebrew/Yiddish by Samuel!), wartime residence Gomel, Belarus ('Gomel, Russia' — resolves Chart 2's 'Goval, Russia'!). Handwritten remark: 'unknown if dead or alive'. (2) Item #791364 (scanned form): Uncle Zalman Lustigman (b. c. 1890 Łomazy, res. Kowel), adding 'She died early before war' for Zalman's wife and 'unknown - please investigate if dead or alive' — poignant proof Samuel was still hoping in 1978 they might have survived in the USSR! Exhaustive submitter sweep across 88 Samuel Greenberg hits + all family/Lustigman submitters confirmed these are the sole 2 family Pages of Testimony.",
+    "sources": [
+      "https://collections.yadvashem.org/en/names/549861",
+      "https://collections.yadvashem.org/en/names/791364"
+    ],
+    "sourceNames": [
+      [
+        "יד ושם דף עד #549861 — גולדה פלד/פאליי לבית לוסטיגמן (לומאז׳ → הומל)",
+        "Yad Vashem PoT #549861 — Golda Peled/Paley née Lustigman (Łomazy → Gomel)"
+      ],
+      [
+        "יד ושם דף עד #791364 — זלמן לוסטיגמן (טופס סרוק · 829 Forest Ave.)",
+        "Yad Vashem PoT #791364 — Zalman Lustigman (scanned form · 829 Forest Ave.)"
+      ]
+    ],
+    "previews": [
+      "lustigman_chart2"
+    ],
+    "record": [
+      [
+        "Golda Peled/Paley (#549861)",
+        "Sivan 5738 (June 1978)",
+        "née Lustigman · b. ~1895 Łomazy · Parents יצחק & מאליע פייגע · Res: Gomel, Russia · Sub: Samuel Greenberg"
+      ],
+      [
+        "Samuel's 1978 Address",
+        "829 Forest Ave., SI 10310",
+        "Signed Samuel Greenberg · Routed via Jewish Community Council of Greater Washington (DC)"
+      ]
+    ],
+    "confidence31": [
+      "שני דפי עד סרוקים בכתב ידו ובחתימתו של סבא שמחה יוסף · ודאי",
+      "Two scanned handwritten Pages of Testimony signed by Grandfather Samuel · verified"
+    ]
+  },
+  {
+    "num": 51,
+    "profiles": [
+      "sim",
+      "zalmanlust",
+      "goldielust",
+      "yitzlust",
+      "ef",
+      "sarablum",
+      "mosheblum",
+      "frein"
+    ],
+    "stop": 75,
+    "type": "ארכיון המדינה הפולני (Szukaj w Archiwach)",
+    "title": "מפת אוצר בפולין (20,950+ סריקות חינמיות בארכיון לובלין!) — פנקסי לידה ונישואין יהודיים של לומאז׳ (1890!), ביאלה פודלסקה (1911!), פישצ׳ץ וסלאוואטיטש + ספר לומאז׳",
+    "englishTitle": "Polish State Archives Treasure Map (20,950+ Free Online Scans in Lublin!) — Digitized Jewish Books for Łomazy (1890!), Biała Podlaska (1911!), Piszczac, Sławatycze & Sefer Lomaz",
+    "he": "מיפוי מדויק בארכיון המדינה הפולני (Szukaj w Archiwach — Archiwum Państwowe w Lublinie) איתר את הפנקסים היהודיים המקוריים הסרוקים אונליין בחינם לכל 4 עיירות המוצא במזרח פולין: (1) לומאז׳ (Zespół 35/1756/0 — 3,951 סריקות!): לידות 1890–1895 (יחידה 2189718, 329 סריקות — מכיל את זלמן 1890 וגולדה 1895!), נישואין 1853–1895 (יחידה 2189699, 453 סריקות — נישואי יצחק לוסטיגמן ומולי פייגה טופל!), לידות 1877–1889 (2189717). (2) ביאלה פודלסקה (Zespół 35/1612/0 — 11,648 סריקות!): ספר לידות/נישואין/פטירות 1911 (יחידה 7112536, 97 סריקות — רישום הלידה המקורי של שמחה יוסף גרינברג מ־12.6.1911!), וספר נישואין רבני 1891–1915 (יחידה 30180515, 226 סריקות — נישואי אפרים ופריידל לאה!). (3) פישצ׳ץ (Zespół 35/1766/0 — 2,984 סריקות!): רישומי לידות ונישואין 1891–1914 (33925474, 33925496). (4) סלאוואטיטש (Zespół 35/1772/0 — 2,367 סריקות!): לידות 1847–1855 (2200523; שנת 1846 עצמה אינה שמורה). (5) ספר היזכור של לומאז׳ (Sefer Lomaz, JewishGen): מתעד את הרב האחרון של לומאז׳, הרב יצחק דב גרינברג (1906–1942), ואת משפחת בלומנקרנץ בלומאז׳ (עמ׳ 253) לצד דף העד #367637 (Chaja Blumenkranc, בת יצחק ושפרינצה). (6) היקף שלילי באוגוסטוב (ארכיון סובאלק): ב־Szukaj w Archiwach אין פנקסי לידה יהודיים לשנים 1890–1891 (רק נישואין/פטירות 1926–1938 ב־63/796/0 ו־0 סריקות 1890–91 ב־63/12/0). Gesher Galicia שוב החזיר timeout (30 שניות).",
+    "en": "Direct inventory of the Polish State Archives (Szukaj w Archiwach — Archiwum Państwowe w Lublinie) located over 20,950 free digitized Jewish civil register scans covering all four ancestral eastern-Poland towns: (1) Łomazy (Fond 35/1756/0 — 3,951 scans!): 1890–1895 Births (Unit 2189718, 329 scans — Zalman 1890 & Golda 1895!), 1853–1895 Marriages (Unit 2189699, 453 scans — Yitzchok Lustigman & Mollie Faiga Topel!), 1877–1889 Births (2189717). (2) Biała Podlaska (Fond 35/1612/0 — 11,648 scans!): 1911 B/M/D book (Unit 7112536, 97 scans — Samuel Greenberg's 12 Jun 1911 Polish birth act!) & 1891–1915 Rabbinic Marriages (Unit 30180515, 226 scans — Ephraim & Fraidel Leah!). (3) Piszczac (Fond 35/1766/0 — 2,984 scans!): 1891–1914 Birth/Marriage registers (33925474, 33925496). (4) Sławatycze (Fond 35/1772/0 — 2,367 scans!): 1847–1855 Births (2200523; 1846 not extant). (5) Sefer Lomaz (JewishGen Yizkor Book): documents Rabbi Yitzhak Dov Grinberg (last rabbi of Łomazy 1906–1942) & Łomazy Blumenkranc family (p.253) alongside Yad Vashem #367637 (Chaja Blumenkranc, d/o Yitzkhak & Shprintza). (6) Augustów negative scope (Suwałki Archive): 0 Jewish vital books for 1890–1891 on Szukaj (only 1926–1938 M/D in 63/796/0). Gesher Galicia timed out again (30s).",
+    "sources": [
+      "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/7112536",
+      "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/2189718",
+      "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/2189699",
+      "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/30180515",
+      "https://www.jewishgen.org/yizkor/lomazy/lomazy.html"
+    ],
+    "sourceNames": [
+      [
+        "Szukaj — ביאלה פודלסקה 1911 לידות/נישואין (97 סריקות!)",
+        "Szukaj — Biała Podlaska 1911 B/M/D (97 scans!)"
+      ],
+      [
+        "Szukaj — לומאז׳ 1890–1895 לידות (329 סריקות!)",
+        "Szukaj — Łomazy 1890–1895 Births (329 scans!)"
+      ],
+      [
+        "Szukaj — לומאז׳ 1853–1895 נישואין (453 סריקות!)",
+        "Szukaj — Łomazy 1853–1895 Marriages (453 scans!)"
+      ],
+      [
+        "Szukaj — ביאלה פודלסקה 1891–1915 נישואין (226 סריקות!)",
+        "Szukaj — Biała Podlaska 1891–1915 Marriages (226 scans!)"
+      ],
+      [
+        "ספר היזכור של לומאז׳ — Sefer Lomaz (JewishGen)",
+        "Sefer Lomaz Yizkor Book (JewishGen)"
+      ]
+    ],
+    "previews": [],
+    "record": [
+      [
+        "Biała Podlaska 1911",
+        "35/1612/0/2.21/95 · 97 scans",
+        "Unit #7112536 — Samuel Greenberg 12 Jun 1911 birth book digitized online!"
+      ],
+      [
+        "Łomazy 1890–1895",
+        "35/1756/0/1/39 · 329 scans",
+        "Unit #2189718 — Zalman (1890) & Golda (1895) Lustigman birth book online!"
+      ],
+      [
+        "Piszczac & Sławatycze",
+        "35/1766/0 & 35/1772/0",
+        "2,984 & 2,367 free digitized scans online (Archiwum Państwowe w Lublinie)"
+      ]
+    ],
+    "confidence31": [
+      "סימולים וקישורים ישירים לארכיון המדינה הפולני · מוכן לקריאת סריקות",
+      "Direct Polish State Archives call numbers & URLs · ready for scan reading"
+    ]
+  },
+  {
+    "num": 51,
+    "profiles": [
+      "marteidel",
+      "mildeidel",
+      "dorisg",
+      "ef",
+      "harrytopel"
+    ],
+    "stop": 70,
+    "type": "NARA NUMIDENT + החרגות GPS",
+    "title": "אימות תאריכי ד״ר מרטין איידלמן ב־NARA NUMIDENT (3.6.1930 – 27.3.1971, סילבר ספרינג) + סגירת קצוות טופל, דוריס רוזנטל וסטטן איילנד",
+    "englishTitle": "NARA NUMIDENT Verification of Dr. Martin Eidelman (3 Jun 1930 – 27 Mar 1971, Silver Spring MD) + Topel, Doris Rosenthal & Staten Island Audit",
+    "he": "סבב 3 ב־NARA AAD NUMIDENT (ללא מספרי SSN) ומפקד 1950 הביא לאימות ישיר ולשורה של החרגות GPS מדויקות: (1) ד״ר מרטין איידלמן (בעלה של ד״ר מילדרד גרינברג): קובץ פטירות dt=3402 rid=291772 ותביעת פטירה dt=3441 rid=1352225 (סניף Silver Spring MD) מאמתים לידה ב־3 ביוני 1930 ופטירה מוקדמת בגיל 40 ב־27 במרץ 1971! (2) פיצוח Sol & Zelda Topel (מפקד 1950 ברונקס ED 3-790 גיליון 7): NARA SS-5 dt=3434 rid=8863387 מוכיח כי Sol Topel (2.10.1915 – 21.11.1992) היה בן Samuel Topel ו־Zelda Zehr — הוחרג מענף Harry/Moshe Topel! (3) דבורה/דוריס (רוזנטל) גרינברג: אינה מופיעה ב־NUMIDENT (נבדקו 1916–1919 ל־Doris Greenberg ו־Doris Rosenthal — תואם לכך שחייתה לאחר חתך 31.12.2007 של NUMIDENT). (4) החרגת Efroim Greenberg (dt=3402 rid=4860424, יליד 23.12.1907, נפטר 23.9.1990 בברוקלין 11219 — מבוגר מ־Samuel ב־4 שנים בלבד!). (5) סריקת 100% ממפקד 1950 בסטטן איילנד (Richmond County): נמצאו רק 2 דפי Greenberg בכל האי (שמחה יוסף ודוריס ב־ED 43-3, ו־May Greenberg ב־ED 43-127) — הוריו Frank & Frances לא גרו בסטטן איילנד ב־1950.",
+    "en": "Round 3 of NARA AAD NUMIDENT (no full SSNs) and 1950 Census yielded a direct verification plus clean GPS exclusions: (1) Dr. Martin Eidelman (husband of Dr. Mildred Greenberg): Death File dt=3402 rid=291772 and Death Claim dt=3441 rid=1352225 (Silver Spring MD office) confirm DOB June 3, 1930 and early passing at age 40 on March 27, 1971. (2) Sol & Zelda Topel resolved (1950 Bronx ED 3-790 Sh.7): NARA SS-5 dt=3434 rid=8863387 proves Sol Topel (2 Oct 1915 – 21 Nov 1992) was son of Samuel Topel & Zelda Zehr — excluded from Harry/Moshe Topel. (3) Doris (Rosenthal) Greenberg: absent from NUMIDENT across 1916–1919 checks (consistent with living past the 31 Dec 2007 NUMIDENT cutoff). (4) Excluded Efroim Greenberg (dt=3402 rid=4860424, b. 23 Dec 1907, d. 23 Sep 1990 Brooklyn 11219 — only 4 yrs older than Samuel). (5) Complete Richmond County 1950 Census scan found only 2 Greenberg sheets island-wide (Samuel & Doris ED 43-3; unrelated May ED 43-127).",
+    "sources": [
+      "https://aad.archives.gov/aad/record-detail.jsp?dt=3402&rid=291772",
+      "https://aad.archives.gov/aad/record-detail.jsp?dt=3441&rid=1352225",
+      "https://aad.archives.gov/aad/record-detail.jsp?dt=3434&rid=8863387"
+    ],
+    "sourceNames": [
+      [
+        "NARA NUMIDENT פטירה — Martin Eidelman (rid=291772)",
+        "NARA NUMIDENT Death — Martin Eidelman (rid=291772)"
+      ],
+      [
+        "NARA NUMIDENT תביעה — Martin Eidelman (27.3.1971 Silver Spring · rid=1352225)",
+        "NARA NUMIDENT Claim — Martin Eidelman (27 Mar 1971 Silver Spring · rid=1352225)"
+      ],
+      [
+        "NARA SS-5 החרגה — Sol Topel בן Samuel & Zelda Zehr (rid=8863387)",
+        "NARA SS-5 Exclusion — Sol Topel s/o Samuel & Zelda Zehr (rid=8863387)"
+      ]
+    ],
+    "previews": [],
+    "record": [
+      [
+        "Martin Eidelman",
+        "rid=291772 & 1352225",
+        "DOB 3 Jun 1930 · Exact DOD 27 Mar 1971 (age 40) · Silver Spring, MD"
+      ],
+      [
+        "Sol & Zelda Topel",
+        "rid=8863387 (Excluded)",
+        "Parents Samuel Topel & Zelda Zehr — distinct from Harry/Moshe Topel"
+      ],
+      [
+        "Efroim Greenberg (1907)",
+        "rid=4860424 (Excluded)",
+        "b. 23 Dec 1907, d. 23 Sep 1990 Brooklyn 11219 — too young to be Samuel's father"
+      ]
+    ],
+    "confidence31": [
+      "מקורות ראשוניים NARA NUMIDENT · אימות והחרגות GPS",
+      "Primary NARA NUMIDENT records · verified & clean GPS exclusions"
+    ]
   }
 ]

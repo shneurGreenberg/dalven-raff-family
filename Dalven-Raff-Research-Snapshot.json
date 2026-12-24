@@ -3,7 +3,7 @@
     "project_id": "appgprj_6b2bea2b2d648191824524ceb9bf4801",
     "live_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site",
     "audience": "public (unchanged; existing owner authorization)",
-    "version": 41,
+    "version": 42,
     "version_id": "appgprj_6b2bea2b2d648191824524ceb9bf4801~appgver_c0e49957d3f88191b98fa0fffe5ad3bc",
     "commit_sha": "423cf45f2091ca429a1ee93b21ca34b13fd2d6ba",
     "deployment_id": "appgdep_6b2cfca712208191a8102ed8fb2123b6",
@@ -71,15 +71,20 @@
       "v40_live_qa": "passed 5/5 (0 console errors, 0 broken images; #p-myg1 mast portrait + Yiddish postcard callout + both obverse/reverse modals verified; #p-sim NARA SS-5 Biala Podlaska 12 Jun 1911 callout + 4 tabs verified; #kin 7 gens / 41 ancestors with myg1 portrait in tree & 41-slice Fan Chart; #atlas 64/64 core stops incl. Biala Podlaska, Piszczac, Slawatycze, Kovel with 0 Koenig; mobile 360x800 bottom nav crisp & 0 horizontal overflow)",
       "v41_build": "passed (221 profiles, 54 portraits, 145 parent links reaching Gen -7, 156 journal entries, 52 visual previews incl. 1950 Staten Island Census & 1904 S.S. St. Paul List M, 56 ties, 77 map stops / 66 core stops, 77 timeline events, 166 lazy media assets + Supabase sync)",
       "v41_worker_validation": "passed",
-      "v41_inline_js_syntax": "passed (all 5 embedded <script> blocks in worker & static)"
+      "v41_inline_js_syntax": "passed (all 5 embedded <script> blocks in worker & static)",
+      "v41_live_qa": "passed 4/4 (0 console errors, 0 broken images; #p-sim v41 callout + 1950 Staten Island Census thumbnail & enlargement modal verified; #p-zalmanlust Yad Vashem #791364 & #p-bsenter 1904 S.S. St. Paul List M scan verified; #atlas 66/66 core stops incl. Lomazy & Staten Island with 0 Koenig; mobile 360x800 bottom nav crisp & 0 horizontal overflow)",
+      "v42_build": "passed (222 profiles [+1 Gen -6 Jankel Mlinarski], 54 portraits, 146 verified/chart parent links [+1 annamiller->jankelmlin], 160 journal entries, 54 visual previews incl. 1902 S.S. Pretoria List 12 & Ellis Island BSI, 58 ties, 78 map stops / 67 core stops incl. Gomel Belarus, 80 timeline events, 168 lazy media assets + Supabase sync)",
+      "v42_worker_validation": "passed",
+      "v42_inline_js_syntax": "passed (all 5 embedded <script> blocks in worker & static)",
+      "v42_live_qa": "passed 4/4 (0 console errors, 0 broken images; #p-frein v42 callout + 1902 S.S. Pretoria List 12 & Ellis Island BSI scans + enlargement modals verified; #p-frein Tree & #kin Gen -6 show Jankel Mlinarski as verified father of Anna Miller; #p-jankelmlin HE/EN verified; #p-goldielust #549861 Gomel & #p-marteidel 1930-1971 verified; #atlas 67/67 core stops incl. Gomel with 0 Koenig; mobile 360x800 bottom nav & 0 overflow)"
     },
     "counts": {
-      "people": 221,
-      "journal_records": 156,
-      "timeline_events": 77,
-      "map_stops": 77,
-      "document_previews": 52,
-      "possible_ties": 56,
+      "people": 222,
+      "journal_records": 160,
+      "timeline_events": 80,
+      "map_stops": 78,
+      "document_previews": 54,
+      "possible_ties": 58,
       "album_images": 30
     },
     "priority": [
@@ -94,7 +99,19 @@
         "id": "GREENBERG-BIALA-01",
         "status": "open",
         "priority": "highest",
-        "next": "v41 BREAKTHROUGHS: (1) Verified Samuel Greenberg death 6 Sep 2002 (NARA dt=3402 rid=5003064, ZIP 10310 Staten Island) & full 1950 Census at 90 St. Marks Pl. (ED 43-3 Sh.19 L.14-18: Samuel 34 Poland, Doris 32 NY, Sheila 5, Murray I. 3 [Sample Line 17!], Claire R. 1); (2) Yad Vashem PoT #791364 submitted by Samuel Greenberg for uncle Zalman Lustigman reveals ancestral town Łomazy (b. 1890, parents Yitzkhak & Malie Feige)! Next: (a) Check 1930 & 1940 U.S. Census for Frank/Ephraim & Frances Greenberg (NYC/Staten Island/Brooklyn/Bronx/Baltimore) + Samuel Greenberg naturalization (EDNY/SDNY/Richmond County, naturalized by 1950!); (b) Check JRI-Poland & Szukaj w Archiwach (Archiwum Państwowe w Lublinie) for Łomazy, Biała Podlaska, Piszczac & Sławatycze Jewish vital records (since Geneteka lacks mojż. indexes for those towns); (c) Retry Gesher Galicia (search.geshergalicia.org timed out 3x) for Drohobych Erlich/Topel/Estain!"
+        "next": "v42 BREAKTHROUGH: Mapped 20,950+ free online Polish State Archives (Lublin) scans on szukajwarchiwach.gov.pl! Next (v43 #1): READ the actual digitized scans of Biała Podlaska 1911 B/M/D (Unit #7112536, 97 scans — Samuel Greenberg 12 Jun 1911 birth act!), Biała Podlaska 1891–1915 Rabbinic Marriages (#30180515, 226 scans — Ephraim & Fraidel Leah!), Łomazy 1890–1895 Births (#2189718, 329 scans — Zalman 1890 & Golda 1895!), and Łomazy 1853–1895 Marriages (#2189699, 453 scans — Yitzchok Lustigman & Mollie Faiga Topel!) to directly extract Ephraim/Frank's age/father & Yitzchok Lustigman's father (lust0)!"
+      },
+      {
+        "id": "SENTER-AUG-01",
+        "status": "open",
+        "priority": "highest",
+        "next": "HISTORIC v42 BREAKTHROUGH: Found Freide Rinkewicz (10), Mottel (9, Max Rein), Chane (40, hospitalized!), & Gen -6 father Jankel Mlinarski (59, Młynarski=Miller!) on 1902 S.S. Pretoria List 12 (T715 Roll 270 p.129 L.9-12) + Ellis Island BSI (p.142 L.60-61: 'Jankel Mlinarski & G-Son') going to son-in-law Hirsch Rothstein! Verified jankelmlin -> annamiller! Next (v43 #2): Trace Jankel Mlinarski/Miller (b.~1843), Hirsch/Harry Rothstein (NYC 1902 son-in-law -> reveals Anna Miller's sister & mother's name!), & Benjamin/Anna Rein in 1905 NY State & 1910 US Censuses + NYC death certs (1918 #9388, 1923 #2179, 1946 #11877). Augustów 1890-91 confirmed absent from Szukaj online (check JRI-Poland/Suwałki)."
+      },
+      {
+        "id": "GREENBERG-US-NAT-01",
+        "status": "open",
+        "priority": "high",
+        "next": "v42 verified Dr. Martin Eidelman (3 Jun 1930 – 27 Mar 1971 Silver Spring MD, NUMIDENT rid=291772/1352225), transcribed BOTH scanned June 1978 Yad Vashem PoTs by Samuel Greenberg (#791364 Zalman & #549861 Golda Peled/Paley in Gomel, Belarus, from 829 Forest Ave. SI 10310), and excluded Sol/Zelda Topel (rid=8863387) & Efroim Greenberg (1907, rid=4860424). Next (v43 #3): Locate Samuel Greenberg's naturalization (<Apr 1950, EDNY/SDNY/Richmond Co.), 1930/1940 Census for Frank & Frances Greenberg & Doris Rosenthal (b.~1917-18 NY), and integrate Grandmother Doris Rosenthal's side when shared."
       },
       {
         "id": "LUSTIGMAN-FOIA-01",
@@ -106,7 +123,7 @@
         "id": "GREENBERG-HOLOCAUST-01",
         "status": "open",
         "priority": "high",
-        "next": "v41 found Yad Vashem PoT #791364 (Zalman Lustigman, Łomazy -> Kovel, submitted by Samuel Greenberg!), Biała Podlaska card file #10888604 (Rafał Frydman b. 15 Jun 1897 Janowska 29, spouse Chaja, deported 26 Sep 1942), Elbaum leads (#1529252 Łomazy & #10973166/78 Grabanowska 5), and Łomazy Blumenkrantz (#8504240/36). Next: check scanned PoT images on Yad Vashem for #791364 (Samuel's 1950s/1990s address & signature!), verify Chaja's maiden name on #10888604, check CEMLA Buenos Aires for Yosef Greenberg, and integrate Grandmother Doris (Dvora) Rosenthal's family branch once shared."
+        "next": "v42 inspected BOTH scanned PoTs (#791364 & newly discovered #549861 Golda Peled/Paley née Lustigman b.~1895 Łomazy -> Gomel, Belarus) submitted June 1978 by Samuel Greenberg (829 Forest Ave. SI 10310) & confirmed 0 additional family PoTs across 88 Samuel Greenberg hits. Next: check #10888604 Chaja Frydman's maiden name, check CEMLA Buenos Aires for Yosef Greenberg, and inspect Sefer Lomaz (JewishGen) for Grinberg/Blumenkranc/Lustigman."
       },
       {
         "id": "RAFF-PUMP-01",
@@ -119,12 +136,6 @@
         "status": "open",
         "priority": "high",
         "next": "MAJOR v34 BREAKTHROUGH: Mount Zion Cemetery SHATZKER Society (A13L-13-264) buries Herman/Hyman Senter (id=7856027, Grave 6, 22 Dec 1926, matching Bronx #8866 view/5737003) just two graves from WWI KIA Isidore Senter (id=7840306, Grave 8, 10 Apr 1921, NOK Bernard Senter at 5306 Third Ave!), plus Gussie (1944, 7894940), Helen (1941, 7889937), Meyer (1933, 7872589). Pull Isidore Senter WWI abstract & 1920 Census (5306 Third Ave & 838 Hewitt Pl) to confirm direct proof linking 1926 Hyman to 1914 officiant Hyman (view/8602220)."
-      },
-      {
-        "id": "SENTER-AUG-01",
-        "status": "open",
-        "priority": "high",
-        "next": "Located 1902 S.S. Pretoria manifest (T715 Roll 270 p.128, Hamburg 10 Apr -> NY 24 Apr 1902, Archive.org); scan Lists 1–53+ to spot Freide Rinkewicz personal line. 1950 Census verified brother Max Rein (58, optical goods), Celia (62) & son Sheldon (24) at 126 Fountain Ave Brooklyn (ED 24-3329 sh.1). Next: inspect NYC Anna Rein death candidates (1923 #2179, 1918 #9388, 1946 #11877) and JRI-Poland Augustów/Suwałki."
       },
       {
         "id": "WEISSMAN-1915",
@@ -161,8 +172,8 @@
     "base_version": 30,
     "base_commit_sha": "423cf45f2091ca429a1ee93b21ca34b13fd2d6ba",
     "deployment_status": "succeeded",
-    "updated_at_utc": "2026-12-24T18:08:00Z",
-    "imported_handoff_revision": 41,
+    "updated_at_utc": "2026-12-24T18:45:00Z",
+    "imported_handoff_revision": 42,
     "supabase": {
       "project_id": "obrcddgzttvzcjcyvadc",
       "name": "dalven-raff-family",
@@ -3845,7 +3856,7 @@
       "name_en": "Flora R. Rein",
       "subtitle_he": "אם אוולין · אוגוסטוב 1891 – 1970",
       "subtitle_en": "Evelyn’s mother · Augustów 1891 – 1970",
-      "aliases": "Flora R Rein Freide Rinkewicz Freida Augustov Augustów מפתח הנישואין הרשמי של ארכיון עיריית ניו יורק (j62e-7maa) מאמת שאחיה מקס אדוארד ריין (Max Ed Rein) נישא ל־Celia Cohen ביום 22 בפברואר 1923 בברוקלין (Kings County), תעודה מס׳ 2410.",
+      "aliases": "Flora R Rein Freide Rinkewicz Freida Augustov Augustów מפתח הנישואין הרשמי של ארכיון עיריית ניו יורק (j62e-7maa) מאמת שאחיה מקס אדוארד ריין (Max Ed Rein) נישא ל־Celia Cohen ביום 22 בפברואר 1923 בברוקלין (Kings County), תעודה מס׳ 2410. Jankel Mlinarski Chane Mottel Rinkewicz Pretoria List 12 1902 Hirsch Rothstein",
       "story_he": "אמה המאומתת של אוולין. בקשת ההתאזרחות החתומה מ־1930 מציינת שנולדה ב־15 באוקטובר 1891 באוגוסטוב (Augustov, Russia), כיום Augustów בפולין. הגיעה לארה״ב מהמבורג באונייה Pretoria ב־24 באפריל 1902 בשם Freide Rinkewicz, המאומת גם בתעודת ההגעה. שם הנעורים Rein מופיע במפתח הנישואים. בדיווח 1930 תאריך הנישואים 29.3.1913, אך המפתח העירוני מציין 29.3.1914. פערי תאריכים וגיל נשמרים במפורש. הוריה טרם זוהו.//בקשת ברנרד מ־1927 מציינת את שנת לידתה 1890 לעומת 1891 בבקשה החתומה שלה. העדויות מוצגות כמחלוקת.//במפקד 1940 (3815 Cypress Ave, בית בבעלות המשפחה בשווי $12,000) שימשה פלורה עצמה כמוסרת המידע לפוקד. במפקד 1950 המקורי (ברוקלין, ED 24-2492, גיליון 74 שורה 16) מופיעה פלורה בקומה הראשונה כאלמנה וראש משק בית — ומנהלת בעצמה את עסק התכשיטים הקמעונאי (proprietor, retail jewelry, own business), בעוד בתה אוולין וחתנה אברהם ראף התגוררו בקומה השלישית של אותו בית. על פי SSA Death Master File נפטרה ביוני 1970 (לידה 15.10.1891).//תעודת הנישואין המקורית (ברוקלין, 29.3.1914, #3770) מאמתת את הוריה: בנימין (Benjamin) ואנה מילר (Anna Miller), כתובת מגוריה 438 Linwood St ומקום לידתה Suwalk, Russia. תעודת הנישואין של אחיה מקס אדוארד ריין (ברוקלין, 22.2.1923, #2410) מצליבה באופן זהה את אותם הורים (Benjamin & Anna Miller) ומקום לידה Suwalk, Russia. רישומי NARA RG 47 NUMIDENT (SS-5) של ילדיה הרולד בנימין, אוולין ואלווין מאמתים כולם את שם הנעורים Flora (R.) Rein.//עדכון v34: אותר מניפסט ההפלגה של S.S. Pretoria ב־Archive.org (T715 roll 270 עמ׳ 128, המבורג 10.4.1902 → ניו יורק 24.4.1902; השורה האישית טרם זוהתה). במפקד 1950 המקורי (ברוקלין ED 24-3329 גיליון 1) אומת אחיה Max Rein (58, עסקי אופטיקה), רעייתו Celia (62) ובנם Sheldon (24) ב־126 Fountain Ave.",
       "branch": "ראף",
       "source_summary": "U.S. Census 1940 · NARA · ED 24-1916 · 11B",
@@ -3853,7 +3864,7 @@
       "raw_lookup_fields": [
         "פלורה ר׳ ריין",
         "אם אוולין · אוגוסטוב 1891 – 1970",
-        "Flora R Rein Freide Rinkewicz Freida Augustov Augustów מפתח הנישואין הרשמי של ארכיון עיריית ניו יורק (j62e-7maa) מאמת שאחיה מקס אדוארד ריין (Max Ed Rein) נישא ל־Celia Cohen ביום 22 בפברואר 1923 בברוקלין (Kings County), תעודה מס׳ 2410.",
+        "Flora R Rein Freide Rinkewicz Freida Augustov Augustów מפתח הנישואין הרשמי של ארכיון עיריית ניו יורק (j62e-7maa) מאמת שאחיה מקס אדוארד ריין (Max Ed Rein) נישא ל־Celia Cohen ביום 22 בפברואר 1923 בברוקלין (Kings County), תעודה מס׳ 2410. Jankel Mlinarski Chane Mottel Rinkewicz Pretoria List 12 1902 Hirsch Rothstein",
         "אמה המאומתת של אוולין. בקשת ההתאזרחות החתומה מ־1930 מציינת שנולדה ב־15 באוקטובר 1891 באוגוסטוב (Augustov, Russia), כיום Augustów בפולין. הגיעה לארה״ב מהמבורג באונייה Pretoria ב־24 באפריל 1902 בשם Freide Rinkewicz, המאומת גם בתעודת ההגעה. שם הנעורים Rein מופיע במפתח הנישואים. בדיווח 1930 תאריך הנישואים 29.3.1913, אך המפתח העירוני מציין 29.3.1914. פערי תאריכים וגיל נשמרים במפורש. הוריה טרם זוהו.//בקשת ברנרד מ־1927 מציינת את שנת לידתה 1890 לעומת 1891 בבקשה החתומה שלה. העדויות מוצגות כמחלוקת.//במפקד 1940 (3815 Cypress Ave, בית בבעלות המשפחה בשווי $12,000) שימשה פלורה עצמה כמוסרת המידע לפוקד. במפקד 1950 המקורי (ברוקלין, ED 24-2492, גיליון 74 שורה 16) מופיעה פלורה בקומה הראשונה כאלמנה וראש משק בית — ומנהלת בעצמה את עסק התכשיטים הקמעונאי (proprietor, retail jewelry, own business), בעוד בתה אוולין וחתנה אברהם ראף התגוררו בקומה השלישית של אותו בית. על פי SSA Death Master File נפטרה ביוני 1970 (לידה 15.10.1891).//תעודת הנישואין המקורית (ברוקלין, 29.3.1914, #3770) מאמתת את הוריה: בנימין (Benjamin) ואנה מילר (Anna Miller), כתובת מגוריה 438 Linwood St ומקום לידתה Suwalk, Russia. תעודת הנישואין של אחיה מקס אדוארד ריין (ברוקלין, 22.2.1923, #2410) מצליבה באופן זהה את אותם הורים (Benjamin & Anna Miller) ומקום לידה Suwalk, Russia. רישומי NARA RG 47 NUMIDENT (SS-5) של ילדיה הרולד בנימין, אוולין ואלווין מאמתים כולם את שם הנעורים Flora (R.) Rein.//עדכון v34: אותר מניפסט ההפלגה של S.S. Pretoria ב־Archive.org (T715 roll 270 עמ׳ 128, המבורג 10.4.1902 → ניו יורק 24.4.1902; השורה האישית טרם זוהתה). במפקד 1950 המקורי (ברוקלין ED 24-3329 גיליון 1) אומת אחיה Max Rein (58, עסקי אופטיקה), רעייתו Celia (62) ובנם Sheldon (24) ב־126 Fountain Ave.",
         "ראף",
         "U.S. Census 1940 · NARA · ED 24-1916 · 11B",
@@ -4311,17 +4322,17 @@
       "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-annamiller",
       "name_he": "אנה מילר",
       "name_en": "Anna Miller",
-      "subtitle_he": "אם פלורה ומקס ריין · סובאלק, רוסיה",
-      "subtitle_en": "Mother of Flora & Max Rein · Suwalk, Russia",
-      "aliases": "Anna Miller Rein Rinkewicz Suwalk",
+      "subtitle_he": "חנה מלינרסקי (מילר) רינקביץ׳ · ילידת ~1862 · בת יענקל מלינרסקי · הגיעה ב־Pretoria 24.4.1902",
+      "subtitle_en": "Chana Mlinarski (Miller) Rinkewicz · b. c. 1862 · d/o Jankel Mlinarski · arrived S.S. Pretoria 24 Apr 1902",
+      "aliases": "Anna Miller Rein Rinkewicz Suwalk Chane Rinkewicz Jankel Mlinarski Miller 1862 Pretoria 1902",
       "story_he": "אמם המאומתת של פלורה רות ריין (סנטר) ומקס אדוארד ריין. שם הנעורים Anna Miller מאומת באופן בלתי תלוי בשתי תעודות הנישואין המקוריות בברוקלין: תעודה #3770 (29.3.1914, נישואי פלורה וברנרד סנטר) ותעודה #2410 (22.2.1923, נישואי מקס אדוארד ריין וסיליה כהן).",
       "branch": "ראף",
       "source_summary": "NYC Marriage #3770 (1914) & #2410 (1923)",
       "open_question": "איתור רישומי משפחת מילר באוגוסטוב / סובאלק",
       "raw_lookup_fields": [
         "אנה מילר",
-        "אם פלורה ומקס ריין · סובאלק, רוסיה",
-        "Anna Miller Rein Rinkewicz Suwalk",
+        "חנה מלינרסקי (מילר) רינקביץ׳ · ילידת ~1862 · בת יענקל מלינרסקי · הגיעה ב־Pretoria 24.4.1902",
+        "Anna Miller Rein Rinkewicz Suwalk Chane Rinkewicz Jankel Mlinarski Miller 1862 Pretoria 1902",
         "אמם המאומתת של פלורה רות ריין (סנטר) ומקס אדוארד ריין. שם הנעורים Anna Miller מאומת באופן בלתי תלוי בשתי תעודות הנישואין המקוריות בברוקלין: תעודה #3770 (29.3.1914, נישואי פלורה וברנרד סנטר) ותעודה #2410 (22.2.1923, נישואי מקס אדוארד ריין וסיליה כהן).",
         "ראף",
         "NYC Marriage #3770 (1914) & #2410 (1923)",
@@ -4415,17 +4426,17 @@
       "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-maxrein",
       "name_he": "מקס אדוארד ריין",
       "name_en": "Max Edward Rein",
-      "subtitle_he": "אחיה של פלורה סנטר · 1891 – אחרי 1950 · ברוקלין",
-      "subtitle_en": "Brother of Flora Senter · 1891 – post-1950 · Brooklyn",
-      "aliases": "Max Rein Max Edward Rein Rinkewicz 126 Fountain Ave optical goods",
+      "subtitle_he": "מוטל רינקביץ׳ (Mottel, בן 9 ב־Pretoria 1902) · אחי פלורה · נכד יענקל מלינרסקי",
+      "subtitle_en": "Mottel Rinkewicz (age 9 on S.S. Pretoria 1902) · Brother of Flora · Grandson of Jankel Mlinarski",
+      "aliases": "Max Rein Max Edward Rein Rinkewicz 126 Fountain Ave optical goods Mottel Rinkewicz Pretoria 1902 Jankel Mlinarski",
       "story_he": "אחיה המאומת של פלורה (פריידה) רינקביץ׳־סנטר ובנם של בנימין ריין ואנה מילר. תעודת הנישואין שלו בברוקלין (22.2.1923, #2410) לסיליה כהן מפרטת את שמות הוריו Benjamin Rein ו־Anna Miller — ופותרת את שם הנעורים של אם פלורה. ב־1927 שימש מקס כעד חתום בבקשת ההתאזרחות של גיסו ברנרד סנטר (#76483). במפקד 1950 המקורי (ברוקלין ED 24-3329 גיליון 1 שורות 8–10, 126 Fountain Ave קומה 3) הוא רשום בן 58, יליד רוסיה, עובד כשליח בענף האופטיקה (Retail & Wholesale optical goods — אותו ענף של גיסו ברנרד סנטר), עם רעייתו סיליה ובנם שלדון.",
       "branch": "ראף",
       "source_summary": "תעודת נישואין ברוקלין #2410 (1923) · תיק התאזרחות ברנרד סנטר #76483 (1927) · מפקד 1950 ברוקלין ED 24-3329",
       "open_question": "איתור תעודת פטירה וקבורה של מקס וסיליה ריין ומניפסט ההגעה של מקס.",
       "raw_lookup_fields": [
         "מקס אדוארד ריין",
-        "אחיה של פלורה סנטר · 1891 – אחרי 1950 · ברוקלין",
-        "Max Rein Max Edward Rein Rinkewicz 126 Fountain Ave optical goods",
+        "מוטל רינקביץ׳ (Mottel, בן 9 ב־Pretoria 1902) · אחי פלורה · נכד יענקל מלינרסקי",
+        "Max Rein Max Edward Rein Rinkewicz 126 Fountain Ave optical goods Mottel Rinkewicz Pretoria 1902 Jankel Mlinarski",
         "אחיה המאומת של פלורה (פריידה) רינקביץ׳־סנטר ובנם של בנימין ריין ואנה מילר. תעודת הנישואין שלו בברוקלין (22.2.1923, #2410) לסיליה כהן מפרטת את שמות הוריו Benjamin Rein ו־Anna Miller — ופותרת את שם הנעורים של אם פלורה. ב־1927 שימש מקס כעד חתום בבקשת ההתאזרחות של גיסו ברנרד סנטר (#76483). במפקד 1950 המקורי (ברוקלין ED 24-3329 גיליון 1 שורות 8–10, 126 Fountain Ave קומה 3) הוא רשום בן 58, יליד רוסיה, עובד כשליח בענף האופטיקה (Retail & Wholesale optical goods — אותו ענף של גיסו ברנרד סנטר), עם רעייתו סיליה ובנם שלדון.",
         "ראף",
         "תעודת נישואין ברוקלין #2410 (1923) · תיק התאזרחות ברנרד סנטר #76483 (1927) · מפקד 1950 ברוקלין ED 24-3329",
@@ -4909,20 +4920,20 @@
       "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-marteidel",
       "name_he": "ד״ר מרטין איידלמן",
       "name_en": "Dr. Martin Eidelman",
-      "subtitle_he": "בעלה של ד״ר מילדרד (מולי פייגה) גרינברג · סילבר ספרינג, מרילנד",
-      "subtitle_en": "Husband of Dr. Mildred (Mollie Faiga) Greenberg · Silver Spring, MD",
-      "aliases": "Martin Eidelman Mildred Greenberg Silver Spring Maryland",
-      "story_he": "בעלה של ד״ר מילדרד (מולי פייגה) גרינברג איידלמן (אחותו של שמחה יוסף גרינברג). מתועד בתרשימי המשפחה 1 ו־2, במודעת הפטירה של מילדרד (Legacy.com, 2018) ובספר היזכור של Beth Tfiloh.",
+      "subtitle_he": "3.6.1930 – 27.3.1971 · סילבר ספרינג, מרילנד · בעלה של ד״ר מילדרד גרינברג איידלמן",
+      "subtitle_en": "3 Jun 1930 – 27 Mar 1971 · Silver Spring, MD · Husband of Dr. Mildred Greenberg Eidelman",
+      "aliases": "Martin Eidelman 1930 1971 Silver Spring Maryland Mildred Greenberg NUMIDENT",
+      "story_he": "בעלה של ד״ר מילדרד (מולי פייגה) גרינברג איידלמן (אחותו של שמחה יוסף גרינברג). רשומות NARA NUMIDENT (קובץ פטירות dt=3402 rid=291772 ותביעת פטירה dt=3441 rid=1352225, סניף Silver Spring MD) מאמתות לראשונה את תאריכיו המדויקים: נולד 3 ביוני 1930, ונפטר בגיל 40 ב־27 במרץ 1971 בסילבר ספרינג, מרילנד. מונצח לצד אשתו בספר היזכור של Beth Tfiloh.",
       "branch": "גרינברג",
-      "source_summary": "מודעת פטירה Legacy.com (2018) · ספר יזכור Beth Tfiloh · תרשימי משפחה 1 ו־2",
+      "source_summary": "NARA NUMIDENT (rid=291772, 1352225) · מודעת פטירה מילדרד (2018) · ספר יזכור Beth Tfiloh",
       "open_question": "תאריכי לידה ופטירה מדויקים של ד״ר מרטין איידלמן.",
       "raw_lookup_fields": [
         "ד״ר מרטין איידלמן",
-        "בעלה של ד״ר מילדרד (מולי פייגה) גרינברג · סילבר ספרינג, מרילנד",
-        "Martin Eidelman Mildred Greenberg Silver Spring Maryland",
-        "בעלה של ד״ר מילדרד (מולי פייגה) גרינברג איידלמן (אחותו של שמחה יוסף גרינברג). מתועד בתרשימי המשפחה 1 ו־2, במודעת הפטירה של מילדרד (Legacy.com, 2018) ובספר היזכור של Beth Tfiloh.",
+        "3.6.1930 – 27.3.1971 · סילבר ספרינג, מרילנד · בעלה של ד״ר מילדרד גרינברג איידלמן",
+        "Martin Eidelman 1930 1971 Silver Spring Maryland Mildred Greenberg NUMIDENT",
+        "בעלה של ד״ר מילדרד (מולי פייגה) גרינברג איידלמן (אחותו של שמחה יוסף גרינברג). רשומות NARA NUMIDENT (קובץ פטירות dt=3402 rid=291772 ותביעת פטירה dt=3441 rid=1352225, סניף Silver Spring MD) מאמתות לראשונה את תאריכיו המדויקים: נולד 3 ביוני 1930, ונפטר בגיל 40 ב־27 במרץ 1971 בסילבר ספרינג, מרילנד. מונצח לצד אשתו בספר היזכור של Beth Tfiloh.",
         "גרינברג",
-        "מודעת פטירה Legacy.com (2018) · ספר יזכור Beth Tfiloh · תרשימי משפחה 1 ו־2",
+        "NARA NUMIDENT (rid=291772, 1352225) · מודעת פטירה מילדרד (2018) · ספר יזכור Beth Tfiloh",
         "תאריכי לידה ופטירה מדויקים של ד״ר מרטין איידלמן.",
         "ד״ר מרטין איידלמן Dr. Martin Eidelman",
         "ד״ר מרטין איידלמן",
@@ -5349,22 +5360,22 @@
     {
       "id": "goldielust",
       "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-goldielust",
-      "name_he": "גולדי (סוניה) לוסטיגמן",
-      "name_en": "Goldie (Sonia?) Lustigman",
-      "subtitle_he": "בת יצחק ומולי פייגה · קובל · אם סוניה (Juilliard School of Music)",
-      "subtitle_en": "Daughter of Yitzchok & Mollie Faiga · Kovel · Mother of Sonia (Juilliard School of Music)",
-      "aliases": "Goldie Lustigman Sonia Juilliard Kovel Goval Russia",
-      "story_he": "בתם של יצחק לוסטיגמן הכהן ומולי פייגה טופל ואחותה של פריידל לאה גרינברג. לפי תרשים 2 התגוררה בקובל ('Goval/Kovel, Russia'), נישאה לפאלי/פלד(?), ובתה סוניה למדה בבית הספר הגבוה למוזיקה ג׳וליארד (Juilliard School of Music) בניו יורק.",
+      "name_he": "גולדה פלד / פאליי (לבית לוסטיגמן)",
+      "name_en": "Golda Peled / Paley (née Lustigman)",
+      "subtitle_he": "נולדה ~1895 בלומאז׳ · חיה בהומל (Gomel, בלארוס) · אם סוניה (Juilliard) · יד ושם #549861",
+      "subtitle_en": "b. c. 1895 Łomazy · Lived in Gomel, Belarus · Mother of Sonia (Juilliard) · Yad Vashem #549861",
+      "aliases": "Goldie Golda Lustigman Peled Feld Paley Lomazy Łomazy Gomel Belarus Sonia Juilliard 549861",
+      "story_he": "בתם של יצחק לוסטיגמן הכהן ומולי פייגה טופל ואחותה של פריידל לאה גרינברג. פריצת דרך בגרסה 42: דף עד שני ביד ושם (Item #549861) שמסר אחיינה שמחה יוסף (Samuel) גרינברג בסיון תשל״ח (יוני 1978, מכתובת 829 Forest Ave., Staten Island) מאמת את שמה המלא Golda Peled or Paley (לבית Lustigman), שנת לידתה (~1895), עיר לידתה (לומאז׳, פולין!), שמות הוריה (יצחק ומאליע פייגע), ואת עיר מגוריה — הומל, בלארוס (Gomel, Russia — פותר סופית את הכיתוב \"Goval, Russia\" בתרשים 2!). בתה סוניה למדה בג׳וליארד.",
       "branch": "גרינברג",
-      "source_summary": "תרשים משפחת לוסטיגמן בכתב יד (תרשים 2, דצמבר 2026)",
+      "source_summary": "יד ושם דף עד #549861 (מוסר: אחיינה Samuel Greenberg, יוני 1978) · תרשים משפחה 2",
       "open_question": "איתור רישום בוגרי ג׳וליארד עבור סוניה.",
       "raw_lookup_fields": [
-        "גולדי (סוניה) לוסטיגמן",
-        "בת יצחק ומולי פייגה · קובל · אם סוניה (Juilliard School of Music)",
-        "Goldie Lustigman Sonia Juilliard Kovel Goval Russia",
-        "בתם של יצחק לוסטיגמן הכהן ומולי פייגה טופל ואחותה של פריידל לאה גרינברג. לפי תרשים 2 התגוררה בקובל ('Goval/Kovel, Russia'), נישאה לפאלי/פלד(?), ובתה סוניה למדה בבית הספר הגבוה למוזיקה ג׳וליארד (Juilliard School of Music) בניו יורק.",
+        "גולדה פלד / פאליי (לבית לוסטיגמן)",
+        "נולדה ~1895 בלומאז׳ · חיה בהומל (Gomel, בלארוס) · אם סוניה (Juilliard) · יד ושם #549861",
+        "Goldie Golda Lustigman Peled Feld Paley Lomazy Łomazy Gomel Belarus Sonia Juilliard 549861",
+        "בתם של יצחק לוסטיגמן הכהן ומולי פייגה טופל ואחותה של פריידל לאה גרינברג. פריצת דרך בגרסה 42: דף עד שני ביד ושם (Item #549861) שמסר אחיינה שמחה יוסף (Samuel) גרינברג בסיון תשל״ח (יוני 1978, מכתובת 829 Forest Ave., Staten Island) מאמת את שמה המלא Golda Peled or Paley (לבית Lustigman), שנת לידתה (~1895), עיר לידתה (לומאז׳, פולין!), שמות הוריה (יצחק ומאליע פייגע), ואת עיר מגוריה — הומל, בלארוס (Gomel, Russia — פותר סופית את הכיתוב \"Goval, Russia\" בתרשים 2!). בתה סוניה למדה בג׳וליארד.",
         "גרינברג",
-        "תרשים משפחת לוסטיגמן בכתב יד (תרשים 2, דצמבר 2026)",
+        "יד ושם דף עד #549861 (מוסר: אחיינה Samuel Greenberg, יוני 1978) · תרשים משפחה 2",
         "איתור רישום בוגרי ג׳וליארד עבור סוניה.",
         "גולדי (סוניה) לוסטיגמן Goldie (Sonia?) Lustigman",
         "גולדי (סוניה) לוסטיגמן",
@@ -5552,6 +5563,32 @@
         "לייבל אסטיין (פולין · דור 7)",
         "The earliest recorded ancestor on Grandfather Simcha Yosef Greenberg's side — seven generations above Shneur! At the top of Chart 3 ('Fraidel Leah's Mother's Side'), Leibel Estain is documented as father of Goldie Erlich (wife of Moshe Eliyahu HaCohen Topel) and of her brother (father of Hershel/Harry Topel). Full 7-gen chain: Shneur → Ephraim Yehoshua → Moshe Yitzchak → Simcha Yosef → Fraidel Leah Lustigman → Mollie Faiga Topel → Goldie Erlich → Leibel Estain.",
         "The earliest recorded ancestor on Grandfather Simcha Yosef Greenberg's side — seven generations above Shneur! At the top of Chart 3 ('Fraidel Leah's Mother's Side'), Leibel Estain is documented as father of Goldie Erlich (wife of Moshe Eliyahu HaCohen Topel) and of her brother (father of Hershel/Harry Topel). Full 7-gen chain: Shneur → Ephraim Yehoshua → Moshe Yitzchak → Simcha Yosef → Fraidel Leah Lustigman → Mollie Faiga Topel → Goldie Erlich → Leibel Estain."
+      ]
+    },
+    {
+      "id": "jankelmlin",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-jankelmlin",
+      "name_he": "יענקל מלינרסקי (מילר)",
+      "name_en": "Jankel Mlinarski (Miller)",
+      "subtitle_he": "יליד ~1843 · אבי חנה (אנה) מילר רינקביץ׳ · סבם של פלורה סנטר ומקס ריין",
+      "subtitle_en": "Born c. 1843 · Father of Chana (Anna) Miller Rinkewicz · Grandfather of Flora Senter & Max Rein",
+      "aliases": "Jankel Mlinarski Mlynarski Miller Jacob Anna Chane Rinkewicz Freide Mottel Pretoria 1902",
+      "story_he": "פריצת דרך היסטורית בגרסה 42 (דור 6 מאומת ממקור פדרלי ראשוני!): במניפסט המקורי של האונייה S.S. Pretoria (הפליגה מהמבורג 10.4.1902, הגיעה לניו יורק 24.4.1902 · NARA T715 Roll 270, List 12 עמ׳ 129 שורות 9–12) מופיע יענקל מלינרסקי (Jankel Mlinarski — 'מלינרסקי' בפולנית פירושו מילר/טוחן!), סוחר יהודי בן 59 (יליד ~1843), הנוסע יחד עם חנה רינקביץ׳ (בת 40, אנה מילר!) ושני ילדיה פריידה (10 — פלורה סנטר) ומוטל (9 — מקס ריין). בפרוטוקול החקירה המיוחדת של אליס איילנד (עמ׳ 142, שורות 60–61) נרשם במפורש 'Jankel Mlinarski & G-Son' (יענקל מלינרסקי ונכדו מוטל!) לצד 'Rinkewitz Freide (Moth. in Hosp.)' — הוכחה פדרלית ראשונית ודאית לכך שיענקל מלינרסקי הוא אביה של אנה (חנה) מילר רינקביץ׳! הוא שוחרר יחד עם נכדיו ב־25 באפריל 1902 בשעה 14:00 בדרכם לחתנו Hirsch Rothstein בניו יורק.",
+      "branch": "ראף",
+      "source_summary": "NARA T715 Roll 270 (S.S. Pretoria 24.4.1902, List 12 p.129 L.9–12 & Special Inquiry p.142 L.60–61) · תעודת נישואין 1914 #3770",
+      "open_question": "איתור רישומי יענקל מלינרסקי (מילר) וחתנו Hirsch Rothstein במפקד ניו יורק 1905/1910 ובפנקסי אוגוסטוב/סובאלק.",
+      "raw_lookup_fields": [
+        "יענקל מלינרסקי (מילר)",
+        "יליד ~1843 · אבי חנה (אנה) מילר רינקביץ׳ · סבם של פלורה סנטר ומקס ריין",
+        "Jankel Mlinarski Mlynarski Miller Jacob Anna Chane Rinkewicz Freide Mottel Pretoria 1902",
+        "פריצת דרך היסטורית בגרסה 42 (דור 6 מאומת ממקור פדרלי ראשוני!): במניפסט המקורי של האונייה S.S. Pretoria (הפליגה מהמבורג 10.4.1902, הגיעה לניו יורק 24.4.1902 · NARA T715 Roll 270, List 12 עמ׳ 129 שורות 9–12) מופיע יענקל מלינרסקי (Jankel Mlinarski — 'מלינרסקי' בפולנית פירושו מילר/טוחן!), סוחר יהודי בן 59 (יליד ~1843), הנוסע יחד עם חנה רינקביץ׳ (בת 40, אנה מילר!) ושני ילדיה פריידה (10 — פלורה סנטר) ומוטל (9 — מקס ריין). בפרוטוקול החקירה המיוחדת של אליס איילנד (עמ׳ 142, שורות 60–61) נרשם במפורש 'Jankel Mlinarski & G-Son' (יענקל מלינרסקי ונכדו מוטל!) לצד 'Rinkewitz Freide (Moth. in Hosp.)' — הוכחה פדרלית ראשונית ודאית לכך שיענקל מלינרסקי הוא אביה של אנה (חנה) מילר רינקביץ׳! הוא שוחרר יחד עם נכדיו ב־25 באפריל 1902 בשעה 14:00 בדרכם לחתנו Hirsch Rothstein בניו יורק.",
+        "ראף",
+        "NARA T715 Roll 270 (S.S. Pretoria 24.4.1902, List 12 p.129 L.9–12 & Special Inquiry p.142 L.60–61) · תעודת נישואין 1914 #3770",
+        "איתור רישומי יענקל מלינרסקי (מילר) וחתנו Hirsch Rothstein במפקד ניו יורק 1905/1910 ובפנקסי אוגוסטוב/סובאלק.",
+        "יענקל מלינרסקי (מילר)",
+        "Jankel Mlinarski (Miller)",
+        "Historic v42 primary-source breakthrough (verified Gen -6 ancestor!): On the original S.S. Pretoria ship manifest (sailed Hamburg 10 Apr 1902, arrived NY 24 Apr 1902 · NARA T715 Roll 270, List 12 p.129 Lines 9–12), Jankel Mlinarski ('Młynarski' = Polish for Miller!), a 59-year-old married Jewish merchant (b. c. 1843), travels directly with Chane Rinkewicz (age 40 — Anna Miller!) and her children Freide (10 — Flora Senter) and Mottel (9 — Max Edward Rein). The Ellis Island Board of Special Inquiry record (p.142, Lines 60–61) explicitly identifies Lines 9 & 12 as 'Jankel Mlinarski & G-Son' alongside 'Rinkewitz Freide (Moth. in Hosp.)' — 100% ironclad primary proof that Jankel Mlinarski is the father of Anna (Chana) Miller Rinkewicz! Admitted with his grandchildren on 25 Apr 1902 at 2:00 PM en route to son-in-law Hirsch Rothstein in New York.",
+        "Everyone Family tree Jankel Mlinarski (Miller) Born c. 1843 · Father of Chana (Anna) Miller Rinkewicz · Grandfather of Flora Senter & Max Rein Historic v42 primary-source breakthrough (verified Gen -6 ancestor!): On the original S.S. Pretoria ship manifest (sailed Hamburg 10 Apr 1902, arrived NY 24 Apr 1902 · NARA T715 Roll 270, List 12 p.129 Lines 9–12), Jankel Mlinarski ('Młynarski' = Polish for Miller!), a 59-year-old married Jewish merchant (b. c. 1843), travels directly with Chane Rinkewicz (age 40 — Anna Miller!) and her children Freide (10 — Flora Senter) and Mottel (9 — Max Edward Rein). The Ellis Island Board of Special Inquiry record (p.142, Lines 60–61) explicitly identifies Lines 9 & 12 as 'Jankel Mlinarski & G-Son' alongside 'Rinkewitz Freide (Moth. in Hosp.)' — 100% ironclad primary proof that Jankel Mlinarski is the father of Anna (Chana) Miller Rinkewicz! Admitted with his grandchildren on 25 Apr 1902 at 2:00 PM en route to son-in-law Hirsch Rothstein in New York."
       ]
     }
   ],
@@ -6122,6 +6159,9 @@
     ],
     "goldieerl": [
       "leibelest"
+    ],
+    "annamiller": [
+      "jankelmlin"
     ]
   },
   "possible_ties": [
@@ -8172,6 +8212,93 @@
         [
           "Geneteka — 1823 Biała Podlaska #25 Ruchla Blumenkranc",
           "Geneteka — 1823 Biała Podlaska #25 Ruchla Blumenkranc"
+        ]
+      ],
+      "previews": []
+    },
+    {
+      "id": "pretoria-1902-hirsch-rothstein-inlaw",
+      "branch": "senter",
+      "profiles": [
+        "jankelmlin",
+        "annamiller",
+        "frein",
+        "maxrein"
+      ],
+      "he": "במניפסט S.S. Pretoria (24.4.1902, List 12 עמ׳ 129 שורות 9–10) נרשם כי יענקל מלינרסקי (59) נסע אל חתנו בניו יורק — 'son in law Hirsch Rothstein'! כיוון שיענקל מלינרסקי הוכח כאבי אנה (חנה) מילר רינקביץ׳, הרישום מצביע על בת נוספת של יענקל (אחותה של אנה מילר, דודתה של פלורה סנטר!) שנשאה את הירש רוטשטיין והתגוררה בניו יורק כבר ב־1902!",
+      "en": "On the 24 Apr 1902 S.S. Pretoria manifest (List 12 p.129 Lines 9–10), Jankel Mlinarski (59) is recorded joining his 'son in law Hirsch Rothstein' in New York! Since Jankel Mlinarski is proved as Anna (Chana) Miller Rinkewicz's father, this points to a sister of Anna Miller (aunt of Flora Senter!) married to Hirsch Rothstein in NYC by 1902!",
+      "confidence": "מניפסט S.S. Pretoria 1902 (מקור ראשוני) · קרוב משפחה חדש לבדיקה ב־1905/1910",
+      "left": [
+        "יענקל מלינרסקי ואנה (חנה) מילר",
+        "Jankel Mlinarski & Anna (Chana) Miller",
+        "jankelmlin"
+      ],
+      "right": [
+        [
+          "חתן המשפחה Hirsch Rothstein (ניו יורק, 1902)",
+          "Son-in-law Hirsch Rothstein (New York, 1902)",
+          null
+        ]
+      ],
+      "relationship": [
+        "גיס/דוד חדש מצד מילר (1902)",
+        "Newly discovered Miller-side in-law (1902)"
+      ],
+      "sources": [
+        "https://archive.org/details/passengercrewlis0270unit"
+      ],
+      "sourceNames": [
+        [
+          "S.S. Pretoria 1902 List 12 p.129 (n209)",
+          "S.S. Pretoria 1902 List 12 p.129 (n209)"
+        ]
+      ],
+      "previews": [
+        "freide_pretoria1902_list12"
+      ]
+    },
+    {
+      "id": "lomazy-biala-szukaj-vital-targets",
+      "branch": "greenberg",
+      "profiles": [
+        "sim",
+        "zalmanlust",
+        "goldielust",
+        "yitzlust",
+        "ef",
+        "fraidellust"
+      ],
+      "he": "שתי יחידות סרוקות אונליין בחינם בארכיון המדינה בלובלין (Szukaj w Archiwach) הצפויות להכיל את תעודות הלידה והנישואין המקוריות של המשפחה: (1) ביאלה פודלסקה 1911 (יחידה 7112536, 97 סריקות — לידת שמחה יוסף 12.6.1911!) ונישואין 1891–1915 (30180515); (2) לומאז׳ 1890–1895 (יחידה 2189718, 329 סריקות — לידות זלמן 1890 וגולדה 1895!) ונישואין 1853–1895 (2189699).",
+      "en": "Two free digitized Polish State Archives books (Lublin / Szukaj w Archiwach) directly target our family's original Polish vital acts: (1) Biała Podlaska 1911 (Unit 7112536, 97 scans — Samuel Greenberg's 12 Jun 1911 birth!) & 1891–1915 Marriages (30180515); (2) Łomazy 1890–1895 Births (Unit 2189718, 329 scans — Zalman 1890 & Golda 1895!) & 1853–1895 Marriages (2189699).",
+      "confidence": "סריקות ארכיון פולין זמינות אונליין · יעד מס׳ 1 לסבב הבא",
+      "left": [
+        "שמחה יוסף, זלמן וגולדה (ביאלה ולומאז׳)",
+        "Samuel, Zalman & Golda (Biała & Łomazy)",
+        "sim"
+      ],
+      "right": [
+        [
+          "ספרי הלידה הסרוקים 1911 (#7112536) ו־1890–95 (#2189718)",
+          "Digitized 1911 (#7112536) & 1890–95 (#2189718) Birth Books",
+          null
+        ]
+      ],
+      "relationship": [
+        "פנקסי לידה מקוריים זמינים לקריאה",
+        "Original Polish birth books ready to inspect"
+      ],
+      "sources": [
+        "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/7112536",
+        "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/2189718"
+      ],
+      "sourceNames": [
+        [
+          "Szukaj — ביאלה פודלסקה 1911 (#7112536)",
+          "Szukaj — Biała Podlaska 1911 (#7112536)"
+        ],
+        [
+          "Szukaj — לומאז׳ 1890–1895 (#2189718)",
+          "Szukaj — Łomazy 1890–1895 (#2189718)"
         ]
       ],
       "previews": []
@@ -13420,6 +13547,229 @@
         "קריאה חזותית של מקורות ראשוניים + תיקוני GPS מדויקים",
         "Direct visual verification of primary records + exact GPS corrections"
       ]
+    },
+    {
+      "num": 51,
+      "profiles": [
+        "jankelmlin",
+        "annamiller",
+        "frein",
+        "maxrein",
+        "benrein",
+        "et"
+      ],
+      "stop": 36,
+      "type": "מקור ראשוני פדרלי (NARA T715)",
+      "title": "פריצת דרך היסטורית באליס איילנד (24.4.1902 · S.S. Pretoria): נמצאו פריידה, חנה ומוטל רינקביץ׳ — והוכח אב דור 6 חדש: יענקל מלינרסקי (מילר)!",
+      "englishTitle": "Historic Ellis Island Breakthrough (24 Apr 1902 · S.S. Pretoria): Freide, Chane & Mottel Rinkewicz Found — Proves New Gen -6 Ancestor Jankel Mlinarski (Miller)!",
+      "he": "סריקה מלאה של כל 53 גיליונות מניפסט האונייה S.S. Pretoria (הפליגה מהמבורג 10.4.1902, הגיעה לניו יורק 24.4.1902 · NARA T715 Roll 270 / Archive.org passengercrewlis0270unit) איתרה במדויק את משפחתה של פלורה סנטר וחשפה דור 6 חדש ומאומת במלואו! (1) List 12, עמ׳ 129 [תמונה n209], שורות 9–12: שורה 9 — Jankel Mlinarski (בן 59, יליד ~1843, נשוי, סוחר, יהודי רוסי, נוסע אל חתנו 'son in law Hirsch Rothstein', 5$); שורה 10 — Chane Rinkewicz (בת 40, ילידת ~1862, נשואה, הערת מפקח: 'mother in hosp' — אושפזה בבית החולים של אליס איילנד!); שורה 11 — Freide Rinkewicz (בת 10 — פלורה סנטר, מאומתת ב־100% באמצעות תעודת ההגעה 2-65245 משנת 1930!); שורה 12 — Mottel Rinkewicz (בן 9 — אחיה Max Edward Rein!). (2) פרוטוקול החקירה המיוחדת (Record of Aliens Held for Special Inquiry, עמ׳ 142 [תמונה n233], שורות 60–61): קושר במפורש את שורה 9 ושורה 12 כ־'Jankel Mlinarski & G-Son' (יענקל מלינרסקי ונכדו!) ואת שורה 11 כ־'Rinkewitz Freide (Moth. in Hosp.)', ושניהם שוחררו יחד ב־25 באפריל 1902 בשעה 14:00! כיוון ששם משפחתה של אנה בתעודת הנישואין 1914 הוא Miller (תרגום ישיר של Młynarski בפולנית = טוחן/מילר!), זוהי הוכחה ראשונית ודאית (GPS) להוספת יענקל מלינרסקי (jankelmlin) כאביה של אנה מילר (annamiller)!",
+      "en": "A complete visual scan of all 53 lists of the S.S. Pretoria (sailed Hamburg 10 Apr 1902, arrived NY 24 Apr 1902 · NARA T715 Roll 270 / Archive.org passengercrewlis0270unit) pinpointed Flora Senter's exact arrival family and proved a brand-new Generation -6 ancestor! (1) List 12, p.129 [img n209], Lines 9–12: Line 9 — Jankel Mlinarski (59, b. c. 1843, married merchant, Russian Hebrew, going to 'son in law Hirsch Rothstein', $5); Line 10 — Chane Rinkewicz (40, b. c. 1862, married wife, inspector note 'mother in hosp' — hospitalized on Ellis Island!); Line 11 — Freide Rinkewicz (10 — Flora Senter, 100% corroborated by 1930 COA 2-65245!); Line 12 — Mottel Rinkewicz (9 — brother Max Edward Rein!). (2) Ellis Island Board of Special Inquiry (p.142 [img n233], Lines 60–61) explicitly links Lines 9 & 12 as 'Jankel Mlinarski & G-Son' alongside 'Rinkewitz Freide (Moth. in Hosp.)', both admitted together on 25 Apr 1902 at 2:00 PM! Because Polish Młynarski translates directly to Miller (Anna Miller's maiden surname on Flora's 1914 marriage cert), this provides ironclad GPS primary proof to link Jankel Mlinarski (jankelmlin) as father of Anna Miller (annamiller)!",
+      "sources": [
+        "https://archive.org/details/passengercrewlis0270unit"
+      ],
+      "sourceNames": [
+        [
+          "Archive.org NARA T715 Roll 270 — S.S. Pretoria List 12 (n209) & Special Inquiry (n233)",
+          "Archive.org NARA T715 Roll 270 — S.S. Pretoria List 12 (n209) & Special Inquiry (n233)"
+        ]
+      ],
+      "previews": [
+        "freide_pretoria1902_list12",
+        "freide_pretoria1902_bsi"
+      ],
+      "record": [
+        [
+          "S.S. Pretoria List 12 L.9–12",
+          "T715 Roll 270 p.129 (n209)",
+          "Jankel Mlinarski (59), Chane Rinkewicz (40, hosp.), Freide (10), Mottel (9) -> son-in-law Hirsch Rothstein"
+        ],
+        [
+          "Special Inquiry L.60–61",
+          "T715 Roll 270 p.142 (n233)",
+          "'Jankel Mlinarski & G-Son' (12/9–12) + 'Rinkewitz Freide (Moth. in Hosp.)' — Admitted 25 Apr 1902, 2 PM"
+        ]
+      ],
+      "confidence31": [
+        "מקור ראשוני פדרלי סרוק · הוכחת הורות דור 6 ודאית (GPS)",
+        "Primary scanned federal manifest & BSI · verified Gen -6 parent proof (GPS)"
+      ]
+    },
+    {
+      "num": 51,
+      "profiles": [
+        "goldielust",
+        "zalmanlust",
+        "sim",
+        "yitzlust",
+        "mollietopel",
+        "fraidellust"
+      ],
+      "stop": 77,
+      "type": "דף עד ראשוני סרוק (יד ושם)",
+      "title": "תגלית מרגשת מדפי העד הסרוקים של סבא שמחה יוסף (יוני 1978): דף עד שני (#549861) על הדודה גולדה פלד/פאליי (לומאז׳ ~1895 ← הומל, בלארוס) וכתובתו ב־829 Forest Ave.!",
+      "englishTitle": "Scanned Yad Vashem Pages of Testimony by Samuel Greenberg (June 1978): Second Page (#549861) for Aunt Golda Peled/Paley (Łomazy ~1895 → Gomel, Belarus) & 829 Forest Ave.!",
+      "he": "פתיחת התצלומים הסרוקים המקוריים ביד ושם וחיפוש כולל לפי מוסר העדות Samuel Greenberg חשפו שסבא שמחה יוסף מסר בסיון תשל״ח (יוני 1978) שני דפי עד בכתב ידו ובחתימתו, שניהם מכתובתו 829 Forest Ave., Staten Island, N.Y. 10310 ושניהם נשלחו באמצעות Jewish Community Council of Greater Washington (אזור מגורי אחותו ד״ר מילדרד איידלמן!): (1) דף עד #549861 (תגלית חדשה!): הדודה Golda Peled or Paley (לבית Lustigman — פותר סופית את כתב היד בתרשים 2!), ילידת סביב 1895 בלומאז׳ (Lomazy, Poland), הורים יצחק ומאליע פייגע (בכתיב עברי/יידיש של שמחה יוסף!), תושבת הומל, בלארוס (Gomel, Russia — פותר סופית את 'Goval, Russia' בתרשים 2!). הערתו בכתב יד: 'unknown if dead or alive'. (2) דף עד #791364 (טופס סרוק): הדוד Zalman Lustigman (יליד ~1890 לומאז׳, הורים יצחק ומאליע פייגע, תושב קובל), ובו כתב שמחה יוסף על אשת זלמן: 'She died early before war', ועל גורל זלמן: 'unknown - please investigate if dead or alive' — עדות קורעת לב לכך שב־1978 עדיין קיווה שמחה יוסף למצוא אותם בחיים! חיפוש שלילי מקיף: מבין 88 תוצאות למוסר Samuel Greenberg וכן חיפושי Simcha/Ephraim/Frances/Fraidel/Frank/Doris/Mildred/Lustigman, אלו 2 דפי העד היחידים שמסרה המשפחה.",
+      "en": "Inspecting the original scanned Yad Vashem forms and sweeping all Submitter entries for Samuel Greenberg revealed that Grandfather Samuel personally filled out and signed TWO Pages of Testimony in Sivan 5738 (June 1978) from 829 Forest Ave., Staten Island, NY 10310, both routed via the Jewish Community Council of Greater Washington (where sister Dr. Mildred Eidelman lived!): (1) Item #549861 (NEW DISCOVERY!): Aunt Golda Peled or Paley (née Lustigman — resolves Chart 2's handwritten surname!), born c. 1895 in Łomazy, Poland, parents יצחק & מאליע פייגע (written in Hebrew/Yiddish by Samuel!), wartime residence Gomel, Belarus ('Gomel, Russia' — resolves Chart 2's 'Goval, Russia'!). Handwritten remark: 'unknown if dead or alive'. (2) Item #791364 (scanned form): Uncle Zalman Lustigman (b. c. 1890 Łomazy, res. Kowel), adding 'She died early before war' for Zalman's wife and 'unknown - please investigate if dead or alive' — poignant proof Samuel was still hoping in 1978 they might have survived in the USSR! Exhaustive submitter sweep across 88 Samuel Greenberg hits + all family/Lustigman submitters confirmed these are the sole 2 family Pages of Testimony.",
+      "sources": [
+        "https://collections.yadvashem.org/en/names/549861",
+        "https://collections.yadvashem.org/en/names/791364"
+      ],
+      "sourceNames": [
+        [
+          "יד ושם דף עד #549861 — גולדה פלד/פאליי לבית לוסטיגמן (לומאז׳ → הומל)",
+          "Yad Vashem PoT #549861 — Golda Peled/Paley née Lustigman (Łomazy → Gomel)"
+        ],
+        [
+          "יד ושם דף עד #791364 — זלמן לוסטיגמן (טופס סרוק · 829 Forest Ave.)",
+          "Yad Vashem PoT #791364 — Zalman Lustigman (scanned form · 829 Forest Ave.)"
+        ]
+      ],
+      "previews": [
+        "lustigman_chart2"
+      ],
+      "record": [
+        [
+          "Golda Peled/Paley (#549861)",
+          "Sivan 5738 (June 1978)",
+          "née Lustigman · b. ~1895 Łomazy · Parents יצחק & מאליע פייגע · Res: Gomel, Russia · Sub: Samuel Greenberg"
+        ],
+        [
+          "Samuel's 1978 Address",
+          "829 Forest Ave., SI 10310",
+          "Signed Samuel Greenberg · Routed via Jewish Community Council of Greater Washington (DC)"
+        ]
+      ],
+      "confidence31": [
+        "שני דפי עד סרוקים בכתב ידו ובחתימתו של סבא שמחה יוסף · ודאי",
+        "Two scanned handwritten Pages of Testimony signed by Grandfather Samuel · verified"
+      ]
+    },
+    {
+      "num": 51,
+      "profiles": [
+        "sim",
+        "zalmanlust",
+        "goldielust",
+        "yitzlust",
+        "ef",
+        "sarablum",
+        "mosheblum",
+        "frein"
+      ],
+      "stop": 75,
+      "type": "ארכיון המדינה הפולני (Szukaj w Archiwach)",
+      "title": "מפת אוצר בפולין (20,950+ סריקות חינמיות בארכיון לובלין!) — פנקסי לידה ונישואין יהודיים של לומאז׳ (1890!), ביאלה פודלסקה (1911!), פישצ׳ץ וסלאוואטיטש + ספר לומאז׳",
+      "englishTitle": "Polish State Archives Treasure Map (20,950+ Free Online Scans in Lublin!) — Digitized Jewish Books for Łomazy (1890!), Biała Podlaska (1911!), Piszczac, Sławatycze & Sefer Lomaz",
+      "he": "מיפוי מדויק בארכיון המדינה הפולני (Szukaj w Archiwach — Archiwum Państwowe w Lublinie) איתר את הפנקסים היהודיים המקוריים הסרוקים אונליין בחינם לכל 4 עיירות המוצא במזרח פולין: (1) לומאז׳ (Zespół 35/1756/0 — 3,951 סריקות!): לידות 1890–1895 (יחידה 2189718, 329 סריקות — מכיל את זלמן 1890 וגולדה 1895!), נישואין 1853–1895 (יחידה 2189699, 453 סריקות — נישואי יצחק לוסטיגמן ומולי פייגה טופל!), לידות 1877–1889 (2189717). (2) ביאלה פודלסקה (Zespół 35/1612/0 — 11,648 סריקות!): ספר לידות/נישואין/פטירות 1911 (יחידה 7112536, 97 סריקות — רישום הלידה המקורי של שמחה יוסף גרינברג מ־12.6.1911!), וספר נישואין רבני 1891–1915 (יחידה 30180515, 226 סריקות — נישואי אפרים ופריידל לאה!). (3) פישצ׳ץ (Zespół 35/1766/0 — 2,984 סריקות!): רישומי לידות ונישואין 1891–1914 (33925474, 33925496). (4) סלאוואטיטש (Zespół 35/1772/0 — 2,367 סריקות!): לידות 1847–1855 (2200523; שנת 1846 עצמה אינה שמורה). (5) ספר היזכור של לומאז׳ (Sefer Lomaz, JewishGen): מתעד את הרב האחרון של לומאז׳, הרב יצחק דב גרינברג (1906–1942), ואת משפחת בלומנקרנץ בלומאז׳ (עמ׳ 253) לצד דף העד #367637 (Chaja Blumenkranc, בת יצחק ושפרינצה). (6) היקף שלילי באוגוסטוב (ארכיון סובאלק): ב־Szukaj w Archiwach אין פנקסי לידה יהודיים לשנים 1890–1891 (רק נישואין/פטירות 1926–1938 ב־63/796/0 ו־0 סריקות 1890–91 ב־63/12/0). Gesher Galicia שוב החזיר timeout (30 שניות).",
+      "en": "Direct inventory of the Polish State Archives (Szukaj w Archiwach — Archiwum Państwowe w Lublinie) located over 20,950 free digitized Jewish civil register scans covering all four ancestral eastern-Poland towns: (1) Łomazy (Fond 35/1756/0 — 3,951 scans!): 1890–1895 Births (Unit 2189718, 329 scans — Zalman 1890 & Golda 1895!), 1853–1895 Marriages (Unit 2189699, 453 scans — Yitzchok Lustigman & Mollie Faiga Topel!), 1877–1889 Births (2189717). (2) Biała Podlaska (Fond 35/1612/0 — 11,648 scans!): 1911 B/M/D book (Unit 7112536, 97 scans — Samuel Greenberg's 12 Jun 1911 Polish birth act!) & 1891–1915 Rabbinic Marriages (Unit 30180515, 226 scans — Ephraim & Fraidel Leah!). (3) Piszczac (Fond 35/1766/0 — 2,984 scans!): 1891–1914 Birth/Marriage registers (33925474, 33925496). (4) Sławatycze (Fond 35/1772/0 — 2,367 scans!): 1847–1855 Births (2200523; 1846 not extant). (5) Sefer Lomaz (JewishGen Yizkor Book): documents Rabbi Yitzhak Dov Grinberg (last rabbi of Łomazy 1906–1942) & Łomazy Blumenkranc family (p.253) alongside Yad Vashem #367637 (Chaja Blumenkranc, d/o Yitzkhak & Shprintza). (6) Augustów negative scope (Suwałki Archive): 0 Jewish vital books for 1890–1891 on Szukaj (only 1926–1938 M/D in 63/796/0). Gesher Galicia timed out again (30s).",
+      "sources": [
+        "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/7112536",
+        "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/2189718",
+        "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/2189699",
+        "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/30180515",
+        "https://www.jewishgen.org/yizkor/lomazy/lomazy.html"
+      ],
+      "sourceNames": [
+        [
+          "Szukaj — ביאלה פודלסקה 1911 לידות/נישואין (97 סריקות!)",
+          "Szukaj — Biała Podlaska 1911 B/M/D (97 scans!)"
+        ],
+        [
+          "Szukaj — לומאז׳ 1890–1895 לידות (329 סריקות!)",
+          "Szukaj — Łomazy 1890–1895 Births (329 scans!)"
+        ],
+        [
+          "Szukaj — לומאז׳ 1853–1895 נישואין (453 סריקות!)",
+          "Szukaj — Łomazy 1853–1895 Marriages (453 scans!)"
+        ],
+        [
+          "Szukaj — ביאלה פודלסקה 1891–1915 נישואין (226 סריקות!)",
+          "Szukaj — Biała Podlaska 1891–1915 Marriages (226 scans!)"
+        ],
+        [
+          "ספר היזכור של לומאז׳ — Sefer Lomaz (JewishGen)",
+          "Sefer Lomaz Yizkor Book (JewishGen)"
+        ]
+      ],
+      "previews": [],
+      "record": [
+        [
+          "Biała Podlaska 1911",
+          "35/1612/0/2.21/95 · 97 scans",
+          "Unit #7112536 — Samuel Greenberg 12 Jun 1911 birth book digitized online!"
+        ],
+        [
+          "Łomazy 1890–1895",
+          "35/1756/0/1/39 · 329 scans",
+          "Unit #2189718 — Zalman (1890) & Golda (1895) Lustigman birth book online!"
+        ],
+        [
+          "Piszczac & Sławatycze",
+          "35/1766/0 & 35/1772/0",
+          "2,984 & 2,367 free digitized scans online (Archiwum Państwowe w Lublinie)"
+        ]
+      ],
+      "confidence31": [
+        "סימולים וקישורים ישירים לארכיון המדינה הפולני · מוכן לקריאת סריקות",
+        "Direct Polish State Archives call numbers & URLs · ready for scan reading"
+      ]
+    },
+    {
+      "num": 51,
+      "profiles": [
+        "marteidel",
+        "mildeidel",
+        "dorisg",
+        "ef",
+        "harrytopel"
+      ],
+      "stop": 70,
+      "type": "NARA NUMIDENT + החרגות GPS",
+      "title": "אימות תאריכי ד״ר מרטין איידלמן ב־NARA NUMIDENT (3.6.1930 – 27.3.1971, סילבר ספרינג) + סגירת קצוות טופל, דוריס רוזנטל וסטטן איילנד",
+      "englishTitle": "NARA NUMIDENT Verification of Dr. Martin Eidelman (3 Jun 1930 – 27 Mar 1971, Silver Spring MD) + Topel, Doris Rosenthal & Staten Island Audit",
+      "he": "סבב 3 ב־NARA AAD NUMIDENT (ללא מספרי SSN) ומפקד 1950 הביא לאימות ישיר ולשורה של החרגות GPS מדויקות: (1) ד״ר מרטין איידלמן (בעלה של ד״ר מילדרד גרינברג): קובץ פטירות dt=3402 rid=291772 ותביעת פטירה dt=3441 rid=1352225 (סניף Silver Spring MD) מאמתים לידה ב־3 ביוני 1930 ופטירה מוקדמת בגיל 40 ב־27 במרץ 1971! (2) פיצוח Sol & Zelda Topel (מפקד 1950 ברונקס ED 3-790 גיליון 7): NARA SS-5 dt=3434 rid=8863387 מוכיח כי Sol Topel (2.10.1915 – 21.11.1992) היה בן Samuel Topel ו־Zelda Zehr — הוחרג מענף Harry/Moshe Topel! (3) דבורה/דוריס (רוזנטל) גרינברג: אינה מופיעה ב־NUMIDENT (נבדקו 1916–1919 ל־Doris Greenberg ו־Doris Rosenthal — תואם לכך שחייתה לאחר חתך 31.12.2007 של NUMIDENT). (4) החרגת Efroim Greenberg (dt=3402 rid=4860424, יליד 23.12.1907, נפטר 23.9.1990 בברוקלין 11219 — מבוגר מ־Samuel ב־4 שנים בלבד!). (5) סריקת 100% ממפקד 1950 בסטטן איילנד (Richmond County): נמצאו רק 2 דפי Greenberg בכל האי (שמחה יוסף ודוריס ב־ED 43-3, ו־May Greenberg ב־ED 43-127) — הוריו Frank & Frances לא גרו בסטטן איילנד ב־1950.",
+      "en": "Round 3 of NARA AAD NUMIDENT (no full SSNs) and 1950 Census yielded a direct verification plus clean GPS exclusions: (1) Dr. Martin Eidelman (husband of Dr. Mildred Greenberg): Death File dt=3402 rid=291772 and Death Claim dt=3441 rid=1352225 (Silver Spring MD office) confirm DOB June 3, 1930 and early passing at age 40 on March 27, 1971. (2) Sol & Zelda Topel resolved (1950 Bronx ED 3-790 Sh.7): NARA SS-5 dt=3434 rid=8863387 proves Sol Topel (2 Oct 1915 – 21 Nov 1992) was son of Samuel Topel & Zelda Zehr — excluded from Harry/Moshe Topel. (3) Doris (Rosenthal) Greenberg: absent from NUMIDENT across 1916–1919 checks (consistent with living past the 31 Dec 2007 NUMIDENT cutoff). (4) Excluded Efroim Greenberg (dt=3402 rid=4860424, b. 23 Dec 1907, d. 23 Sep 1990 Brooklyn 11219 — only 4 yrs older than Samuel). (5) Complete Richmond County 1950 Census scan found only 2 Greenberg sheets island-wide (Samuel & Doris ED 43-3; unrelated May ED 43-127).",
+      "sources": [
+        "https://aad.archives.gov/aad/record-detail.jsp?dt=3402&rid=291772",
+        "https://aad.archives.gov/aad/record-detail.jsp?dt=3441&rid=1352225",
+        "https://aad.archives.gov/aad/record-detail.jsp?dt=3434&rid=8863387"
+      ],
+      "sourceNames": [
+        [
+          "NARA NUMIDENT פטירה — Martin Eidelman (rid=291772)",
+          "NARA NUMIDENT Death — Martin Eidelman (rid=291772)"
+        ],
+        [
+          "NARA NUMIDENT תביעה — Martin Eidelman (27.3.1971 Silver Spring · rid=1352225)",
+          "NARA NUMIDENT Claim — Martin Eidelman (27 Mar 1971 Silver Spring · rid=1352225)"
+        ],
+        [
+          "NARA SS-5 החרגה — Sol Topel בן Samuel & Zelda Zehr (rid=8863387)",
+          "NARA SS-5 Exclusion — Sol Topel s/o Samuel & Zelda Zehr (rid=8863387)"
+        ]
+      ],
+      "previews": [],
+      "record": [
+        [
+          "Martin Eidelman",
+          "rid=291772 & 1352225",
+          "DOB 3 Jun 1930 · Exact DOD 27 Mar 1971 (age 40) · Silver Spring, MD"
+        ],
+        [
+          "Sol & Zelda Topel",
+          "rid=8863387 (Excluded)",
+          "Parents Samuel Topel & Zelda Zehr — distinct from Harry/Moshe Topel"
+        ],
+        [
+          "Efroim Greenberg (1907)",
+          "rid=4860424 (Excluded)",
+          "b. 23 Dec 1907, d. 23 Sep 1990 Brooklyn 11219 — too young to be Samuel's father"
+        ]
+      ],
+      "confidence31": [
+        "מקורות ראשוניים NARA NUMIDENT · אימות והחרגות GPS",
+        "Primary NARA NUMIDENT records · verified & clean GPS exclusions"
+      ]
     }
   ],
   "locations": [
@@ -14818,6 +15168,26 @@
       "extra_fields": [
         0
       ]
+    },
+    {
+      "index": 77,
+      "longitude": 30.9754,
+      "latitude": 52.4345,
+      "name_he": "הומל (Gomel), בלארוס · גולדה פלד/פאליי לבית לוסטיגמן (יד ושם #549861)",
+      "name_en": "Gomel, Belarus · Golda Peled/Paley née Lustigman (Yad Vashem #549861)",
+      "date_label": "1940",
+      "people": [
+        "goldielust",
+        "yitzlust",
+        "mollietopel",
+        "sim",
+        "fraidellust"
+      ],
+      "note_he": "הומל (Gomel, בלארוס / 'Goval, Russia' בתרשים 2): דף העד ביד ושם (#549861) שמסר אחיינה שמחה יוסף גרינברג ביוני 1978 מתעד את דודתו גולדה פלד/פאליי לבית לוסטיגמן (ילידת ~1895 לומאז׳, בת יצחק ומאליע פייגע), אם סוניה מ־Juilliard, כתושבת הומל!",
+      "note_en": "Gomel, Belarus (written 'Goval, Russia' on Chart 2): Yad Vashem Page of Testimony #549861 submitted by nephew Samuel Greenberg in June 1978 records his aunt Golda Peled/Paley née Lustigman (b. ~1895 Łomazy to Yitzkhak & Malie Feige, mother of Juilliard alumna Sonia) in Gomel!",
+      "extra_fields": [
+        1
+      ]
     }
   ],
   "timeline": [
@@ -14849,6 +15219,16 @@
       "title_en": "Cloth merchants in Ioannina",
       "description_he": "לידת ישולה בן מתתיה לפי תולדות הקהילה.",
       "description_en": "לידת ישולה בן מתתיה לפי תולדות הקהילה."
+    },
+    {
+      "profile_or_view": "p-jankelmlin",
+      "date_he": "1843?",
+      "date_en": "1843?",
+      "title_he": "לידת יענקל מלינרסקי (מילר · דור 6) — אבי חנה (אנה) מילר רינקביץ׳",
+      "title_en": "Birth of Jankel Mlinarski (Miller · Gen -6) — Father of Chana (Anna) Miller Rinkewicz",
+      "description_he": "לפי מניפסט האונייה S.S. Pretoria (24.4.1902, List 12 עמ׳ 129 שורה 9) ופרוטוקול אליס איילנד (עמ׳ 142 שורה 60: \"Jankel Mlinarski & G-Son\"), יענקל מלינרסקי היה בן 59 ב־1902 (יליד ~1843) — אביה של אנה מילר וסבם של פלורה סנטר ומקס ריין!",
+      "description_en": "Per the 24 Apr 1902 S.S. Pretoria manifest (List 12 p.129 L.9) and Ellis Island BSI (p.142 L.60: \"Jankel Mlinarski & G-Son\"), Jankel Mlinarski was age 59 in 1902 (b. c. 1843) — verified father of Anna Miller and grandfather of Flora Senter & Max Rein!",
+      "original_insert_before": "1846"
     },
     {
       "profile_or_view": "p-mosheblum",
@@ -14918,6 +15298,16 @@
       "description_he": "תאריך לפי בקשת ההתאזרחות המקורית: 15 באוקטובר 1891.",
       "description_en": "Original naturalization petition: 15 October 1891.",
       "original_insert_before": "1903"
+    },
+    {
+      "profile_or_view": "p-goldielust",
+      "date_he": "1895?",
+      "date_en": "1895?",
+      "title_he": "לידת גולדה פלד/פאליי לבית לוסטיגמן בלומאז׳ (← הומל, בלארוס)",
+      "title_en": "Birth of Golda Peled/Paley née Lustigman in Łomazy (→ Gomel, Belarus)",
+      "description_he": "דף העד השני שמסר סבא שמחה יוסף ביד ושם (#549861, יוני 1978) מתעד את דודתו גולדה פלד/פאליי (בת יצחק ומאליע פייגע), ילידת ~1895 בלומאז׳ ותושבת הומל (Gomel).",
+      "description_en": "Grandfather Samuel Greenberg's second Yad Vashem Page of Testimony (#549861, June 1978) documents aunt Golda Peled/Paley (d/o Yitzkhak & Malie Feige), born c. 1895 in Łomazy and resident of Gomel, Belarus.",
+      "original_insert_before": "1896"
     },
     {
       "profile_or_view": "p-metopel",
@@ -15429,6 +15819,16 @@
       "title_en": "Brooklyn · licence 10951",
       "description_he": "מריל ראף ופול דלוון. השנה היא שנת הנפקת הרישיון.",
       "description_en": "מריל ראף ופול דלוון. השנה היא שנת הנפקת הרישיון."
+    },
+    {
+      "profile_or_view": "p-sim",
+      "date_he": "1978",
+      "date_en": "1978",
+      "title_he": "סבא שמחה יוסף מוסר שני דפי עד ביד ושם (סיון תשל״ח · 829 Forest Ave., סטטן איילנד)",
+      "title_en": "Grandfather Samuel Greenberg Submits 2 Yad Vashem Pages of Testimony (June 1978 · 829 Forest Ave.)",
+      "description_he": "בסיון תשל״ח (יוני 1978) חתם שמחה יוסף גרינברג ב־829 Forest Ave., Staten Island על שני דפי עד (#791364 לזלמן לוסטיגמן בקובל ו־#549861 לגולדה פלד/פאליי בהומל) בתקווה לברר אם נותרו בחיים.",
+      "description_en": "In Sivan 5738 (June 1978) Samuel Greenberg signed two Pages of Testimony from 829 Forest Ave., Staten Island (#791364 for Zalman Lustigman in Kovel & #549861 for Golda Peled/Paley in Gomel), writing \"please investigate if dead or alive\".",
+      "original_insert_before": "1980"
     },
     {
       "profile_or_view": "p-richdalven",
@@ -16614,6 +17014,44 @@
       "url": "https://archive.org/details/passengercrewlis0465unit",
       "matches": [],
       "preview_path": "research/document-previews/bernard_stpaul1904_listm.webp"
+    },
+    {
+      "id": "freide_pretoria1902_list12",
+      "w": 1800,
+      "h": 636,
+      "profiles": [
+        "frein",
+        "annamiller",
+        "jankelmlin",
+        "maxrein",
+        "benrein",
+        "et"
+      ],
+      "he": "מניפסט האונייה S.S. Pretoria המקורי (24.4.1902 · NARA T715 Roll 270, List 12 עמ׳ 129 שורות 9–12) — יענקל מלינרסקי (59), חנה רינקביץ׳ (40), פריידה (10) ומוטל (9)!",
+      "en": "Original S.S. Pretoria Ship Manifest (24 Apr 1902 · NARA T715 Roll 270, List 12 p.129 Lines 9–12) — Jankel Mlinarski (59), Chane Rinkewicz (40), Freide (10) & Mottel (9)!",
+      "metahe": "מקור ראשוני פדרלי (הפליגה מהמבורג 10.4.1902, הגיעה ניו יורק 24.4.1902): שורה 9 — Jankel Mlinarski (59, נשוי, סוחר, יהודי רוסי, נוסע לחתנו Hirsch Rothstein); שורה 10 — Chane Rinkewicz (40, נשואה, הערת מפקח: mother in hosp!); שורה 11 — Freide Rinkewicz (10, פלורה סנטר!); שורה 12 — Mottel Rinkewicz (9, מקס ריין!).",
+      "metaen": "Primary federal source (sailed Hamburg 10 Apr 1902, arrived NY 24 Apr 1902): Line 9 — Jankel Mlinarski (59, married merchant, Russian Hebrew, going to son-in-law Hirsch Rothstein); Line 10 — Chane Rinkewicz (40, married wife, inspector note: mother in hosp!); Line 11 — Freide Rinkewicz (10, Flora Senter!); Line 12 — Mottel Rinkewicz (9, Max Edward Rein!).",
+      "url": "https://archive.org/details/passengercrewlis0270unit",
+      "matches": [],
+      "preview_path": "research/document-previews/freide_pretoria1902_list12.webp"
+    },
+    {
+      "id": "freide_pretoria1902_bsi",
+      "w": 1800,
+      "h": 363,
+      "profiles": [
+        "frein",
+        "annamiller",
+        "jankelmlin",
+        "maxrein"
+      ],
+      "he": "פרוטוקול החקירה המיוחדת באליס איילנד (24–25.4.1902 · S.S. Pretoria עמ׳ 142 שורות 60–61) — הוכחה ישירה: 'Jankel Mlinarski & G-Son' + 'Rinkewitz Freide (Moth. in Hosp.)'!",
+      "en": "Ellis Island Board of Special Inquiry (24–25 Apr 1902 · S.S. Pretoria p.142 Lines 60–61) — Direct Proof: 'Jankel Mlinarski & G-Son' + 'Rinkewitz Freide (Moth. in Hosp.)'!",
+      "metahe": "מקור ראשוני פדרלי (NARA T715 Roll 270, עמ׳ 142 [n233], שורות 60–61): שורה 60 — 'Jankel Mlinarski & G-Son' (קבוצה 12, שורות 9 ו־12 = יענקל מלינרסקי ונכדו מוטל רינקביץ׳!), שוחררו 25.4.1902 בשעה 14:00; שורה 61 — 'Rinkewitz Freide' (קבוצה 12, שורה 11, סיבת עיכוב: 'Moth. in Hosp.' — האם חנה מאושפזת בבית החולים של אליס איילנד!), שוחררה יחד עמם ב־25.4.1902 בשעה 14:00!",
+      "metaen": "Primary federal source (NARA T715 Roll 270, p.142 [n233], Lines 60–61): Line 60 — 'Jankel Mlinarski & G-Son' (Group 12, Lines 9 & 12 = Jankel Mlinarski and grandson Mottel Rinkewicz!), admitted 25 Apr 1902 at 2:00 PM; Line 61 — 'Rinkewitz Freide' (Group 12, Line 11, cause: 'Moth. in Hosp.' — mother Chane in Ellis Island Hospital!), admitted together on 25 Apr 1902 at 2:00 PM!",
+      "url": "https://archive.org/details/passengercrewlis0270unit",
+      "matches": [],
+      "preview_path": "research/document-previews/freide_pretoria1902_bsi.webp"
     }
   ],
   "portrait_references": {

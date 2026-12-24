@@ -1042,5 +1042,43 @@
     "url": "https://archive.org/details/passengercrewlis0465unit",
     "matches": [],
     "preview_path": "research/document-previews/bernard_stpaul1904_listm.webp"
+  },
+  {
+    "id": "freide_pretoria1902_list12",
+    "w": 1800,
+    "h": 636,
+    "profiles": [
+      "frein",
+      "annamiller",
+      "jankelmlin",
+      "maxrein",
+      "benrein",
+      "et"
+    ],
+    "he": "מניפסט האונייה S.S. Pretoria המקורי (24.4.1902 · NARA T715 Roll 270, List 12 עמ׳ 129 שורות 9–12) — יענקל מלינרסקי (59), חנה רינקביץ׳ (40), פריידה (10) ומוטל (9)!",
+    "en": "Original S.S. Pretoria Ship Manifest (24 Apr 1902 · NARA T715 Roll 270, List 12 p.129 Lines 9–12) — Jankel Mlinarski (59), Chane Rinkewicz (40), Freide (10) & Mottel (9)!",
+    "metahe": "מקור ראשוני פדרלי (הפליגה מהמבורג 10.4.1902, הגיעה ניו יורק 24.4.1902): שורה 9 — Jankel Mlinarski (59, נשוי, סוחר, יהודי רוסי, נוסע לחתנו Hirsch Rothstein); שורה 10 — Chane Rinkewicz (40, נשואה, הערת מפקח: mother in hosp!); שורה 11 — Freide Rinkewicz (10, פלורה סנטר!); שורה 12 — Mottel Rinkewicz (9, מקס ריין!).",
+    "metaen": "Primary federal source (sailed Hamburg 10 Apr 1902, arrived NY 24 Apr 1902): Line 9 — Jankel Mlinarski (59, married merchant, Russian Hebrew, going to son-in-law Hirsch Rothstein); Line 10 — Chane Rinkewicz (40, married wife, inspector note: mother in hosp!); Line 11 — Freide Rinkewicz (10, Flora Senter!); Line 12 — Mottel Rinkewicz (9, Max Edward Rein!).",
+    "url": "https://archive.org/details/passengercrewlis0270unit",
+    "matches": [],
+    "preview_path": "research/document-previews/freide_pretoria1902_list12.webp"
+  },
+  {
+    "id": "freide_pretoria1902_bsi",
+    "w": 1800,
+    "h": 363,
+    "profiles": [
+      "frein",
+      "annamiller",
+      "jankelmlin",
+      "maxrein"
+    ],
+    "he": "פרוטוקול החקירה המיוחדת באליס איילנד (24–25.4.1902 · S.S. Pretoria עמ׳ 142 שורות 60–61) — הוכחה ישירה: 'Jankel Mlinarski & G-Son' + 'Rinkewitz Freide (Moth. in Hosp.)'!",
+    "en": "Ellis Island Board of Special Inquiry (24–25 Apr 1902 · S.S. Pretoria p.142 Lines 60–61) — Direct Proof: 'Jankel Mlinarski & G-Son' + 'Rinkewitz Freide (Moth. in Hosp.)'!",
+    "metahe": "מקור ראשוני פדרלי (NARA T715 Roll 270, עמ׳ 142 [n233], שורות 60–61): שורה 60 — 'Jankel Mlinarski & G-Son' (קבוצה 12, שורות 9 ו־12 = יענקל מלינרסקי ונכדו מוטל רינקביץ׳!), שוחררו 25.4.1902 בשעה 14:00; שורה 61 — 'Rinkewitz Freide' (קבוצה 12, שורה 11, סיבת עיכוב: 'Moth. in Hosp.' — האם חנה מאושפזת בבית החולים של אליס איילנד!), שוחררה יחד עמם ב־25.4.1902 בשעה 14:00!",
+    "metaen": "Primary federal source (NARA T715 Roll 270, p.142 [n233], Lines 60–61): Line 60 — 'Jankel Mlinarski & G-Son' (Group 12, Lines 9 & 12 = Jankel Mlinarski and grandson Mottel Rinkewicz!), admitted 25 Apr 1902 at 2:00 PM; Line 61 — 'Rinkewitz Freide' (Group 12, Line 11, cause: 'Moth. in Hosp.' — mother Chane in Ellis Island Hospital!), admitted together on 25 Apr 1902 at 2:00 PM!",
+    "url": "https://archive.org/details/passengercrewlis0270unit",
+    "matches": [],
+    "preview_path": "research/document-previews/freide_pretoria1902_bsi.webp"
   }
 ]
