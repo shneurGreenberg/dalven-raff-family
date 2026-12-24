@@ -1,0 +1,1028 @@
+[
+  {
+    "index": 0,
+    "longitude": 20.85,
+    "latitude": 39.67,
+    "name_he": "יואנינה",
+    "name_en": "Ioannina",
+    "date_label": "1865",
+    "people": [
+      "jes",
+      "rg",
+      "c5",
+      "ster"
+    ],
+    "note_he": "ישולה ורחל נישאו בעיר. בין בנותיהם היו דינה ואסתר.",
+    "note_en": "Jesoula and Rachel married here. Dinah and Esther were among their daughters.",
+    "extra_fields": []
+  },
+  {
+    "index": 1,
+    "longitude": 20.75,
+    "latitude": 38.96,
+    "name_he": "פרבזה",
+    "name_en": "Preveza",
+    "date_label": "1904*",
+    "people": [
+      "rae",
+      "old"
+    ],
+    "note_he": "רחל דליאן נולדה כאן. הביוגרפיה מציינת 1904 ועץ משתמשים מציין 1903.",
+    "note_en": "Rachel Dalian was born here. Her biography gives 1904, a user tree gives 1903.",
+    "extra_fields": []
+  },
+  {
+    "index": 2,
+    "longitude": -1.62,
+    "latitude": 49.64,
+    "name_he": "שרבור",
+    "name_en": "Cherbourg",
+    "date_label": "25.11.1903",
+    "people": [
+      "c9",
+      "c7",
+      "w7"
+    ],
+    "note_he": "נמל היציאה של מולטקה לפי רשימת הנוסעים. הזיהוי המשפחתי סביר.",
+    "note_en": "Port of departure on the Moltke passenger list. The family match is probable.",
+    "extra_fields": []
+  },
+  {
+    "index": 3,
+    "longitude": -74,
+    "latitude": 40.71,
+    "name_he": "ניו יורק",
+    "name_en": "New York",
+    "date_label": "12.1903",
+    "people": [
+      "c9",
+      "c7"
+    ],
+    "note_he": "רשימת מולטקה מתעדת הגעה בדצמבר. ראו בכרטיס את שמות הנוסעים והפער בגיל.",
+    "note_en": "The manifest records a December arrival. The profile details the names and age discrepancy.",
+    "extra_fields": []
+  },
+  {
+    "index": 4,
+    "longitude": -73.69,
+    "latitude": 40.83,
+    "name_he": "פורט וושינגטון",
+    "name_en": "Port Washington",
+    "date_label": "1938",
+    "people": [
+      "mey",
+      "ann",
+      "cal",
+      "av"
+    ],
+    "note_he": "מדריך העסקים מתעד את החנות ברחוב מיין 107. מספר הבית ברחוב בייוויו שנוי במחלוקת.",
+    "note_en": "The directory lists the shop at 107 Main Street. The Bayview house number remains unresolved.",
+    "extra_fields": []
+  },
+  {
+    "index": 5,
+    "longitude": 23.73,
+    "latitude": 37.98,
+    "name_he": "אתונה",
+    "name_en": "Athens",
+    "date_label": "1941–1944",
+    "people": [
+      "bim",
+      "c5"
+    ],
+    "note_he": "לפי החוברת המשפחתית בימבו שרדה במסתור באתונה. תקופת המלחמה מסומנת בקירוב.",
+    "note_en": "The community booklet says Bimbo survived in hiding in Athens. The wartime period is approximate.",
+    "extra_fields": []
+  },
+  {
+    "index": 6,
+    "longitude": -73.95,
+    "latitude": 40.65,
+    "name_he": "ברוקלין",
+    "name_en": "Brooklyn",
+    "date_label": "1973",
+    "people": [
+      "mi",
+      "is"
+    ],
+    "note_he": "רישיון הנישואים של מריל ופול מופיע במפתח העירוני במספר 10951.",
+    "note_en": "The municipal index lists Meryl and Paul under marriage licence 10951.",
+    "extra_fields": []
+  },
+  {
+    "index": 7,
+    "longitude": 34.89,
+    "latitude": 31.95,
+    "name_he": "לוד",
+    "name_en": "Lod",
+    "date_label": "2003",
+    "people": [
+      "mo"
+    ],
+    "note_he": "עיר מגוריו של משה יצחק על פי הודעת הפטירה.",
+    "note_en": "Moshe Yitzchak’s home city according to the death notice.",
+    "extra_fields": []
+  },
+  {
+    "index": 8,
+    "longitude": 35.21,
+    "latitude": 31.78,
+    "name_he": "ירושלים",
+    "name_en": "Jerusalem",
+    "date_label": "2003",
+    "people": [
+      "mo"
+    ],
+    "note_he": "יעד מסע הלוויה היה הר המנוחות. החלקה טרם אומתה.",
+    "note_en": "The funeral procession headed to Har HaMenuchot. The plot is unverified.",
+    "extra_fields": []
+  },
+  {
+    "index": 9,
+    "longitude": 21.735,
+    "latitude": 38.25,
+    "name_he": "פטרס",
+    "name_en": "Patras",
+    "date_label": "?",
+    "people": [
+      "rae"
+    ],
+    "note_he": "עדות מראיון ב־1991. שנת ההפלגה אינה ידועה.",
+    "note_en": "Interview recorded in 1991. Sailing year unknown.",
+    "extra_fields": []
+  },
+  {
+    "index": 10,
+    "longitude": 23.91,
+    "latitude": 54.9,
+    "name_he": "אזור קובנה",
+    "name_en": "Kovno region",
+    "date_label": "≈1880",
+    "people": [
+      "mey"
+    ],
+    "note_he": "סימון אזורי בלבד. כפר הלידה אינו ידוע.",
+    "note_en": "Regional marker only. Birth village unknown.",
+    "extra_fields": []
+  },
+  {
+    "index": 11,
+    "longitude": -74.07,
+    "latitude": 40.94,
+    "name_he": "פראמוס",
+    "name_en": "Paramus",
+    "date_label": "1975 · 2018",
+    "people": [
+      "ch",
+      "ro",
+      "is"
+    ],
+    "note_he": "צ׳רלס ורעייתו מופיעים ברשימת המייסדים של המרכז היהודי. ישראל זכר את ילדותו באזור. שנת ההצטרפות אינה ידועה.",
+    "note_en": "The Jewish center lists Charles and his wife among its founders. Israel remembered growing up nearby. Their joining year is unknown.",
+    "extra_fields": [
+      0
+    ]
+  },
+  {
+    "index": 12,
+    "longitude": -74.01,
+    "latitude": 40.575,
+    "name_he": "סיגייט",
+    "name_en": "Sea Gate",
+    "date_label": "1940 · 1951–",
+    "people": [
+      "mi",
+      "av",
+      "et",
+      "bsenter",
+      "frein"
+    ],
+    "note_he": "מרים גדלה כאן. המשפחה זכרה את המעבר מדירה בקראון הייטס לבית מרווח ליד הים. מפקד 1940 זיהה את ברנרד ופלורה עם בתם אוולין ב־3815 Cypress Avenue. הסמן מייצג את השכונה.",
+    "note_en": "Miriam grew up here. Her family recalled moving from a Crown Heights apartment to a larger home by the sea. The 1940 census records Bernard, Flora and daughter Evelyn at 3815 Cypress Avenue. The marker locates the neighborhood.",
+    "extra_fields": [
+      1
+    ]
+  },
+  {
+    "index": 13,
+    "longitude": -73.985,
+    "latitude": 40.717,
+    "name_he": "לואר איסט סייד",
+    "name_en": "Lower East Side",
+    "date_label": "1913",
+    "people": [
+      "ch",
+      "c0"
+    ],
+    "note_he": "צ׳רלס שמע יוונית בבית, אנגלית בבית הספר ויידיש בלימודי היהדות. מתתיה התיישב בשכונה אחרי שהיגר ב־1913.",
+    "note_en": "Charles heard Greek at home, English at school and Yiddish in religious classes. Matathia settled here after emigrating in 1913.",
+    "extra_fields": [
+      1
+    ]
+  },
+  {
+    "index": 14,
+    "longitude": -73.95,
+    "latitude": 40.67,
+    "name_he": "קראון הייטס",
+    "name_en": "Crown Heights",
+    "date_label": "—",
+    "people": [
+      "mi",
+      "av",
+      "est"
+    ],
+    "note_he": "זיכרונות על אירוח בשבת, על בית המשפחה ועל השידוך של ישראל ומרים.",
+    "note_en": "Memories of Sabbath guests, the family home and the introduction of Israel and Miriam.",
+    "extra_fields": [
+      1
+    ]
+  },
+  {
+    "index": 15,
+    "longitude": -73.87,
+    "latitude": 40.85,
+    "name_he": "הברונקס",
+    "name_en": "The Bronx",
+    "date_label": "—",
+    "people": [
+      "c0",
+      "c1"
+    ],
+    "note_he": "שני ענפים מיואנינה התיישבו ברובע אחרי תחנות אחרות בניו יורק.",
+    "note_en": "Two branches from Ioannina settled in the borough after living elsewhere in New York.",
+    "extra_fields": [
+      1
+    ]
+  },
+  {
+    "index": 16,
+    "longitude": -71.06,
+    "latitude": 42.36,
+    "name_he": "בוסטון",
+    "name_en": "Boston",
+    "date_label": "—",
+    "people": [
+      "lo"
+    ],
+    "note_he": "אסתר סיפרה על מפגש עם אחי אביה ובניו. זוהי עדות לביקור בלבד.",
+    "note_en": "Esther recalled meeting her father’s brother and his sons. This documents a visit only.",
+    "extra_fields": [
+      1
+    ]
+  },
+  {
+    "index": 17,
+    "longitude": 30.73,
+    "latitude": 46.48,
+    "name_he": "אזור אודסה",
+    "name_en": "Odesa region",
+    "date_label": "—",
+    "people": [
+      "rw",
+      "ro"
+    ],
+    "note_he": "לפי זיכרונות ישראל, סבתו רחל הגיעה לאמריקה בצעירותה מאזור אודסה. יישוב הלידה לא ידוע.",
+    "note_en": "Israel remembered his grandmother Rachel coming to America from the Odesa region as a young woman. Her birthplace is unknown.",
+    "extra_fields": [
+      1
+    ]
+  },
+  {
+    "index": 18,
+    "longitude": 28.6,
+    "latitude": 44.3,
+    "name_he": "חוף הים השחור ברומניה",
+    "name_en": "Romanian Black Sea coast",
+    "date_label": "—",
+    "people": [
+      "wei",
+      "ro"
+    ],
+    "note_he": "לפי המסורת לייב הביא מרומניה ידע בגידול גפנים. הסמן מייצג רצועת חוף שלמה.",
+    "note_en": "Leib reportedly brought knowledge of viticulture from Romania. The marker represents the coastal region.",
+    "extra_fields": [
+      1
+    ]
+  },
+  {
+    "index": 19,
+    "longitude": -76.9,
+    "latitude": 42.7,
+    "name_he": "אגמי האצבעות",
+    "name_en": "Finger Lakes",
+    "date_label": "—",
+    "people": [
+      "wei"
+    ],
+    "note_he": "סיפור היקב נשמר במשפחה. טרם אותרו רישומי בעלות או כרם מסוים.",
+    "note_en": "The winery survives in family memory. The vineyard and ownership records remain unidentified.",
+    "extra_fields": [
+      2
+    ]
+  },
+  {
+    "index": 20,
+    "longitude": 0.11,
+    "latitude": 49.49,
+    "name_he": "לה האבר",
+    "name_en": "Le Havre",
+    "date_label": "1906",
+    "people": [
+      "w9"
+    ],
+    "note_he": "לפי אתר המשפחה ספרנצה מאצה יצאה מנמל זה בדרכה לניו יורק.",
+    "note_en": "The family account places Speranza Matza at this port on her way to New York.",
+    "extra_fields": [
+      1
+    ]
+  },
+  {
+    "index": 21,
+    "longitude": 20.99,
+    "latitude": 39.16,
+    "name_he": "ארטה",
+    "name_en": "Arta",
+    "date_label": "1881",
+    "people": [
+      "old"
+    ],
+    "note_he": "הגירה אזורית לפרבזה בעקבות שינוי הגבול. זהו כיוון לחיפוש הורי ישראל דליאן בלבד.",
+    "note_en": "Regional migration to Preveza after a border change makes this a lead for Israel Dalian’s parents only.",
+    "extra_fields": [
+      2
+    ]
+  },
+  {
+    "index": 22,
+    "longitude": 19.92,
+    "latitude": 39.62,
+    "name_he": "קורפו",
+    "name_en": "Corfu",
+    "date_label": "1881",
+    "people": [
+      "old"
+    ],
+    "note_he": "קהילה שממנה הגיעו יהודים לפרבזה. אין עדיין ראיה למגורי המשפחה באי.",
+    "note_en": "A source of migration to Preveza. No family residence on this island has been established.",
+    "extra_fields": [
+      2
+    ]
+  },
+  {
+    "index": 23,
+    "longitude": 34.85,
+    "latitude": 31.99,
+    "name_he": "כפר חב״ד",
+    "name_en": "Kfar Chabad",
+    "date_label": "—",
+    "people": [
+      "a",
+      "est"
+    ],
+    "note_he": "המשפחה מתארת את תקופת הקליטה בארץ ואת הלימודים בכפר.",
+    "note_en": "Family accounts describe settling in Israel and studying in the village.",
+    "extra_fields": [
+      1
+    ]
+  },
+  {
+    "index": 24,
+    "longitude": 35.14,
+    "latitude": 32.16,
+    "name_he": "עמנואל",
+    "name_en": "Immanuel",
+    "date_label": "—",
+    "people": [
+      "is",
+      "mi",
+      "a",
+      "f"
+    ],
+    "note_he": "זיכרונות על השנים שאחרי העלייה ועל חיי המשפחה ביישוב.",
+    "note_en": "Family memories of community life in the years after immigration.",
+    "extra_fields": [
+      1
+    ]
+  },
+  {
+    "index": 25,
+    "longitude": 34.99,
+    "latitude": 31.75,
+    "name_he": "בית שמש",
+    "name_en": "Beit Shemesh",
+    "date_label": "—",
+    "people": [
+      "a",
+      "f"
+    ],
+    "note_he": "תחנה בסיפור משפחת גרינברג אחרי עמנואל.",
+    "note_en": "A chapter in the Greenberg family story after Immanuel.",
+    "extra_fields": [
+      1
+    ]
+  },
+  {
+    "index": 26,
+    "longitude": 35.32,
+    "latitude": 32.7,
+    "name_he": "נוף הגליל",
+    "name_en": "Nof HaGalil",
+    "date_label": "—",
+    "people": [
+      "elk",
+      "rk"
+    ],
+    "note_he": "נצרת עילית בשם הקודם. המשפחה תיארה את היציאה מירושלים לשליחות.",
+    "note_en": "Formerly Nazareth Illit. The family recalled leaving Jerusalem for community work.",
+    "extra_fields": [
+      1
+    ]
+  },
+  {
+    "index": 27,
+    "longitude": 37.62,
+    "latitude": 55.75,
+    "name_he": "מוסקבה",
+    "name_en": "Moscow",
+    "date_label": "—",
+    "people": [
+      "dev",
+      "yk"
+    ],
+    "note_he": "פרק בשליחות המשפחתית המתואר בעבודת השורשים.",
+    "note_en": "A chapter of family community service described in the roots project.",
+    "extra_fields": [
+      1
+    ]
+  },
+  {
+    "index": 28,
+    "longitude": 21.01,
+    "latitude": 52.23,
+    "name_he": "ורשה",
+    "name_en": "Warsaw",
+    "date_label": "—",
+    "people": [
+      "it"
+    ],
+    "note_he": "לפי עדות בתו, איתמר בקרמן עלה מוורשה לירושלים.",
+    "note_en": "According to his daughter, Itamar Beckerman moved from Warsaw to Jerusalem.",
+    "extra_fields": [
+      1
+    ]
+  },
+  {
+    "index": 29,
+    "longitude": -1.6,
+    "latitude": 52.6,
+    "name_he": "אנגליה",
+    "name_en": "England",
+    "date_label": "—",
+    "people": [
+      "pr"
+    ],
+    "note_he": "אסתר פרומעט עלתה מאנגליה. העיר אינה ידועה.",
+    "note_en": "Esther Frumet came from England. The town remains unknown.",
+    "extra_fields": [
+      1
+    ]
+  },
+  {
+    "index": 30,
+    "longitude": 19.4,
+    "latitude": 47.1,
+    "name_he": "הונגריה",
+    "name_en": "Hungary",
+    "date_label": "—",
+    "people": [
+      "alt"
+    ],
+    "note_he": "ארץ המוצא לפי עדות משפחתית. המיקום משוער ברמת המדינה.",
+    "note_en": "Country of origin according to family testimony. Country-level marker only.",
+    "extra_fields": [
+      1
+    ]
+  },
+  {
+    "index": 31,
+    "longitude": 35.5,
+    "latitude": 32.97,
+    "name_he": "צפת",
+    "name_en": "Safed",
+    "date_label": "—",
+    "people": [
+      "pe",
+      "tzvi"
+    ],
+    "note_he": "זיקה של משפחת חיה פערקא לעיר לפי הזיכרון המשפחתי.",
+    "note_en": "Family memory links Chaya Perka’s family to the city.",
+    "extra_fields": [
+      1
+    ]
+  },
+  {
+    "index": 32,
+    "longitude": 35.1,
+    "latitude": 31.53,
+    "name_he": "חברון",
+    "name_en": "Hebron",
+    "date_label": "—",
+    "people": [
+      "pe"
+    ],
+    "note_he": "המשפחה מספרת על שורשים בחברון. חסרה רשומה מזהה.",
+    "note_en": "The family recalls roots in Hebron. No identifying record has been found.",
+    "extra_fields": [
+      1
+    ]
+  },
+  {
+    "index": 33,
+    "longitude": 34.86,
+    "latitude": 32.32,
+    "name_he": "נתניה",
+    "name_en": "Netanya",
+    "date_label": "—",
+    "people": [
+      "yk"
+    ],
+    "note_he": "העיר נזכרת בסיפור משפחת קעניג בעבודת השורשים.",
+    "note_en": "The city appears in the Koenig family history in the roots project.",
+    "extra_fields": [
+      1
+    ]
+  },
+  {
+    "index": 34,
+    "longitude": -73.97,
+    "latitude": 40.78,
+    "name_he": "מנהטן",
+    "name_en": "Manhattan",
+    "date_label": "1908 · 1945",
+    "people": [
+      "c9",
+      "w9",
+      "is",
+      "c4"
+    ],
+    "note_he": "חותמת מאוקטובר 1908 על מסמך הנישואים של אליאס וספרנצה. ישראל סיפר שנולד ברובע בדצמבר 1945.",
+    "note_en": "An October 1908 stamp on Elias and Speranza’s marriage document. Israel recalled being born in the borough in December 1945.",
+    "extra_fields": [
+      0
+    ]
+  },
+  {
+    "index": 35,
+    "longitude": -73.89,
+    "latitude": 40.69,
+    "name_he": "מאונט כרמל, קווינס",
+    "name_en": "Mount Carmel, Queens",
+    "date_label": "1928 · 1962",
+    "people": [
+      "ster",
+      "joe"
+    ],
+    "note_he": "במפתח הקבורה אסתר ויוסף דלוון מופיעים במספרי חלקה עוקבים. הקרבה בין הקברים אינה הוכחת קרבה משפחתית.",
+    "note_en": "The burial index lists Esther and Joseph Dalven in consecutive plots. Proximity does not prove kinship.",
+    "extra_fields": [
+      0
+    ]
+  },
+  {
+    "index": 36,
+    "longitude": -73.83,
+    "latitude": 40.76,
+    "name_he": "פלאשינג, קווינס",
+    "name_en": "Flushing, Queens",
+    "date_label": "1952–1954",
+    "people": [
+      "cal"
+    ],
+    "note_he": "עלון בוגרי המשפטים מציין שקלמן ואתל ראף עבדו יחד בפלאשינג; פרוטוקול בית המשפט העליון מציין את קלמן מפלאשינג בשנת 1954.",
+    "note_en": "The alumni bulletin places Calvin and Ethel’s legal practice in Flushing; the Supreme Court journal lists Calvin of Flushing in 1954.",
+    "extra_fields": [
+      0
+    ]
+  },
+  {
+    "index": 37,
+    "longitude": -106.65,
+    "latitude": 35.08,
+    "name_he": "אלבקרקי, ניו מקסיקו",
+    "name_en": "Albuquerque, New Mexico",
+    "date_label": "1992–2000",
+    "people": [
+      "av",
+      "et"
+    ],
+    "note_he": "כתבת הפטירה מאמתת שאוולין עברה לאלבקרקי ב־1992 ושם נערכה הלווייתה; תעתיק Fairview מציין אותה ואת אברהם בחלקה 66-19. מקום פטירת אברהם עצמו לא נקבע.",
+    "note_en": "The obituary confirms Evelyn moved to Albuquerque in 1992 and her funeral was there; Fairview transcription lists her and Abram in plot 66-19. Abram’s exact death location is not established.",
+    "extra_fields": [
+      0
+    ]
+  },
+  {
+    "index": 38,
+    "longitude": -73.985,
+    "latitude": 40.724,
+    "name_he": "איסט וילג׳, מנהטן · ליד Avenue A?",
+    "name_en": "East Village, Manhattan · Avenue A?",
+    "date_label": "1915?",
+    "people": [
+      "wei",
+      "ro",
+      "rw"
+    ],
+    "note_he": "מדריך 1915 מתאר Louis Weissman סוחר יין ב־3 Avenue A ומגורים ב־92 First Avenue. השם והעיסוק מתאימים לרמז המשפחתי אך טרם זוהה כאבי רוז. הסמן מייצג את האזור בקירוב.",
+    "note_en": "The 1915 directory lists Louis Weissman, wine merchant, 3 Avenue A and home 92 First Ave. This aligns with family testimony, but he is not yet identified as Rose’s father. Marker is approximate.",
+    "extra_fields": [
+      2
+    ]
+  },
+  {
+    "index": 39,
+    "longitude": -74.0275898,
+    "latitude": 40.6226671,
+    "name_he": "חנות B. Senter · ביי רידג׳",
+    "name_en": "B. Senter storefront · Bay Ridge",
+    "date_label": "1938–1941",
+    "people": [
+      "bsenter",
+      "av",
+      "et",
+      "mi"
+    ],
+    "note_he": "מדריכי טלפון, תצלום מס ונתוני מגרש עירוניים מזהים את חנות B. Senter ב־419 רחוב 86 בברוקלין. בתצלום המקורי משנות 1939–1941 שלט B SENTER ומספר מגרש 6035–72. נתוני PLUTO העירוניים מאשרים כתובת וקואורדינטות. כתבת הפטירה של אוולין מתארת את העסק המשפחתי שניהלה עם אברהם למשך 30 שנה. ניתן לפתוח את התצלום ההיסטורי במקור החיצוני; לא מועתק לכאן ללא אימות הרשאה.",
+    "note_en": "Telephone directories, a tax photograph and municipal parcel data identify B. Senter at 419 86th Street in Brooklyn. A 1939–1941 tax photograph shows the B SENTER storefront and parcel 6035–72. The city PLUTO dataset confirms the address and coordinates. Evelyn’s obituary describes the family business she ran with Abram for 30 years. Open the historical photograph at its external source; the image is not rehosted without verified permission.",
+    "extra_fields": [
+      2
+    ]
+  },
+  {
+    "index": 40,
+    "longitude": 24.33754,
+    "latitude": 55.93583,
+    "name_he": "פומפנאי? · ליטא",
+    "name_en": "Pumpėnai? · Lithuania",
+    "date_label": "1932?",
+    "people": [
+      "mey",
+      "smr",
+      "hne"
+    ],
+    "note_he": "רישום פטירה מתעתיק פומבי מציין שמערעל רפאלוביץ מהעיירה, שמו עשוי להתאים לאבי מאיר. אין עדיין מסמך הקושר אותו למאיר.",
+    "note_en": "Public death-register transcription identifies a Smerelis Rafalovich of this town as a compelling candidate for Meyer’s father, not yet linked.",
+    "extra_fields": [
+      2
+    ]
+  },
+  {
+    "index": 41,
+    "longitude": 19.60536,
+    "latitude": 51.90224,
+    "name_he": "סטריקוב? · פולין",
+    "name_en": "Stryków? · Poland",
+    "date_label": "1834?",
+    "people": [
+      "efkoen",
+      "kgm",
+      "kchaim",
+      "kwolf",
+      "kleah",
+      "kbr"
+    ],
+    "note_he": "מחקר יוחסין מציע עיירה זו כמוצא משפחת קעניג. מקור רשמי לציון הלידה טרם נמצא.",
+    "note_en": "A genealogy proposes this town as a Koenig family origin; birth records not yet verified.",
+    "extra_fields": [
+      2
+    ]
+  },
+  {
+    "index": 42,
+    "longitude": 19.456,
+    "latitude": 51.759,
+    "name_he": "לודז׳ · פולין",
+    "name_en": "Łódź · Poland",
+    "date_label": "1885?",
+    "people": [
+      "el0",
+      "efkoen",
+      "kgm"
+    ],
+    "note_he": "ביוגרפיה של ענף קעניג מקשרת את המשפחה ללודז׳; תאריך פטירת אפרים פישל מחכה לרישום המקורי.",
+    "note_en": "A Koenig branch biography associates the family with Łódź; Ephraim Fishel’s death date awaits an original record.",
+    "extra_fields": [
+      2
+    ]
+  },
+  {
+    "index": 43,
+    "longitude": 18.09102,
+    "latitude": 51.76109,
+    "name_he": "קאליש? · פולין",
+    "name_en": "Kalisz? · Poland",
+    "date_label": "המאה ה־19",
+    "people": [
+      "ah",
+      "slmos",
+      "sljac"
+    ],
+    "note_he": "קטלוג כתב יד מקשר את ר׳ משה סלוטקי לקאליש. קשריו בענף נתמכים במדריך קבורה ובספר אך טרם אומתו במסמך ראשוני.",
+    "note_en": "A manuscript catalogue associates Moshe Slotky with Kalisz. Family links remain provisional.",
+    "extra_fields": [
+      2
+    ]
+  },
+  {
+    "index": 44,
+    "longitude": 21.4584,
+    "latitude": 52.59278,
+    "name_he": "וישקוב · פולין",
+    "name_en": "Wyszków · Poland",
+    "date_label": "1871? · 1889?",
+    "people": [
+      "shwein",
+      "gitelwein",
+      "pr",
+      "hillelwein"
+    ],
+    "note_he": "ההיסטוריה המשפחתית מצביעה על לידה ונישואים בוישקוב. ספרי הכרזות נישואים 1889 שרדו.",
+    "note_en": "Descendant history points to birth and marriage in Wyszków; 1889 marriage banns survive.",
+    "extra_fields": [
+      2
+    ]
+  },
+  {
+    "index": 45,
+    "longitude": 22.97979,
+    "latitude": 53.84321,
+    "name_he": "אוגוסטוב · פולין (רוסיה אז)",
+    "name_en": "Augustów · Poland (then Russia)",
+    "date_label": "1891 · 1902",
+    "people": [
+      "frein",
+      "et",
+      "mi"
+    ],
+    "note_he": "פלורה מציינת במקור החתום את Augustov, Russia כמקום לידתה וכמקום מגוריה האחרון לפני הגירה.",
+    "note_en": "Flora’s signed original names Augustov, Russia as birthplace and last foreign residence.",
+    "extra_fields": [
+      0
+    ]
+  },
+  {
+    "index": 46,
+    "longitude": 9.9937,
+    "latitude": 53.5511,
+    "name_he": "המבורג · גרמניה",
+    "name_en": "Hamburg · Germany",
+    "date_label": "1902",
+    "people": [
+      "frein",
+      "et",
+      "mi"
+    ],
+    "note_he": "תיק ההתאזרחות ותעודת ההגעה מראים הגירה מגרמניה באונייה Pretoria.",
+    "note_en": "The naturalization file and arrival certificate record departure from Hamburg on Pretoria.",
+    "extra_fields": [
+      0
+    ]
+  },
+  {
+    "index": 47,
+    "longitude": 27.56,
+    "latitude": 53.9,
+    "name_he": "מינסק · בלארוס (רוסיה אז)",
+    "name_en": "Minsk · Belarus (then Russia)",
+    "date_label": "לפני 1904",
+    "people": [
+      "bsenter"
+    ],
+    "note_he": "בהצהרתו החתומה משנת 1922 ברנרד מציין את מינסק כמקום מגוריו האחרון מחוץ לארצות הברית.",
+    "note_en": "Bernard’s signed 1922 declaration names Minsk as his last foreign residence.",
+    "extra_fields": [
+      0
+    ]
+  },
+  {
+    "index": 48,
+    "longitude": 27.69,
+    "latitude": 53.42,
+    "name_he": "שאצק ליד מינסק? · בלארוס",
+    "name_en": "Shatsk near Minsk? · Belarus",
+    "date_label": "1885?",
+    "people": [
+      "bsenter"
+    ],
+    "note_he": "שני מסמכי ברנרד כותבים Shatzk/Schatzk, והצהרתו מזכירה מינסק. מפתח קהילות יהודיות מתאים לשאצק במחוז איגומן. זהו מועמד גאוגרפי חזק, לא רישום לידה מאומת.",
+    "note_en": "Both records spell Shatzk/Schatzk and the declaration names Minsk. The town of Shatsk in Igumen district is a strong geographical candidate, not a verified birth register match.",
+    "extra_fields": [
+      2
+    ]
+  },
+  {
+    "index": 49,
+    "longitude": -1.4,
+    "latitude": 50.9,
+    "name_he": "סאות׳המפטון · אנגליה",
+    "name_en": "Southampton · England",
+    "date_label": "23.05.1904",
+    "people": [
+      "bsenter"
+    ],
+    "note_he": "לפי בקשת ברנרד, יצא מנמל זה באונייה St Paul.",
+    "note_en": "Bernard’s petition records departure from this port on St Paul.",
+    "extra_fields": [
+      0
+    ]
+  },
+  {
+    "index": 50,
+    "longitude": -73.974,
+    "latitude": 40.646,
+    "name_he": "140 Ocean Parkway · ברוקלין",
+    "name_en": "140 Ocean Parkway · Brooklyn",
+    "date_label": "4.4.1950",
+    "people": [
+      "ch",
+      "ro",
+      "is"
+    ],
+    "note_he": "מפקד 1950 המקורי (ED 24-1696) מתעד את צ׳רלס (בן 39, סוכן ציוד משרדי), רוז (בת 39, בקטריולוגית במשרד הבריאות) ובנם פול איי (ישראל, בן 4) בדירה 2F.",
+    "note_en": "Original 1950 U.S. census (ED 24-1696) records Charles (39, stationery supply salesman), Rose (39, bacteriologist, Dept of Health) and son Paul I. (Israel, 4) in Apt 2F.",
+    "extra_fields": [
+      0
+    ]
+  },
+  {
+    "index": 51,
+    "longitude": -74.029,
+    "latitude": 40.622,
+    "name_he": "427 רחוב 86 · חנות B. Senter (1951)",
+    "name_en": "427 86th Street · B. Senter store (1951)",
+    "date_label": "1951",
+    "people": [
+      "bsenter",
+      "frein",
+      "av",
+      "et"
+    ],
+    "note_he": "מדריך הטלפון של ברוקלין 1951 מציג את חנות B. Senter (תכשיטים ואופטיקה, SHoreRd 5-3532) בכתובת 427 רחוב 86 — סמוך לכתובת 419 מ־1938–1941.",
+    "note_en": "The 1951 Brooklyn telephone directory lists B. Senter (jewelry & optician, SHoreRd 5-3532) at 427 86th Street — next to the 1938–1941 storefront at 419 86th St.",
+    "extra_fields": [
+      0
+    ]
+  },
+  {
+    "index": 52,
+    "longitude": -73.9873,
+    "latitude": 40.6143,
+    "name_he": "1956 רחוב 65 · מרפאת ד״ר ג׳וזף דלוון (1950)",
+    "name_en": "1956 65th Street · Dr. Joseph Dalven MD office (1950)",
+    "date_label": "1950",
+    "people": [
+      "joe"
+    ],
+    "note_he": "ביתו ומרפאתו העצמאית של ד״ר ג׳וזף דלוון (אחיו של צ׳רלס) במפקד 1950 (ED 24-2950, עמ׳ 5), שני בתים מהמשפחה הרומניוטית Mike & Celia Matza.",
+    "note_en": "Home and private general-practice office of Dr. Joseph Dalven MD (Charles’s brother) in the 1950 Census (ED 24-2950, p. 5), two doors from Romaniote neighbors Mike & Celia Matza.",
+    "extra_fields": [
+      0
+    ]
+  },
+  {
+    "index": 53,
+    "longitude": -73.8825,
+    "latitude": 40.6776,
+    "name_he": "438 Linwood St · נישואי סנטר–ריין (1914)",
+    "name_en": "438 Linwood St · Senter–Rein wedding (1914)",
+    "date_label": "1914",
+    "people": [
+      "bsenter",
+      "frein",
+      "hymsenter",
+      "jensculler",
+      "benrein",
+      "annamiller"
+    ],
+    "note_he": "כתובת הכלה פלורה רות ריין ומקום טקס נישואיה לברנרד סנטר ב־29.3.1914 (תעודה #3770), בחופת אביו חיים סנטר.",
+    "note_en": "Residence of bride Flora Ruth Rein and venue of her 29 Mar 1914 marriage to Bernard Senter (cert #3770), officiated by groom’s father Hyman Senter.",
+    "extra_fields": [
+      0
+    ]
+  },
+  {
+    "index": 54,
+    "longitude": -73.9873,
+    "latitude": 40.713,
+    "name_he": "236 Clinton St · חיים סנטר (1914)",
+    "name_en": "236 Clinton St · Hyman Senter (1914)",
+    "date_label": "1914",
+    "people": [
+      "hymsenter",
+      "jensculler",
+      "bsenter"
+    ],
+    "note_he": "כתובתו ומעמדו הרשמי של חיים סנטר (אבי ברנרד ועורך החופה) בתעודת הנישואין #3770 מ־29.3.1914 בלואר איסט סייד, מנהטן.",
+    "note_en": "Official station and residence of Hyman Senter (Bernard’s father and wedding officiant) on 29 Mar 1914 marriage cert #3770, Lower East Side, Manhattan.",
+    "extra_fields": [
+      0
+    ]
+  },
+  {
+    "index": 55,
+    "longitude": -73.9209,
+    "latitude": 40.7433,
+    "name_he": "43-09 47th Ave · ישראל וד״ר ג׳וזף דלוון (1929)",
+    "name_en": "43-09 47th Ave · Israel & Dr. Joseph Dalven (1929)",
+    "date_label": "1929",
+    "people": [
+      "old",
+      "josdalven",
+      "ster",
+      "joe"
+    ],
+    "note_he": "הכתובת המשותפת בלונג איילנד סיטי המופיעה הן בתעודת הפטירה של ישראל דלוון (7.4.1929, #10438) והן בתעודת הנישואין של בנו ד״ר ג׳וזף דלוון (3.7.1929, #10042).",
+    "note_en": "Shared Long Island City address appearing verbatim on both Israel Dalven’s death cert (7 Apr 1929, #10438) and son Dr. Joseph Dalven MD’s marriage cert (3 Jul 1929, #10042).",
+    "extra_fields": [
+      0
+    ]
+  },
+  {
+    "index": 56,
+    "longitude": -73.9869,
+    "latitude": 40.6152,
+    "name_he": "2037 64th St & 6301 Bay Pkwy · ליאון קולצ׳מירו וד״ר ג׳וזף דלוון (1933)",
+    "name_en": "2037 64th St & 6301 Bay Pkwy · Leon Colchamiro & Dr. Joseph Dalven (1933)",
+    "date_label": "1933",
+    "people": [
+      "c3",
+      "jes",
+      "rg",
+      "joe"
+    ],
+    "note_he": "ביתו של ליאון קולצ׳מירו ב־2037 64th St ומרפאת אחיינו ד״ר ג׳וזף דלוון ב־6301 Bay Parkway (תעודת פטירה #12463, 9.6.1933).",
+    "note_en": "Leon Colchamiro’s home at 2037 64th St. and nephew Dr. Joseph Dalven MD’s medical office at 6301 Bay Parkway (Brooklyn death cert #12463, 9 Jun 1933).",
+    "extra_fields": [
+      0
+    ]
+  },
+  {
+    "index": 57,
+    "longitude": -73.8805,
+    "latitude": 40.7068,
+    "name_he": "בית העלמין הר הכרמל · Brotherhood of Janina (1917–1962)",
+    "name_en": "Mount Carmel Cemetery · Brotherhood of Janina (1917–1962)",
+    "date_label": "1929",
+    "people": [
+      "old",
+      "ster",
+      "c3",
+      "c9",
+      "rg"
+    ],
+    "note_he": "18 קברי דלוון וקולצ׳מירו באגודת יוצאי יואנינה בהר הכרמל (גלנדייל, קווינס): ישראל דלוון (1-D-2-G-2), ליאון וג׳וליה קולצ׳מירו (1-D-2-L-19/17&18), אליאס וננסי קולצ׳מירו (2-8-3-12-5/6), גרשון דלוון (2-8-3-4-26), וההבחנה מהענף המקביל ג׳וזף ואסתר דלוון (2-7-16-10-128/127).",
+    "note_en": "18 Dalven & Colchamiro burials in the Brotherhood of Janina section at Mount Carmel Cemetery (Glendale, Queens): Israel Dalven (1-D-2-G-2), Leon & Julia Colchamiro (1-D-2-L-19/17&18), Elias & Nancy Colchamiro (2-8-3-12-5/6), Gershon Dalven (2-8-3-4-26), and disambiguated parallel-branch Joseph & Esther Dalven (2-7-16-10-128/127).",
+    "extra_fields": [
+      0
+    ]
+  },
+  {
+    "index": 58,
+    "longitude": -74.0155,
+    "latitude": 40.6448,
+    "name_he": "5306 Third Avenue, ברוקלין · כתובת ברנרד סנטר (1918)",
+    "name_en": "5306 Third Avenue, Brooklyn · Bernard Senter (1918)",
+    "date_label": "1918",
+    "people": [
+      "bsenter",
+      "hymsenter",
+      "et"
+    ],
+    "note_he": "כתובתו של ברנרד סנטר בעלון הממשלתי הרשמי של מלחמת העולם הראשונה (7.10.1918) כקרוב המשפחה (NOK) של הטוראי Isador Senter מברוקלין שנפל בקרב.",
+    "note_en": "Bernard Senter's Brooklyn address in The Official U.S. Bulletin (7 Oct 1918) as next-of-kin for Pvt. Isador Senter of Brooklyn, Killed in Action in WWI.",
+    "extra_fields": [
+      0
+    ]
+  },
+  {
+    "index": 59,
+    "longitude": -73.9949,
+    "latitude": 40.7131,
+    "name_he": "32 Henry Street, הלואר איסט סייד · נחיתת אליאס מתתיה (1903)",
+    "name_en": "32 Henry Street, Lower East Side · Elie Matathia Arrival (1903)",
+    "date_label": "1903",
+    "people": [
+      "c9",
+      "c7",
+      "jes",
+      "mat",
+      "ster"
+    ],
+    "note_he": "יעד ההגעה במניפסט האונייה S.S. Moltke (5.12.1903, גיליון 49) עבור Elie Matathia (אליאס קולצ׳מירו, גיל 18, אורג מיואנינה) וגיסו ואחותו Issak & Hanoula Coen — אצל Jos. Negrin.",
+    "note_en": "Arrival destination on the 5 Dec 1903 S.S. Moltke manifest (Sheet 49) for Elie Matathia (Elias Colchamiro, 18, weaver from Janina) and his sister & brother-in-law Hanoula & Issak Coen — joining Jos. Negrin.",
+    "extra_fields": [
+      0
+    ]
+  }
+]

@@ -1,0 +1,466 @@
+{
+  "av": [
+    "mey",
+    "ann"
+  ],
+  "mey": [
+    "smr",
+    "hne"
+  ],
+  "cal": [
+    "mey",
+    "ann"
+  ],
+  "mild": [
+    "mey",
+    "ann"
+  ],
+  "s": [
+    "a",
+    "f"
+  ],
+  "a": [
+    "is",
+    "mi"
+  ],
+  "f": [
+    "mo",
+    "ju"
+  ],
+  "mo": [
+    "sim"
+  ],
+  "is": [
+    "ch",
+    "ro"
+  ],
+  "mi": [
+    "av",
+    "et"
+  ],
+  "lo": [
+    "ch",
+    "ro"
+  ],
+  "ch": [
+    "old",
+    "ster"
+  ],
+  "ro": [
+    "wei",
+    "rw"
+  ],
+  "ster": [
+    "jes",
+    "rg"
+  ],
+  "rae": [
+    "old",
+    "ster"
+  ],
+  "joe": [
+    "old",
+    "ster"
+  ],
+  "sop": [
+    "old",
+    "ster"
+  ],
+  "amel": [
+    "old",
+    "ster"
+  ],
+  "morr": [
+    "old",
+    "ster"
+  ],
+  "anna": [
+    "old",
+    "ster"
+  ],
+  "gin": [
+    "av",
+    "et"
+  ],
+  "gil": [
+    "av",
+    "et"
+  ],
+  "est": [
+    "is",
+    "mi"
+  ],
+  "hani": [
+    "is",
+    "mi"
+  ],
+  "dev": [
+    "is",
+    "mi"
+  ],
+  "ye": [
+    "is",
+    "mi"
+  ],
+  "neh": [
+    "is",
+    "mi"
+  ],
+  "dov": [
+    "is",
+    "mi"
+  ],
+  "yos": [
+    "is",
+    "mi"
+  ],
+  "haya": [
+    "is",
+    "mi"
+  ],
+  "kal": [
+    "is",
+    "mi"
+  ],
+  "men": [
+    "is",
+    "mi"
+  ],
+  "jes": [
+    "mat"
+  ],
+  "yk": [
+    "elk",
+    "rk"
+  ],
+  "ik": [
+    "dev",
+    "yk"
+  ],
+  "mk": [
+    "dev",
+    "yk"
+  ],
+  "sh": [
+    "dev",
+    "yk"
+  ],
+  "shn": [
+    "dev",
+    "yk"
+  ],
+  "lib": [
+    "dev",
+    "yk"
+  ],
+  "elk": [
+    "az",
+    "ha"
+  ],
+  "rk": [
+    "it",
+    "tz"
+  ],
+  "az": [
+    "el0",
+    "pr"
+  ],
+  "ha": [
+    "sl",
+    "pe"
+  ],
+  "pe": [
+    "ah",
+    "ma"
+  ],
+  "tz": [
+    "alt",
+    "fe"
+  ],
+  "tzvi": [
+    "mo",
+    "ju"
+  ],
+  "yosi": [
+    "mo",
+    "ju"
+  ],
+  "chaya": [
+    "mo",
+    "ju"
+  ],
+  "ziva": [
+    "mo",
+    "ju"
+  ],
+  "sara": [
+    "mo",
+    "ju"
+  ],
+  "chan": [
+    "mo",
+    "ju"
+  ],
+  "c0": [
+    "jes",
+    "rg"
+  ],
+  "c1": [
+    "jes",
+    "rg"
+  ],
+  "c2": [
+    "jes",
+    "rg"
+  ],
+  "c3": [
+    "jes",
+    "rg"
+  ],
+  "c4": [
+    "jes",
+    "rg"
+  ],
+  "c5": [
+    "jes",
+    "rg"
+  ],
+  "c7": [
+    "jes",
+    "rg"
+  ],
+  "c8": [
+    "jes",
+    "rg"
+  ],
+  "c9": [
+    "jes",
+    "rg"
+  ],
+  "c10": [
+    "jes",
+    "rg"
+  ],
+  "max": [
+    "c5",
+    "w5"
+  ],
+  "sion": [
+    "c5",
+    "w5"
+  ],
+  "bim": [
+    "c5",
+    "w5"
+  ],
+  "n0x1": [
+    "a",
+    "f"
+  ],
+  "n0x2": [
+    "a",
+    "f"
+  ],
+  "n0x3": [
+    "a",
+    "f"
+  ],
+  "n0x4": [
+    "a",
+    "f"
+  ],
+  "n0x5": [
+    "a",
+    "f"
+  ],
+  "n0x6": [
+    "a",
+    "f"
+  ],
+  "n0x7": [
+    "a",
+    "f"
+  ],
+  "n0x8": [
+    "a",
+    "f"
+  ],
+  "n0x9": [
+    "a",
+    "f"
+  ],
+  "n1x0": [
+    "est",
+    "b1"
+  ],
+  "n1x1": [
+    "est",
+    "b1"
+  ],
+  "n1x2": [
+    "est",
+    "b1"
+  ],
+  "n1x3": [
+    "est",
+    "b1"
+  ],
+  "n1x4": [
+    "est",
+    "b1"
+  ],
+  "n2x0": [
+    "hani",
+    "b2"
+  ],
+  "n2x1": [
+    "hani",
+    "b2"
+  ],
+  "n2x2": [
+    "hani",
+    "b2"
+  ],
+  "n2x3": [
+    "hani",
+    "b2"
+  ],
+  "n2x4": [
+    "hani",
+    "b2"
+  ],
+  "n2x5": [
+    "hani",
+    "b2"
+  ],
+  "n2x6": [
+    "hani",
+    "b2"
+  ],
+  "n3x5": [
+    "dev",
+    "yk"
+  ],
+  "n4x0": [
+    "neh",
+    "b4"
+  ],
+  "n4x1": [
+    "neh",
+    "b4"
+  ],
+  "n4x2": [
+    "neh",
+    "b4"
+  ],
+  "n4x3": [
+    "neh",
+    "b4"
+  ],
+  "n5x0": [
+    "haya",
+    "b5"
+  ],
+  "n5x1": [
+    "haya",
+    "b5"
+  ],
+  "n5x2": [
+    "haya",
+    "b5"
+  ],
+  "n6x0": [
+    "dov",
+    "b6"
+  ],
+  "n6x1": [
+    "dov",
+    "b6"
+  ],
+  "n6x2": [
+    "dov",
+    "b6"
+  ],
+  "n6x3": [
+    "dov",
+    "b6"
+  ],
+  "n6x4": [
+    "dov",
+    "b6"
+  ],
+  "n6x5": [
+    "dov",
+    "b6"
+  ],
+  "n7x0": [
+    "yos",
+    "b7"
+  ],
+  "n7x1": [
+    "yos",
+    "b7"
+  ],
+  "n7x2": [
+    "yos",
+    "b7"
+  ],
+  "n7x3": [
+    "yos",
+    "b7"
+  ],
+  "n7x4": [
+    "yos",
+    "b7"
+  ],
+  "n8x0": [
+    "kal",
+    "b8"
+  ],
+  "n8x1": [
+    "kal",
+    "b8"
+  ],
+  "n8x2": [
+    "kal",
+    "b8"
+  ],
+  "n8x3": [
+    "kal",
+    "b8"
+  ],
+  "n9x0": [
+    "s",
+    "b9"
+  ],
+  "et": [
+    "bsenter",
+    "frein"
+  ],
+  "el0": [
+    "efkoen"
+  ],
+  "pr": [
+    "shwein",
+    "gitelwein"
+  ],
+  "harolds": [
+    "bsenter",
+    "frein"
+  ],
+  "alvins": [
+    "bsenter",
+    "frein"
+  ],
+  "frein": [
+    "benrein",
+    "annamiller"
+  ],
+  "bsenter": [
+    "hymsenter",
+    "jensculler"
+  ],
+  "old": [
+    "josdalven"
+  ]
+}

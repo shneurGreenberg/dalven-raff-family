@@ -1,0 +1,792 @@
+[
+  {
+    "id": "marriage1908",
+    "w": 556,
+    "h": 420,
+    "profiles": [
+      "c9",
+      "w9"
+    ],
+    "he": "תעודת הנישואים של אליאס וספרנצה",
+    "en": "Elias and Speranza’s marriage certificate",
+    "metahe": "1908 · צד חתימות וחותמת מקורית מ־23 באוקטובר; במפתח מופיע 16 בחודש. אין שמות הורים בקטע.",
+    "metaen": "1908 · original signature/receipt side stamped Oct 23; the index lists Oct 16. This excerpt has no parents.",
+    "url": "https://www.colchamiro.net/_files/ugd/666023_970dbded46cc4e1c930c0c26beccc99f.pdf#page=1",
+    "matches": [
+      "https://www.colchamiro.net/_files/ugd/666023_970dbded46cc4e1c930c0c26beccc99f.pdf#page=1",
+      "https://www.colchamiro.net/_files/ugd/666023_970dbded46cc4e1c930c0c26beccc99f.pdf"
+    ],
+    "preview_path": "research/document-previews/marriage1908.webp"
+  },
+  {
+    "id": "israel1929",
+    "w": 1278,
+    "h": 45,
+    "profiles": [
+      "old",
+      "ch"
+    ],
+    "he": "רישום הקבורה של ישראל דלוון",
+    "en": "Israel Dalven burial entry",
+    "metahe": "מפתח קבורה, עמ׳ 3 · 7.4.1929; לא צילום המצבה או תעודת הפטירה.",
+    "metaen": "Burial index p. 3 · Apr 7, 1929; not the grave or death certificate.",
+    "url": "https://www.kkjsm.org/_files/ugd/0019a0_8015a4b6449643d692d0b54574d2c457.pdf#page=3",
+    "matches": [
+      "https://www.kkjsm.org/_files/ugd/0019a0_8015a4b6449643d692d0b54574d2c457.pdf#page=3"
+    ],
+    "preview_path": "research/document-previews/israel1929.webp"
+  },
+  {
+    "id": "dalven3",
+    "w": 1338,
+    "h": 162,
+    "profiles": [
+      "joe",
+      "ster",
+      "sop",
+      "old"
+    ],
+    "he": "שלוש רשומות קבורה: יוסף, אסתר וסופי",
+    "en": "Three burial entries: Joseph, Esther, Sophie",
+    "metahe": "מפתח קבורה, עמ׳ 11 · הקרבה בין החלקות אינה מוכיחה קרבת משפחה. זהות אסתר וסופי עדיין פתוחה.",
+    "metaen": "Burial index p. 11 · proximity cannot establish kinship. Esther and Sophie are not securely identified.",
+    "url": "https://www.kkjsm.org/_files/ugd/0019a0_8015a4b6449643d692d0b54574d2c457.pdf#page=11",
+    "matches": [
+      "https://www.kkjsm.org/_files/ugd/0019a0_8015a4b6449643d692d0b54574d2c457.pdf#page=11"
+    ],
+    "preview_path": "research/document-previews/dalven3.webp"
+  },
+  {
+    "id": "gershon1943",
+    "w": 1302,
+    "h": 51,
+    "profiles": [
+      "old",
+      "joe"
+    ],
+    "he": "גרשון דלוון, 1943",
+    "en": "Gershon Dalven, 1943",
+    "metahe": "מפתח קבורה, עמ׳ 17 · זיהוי מול מפתח עירוני, קשר משפחתי לא הוכח.",
+    "metaen": "Burial index p. 17 · matched to city index; kinship unproven.",
+    "url": "https://www.kkjsm.org/_files/ugd/0019a0_8015a4b6449643d692d0b54574d2c457.pdf#page=17",
+    "matches": [
+      "https://www.kkjsm.org/_files/ugd/0019a0_8015a4b6449643d692d0b54574d2c457.pdf#page=17"
+    ],
+    "preview_path": "research/document-previews/gershon1943.webp"
+  },
+  {
+    "id": "raff127",
+    "w": 1436,
+    "h": 144,
+    "profiles": [
+      "mey",
+      "ann",
+      "av",
+      "cal"
+    ],
+    "he": "משפחת ראף במדריך פורט וושינגטון",
+    "en": "The Raff family in the Port Washington directory",
+    "metahe": "1938 · עמ׳ 127 · מאיר ואנה, אברהם וקלווין מופיעים ב־11 Bayview. מפתח רחובות סותר.",
+    "metaen": "1938 · p. 127 · Myer and Anna, Abraham and Calvin appear at 11 Bayview. A street index conflicts.",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Robinson%27s_Port_Washington-Plandome_%28Nassau_county%2C_N._Y.%29_red_book_resident_directory_.._%28IA_robinsonsportwas00hemp%29.pdf#page=127",
+    "matches": [
+      "https://upload.wikimedia.org/wikipedia/commons/f/f5/Robinson%27s_Port_Washington-Plandome_%28Nassau_county%2C_N._Y.%29_red_book_resident_directory_.._%28IA_robinsonsportwas00hemp%29.pdf#page=127"
+    ],
+    "preview_path": "research/document-previews/raff127.webp"
+  },
+  {
+    "id": "raff158",
+    "w": 656,
+    "h": 50,
+    "profiles": [
+      "mey",
+      "ann",
+      "av",
+      "cal"
+    ],
+    "he": "כתובת אחרת במפתח הרחובות",
+    "en": "A conflicting address in the street index",
+    "metahe": "1938 · עמ׳ 158 · מאיר ואנה במספר 111. נשמרת הסתירה המקורית.",
+    "metaen": "1938 · p. 158 · Myer and Anna at number 111. The original conflict remains.",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Robinson%27s_Port_Washington-Plandome_%28Nassau_county%2C_N._Y.%29_red_book_resident_directory_.._%28IA_robinsonsportwas00hemp%29.pdf#page=158",
+    "matches": [
+      "https://upload.wikimedia.org/wikipedia/commons/f/f5/Robinson%27s_Port_Washington-Plandome_%28Nassau_county%2C_N._Y.%29_red_book_resident_directory_.._%28IA_robinsonsportwas00hemp%29.pdf#page=158"
+    ],
+    "preview_path": "research/document-previews/raff158.webp"
+  },
+  {
+    "id": "raffcourt",
+    "w": 600,
+    "h": 64,
+    "profiles": [
+      "cal",
+      "mey"
+    ],
+    "he": "קלמן ראף בפרוטוקול בית המשפט העליון",
+    "en": "Calvin Raff in the Supreme Court journal",
+    "metahe": "4.10.1954 · עמ׳ PDF 7 · רישום לרשימת עורכי הדין; אינו מסמך הורות.",
+    "metaen": "Oct 4, 1954 · PDF p. 7 · bar admission, not proof of parentage.",
+    "url": "https://www.supremecourt.gov/pdfs/journals/scannedjournals/1954_journal.pdf#page=7",
+    "matches": [
+      "https://www.supremecourt.gov/pdfs/journals/scannedjournals/1954_journal.pdf#page=7"
+    ],
+    "preview_path": "research/document-previews/raffcourt.webp"
+  },
+  {
+    "id": "raffyizkor",
+    "w": 860,
+    "h": 284,
+    "profiles": [
+      "cal",
+      "mey",
+      "ann",
+      "av"
+    ],
+    "he": "קלמן בן מאיר הכהן ועיטא בת ארי׳ לב",
+    "en": "Kalman son of Meir HaKohen and Itta daughter of Aryeh Lev",
+    "metahe": "ספר יזכור 2023 · PDF עמ׳ 25 · קטע עם שמות הנפטרים בלבד; עדות משפחתית נוספת.",
+    "metaen": "2023 Yizkor book · PDF p. 25 · deceased names only; additional family testimony.",
+    "url": "https://images.shulcloud.com/71/uploads/YizkorBook/YizkorBook2023_Final.pdf#page=25",
+    "matches": [
+      "https://images.shulcloud.com/71/uploads/YizkorBook/YizkorBook2023_Final.pdf#page=25"
+    ],
+    "preview_path": "research/document-previews/raffyizkor.webp"
+  },
+  {
+    "id": "paramus",
+    "w": 508,
+    "h": 66,
+    "profiles": [
+      "ch",
+      "ro",
+      "is"
+    ],
+    "he": "צ׳רלס דלוון ורעייתו ברשימת המייסדים",
+    "en": "Charles Dalven and his wife in the founders list",
+    "metahe": "פראמוס · חוברת 2018, עמ׳ 7 · שם הרעיה ושנת ההצטרפות אינם מופיעים.",
+    "metaen": "Paramus · 2018 journal p. 7 · the wife’s name and year of joining are not given.",
+    "url": "https://www.jccparamus.org/wp-content/uploads/2018/06/2018-6-27-Ad-Journal-2018-WithLinks.pdf#page=7",
+    "matches": [
+      "https://www.jccparamus.org/wp-content/uploads/2018/06/2018-6-27-Ad-Journal-2018-WithLinks.pdf#page=7"
+    ],
+    "preview_path": "research/document-previews/paramus.webp"
+  },
+  {
+    "id": "greenwald",
+    "w": 1400,
+    "h": 433,
+    "profiles": [
+      "sl",
+      "pe",
+      "ah",
+      "ma"
+    ],
+    "he": "הורים בכתב ידו של שלמה גרינוולד",
+    "en": "Parents in Shlomo Greenwald’s handwriting",
+    "metahe": "כרטיס החסידים · תקריב שדות שמות ההורים של שלמה וחיה; לא מוצגים פרטי הילדים או הכתובת.",
+    "metaen": "Hasidim register · excerpt of parent fields for Shlomo and Chaya; children and address omitted.",
+    "url": "https://s3.wasabisys.com/chabadlibrary/C/03_184.jpg",
+    "matches": [
+      "https://s3.wasabisys.com/chabadlibrary/C/03_184.jpg"
+    ],
+    "preview_path": "research/document-previews/greenwald.webp"
+  },
+  {
+    "id": "raffwedding1907",
+    "w": 637,
+    "h": 1493,
+    "profiles": [
+      "ann",
+      "mey",
+      "lousmith",
+      "av",
+      "mi"
+    ],
+    "he": "חתונת מאיר ואנני, 1907",
+    "en": "Meyer and Annie’s wedding, 1907",
+    "metahe": "Port Washington News · 8.6.1907, עמ׳ 1 · ידיעה מן התקופה; אנני מזוהה כאחות לואיס.",
+    "metaen": "Port Washington News · June 8, 1907, p. 1 · contemporary account names Anna’s brother Louis.",
+    "url": "https://portwashington.advantage-preservation.com/viewer/?i=f&by=1907&bdd=1900&d=01011903-12312000&e=meyer%20raff&m=between&ord=e1&fn=port_washington_news_usa_new_york_port_washington_19070608_english_1&df=1&dt=10&cid=2875",
+    "matches": [
+      "https://portwashington.advantage-preservation.com/viewer/?i=f&by=1907&bdd=1900&d=01011903-12312000&e=meyer%20raff&m=between&ord=e1&fn=port_washington_news_usa_new_york_port_washington_19070608_english_1&df=1&dt=10&cid=2875"
+    ],
+    "preview_path": "research/document-previews/raffwedding1907.webp"
+  },
+  {
+    "id": "raffanniversary1929",
+    "w": 677,
+    "h": 1062,
+    "profiles": [
+      "ann",
+      "mey",
+      "lousmith",
+      "av",
+      "mi"
+    ],
+    "he": "22 שנים לנישואים – 1929",
+    "en": "22nd wedding anniversary – 1929",
+    "metahe": "Port Washington News · 7.6.1929 עמ׳ 11 · חגיגת 22 שנים לנישואים; שם האולם מופיע בגרסה אחרת.",
+    "metaen": "Port Washington News · June 7, 1929 p. 11 · 22nd anniversary; an alternative hall name is given.",
+    "url": "https://portwashington.advantage-preservation.com/viewer/?i=f&d=01011903-12312000&e=meyer%20raff&m=between&ord=e1&fn=port_washington_news_usa_new_york_port_washington_19290607_english_11&df=1&dt=10&cid=2875",
+    "matches": [
+      "https://portwashington.advantage-preservation.com/viewer/?i=f&d=01011903-12312000&e=meyer%20raff&m=between&ord=e1&fn=port_washington_news_usa_new_york_port_washington_19290607_english_11&df=1&dt=10&cid=2875"
+    ],
+    "preview_path": "research/document-previews/raffanniversary1929.webp"
+  },
+  {
+    "id": "smith1916",
+    "w": 1350,
+    "h": 550,
+    "profiles": [
+      "ann",
+      "lousmith",
+      "estsmith"
+    ],
+    "he": "הודעת חתונת אסתר סמית, 1916",
+    "en": "Esther Smith’s wedding announcement, 1916",
+    "metahe": "Port Washington News · 12.5.1916 עמ׳ 1 · מזהה את אסתר כאחותם של לואיס ואנני; חתונה מתוכננת.",
+    "metaen": "Port Washington News · May 12, 1916 p. 1 · names her siblings Louis and Annie; a planned wedding.",
+    "url": "https://portwashington.advantage-preservation.com/viewer/?i=f&d=01011903-12311950&e=louis%20smith&m=between&ord=e1&fn=port_washington_news_usa_new_york_port_washington_19160512_english_1&df=1&dt=10&cid=2875",
+    "matches": [
+      "https://portwashington.advantage-preservation.com/viewer/?i=f&d=01011903-12311950&e=louis%20smith&m=between&ord=e1&fn=port_washington_news_usa_new_york_port_washington_19160512_english_1&df=1&dt=10&cid=2875"
+    ],
+    "preview_path": "research/document-previews/smith1916.webp"
+  },
+  {
+    "id": "evelynobitindex",
+    "w": 1086,
+    "h": 44,
+    "profiles": [
+      "et",
+      "av",
+      "mi"
+    ],
+    "he": "אוולין ראף מנן במפתח מודעות הפטירה",
+    "en": "Evelyn Raff Mennen in the obituary index",
+    "metahe": "Albuquerque Journal · מפתח 2000, עמ׳ מודפס 95 (PDF 94). מפנה לגיליונות 9, 10 ו־11 בנובמבר; זו תמונת המפתח ולא כתבת הפטירה עצמה.",
+    "metaen": "Albuquerque Journal 2000 index, printed p.95 (PDF p.94). Refers to Nov 9, 10 and 11 issues; this is the index image, not the obituary itself.",
+    "url": "https://archive.org/download/ABQJournalIndexofObituaries2000/ABQJournalIndexofObituaries2000.pdf#page=94",
+    "matches": [
+      "https://archive.org/download/ABQJournalIndexofObituaries2000/ABQJournalIndexofObituaries2000.pdf#page=94"
+    ],
+    "preview_path": "research/document-previews/evelynobitindex.webp"
+  },
+  {
+    "id": "senter1940",
+    "w": 2400,
+    "h": 196,
+    "profiles": [
+      "bsenter",
+      "frein",
+      "et",
+      "mi"
+    ],
+    "he": "מפקד 1940: ברנרד, פלורה ובתם אוולין",
+    "en": "1940 census: Bernard, Flora and daughter Evelyn",
+    "metahe": "NARA · ED 24-1916 · דף 11B · שורות 43–45. קטע שמות, יחסים, גיל ומוצא; סריקה מקורית, ללא משקי בית אחרים.",
+    "metaen": "NARA · ED 24-1916 · sheet 11B · lines 43–45. Cropped original showing names, relationships, age and birthplace, excluding unrelated households.",
+    "url": "https://catalog.archives.gov/medialz/census-1940/T627/NY/m-t0627-02596/m-t0627-02596-00238.jpg",
+    "matches": [
+      "https://catalog.archives.gov/medialz/census-1940/T627/NY/m-t0627-02596/m-t0627-02596-00238.jpg",
+      "https://catalog.archives.gov/id/133620927"
+    ],
+    "preview_path": "research/document-previews/senter1940.webp"
+  },
+  {
+    "id": "florapet1930",
+    "w": 1750,
+    "h": 1296,
+    "profiles": [
+      "bsenter",
+      "frein",
+      "et",
+      "mi",
+      "harolds",
+      "alvins"
+    ],
+    "he": "בקשת ההתאזרחות של פלורה, 1930",
+    "en": "Flora’s original 1930 naturalization petition",
+    "metahe": "NARA · petition 147923 · מקור חתום, תאריכי לידה, הגירה וילדים.",
+    "metaen": "NARA · petition 147923 · signed original, birth and migration details and children.",
+    "url": "https://catalog.archives.gov/medialz/partnerships/32126/0001/DD00823/32126_23145100411941/32126_23145100411941-00569.jpg",
+    "matches": [
+      "https://catalog.archives.gov/medialz/partnerships/32126/0001/DD00823/32126_23145100411941/32126_23145100411941-00569.jpg"
+    ],
+    "preview_path": "research/document-previews/florapet1930.webp"
+  },
+  {
+    "id": "floraarrival1902",
+    "w": 1750,
+    "h": 808,
+    "profiles": [
+      "frein",
+      "et",
+      "mi"
+    ],
+    "he": "תעודת הגעה: פריידה רינקביץ׳, 1902",
+    "en": "Arrival certificate: Freide Rinkewicz, 1902",
+    "metahe": "העתק מקורי בתיק ההתאזרחות · תעודה 2-65245 (1930), מאמתת הגעה ב־1902.",
+    "metaen": "Original attached arrival certificate 2-65245 (issued 1930) corroborates arrival in 1902.",
+    "url": "https://catalog.archives.gov/medialz/partnerships/32126/0001/DD00823/32126_23145100411941/32126_23145100411941-00567.jpg",
+    "matches": [
+      "https://catalog.archives.gov/medialz/partnerships/32126/0001/DD00823/32126_23145100411941/32126_23145100411941-00567.jpg"
+    ],
+    "preview_path": "research/document-previews/floraarrival1902.webp"
+  },
+  {
+    "id": "floradecl1926",
+    "w": 1750,
+    "h": 1976,
+    "profiles": [
+      "frein",
+      "bsenter",
+      "et"
+    ],
+    "he": "הצהרת הכוונה להתאזרחות, פלורה, 1926",
+    "en": "Flora’s 1926 declaration of intention",
+    "metahe": "הצהרה חתומה · NARA · כתובת 5306 Third Avenue והגירה מהמבורג.",
+    "metaen": "Signed declaration · NARA · 5306 Third Ave and migration from Hamburg.",
+    "url": "https://catalog.archives.gov/medialz/partnerships/32126/0001/DD00823/32126_23145100411941/32126_23145100411941-00568.jpg",
+    "matches": [
+      "https://catalog.archives.gov/medialz/partnerships/32126/0001/DD00823/32126_23145100411941/32126_23145100411941-00568.jpg"
+    ],
+    "preview_path": "research/document-previews/floradecl1926.webp"
+  },
+  {
+    "id": "bernardpet1927",
+    "w": 1750,
+    "h": 1986,
+    "profiles": [
+      "bsenter",
+      "frein",
+      "et",
+      "mi",
+      "harolds",
+      "alvins"
+    ],
+    "he": "בקשת ההתאזרחות החתומה של ברנרד, 1927",
+    "en": "Bernard’s signed 1927 naturalization petition",
+    "metahe": "NARA M1879 · roll384 · petition76483 · פרטי מקום לידה, מסע וילדים.",
+    "metaen": "NARA M1879 · roll384 · petition76483 · birthplace, migration and children.",
+    "url": "https://catalog.archives.gov/medialz/partnerships/32126/0001/DD00821/32126_22247830122601/32126_22247830122601-00715.jpg",
+    "matches": [
+      "https://catalog.archives.gov/medialz/partnerships/32126/0001/DD00821/32126_22247830122601/32126_22247830122601-00715.jpg"
+    ],
+    "preview_path": "research/document-previews/bernardpet1927.webp"
+  },
+  {
+    "id": "bernarddecl1922",
+    "w": 1475,
+    "h": 2000,
+    "profiles": [
+      "bsenter",
+      "frein",
+      "et",
+      "mi",
+      "harolds",
+      "alvins"
+    ],
+    "he": "הצהרת ברנרד מ־1922: שאצק ומינסק",
+    "en": "Bernard’s 1922 declaration: Shatzk and Minsk",
+    "metahe": "NARA · declaration56487 · 26.4.1922, חתומה.",
+    "metaen": "NARA · declaration56487 · signed April 26, 1922.",
+    "url": "https://catalog.archives.gov/medialz/partnerships/32126/0001/DD00821/32126_22247830122601/32126_22247830122601-00714.jpg",
+    "matches": [
+      "https://catalog.archives.gov/medialz/partnerships/32126/0001/DD00821/32126_22247830122601/32126_22247830122601-00714.jpg"
+    ],
+    "preview_path": "research/document-previews/bernarddecl1922.webp"
+  },
+  {
+    "id": "dalven1950",
+    "w": 1600,
+    "h": 427,
+    "profiles": [
+      "ch",
+      "ro",
+      "is"
+    ],
+    "he": "מפקד 1950 המקורי: צ׳רלס, רוז וישראל (פול איי) דלוון בברוקלין",
+    "en": "Original 1950 census: Charles, Rose and Paul I. Dalven in Brooklyn",
+    "metahe": "NARA 1950 Census · Kings County ED 24-1696 · גיליון 10 שורות 29–30 וגיליון 11 שורה 1 · 140 Ocean Parkway, Apt 2F · 4.4.1950.",
+    "metaen": "NARA 1950 Census · Kings County ED 24-1696 · Sheet 10 lines 29–30 & Sheet 11 line 1 · 140 Ocean Parkway, Apt 2F · Apr 4, 1950.",
+    "url": "https://1950census.archives.gov/search/?county=Kings&ed=24-1696&name=Dalven&state=NY",
+    "matches": [
+      "https://1950census.archives.gov/search/?county=Kings&ed=24-1696&name=Dalven&state=NY",
+      "https://1950census.archives.gov/api/manifest?ed=24-1696&state=NY"
+    ],
+    "preview_path": "research/document-previews/dalven1950.webp"
+  },
+  {
+    "id": "senter1950",
+    "w": 1600,
+    "h": 483,
+    "profiles": [
+      "frein",
+      "bsenter",
+      "av",
+      "et",
+      "gin",
+      "gil",
+      "mi"
+    ],
+    "he": "מפקד 1950 המקורי: פלורה סנטר (קומה 1) ואברהם ואוולין ראף (קומה 3) ב־3815 Cypress Ave",
+    "en": "Original 1950 census: Flora Senter (1st fl) and Abe & Evelyn Raff (3rd fl) at 3815 Cypress Ave",
+    "metahe": "NARA 1950 Census · Kings County ED 24-2492 · גיליון 74 שורה 16 (פלורה, אלמנה, בעלת עסק תכשיטים) וגיליון 29 שורות 23–26 (אברהם עו״ד, אוולין, ג׳יני, גילברט) · 5.4.1950.",
+    "metaen": "NARA 1950 Census · Kings County ED 24-2492 · Sheet 74 line 16 (Flora, widowed, retail jewelry proprietor) & Sheet 29 lines 23–26 (Abe attorney, Evelyn, Eugenie, Gilbert) · Apr 5, 1950.",
+    "url": "https://1950census.archives.gov/search/?county=Kings&ed=24-2492&state=NY",
+    "matches": [
+      "https://1950census.archives.gov/search/?county=Kings&ed=24-2492&state=NY",
+      "https://1950census.archives.gov/api/manifest?ed=24-2492&state=NY"
+    ],
+    "preview_path": "research/document-previews/senter1950.webp"
+  },
+  {
+    "id": "josephdalven1950",
+    "w": 1600,
+    "h": 609,
+    "profiles": [
+      "joe",
+      "old",
+      "ster",
+      "ch"
+    ],
+    "he": "מפקד 1950 המקורי: ד״ר ג׳וזף דלוון, רות וריצ׳רד ב־1956 65th Street, ברוקלין",
+    "en": "Original 1950 census: Dr. Joseph Dalven MD, Ruth & Richard at 1956 65th Street, Brooklyn",
+    "metahe": "NARA 1950 Census · Kings County ED 24-2950 · גיליון 3 (עמ׳ 5), שורות 15–17 (1.4.1950): Joseph Dalven (בן 50, יוון, רופא משפחה עצמאי), Ruth (46, NY) ו־Richard (18, קולג׳ שנה א׳).",
+    "metaen": "NARA 1950 Census · Kings County ED 24-2950 · Sheet 3 (p. 5), lines 15–17 (1 Apr 1950): Joseph Dalven (50, Greece, General Practitioner Doctor, own office), Ruth (46, NY) & Richard (18, 1st-yr college C1).",
+    "url": "https://1950census.archives.gov/search/?county=Kings&ed=24-2950&state=NY",
+    "matches": [
+      "https://1950census.archives.gov/search/?county=Kings&ed=24-2950&state=NY",
+      "https://1950census.archives.gov/api/manifest?ed=24-2950&state=NY"
+    ],
+    "preview_path": "research/document-previews/josephdalven1950.webp"
+  },
+  {
+    "id": "senter_rein1914",
+    "w": 1400,
+    "h": 1074,
+    "profiles": [
+      "bsenter",
+      "frein",
+      "hymsenter",
+      "jensculler",
+      "benrein",
+      "annamiller"
+    ],
+    "he": "תעודת הנישואין המקורית של ברנרד סנטר ופלורה רות ריין (ברוקלין, 1914)",
+    "en": "Primary Brooklyn marriage certificate: Bernard Senter & Flora Ruth Rein (1914)",
+    "metahe": "NYC Historical Vital Records · Brooklyn Marriage #3770 (29.3.1914) · הורי ברנרד: Hyman Senter (עורך החופה, 236 Clinton St) ו־Jennie Sculler; הורי פלורה: Benjamin ו־Anna Miller (Suwalk, Russia).",
+    "metaen": "NYC Historical Vital Records · Brooklyn Marriage #3770 (29 Mar 1914) · Groom’s parents: Hyman Senter (also officiant, 236 Clinton St.) & Jennie Sculler; Bride’s parents: Benjamin & Anna Miller (Suwalk, Russia).",
+    "url": "https://a860-historicalvitalrecords.nyc.gov/view/8602220",
+    "matches": [
+      "https://a860-historicalvitalrecords.nyc.gov/view/8602220"
+    ],
+    "preview_path": "research/document-previews/senter_rein1914.webp"
+  },
+  {
+    "id": "max_rein1923",
+    "w": 1400,
+    "h": 1055,
+    "profiles": [
+      "frein",
+      "benrein",
+      "annamiller"
+    ],
+    "he": "תעודת הנישואין המקורית של מקס אדוארד ריין וסיליה כהן (ברוקלין, 1923)",
+    "en": "Primary Brooklyn marriage certificate: Max Edward Rein & Celia Cohen (1923)",
+    "metahe": "NYC Historical Vital Records · Brooklyn Marriage #2410 (22.2.1923, Temple Bnai Israel) · מצליבה את הורי פלורה ומקס: Benjamin ו־Anna Miller, יליד Suwalk, Russia.",
+    "metaen": "NYC Historical Vital Records · Brooklyn Marriage #2410 (22 Feb 1923, Temple Bnai Israel) · Independently corroborates Flora & Max’s parents: Benjamin & Anna Miller, born Suwalk, Russia.",
+    "url": "https://a860-historicalvitalrecords.nyc.gov/view/9674235",
+    "matches": [
+      "https://a860-historicalvitalrecords.nyc.gov/view/9674235"
+    ],
+    "preview_path": "research/document-previews/max_rein1923.webp"
+  },
+  {
+    "id": "israel_dalven1929",
+    "w": 1400,
+    "h": 1388,
+    "profiles": [
+      "old",
+      "josdalven",
+      "ster",
+      "joe"
+    ],
+    "he": "תעודת הפטירה המקורית של ישראל דלוון (מנהטן, 7.4.1929, #10438)",
+    "en": "Primary Manhattan death certificate: Israel Dalven (7 Apr 1929, #10438)",
+    "metahe": "NYC Historical Vital Records · Manhattan Death #10438 (Bellevue Hospital) · אביו Joseph (יוון), כתובת 43-09 47 Ave L.I. City (זהה לכתובת ד״ר ג׳וזף דלוון), קבורה ב־Mt. Carmel דרך Louis Diamond.",
+    "metaen": "NYC Historical Vital Records · Manhattan Death #10438 (Bellevue Hospital) · Father Joseph (Greece), residence 43-09 47 Ave. L.I. City (exact match to Dr. Joseph Dalven MD), Mt. Carmel Cemetery via Louis Diamond.",
+    "url": "https://a860-historicalvitalrecords.nyc.gov/view/6010170",
+    "matches": [
+      "https://a860-historicalvitalrecords.nyc.gov/view/6010170"
+    ],
+    "preview_path": "research/document-previews/israel_dalven1929.webp"
+  },
+  {
+    "id": "joseph_dalven1929",
+    "w": 1400,
+    "h": 1032,
+    "profiles": [
+      "joe",
+      "old",
+      "ster"
+    ],
+    "he": "תעודת הנישואין המקורית של ד״ר ג׳וזף דלוון ורות ניוטון (ברוקלין, 1929)",
+    "en": "Primary Brooklyn marriage certificate: Dr. Joseph Dalven MD & Ruth S. Newton (1929)",
+    "metahe": "NYC Historical Vital Records · Brooklyn Marriage #10042 (3.7.1929) · חתום Joseph Dalven M.D., 4309 47 Ave L.I. City, יליד פרבזה (יוון), הורים Israel ו־Esther Colchamiro.",
+    "metaen": "NYC Historical Vital Records · Brooklyn Marriage #10042 (3 Jul 1929) · Signed Joseph Dalven M.D., 4309 47 Ave. L.I. City, born Preveza, Greece, parents Israel & Esther Colchamiro.",
+    "url": "https://a860-historicalvitalrecords.nyc.gov/view/9550024",
+    "matches": [
+      "https://a860-historicalvitalrecords.nyc.gov/view/9550024"
+    ],
+    "preview_path": "research/document-previews/joseph_dalven1929.webp"
+  },
+  {
+    "id": "amelia_dalven1930",
+    "w": 1400,
+    "h": 1071,
+    "profiles": [
+      "amel",
+      "old",
+      "ster"
+    ],
+    "he": "תעודת הנישואין המקורית של אמיליה דלוון ולואיס מייסון (מנהטן, 1930)",
+    "en": "Primary Manhattan marriage certificate: Amelia Dalven & Lewis Mason (1930)",
+    "metahe": "NYC Historical Vital Records · Manhattan Marriage #28599 (29.11.1930) · אמיליה (21 Eldridge St, ילידת NYC), בת Israel ו־Esther Colchamiro.",
+    "metaen": "NYC Historical Vital Records · Manhattan Marriage #28599 (29 Nov 1930) · Amelia (21 Eldridge St., born NYC), daughter of Israel & Esther Colchamiro.",
+    "url": "https://a860-historicalvitalrecords.nyc.gov/view/9609465",
+    "matches": [
+      "https://a860-historicalvitalrecords.nyc.gov/view/9609465"
+    ],
+    "preview_path": "research/document-previews/amelia_dalven1930.webp"
+  },
+  {
+    "id": "leon_colchamiro1933",
+    "w": 1400,
+    "h": 1506,
+    "profiles": [
+      "c3",
+      "jes",
+      "rg",
+      "joe"
+    ],
+    "he": "תעודת הפטירה המקורית של ליאון קולצ׳מירו (ברוקלין, 9.6.1933, בחתימת ד״ר ג׳וזף דלוון)",
+    "en": "Primary Brooklyn death certificate: Leon Colchamiro (9 Jun 1933, signed by Dr. Joseph Dalven MD)",
+    "metahe": "NYC Historical Vital Records · Brooklyn Death #12463 (9.6.1933, 2037 64th St) · הורים Jesse Colchamiro ו־Rachel Galano, רופא מטפל Joseph Dalven M.D. (6301 Bay Parkway).",
+    "metaen": "NYC Historical Vital Records · Brooklyn Death #12463 (9 Jun 1933, 2037 64th St.) · Parents Jesse Colchamiro & Rachel Galano, attending physician Joseph Dalven M.D. (6301 Bay Parkway).",
+    "url": "https://a860-historicalvitalrecords.nyc.gov/view/6223104",
+    "matches": [
+      "https://a860-historicalvitalrecords.nyc.gov/view/6223104"
+    ],
+    "preview_path": "research/document-previews/leon_colchamiro1933.webp"
+  },
+  {
+    "id": "elias_colchamiro1908",
+    "w": 1400,
+    "h": 1076,
+    "profiles": [
+      "c9",
+      "jes",
+      "rg"
+    ],
+    "he": "תעודת הנישואין המקורית של אליאס קולצ׳מירו וספרנצה מצא (מנהטן, 1908)",
+    "en": "Primary Manhattan marriage certificate: Elias G. Colchamiro & Sparandza S. Matza (1908)",
+    "metahe": "NYC Historical Vital Records · Manhattan Marriage #18897 (16.10.1908, 309 Grand St) · אביו Jeshula Colchamiro, אמו Rachael Pesack (פער מתועד מול Rachel Galano).",
+    "metaen": "NYC Historical Vital Records · Manhattan Marriage #18897 (16 Oct 1908, 309 Grand St.) · Father Jeshula Colchamiro, mother Rachael Pesack (documented discrepancy vs. Rachel Galano).",
+    "url": "https://a860-historicalvitalrecords.nyc.gov/view/8422623",
+    "matches": [
+      "https://a860-historicalvitalrecords.nyc.gov/view/8422623"
+    ],
+    "preview_path": "research/document-previews/elias_colchamiro1908.webp"
+  },
+  {
+    "id": "mildred_raff1936",
+    "w": 1400,
+    "h": 1058,
+    "profiles": [
+      "mild",
+      "mey",
+      "ann"
+    ],
+    "he": "תעודת הנישואין המקורית של מילדרד ראף ודונלד ווגל (מנהטן, 1936)",
+    "en": "Primary Manhattan marriage certificate: Mildred Raff & Donald Vogel (1936)",
+    "metahe": "NYC Historical Vital Records · Manhattan Marriage #20942 (26.8.1936, Park Central Hotel) · מילדרד (111 Bayview Ave, Port Washington), בת Meyer Raff ו־Annie Smith.",
+    "metaen": "NYC Historical Vital Records · Manhattan Marriage #20942 (26 Aug 1936, Park Central Hotel) · Mildred (111 Bayview Ave., Port Washington), daughter of Meyer Raff & Annie Smith.",
+    "url": "https://a860-historicalvitalrecords.nyc.gov/view/10151429",
+    "matches": [
+      "https://a860-historicalvitalrecords.nyc.gov/view/10151429"
+    ],
+    "preview_path": "research/document-previews/mildred_raff1936.webp"
+  },
+  {
+    "id": "colchamiro1950",
+    "w": 1600,
+    "h": 535,
+    "profiles": [
+      "ster",
+      "old",
+      "c3",
+      "c9"
+    ],
+    "he": "מפקד 1950 המקורי בברוקלין: אשכול קולצ׳מירו (ED 24-1923 ו־ED 24-644)",
+    "en": "Original 1950 Brooklyn census: Colchamiro cluster (ED 24-1923 & ED 24-644)",
+    "metahe": "NARA 1950 Census · Brooklyn ED 24-1923 (James & Morris Colchamiro) ו־ED 24-644 (Esther & Leon Colchamiro) — תיעוד מקורי של הקהילה הרומניוטית בברוקלין.",
+    "metaen": "NARA 1950 Census · Brooklyn ED 24-1923 (James & Morris Colchamiro) & ED 24-644 (Esther & Leon Colchamiro) — original Romaniote cluster schedules in Brooklyn.",
+    "url": "https://1950census.archives.gov/search/?county=Kings&ed=24-1923&state=NY",
+    "matches": [
+      "https://1950census.archives.gov/search/?county=Kings&ed=24-1923&state=NY"
+    ],
+    "preview_path": "research/document-previews/colchamiro1950.webp"
+  },
+  {
+    "id": "rachel_kalchamiro1917",
+    "w": 1400,
+    "h": 1508,
+    "profiles": [
+      "rg",
+      "jes",
+      "ster",
+      "c3",
+      "c9"
+    ],
+    "he": "תעודת הפטירה המקורית של רחל קולחמירו (ברוקלין, 18.7.1917, #14442 — מועמדת חזקה)",
+    "en": "Primary Brooklyn death certificate: Rachel Kalchamiro (18 Jul 1917, #14442 — strong candidate)",
+    "metahe": "NYC Historical Vital Records · Brooklyn Death #14442 (18.7.1917, 193 Malta St) · ילידת 4.7.1839 ביואנינה (טורקיה), 9 שנים בארה״ב, הורים Moses Kalchamiro ו־Chana Solomon, קבורה בהר הכרמל דרך Louis Diamond.",
+    "metaen": "NYC Historical Vital Records · Brooklyn Death #14442 (18 Jul 1917, 193 Malta St.) · Born 4 Jul 1839 Janina Turkey, 9 yrs in U.S., parents Moses Kalchamiro & Chana Solomon, buried Mt. Carmel via Louis Diamond.",
+    "url": "https://a860-historicalvitalrecords.nyc.gov/view/5097238",
+    "matches": [
+      "https://a860-historicalvitalrecords.nyc.gov/view/5097238"
+    ],
+    "preview_path": "research/document-previews/rachel_kalchamiro1917.webp"
+  },
+  {
+    "id": "gershon_dalven1943",
+    "w": 1400,
+    "h": 1443,
+    "profiles": [
+      "old",
+      "josdalven"
+    ],
+    "he": "תעודת הפטירה המקורית של גרשון דלוון (ברונקס, 14.8.1943, #8374 — מועמד לאח של ישראל)",
+    "en": "Primary Bronx death certificate: Gershon Dalven (14 Aug 1943, #8374 — candidate brother of Israel)",
+    "metahe": "NYC Historical Vital Records · Bronx Death #8374 (14.8.1943, 201 Marcy Pl) · גיל 68, יליד יוון, 22 שנה בארה״ב, אלמן מ־Sarrina, אב Joseph Dalven, אם Jennie Dalven, מוסרת בתו Eleanor Dalven, קבור בהר הכרמל (Brotherhood of Janina).",
+    "metaen": "NYC Historical Vital Records · Bronx Death #8374 (14 Aug 1943, 201 Marcy Pl.) · Age 68, b. Greece, 22 yrs in U.S., widower of Sarrina, father Joseph Dalven, mother Jennie Dalven, informant daughter Eleanor Dalven, buried Mt. Carmel (Brotherhood of Janina).",
+    "url": "https://a860-historicalvitalrecords.nyc.gov/view/7102622",
+    "matches": [
+      "https://a860-historicalvitalrecords.nyc.gov/view/7102622"
+    ],
+    "preview_path": "research/document-previews/gershon_dalven1943.webp"
+  },
+  {
+    "id": "beckie_dalven1915",
+    "w": 1400,
+    "h": 1076,
+    "profiles": [
+      "old",
+      "joe",
+      "ster"
+    ],
+    "he": "תעודת הנישואין המקורית של בקי דלוון ודניאל סמואל (מנהטן, 13.11.1915, #28026 — ענף מקביל)",
+    "en": "Primary Manhattan marriage certificate: Beckie Dalven & Daniel Samuel (13 Nov 1915, #28026 — parallel branch)",
+    "metahe": "NYC Historical Vital Records · Manhattan Marriage #28026 (13.11.1915) · בקי דלוון (ילידת פרבזה, בת Morris ו־Simcha Souva — אחותו של Joseph Dalian מ־1914 #7076, שחתם כעד בשם Joseph Dalven).",
+    "metaen": "NYC Historical Vital Records · Manhattan Marriage #28026 (13 Nov 1915) · Beckie Dalven (b. Preveza, daughter of Morris & Simcha Souva — sister of 1914 Joseph Dalian #7076, who signed as witness Joseph Dalven).",
+    "url": "https://a860-historicalvitalrecords.nyc.gov/view/8826006",
+    "matches": [
+      "https://a860-historicalvitalrecords.nyc.gov/view/8826006"
+    ],
+    "preview_path": "research/document-previews/beckie_dalven1915.webp"
+  },
+  {
+    "id": "hyman_senter1926",
+    "w": 1400,
+    "h": 1511,
+    "profiles": [
+      "hymsenter",
+      "bsenter",
+      "jensculler"
+    ],
+    "he": "תעודת הפטירה המקורית של חיים סנטר (ברונקס, 21.12.1926, #8866 — מועמד חזק לאבי ברנרד)",
+    "en": "Primary Bronx death certificate: Hyman Senter (21 Dec 1926, #8866 — strong candidate for Bernard’s father)",
+    "metahe": "NYC Historical Vital Records · Bronx Death #8866 (21.12.1926, 838 Hewitt Pl) · גיל 76 (יליד 1850 רוסיה), מורה (Teacher), 24 שנה בארה״ב וב־NYC, נשוי, הורים Leiba Senter ו־Esther (רוסיה), קבור ב־Mt. Zion.",
+    "metaen": "NYC Historical Vital Records · Bronx Death #8866 (21 Dec 1926, 838 Hewitt Pl.) · Age 76 (b. 1850 Russia), Teacher, 24 yrs in U.S./NYC, married, parents Leiba Senter & Esther (Russia), buried Mt. Zion Cemetery.",
+    "url": "https://a860-historicalvitalrecords.nyc.gov/view/5737003",
+    "matches": [
+      "https://a860-historicalvitalrecords.nyc.gov/view/5737003"
+    ],
+    "preview_path": "research/document-previews/hyman_senter1926.webp"
+  },
+  {
+    "id": "roll270",
+    "w": 1075,
+    "h": 205,
+    "profiles": [
+      "frein"
+    ],
+    "he": "מפתח הגעות לניו יורק · 24.4.1902",
+    "en": "New York arrivals index · 24.4.1902",
+    "metahe": "NARA T715 · עמ׳ 3 · גליל 270, כרכים 444–445. תאריך תחילת הגליל בלבד. אין כאן שמות נוסעים.",
+    "metaen": "NARA T715 · p. 3 · roll 270, volumes 444–445. Roll start date only. No passengers are named here.",
+    "url": "https://www.archives.gov/files/research/microfilm/t715.pdf#page=3",
+    "matches": [
+      "https://www.archives.gov/files/research/microfilm/t715.pdf#page=3"
+    ],
+    "preview_path": "research/document-previews/roll270.webp"
+  },
+  {
+    "id": "roll465",
+    "w": 1075,
+    "h": 205,
+    "profiles": [
+      "bsenter"
+    ],
+    "he": "מפתח הגעות לניו יורק · 4.6.1904",
+    "en": "New York arrivals index · 4.6.1904",
+    "metahe": "NARA T715 · עמ׳ 4 · גליל 465, כרכים 901–904. תאריך תחילת הגליל בלבד. אין כאן שמות נוסעים.",
+    "metaen": "NARA T715 · p. 4 · roll 465, volumes 901–904. Roll start date only. No passengers are named here.",
+    "url": "https://www.archives.gov/files/research/microfilm/t715.pdf#page=4",
+    "matches": [
+      "https://www.archives.gov/files/research/microfilm/t715.pdf#page=4"
+    ],
+    "preview_path": "research/document-previews/roll465.webp"
+  },
+  {
+    "id": "witness41",
+    "w": 1750,
+    "h": 618,
+    "profiles": [
+      "bsenter",
+      "frein"
+    ],
+    "he": "העדים בבקשת ברנרד",
+    "en": "Witnesses on Bernard’s petition",
+    "metahe": "1927 · מקס אדוארד ריין מופיע כעד. קרבה לפלורה אינה מצוינת.",
+    "metaen": "1927 · Max Edward Rein appears as a witness. No kinship with Flora is specified.",
+    "url": "https://catalog.archives.gov/medialz/partnerships/32126/0001/DD00821/32126_22247830122601/32126_22247830122601-00715.jpg",
+    "matches": [
+      "https://catalog.archives.gov/medialz/partnerships/32126/0001/DD00821/32126_22247830122601/32126_22247830122601-00715.jpg"
+    ],
+    "preview_path": "research/document-previews/witness41.webp"
+  },
+  {
+    "id": "elias_moltke1903",
+    "w": 1600,
+    "h": 593,
+    "profiles": [
+      "c9",
+      "c7",
+      "jes",
+      "mat",
+      "ster"
+    ],
+    "he": "מניפסט האונייה S.S. Moltke — אליאס מתתיה (קולצ׳מירו) וחנוּלה כהן (5.12.1903)",
+    "en": "S.S. Moltke Ship Manifest — Elie Matathia (Elias Colchamiro) & Hanoula Coen (5 Dec 1903)",
+    "metahe": "5 בדצמבר 1903 · שורות 1–4 (שרבורג → ניו יורק, גיליון 49): Issak & Hanoula Coen ו־Elie Matathia (גיל 18, אורג, עברי, יואנינה, b-i-l) אל Jos. Negrin, 32 Henry St.",
+    "metaen": "5 Dec 1903 · Lines 1–4 (Cherbourg → New York, Sheet 49): Issak & Hanoula Coen and Elie Matathia (age 18, weaver, Hebrew, Janina, penciled b-i-l) joining Jos. Negrin, 32 Henry St.",
+    "url": "https://www.colchamiro.net/colchamiro-name",
+    "matches": [
+      "https://www.colchamiro.net/colchamiro-name",
+      "https://07f36a13-92be-4055-985b-8b296f516854.filesusr.com/ugd/666023_20453a196c1d4805bfab97faf60089cc.pdf"
+    ],
+    "preview_path": "research/document-previews/elias_moltke1903.webp"
+  }
+]

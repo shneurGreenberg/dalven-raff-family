@@ -1,0 +1,120 @@
+{
+  "project_id": "appgprj_6b2bea2b2d648191824524ceb9bf4801",
+  "live_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site",
+  "audience": "public (unchanged; existing owner authorization)",
+  "version": 33,
+  "version_id": "appgprj_6b2bea2b2d648191824524ceb9bf4801~appgver_c0e49957d3f88191b98fa0fffe5ad3bc",
+  "commit_sha": "423cf45f2091ca429a1ee93b21ca34b13fd2d6ba",
+  "deployment_id": "appgdep_6b2cfca712208191a8102ed8fb2123b6",
+  "deployed_at_utc": "2026-12-24T11:06:28Z",
+  "verification": {
+    "build": "passed",
+    "worker_validation": "passed",
+    "inline_js_syntax": "passed",
+    "live_page": "merged v32 data published as Sites v30",
+    "live_document_modal": "passed, 1750x1986 original Bernard source",
+    "live_hebrew_english": "passed",
+    "live_timeline": "47 events, 1927 event mapped to Brooklyn with document and no desktop overflow",
+    "latest_mobile_full_QA": "v22, Hebrew and English 360/390px; no page overflow or timeline height change across 36 events. v27 mobile full sweep not repeated",
+    "v28_build": "passed",
+    "v28_worker_validation": "passed",
+    "v28_inline_js_syntax": "passed (all 5 embedded <script> blocks)",
+    "v28_deployment": "not_deployed (no authorized ChatGPT Sites access; handoff ZIP + unified patch provided against base SHA 6b4c07dc0c568cc9e15a66a443bb7df9781150d3)",
+    "v29_build": "passed",
+    "v29_worker_validation": "passed",
+    "v29_inline_js_syntax": "passed (all 5 embedded <script> blocks)",
+    "v29_deployment": "not_deployed (no authorized ChatGPT Sites access; handoff ZIP + unified patch provided against base SHA 6b4c07dc0c568cc9e15a66a443bb7df9781150d3)",
+    "v30_build": "passed",
+    "v30_worker_validation": "passed",
+    "v30_inline_js_syntax": "passed (all 5 embedded <script> blocks)",
+    "v30_deployment": "not_deployed (no authorized ChatGPT Sites access; handoff ZIP + unified patch provided against base SHA 6b4c07dc0c568cc9e15a66a443bb7df9781150d3)",
+    "v31_build": "passed",
+    "v31_worker_validation": "passed",
+    "v31_inline_js_syntax": "passed (all 5 embedded <script> blocks)",
+    "v31_deployment": "not_deployed (no authorized ChatGPT Sites access; handoff ZIP + unified patch provided against base SHA 6b4c07dc0c568cc9e15a66a443bb7df9781150d3)",
+    "v32_build": "passed",
+    "v32_worker_validation": "passed",
+    "v32_inline_js_syntax": "passed (all 5 embedded <script> blocks)",
+    "v32_deployment": "not_deployed (no authorized ChatGPT Sites access; handoff ZIP + unified patch provided against base SHA 6b4c07dc0c568cc9e15a66a443bb7df9781150d3)",
+    "merged_v32_live": "build, validator, all inline syntax passed; live Hebrew Hyman document enlargement and English possible relationship cards, 177 profiles, 127 journal, 39 previews, 37 ties, no desktop horizontal overflow; parent graph and guest backend byte-identical; mobile not retested",
+    "v33_build": "passed",
+    "v33_worker_validation": "passed",
+    "v33_inline_js_syntax": "passed (all 5 embedded <script> blocks)",
+    "v33_export_snapshot": "passed (177 people; 133 journal; 41 possible ties; 60 locations; 60 events; 40 document previews; 558 sources)",
+    "v33_ui_upgrade": "Heritage Museum CSS design system + Unlimited-Generation Ancestry Explorer (Pedigree Chart + Generational Chronicle + Fullscreen + Zoom + ? toggle + #kin 1..7 & All unlocked)",
+    "v33_sites_deployment": "not_deployed_to_chatgpt_sites (no authorized Sites access; full v33 handoff ZIP + unified patch provided against base SHA 423cf45f2091ca429a1ee93b21ca34b13fd2d6ba; deployed live to user GitHub Pages)",
+    "v33_live_qa": "passed (0 console errors; desktop 1280x900 HE/EN & mobile 360x800/390x844 HE/EN zero horizontal overflow; all 6 ancestor generations / 30 nodes / 29 SVG connectors verified on #p-s and #kin; 1903 S.S. Moltke manifest modal and 60 timeline events verified)"
+  },
+  "counts": {
+    "people": 177,
+    "journal_records": 133,
+    "timeline_events": 60,
+    "map_stops": 60,
+    "document_previews": 40,
+    "possible_ties": 41,
+    "album_images": 30
+  },
+  "priority": [
+    "Raff/Rafalovich and Smerel/Hene in Pumpėnai / Kovno",
+    "Dalven/Dalian and Colchamiro in Greece",
+    "Nona Rose Weissman and Rachel Greenberg in Romania/Odesa",
+    "Freide Rinkewicz Augustów and Bernard Senter Shatzk/Minsk",
+    "Koenig and other collateral: secondary, preserve but do not prioritize"
+  ],
+  "next_tasks": [
+    {
+      "id": "RAFF-PUMP-01",
+      "status": "open",
+      "priority": "highest",
+      "next": "MAJOR v33 LEAD: WikiTree Rafalovich-1/2 & Grunt-6 + LVIA 1817/1/223 Rows 146/231/268 identify Shmerel Chaim Rafalovich & Gena Gita (Grunt) in Pumpėnai/Gegobrostas (Russian Gena = Yiddish Hene!) plus Kasriel Rafalovicius naming 1937 infant Smerelis. Verify Meyer Raff (b. 15 May 1884) as their son in Pumpėnai births LVIA 1226/1/2051 / FHL 2205128 items 3–4 / FHL 2328284 item 2 and Kaunas archives KRA/I-140/1/1 p.372, KRA/I-140/1/2 p.209, KRA/I-215/1/3–4."
+    },
+    {
+      "id": "SENTER-MINSK-01",
+      "status": "open",
+      "priority": "high",
+      "next": "MAJOR v33 LEAD: Official U.S. Bulletin (7 Oct 1918 #431) lists Bernard Senter, 5306 Third Ave, Brooklyn as NOK for Pvt. Isador Senter (KIA WWI). Pull Isador Senter WWI service/draft abstract for parents (Hyman & Jennie), check 1920 Census at 5306 Third Ave, and inspect queued NYC HVR certs (1916 #15559, 1917 #3510, 1919 #1969, 1922 #27965, 1944 #1924 Gussie Senter) once a860 Akamai 403 clears or via NARA/FHL."
+    },
+    {
+      "id": "SENTER-AUG-01",
+      "status": "open",
+      "priority": "high",
+      "next": "Inspect queued NYC HVR Anna Rein death candidates (Kings 1923 #2179 age 57, Kings 1918 #9388 age 59, Kings 1946 #11877 Hannah age 71) + NARA T715 roll 270 (Pretoria 24 Apr 1902) + JRI-Poland Suwałki/Augustów for Benjamin Rein (Rinkewicz) & Anna Miller."
+    },
+    {
+      "id": "WEISSMAN-1915",
+      "status": "open",
+      "priority": "high",
+      "next": "v33 exhaustive NARA NUMIDENT (s=5057) confirmed NO digitized SS-5 for Rose Dalven/Weissman, and NYC Open Data 1890–1915 Weissman×Greenberg marriage cross-join (583×2,248) returned 0 matches. Next: FOIA request to SSA for Rose Dalven SS-5, inspect 1915 NY State Census (92 First Ave AD10 ED13 block2 FHL523286) & 1920/1930 censuses for Rose Weissman (b. Mar 1910 NY), and check queued Rachel Weissman deaths (1926 #3096, 1933 #5350, 1946 #16996)."
+    },
+    {
+      "id": "SMITH-1916",
+      "status": "open",
+      "priority": "high",
+      "next": "v33 NUMIDENT confirmed no SS-5 for Annie Raff or Esther (Smith/Smidt) Pearlman. Next: obtain Nassau County marriage cert #5552 (21 May 1916, Ester Smidt & Samuel M. Pearlman, vol 2 p 111) and 1930 North Hempstead / 1940 Queens census sheets (FS L1W5-S3Z)."
+    },
+    {
+      "id": "DALVEN-1929",
+      "status": "open",
+      "priority": "high",
+      "next": "v33 verified 1903 S.S. Moltke manifest (Elie Matathia / Hanoula Coen) and colchamiro.net tree (Rachel Galanos d. 1917, Esther d. 1967, Sophie + Morris Hazan) plus farhi.org parallel Preveza lead (Joseph Dalian + Amelia). Next: inspect 1930 Census at 43-09 47th Ave LIC (widowed Esther Dalven), find Israel & Esther 1905/1909 Patras/Preveza ship manifests, and check Bronx Dalven marriages (1928 #3699, 1935 #2721, 1937 #7832, #8451) to resolve Gershon Dalven kinship."
+    },
+    {
+      "id": "ODESSA-RAHEL",
+      "status": "open",
+      "priority": "high",
+      "next": "JewishGen Odesa Birth Index (SAOR Fond 39, 56,029 births) requires free login; first obtain Rachel Greenberg birth year & parents from US FOIA SS-5 / 1915–1930 censuses."
+    }
+  ],
+  "original_user_document": {
+    "name": "עבודת שורשים(1).pdf",
+    "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-6dd6b0f2a0a4819190cce29493547d95_00ddfbf387148191ae7ee181ada14702&account_id=personal",
+    "pages": 53,
+    "privacy": "User-provided family document, separate Library source; do not send to third parties automatically."
+  },
+  "handoff_protocol": "Read latest current Sites source and compare SHA before editing. One publisher at a time. Preserve existing source data; leave public audience unchanged; never include private guest submissions, credentials or runtime data. Return updated source zip, patch and new CHECKPOINT files if no authorized Sites access. Research priority is Dalven/Raff, not Koenig.",
+  "base_version": 30,
+  "base_commit_sha": "423cf45f2091ca429a1ee93b21ca34b13fd2d6ba",
+  "deployment_status": "succeeded",
+  "updated_at_utc": "2026-12-24T11:45:00Z",
+  "imported_handoff_revision": 33
+}

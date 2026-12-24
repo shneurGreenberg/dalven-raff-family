@@ -1,0 +1,1471 @@
+[
+  {
+    "id": "israel-parents",
+    "branch": "dalven",
+    "profiles": [
+      "old",
+      "ch"
+    ],
+    "left": [
+      "ישראל דליאן דלוון",
+      "Israel Dalian Dalven",
+      "old"
+    ],
+    "right": [
+      [
+        "יוסף דלוון (מתועד)",
+        "Joseph Dalven (documented)",
+        "josdalven"
+      ],
+      [
+        "אם: שם לא ידוע",
+        "Mother: name unknown",
+        null
+      ]
+    ],
+    "relationship": [
+      "המשך בירור על אמו של ישראל",
+      "Israel’s mother: open question"
+    ],
+    "he": "תעודת הפטירה המקורית #10438 (מנהטן, 7.4.1929) נבדקה ב־300 DPI ואומתה כישראל דלוון שלנו (כתובת 43-09 47 Ave L.I. City זהה לכתובת בנו ד״ר ג׳וזף דלוון). אביו מאומת כ־Joseph (יוון) ונוסף לעץ; שם הנעורים של האם הושאר ריק בתעודה, והקברן כתב בטעות Joseph Dalven בגב התעודה.",
+    "en": "Primary Manhattan death certificate #10438 (7 Apr 1929) inspected at 300 DPI and corroborated as our Israel Dalven (43-09 47 Ave L.I. City matches son Dr. Joseph Dalven MD). Father Joseph (Greece) verified and added; mother’s maiden name was left blank, and undertaker inadvertently wrote Joseph Dalven on the back permit line.",
+    "sources": [
+      "https://data.cityofnewyork.us/resource/797j-9xvg.json?last_name=Dalven",
+      "https://www.kkjsm.org/_files/ugd/0019a0_8015a4b6449643d692d0b54574d2c457.pdf#page=3"
+    ],
+    "previews": [
+      "israel1929"
+    ],
+    "confidence": "possible"
+  },
+  {
+    "id": "esther-1928",
+    "branch": "dalven",
+    "profiles": [
+      "old",
+      "ster",
+      "joe",
+      "sop"
+    ],
+    "left": [
+      "אסתר דלוון (1962) ויוסף (1928)",
+      "Esther Dalven (1962) and Joseph (1928)",
+      null
+    ],
+    "right": [
+      [
+        "אסתר דניאל ויוסף דליאן?",
+        "Esther Daniel and Joseph Dalian?",
+        null
+      ],
+      [
+        "או ענף אחר של דלוון",
+        "Or a different Dalven line",
+        null
+      ]
+    ],
+    "relationship": [
+      "זהות / קרבה משפחתית",
+      "Identity / kinship"
+    ],
+    "he": "הוכחת GPS כפולה לענף המקביל מפרבזה (v31+v32): (1) תעודת הנישואין של Joseph Dalian ו־Esther Daniel (מנהטן 1914 #7076) ותעודת הנישואין של אחותו Beckie Dalven ו־Daniel Samuel (מנהטן 1915 #28026, הורים Morris/Moiz ו־Simcha Souva, בחתימת העד Joseph Dalven) מוכיחות שזהו ענף מקביל שגם הוא אימץ את השם Dalven; (2) בבית העלמין הר הכרמל (Brotherhood of Janina) קבורים Joseph Dalven (נפטר 13.11.1928, חלקה 2-7-16-10-128) ו־Esther Dalven (נפטרה 24.11.1962, חלקה 2-7-16-10-127) בקברים סמוכים — להבדיל מישראל דלוון שלנו בחלקה 1-D-2-G-2.",
+    "en": "Dual GPS proof of the parallel Preveza branch (v31+v32): (1) Manhattan marriage #7076 (1914, Joseph Dalian & Esther Daniel) and sister Beckie Dalven’s Manhattan marriage #28026 (1915, parents Morris/Moiz & Simcha Souva, witnessed and signed by Joseph Dalven) prove this parallel branch also used Dalven; (2) Mount Carmel Cemetery (Brotherhood of Janina) buries Joseph Dalven (d. 13 Nov 1928, plot 2-7-16-10-128) and Esther Dalven (d. 24 Nov 1962, plot 2-7-16-10-127) side-by-side — distinct from our Israel Dalven in Section 1 (1-D-2-G-2).",
+    "sources": [
+      "https://www.kkjsm.org/_files/ugd/0019a0_8015a4b6449643d692d0b54574d2c457.pdf#page=11",
+      "https://data.cityofnewyork.us/resource/j62e-7maa.json?county=MANHATTAN&number=7076&year=1914",
+      "https://archives.med.nyu.edu/_flysystem/fedora/nyumed_16548_OBJ.pdf#page=11"
+    ],
+    "previews": [
+      "dalven3"
+    ],
+    "confidence": "possible"
+  },
+  {
+    "id": "dalian-collateral",
+    "branch": "dalven",
+    "profiles": [
+      "old",
+      "joe",
+      "ster"
+    ],
+    "left": [
+      "יוסף דליאן (חתן 1914)",
+      "Joseph Dalian (1914 groom)",
+      null
+    ],
+    "right": [
+      [
+        "מוריס דליאן וסופי סוּבה?",
+        "Morris Dalian and Sophie Souva?",
+        null
+      ],
+      [
+        "יוסף דליאן ואמיליה? בדור קודם",
+        "Earlier: Joseph Dalian and Amelia?",
+        null
+      ]
+    ],
+    "relationship": [
+      "קו צדדי אפשרי לפי עץ משני",
+      "Possible collateral line per secondary tree"
+    ],
+    "he": "עץ Farhi מציע הורים וסבים של יוסף דליאן. ייתכן שמשפחה זו אינה ענף ישראל; אין תעודת הורות שתקשר את הקו לשניאור. אין להוסיף את המועמדים לעץ המחושב.",
+    "en": "The Farhi secondary tree suggests parents and grandparents for Joseph Dalian. This may be a different family from Israel’s; no certificate connects this line to Shneur. Do not add these candidates to the established tree.",
+    "sources": [
+      "https://www.farhi.org/UpdateList/Dec2022Update.html",
+      "https://data.cityofnewyork.us/resource/j62e-7maa.json?county=MANHATTAN&number=7076&year=1914"
+    ],
+    "previews": [],
+    "confidence": "possible"
+  },
+  {
+    "id": "gershon",
+    "branch": "dalven",
+    "profiles": [
+      "old",
+      "joe"
+    ],
+    "left": [
+      "ישראל דלוון",
+      "Israel Dalven",
+      "old"
+    ],
+    "right": [
+      [
+        "גרשון דלוון (1874/75?–1943)",
+        "Gershon Dalven (c.1874/75–1943)?",
+        null
+      ]
+    ],
+    "relationship": [
+      "קרוב משפחה אפשרי · דרגה לא ידועה",
+      "Possible relative · degree unknown"
+    ],
+    "he": "השם מופיע במפתח הפטירות העירוני ובחלקת אחוות יואנינה, גיל 68. שם משותף וקהילה משותפת הם קצה חוט, לא ראיה לקשר דם.",
+    "en": "City index and Ioannina brotherhood grave list agree; age 68. Shared surname and community are leads, not proof of blood relationship.",
+    "sources": [
+      "https://data.cityofnewyork.us/resource/797j-9xvg.json?last_name=Dalven",
+      "https://www.kkjsm.org/_files/ugd/0019a0_8015a4b6449643d692d0b54574d2c457.pdf#page=17"
+    ],
+    "previews": [
+      "gershon1943"
+    ],
+    "confidence": "possible"
+  },
+  {
+    "id": "amelia",
+    "branch": "dalven",
+    "profiles": [
+      "amel",
+      "old",
+      "ster"
+    ],
+    "left": [
+      "אמיליה דלוון",
+      "Amelia Dalven",
+      "amel"
+    ],
+    "right": [
+      [
+        "לואיס מייסון?",
+        "Lewis Mason?",
+        null
+      ]
+    ],
+    "relationship": [
+      "בן זוג אפשרי",
+      "Possible spouse"
+    ],
+    "he": "אומתה ב־v31: תעודת הנישואין המקורית #28599 (מנהטן, 29.11.1930) מאשרת כי Amelia Dalven (בת 18, ילידת NYC, 21 Eldridge St) היא בתם של Israel ו־Esther Colchamiro, ונישאה ל־Lewis Mason.",
+    "en": "Confirmed in v31: primary Manhattan marriage certificate #28599 (29 Nov 1930) confirms Amelia Dalven (18, b. NYC, 21 Eldridge St.) as daughter of Israel & Esther Colchamiro, marrying Lewis Mason.",
+    "sources": [
+      "https://data.cityofnewyork.us/resource/j62e-7maa.json?county=MANHATTAN&number=28599&year=1930"
+    ],
+    "previews": [],
+    "confidence": "possible"
+  },
+  {
+    "id": "weisman",
+    "branch": "dalven",
+    "profiles": [
+      "ro",
+      "wei",
+      "rw",
+      "ch"
+    ],
+    "left": [
+      "רוז וייסמן",
+      "Rose Weissman",
+      "ro"
+    ],
+    "right": [
+      [
+        "לייב וייסמן · הוריו לא זוהו",
+        "Leib Weissman · parents unidentified",
+        "wei"
+      ],
+      [
+        "רחל לבית גרינברג · הוריה לא זוהו",
+        "Rachel née Greenberg · parents unidentified",
+        "rw"
+      ]
+    ],
+    "relationship": [
+      "מעבר לדור הבא של שני קווי ההורים",
+      "Next generation on both parental lines"
+    ],
+    "he": "שמות הוריה של רוז מעדות משפחתית קיימת; אין זיהוי מאומת של הוריהם או יישובי הלידה. רישיון הנישואים של רוז וצ׳רלס עשוי לזהות את ההורים.",
+    "en": "Rose’s parents are in family testimony; their parents and birth towns remain unverified. A marriage affidavit for Rose and Charles may identify parents.",
+    "sources": [
+      "https://data.cityofnewyork.us/resource/j62e-7maa.json?last_name=Dalven",
+      "https://archive.org/details/brooklynnewyorkc1949newy/page/n128/mode/1up"
+    ],
+    "previews": [],
+    "confidence": "possible"
+  },
+  {
+    "id": "regina",
+    "branch": "colchamiro",
+    "profiles": [
+      "w9",
+      "jes",
+      "rg"
+    ],
+    "left": [
+      "ספרנצה מאצה",
+      "Speranza Matza",
+      "w9"
+    ],
+    "right": [
+      [
+        "רג׳ינה (בקולה) מאצה?",
+        "Regina (Bacola) Matza?",
+        null
+      ]
+    ],
+    "relationship": [
+      "אם אפשרית",
+      "Possible mother"
+    ],
+    "he": "עלון הקהילה מציין Sam and Regina (Bacola) Matza. באתר משפחתי מופיעה Bakula Matza. יש סתירה במניין הדורות, ולכן לא מאחדים את שתי הדמויות ללא מסמך שמזהה הורים.",
+    "en": "Community bulletin names Sam and Regina (Bacola) Matza. The family website lists Bakula Matza. A generation-count discrepancy prevents merging them without a parental record.",
+    "sources": [
+      "https://www.kkjsm.org/_files/ugd/0019a0_a3f3a21208ca4abc9a3137f9ee27557c.pdf#page=2",
+      "https://www.colchamiro.net/about"
+    ],
+    "previews": [],
+    "confidence": "possible"
+  },
+  {
+    "id": "galanos",
+    "branch": "colchamiro",
+    "profiles": [
+      "rg",
+      "jes"
+    ],
+    "left": [
+      "רחל גלאנוס",
+      "Rachel Galanos",
+      "rg"
+    ],
+    "right": [
+      [
+        "אשר? (אבי רחל)",
+        "Asser? (Rachel’s father)",
+        null
+      ]
+    ],
+    "relationship": [
+      "השערה לפי מנהג הענקת שמות",
+      "Naming-pattern hypothesis"
+    ],
+    "he": "שם הבן אשר עשוי לשקף מנהג קריאת ילד על שם סבו, אך סדר הילדים אינו מוכח. ייתכן שמדובר בשם אחר לגמרי; אין מסמך שמזהה את ההורים.",
+    "en": "The son Asser could reflect a grandfather’s name, but birth order is unproven. The name could be unrelated; no record establishes the parents.",
+    "sources": [
+      "https://www.colchamiro.net/about",
+      "https://www.kkjsm.org/_files/ugd/0019a0_39d5c457825e400e9e88db5e12cd0ba3.pdf"
+    ],
+    "previews": [],
+    "confidence": "possible"
+  },
+  {
+    "id": "mildred",
+    "branch": "raff",
+    "profiles": [
+      "mild",
+      "mey",
+      "ann"
+    ],
+    "left": [
+      "מילדרד ראף",
+      "Mildred Raff",
+      "mild"
+    ],
+    "right": [
+      [
+        "דונלד ווגל?",
+        "Donald Vogel?",
+        null
+      ]
+    ],
+    "relationship": [
+      "בן זוג אפשרי",
+      "Possible spouse"
+    ],
+    "he": "אומתה ב־v31: תעודת הנישואין המקורית #20942 (מנהטן, 26.8.1936) מאשרת כי Mildred Raff (בת 26, ילידת Port Washington NY, 111 Bayview Ave) היא בתם של Meyer Raff ו־Annie Smith, ונישאה ל־Donald Vogel.",
+    "en": "Confirmed in v31: primary Manhattan marriage certificate #20942 (26 Aug 1936) confirms Mildred Raff (26, b. Port Washington NY, 111 Bayview Ave.) as daughter of Meyer Raff & Annie Smith, marrying Donald Vogel.",
+    "sources": [
+      "https://data.cityofnewyork.us/resource/j62e-7maa.json?county=MANHATTAN&number=20942&year=1936"
+    ],
+    "previews": [],
+    "confidence": "possible"
+  },
+  {
+    "id": "calvin-ethel",
+    "branch": "raff",
+    "profiles": [
+      "cal",
+      "mey",
+      "av"
+    ],
+    "left": [
+      "קלמן ראף",
+      "Calvin Raff",
+      "cal"
+    ],
+    "right": [
+      [
+        "אתל לפל (עיטא)",
+        "Ethel Leppel (Itta)",
+        null
+      ],
+      [
+        "אביה: ארי׳ לב הלוי",
+        "Her father: Aryeh Lev HaLevi",
+        null
+      ]
+    ],
+    "relationship": [
+      "בת זוג ואביה · נתמך במקורות",
+      "Spouse and her father · supported sources"
+    ],
+    "he": "עלון בוגרי המשפטים משנת 1953 מתעד נישואים באוקטובר 1952, וספר היזכור המשפחתי מתעד את השמות העבריים. עדות חזקה; מסמך נישואין אזרחי מלא טרם נקרא. אין לבלבל עם עטל אוולין סנטר.",
+    "en": "The 1953 alumni bulletin records the Oct 1952 marriage, and the family Yizkor page gives Hebrew names. Strong support; original civil marriage record not examined. This Ethel is not Evelyn Senter.",
+    "sources": [
+      "https://digitalmemory.stjohns.edu/digital/api/collection/redman/id/262/download#page=1",
+      "https://images.shulcloud.com/71/uploads/YizkorBook/YizkorBook2023_Final.pdf#page=25"
+    ],
+    "previews": [
+      "raffyizkor",
+      "raffcourt"
+    ],
+    "confidence": "supported"
+  },
+  {
+    "id": "meyer-parents",
+    "branch": "raff",
+    "profiles": [
+      "mey",
+      "smr",
+      "hne",
+      "ann"
+    ],
+    "left": [
+      "מאיר ראף / רפולוביץ׳",
+      "Meyer Raff / Rafoloviz",
+      "mey"
+    ],
+    "right": [
+      [
+        "שמריהו (Smerel)",
+        "Shmaryahu (Smerel)",
+        "smr"
+      ],
+      [
+        "הנה (Hene)",
+        "Hene",
+        "hne"
+      ]
+    ],
+    "relationship": [
+      "הורים לפי עדות משפחתית · נדרש מסמך",
+      "Parents per testimony · record needed"
+    ],
+    "he": "העדות המשפחתית מוסרת את השמות והאזור קובנה. ספר היזכור מחזק את שמו של מאיר כקלמן בן מאיר הכהן בדור הבא, לא את שמות הוריו של מאיר. מפתח נישואי 1907 במדינה הוא כיוון לחיפוש.",
+    "en": "Family testimony gives these names and the Kovno region. Yizkor corroborates Meir as Calvin’s father, not the parents of Meir. The NY State 1907 marriage register is a research path.",
+    "sources": [
+      "https://archive.org/details/New_York_State_Marriage_Index_1907",
+      "https://images.shulcloud.com/71/uploads/YizkorBook/YizkorBook2023_Final.pdf#page=25",
+      "https://www.litvaksig.org/information-and-tools/online-journal/kaunas-catalog-k-to-l"
+    ],
+    "previews": [
+      "raffyizkor"
+    ],
+    "confidence": "possible"
+  },
+  {
+    "id": "senter-parents",
+    "branch": "raff",
+    "profiles": [
+      "et",
+      "av"
+    ],
+    "left": [
+      "אוולין (עטל) סנטר",
+      "Evelyn Senter",
+      "et"
+    ],
+    "right": [
+      [
+        "אב ואֵם · עדיין לא זוהו",
+        "Father and mother · not yet identified",
+        null
+      ]
+    ],
+    "relationship": [
+      "חיפוש הורים ושמות נעורים",
+      "Search parents and maiden names"
+    ],
+    "he": "רישום נישואי אברהם ואוולין בתקופת המלחמה עשוי לתת את שמות ההורים. מקור מסחרי משנת 1986 מציג צירוף שמות Evelyn Raff ו־Senter אך אינו ראיה לזהות או קרבה.",
+    "en": "A wartime marriage record for Abram and Evelyn could give parent names. A 1986 business record has similar names but does not establish identity or kinship.",
+    "sources": [
+      "https://a860-historicalvitalrecords.nyc.gov/search",
+      "https://law.justia.com/cases/federal/district-courts/BR/58/988/1970136/"
+    ],
+    "previews": [],
+    "confidence": "possible"
+  },
+  {
+    "id": "slatki-parents",
+    "branch": "koenig",
+    "profiles": [
+      "ah",
+      "sl",
+      "pe"
+    ],
+    "left": [
+      "אהרן אברהם סלאטקי",
+      "Aharon Avraham Slatki",
+      "ah"
+    ],
+    "right": [
+      [
+        "משה ושרה?",
+        "Moshe and Sarah?",
+        null
+      ],
+      [
+        "משפחת הורוביץ מצד שרה?",
+        "Horowitz family through Sarah?",
+        null
+      ]
+    ],
+    "relationship": [
+      "הורים אפשריים לפי ביוגרפיה",
+      "Possible parents per biography"
+    ],
+    "he": "ספרו של הרב טוביה בלוי מחזק את זיהוי אהרן כחותנו של שלמה. הביוגרפיה מצביעה על משה ושרה כהורים, ועל מרדכי יצחק אייזיק הורוביץ כאבי שרה. נדרשת הצלבה לפני קישור סופי.",
+    "en": "Rabbi Tuvia Blau confirms Aharon as Shlomo’s father-in-law. A biography suggests Moshe and Sarah as parents, and Mordechai Yitzhak Aizik Horowitz as Sarah’s father. Independent corroboration is needed.",
+    "sources": [
+      "https://media.col.org.il/files/uploads/original/2020/01/5e3353ab4ae9e_1580422059.pdf#page=156",
+      "https://www.mytzadik.com/tzadik.aspx?id=2503"
+    ],
+    "previews": [
+      "greenwald"
+    ],
+    "confidence": "possible"
+  },
+  {
+    "id": "slatki-older",
+    "branch": "koenig",
+    "profiles": [
+      "ah",
+      "sl",
+      "pe"
+    ],
+    "left": [
+      "משה סלאטקי?",
+      "Moshe Slatki?",
+      null
+    ],
+    "right": [
+      [
+        "יעקב וריקיל?",
+        "Yaakov and Rikil?",
+        null
+      ]
+    ],
+    "relationship": [
+      "סב וסבתא אפשריים לאהרן",
+      "Possible grandparents of Aharon"
+    ],
+    "he": "הביוגרפיה המשנית מציעה את יעקב וריקיל כהורי משה. אין ראיות עצמאיות שמוכיחות שהקו מתחבר למשפחת גרינוולד; שומרים כרמז להמשך.",
+    "en": "The secondary biography suggests Yaakov and Rikil as Moshe’s parents. Independent evidence connecting this line to Greenwald is still missing; retain as a lead.",
+    "sources": [
+      "https://www.mytzadik.com/tzadik.aspx?id=2503",
+      "https://media.col.org.il/files/uploads/original/2020/01/5e3353ab4ae9e_1580422059.pdf#page=156"
+    ],
+    "previews": [],
+    "confidence": "possible"
+  },
+  {
+    "id": "smith-siblings",
+    "branch": "raff",
+    "profiles": [
+      "ann",
+      "lousmith",
+      "estsmith",
+      "mi"
+    ],
+    "left": [
+      "אנני סמית",
+      "Annie Smith",
+      "ann"
+    ],
+    "right": [
+      [
+        "לואיס סמית",
+        "Louis Smith",
+        "lousmith"
+      ],
+      [
+        "אסתר סמית",
+        "Esther Smith",
+        "estsmith"
+      ]
+    ],
+    "relationship": [
+      "אחים מתועדים · ההורים עדיין לא ידועים",
+      "Documented siblings · parents unknown"
+    ],
+    "he": "הדיווח מ־1907 מזהה את לואיס כאחיה של אנני; הדיווח מ־1916 מזהה את אסתר כאחות לואיס ואשת מאיר ראף. הכרטיסים החדשים מחוברים כאחים. זהות ההורים ושם המשפחה המקורי עוד נבדקים.",
+    "en": "The 1907 report names Louis as Annie’s brother and the 1916 report names Esther as sister of both Louis and Mrs. Meyer Raff. Their new profiles are linked as siblings. Parent names and the original surname are still unresolved.",
+    "sources": [
+      "https://portwashington.advantage-preservation.com/viewer/?i=f&by=1907&bdd=1900&d=01011903-12312000&e=meyer%20raff&m=between&ord=e1&fn=port_washington_news_usa_new_york_port_washington_19070608_english_1&df=1&dt=10&cid=2875",
+      "https://portwashington.advantage-preservation.com/viewer/?i=f&d=01011903-12311950&e=louis%20smith&m=between&ord=e1&fn=port_washington_news_usa_new_york_port_washington_19160512_english_1&df=1&dt=10&cid=2875"
+    ],
+    "previews": [
+      "raffwedding1907",
+      "smith1916"
+    ],
+    "confidence": "supported"
+  },
+  {
+    "id": "pearlman",
+    "branch": "raff",
+    "profiles": [
+      "ann",
+      "lousmith",
+      "estsmith"
+    ],
+    "left": [
+      "אסתר סמית",
+      "Esther Smith",
+      "estsmith"
+    ],
+    "right": [
+      [
+        "שמואל מ׳ פרלמן",
+        "Samuel M. Pearlman",
+        "sampearlman"
+      ]
+    ],
+    "relationship": [
+      "נישואים · רישום אזרחי תואם",
+      "Marriage · matching civil index"
+    ],
+    "he": "המפתח האזרחי של נאסאו תואם את תאריך ההודעה בעיתון: 21.5.1916, Samuel M. Pearlman ו־Ester Smidt, כרך 2 עמ׳ 111 תעודה 5552. יש לאתר את התעודה המלאה לשמות ההורים.",
+    "en": "The Nassau civil index matches the newspaper date: May 21, 1916, Samuel M. Pearlman and Ester Smidt, volume 2 page 111, certificate 5552. Seek the original certificate for parents.",
+    "sources": [
+      "https://germangenealogygroup.com/records-search/marriages.php",
+      "https://portwashington.advantage-preservation.com/viewer/?i=f&d=01011903-12311950&e=louis%20smith&m=between&ord=e1&fn=port_washington_news_usa_new_york_port_washington_19160512_english_1&df=1&dt=10&cid=2875"
+    ],
+    "previews": [
+      "smith1916"
+    ],
+    "confidence": "supported"
+  },
+  {
+    "id": "mami-burial",
+    "branch": "raff",
+    "profiles": [
+      "av",
+      "et",
+      "mi"
+    ],
+    "left": [
+      "אברהם ועטל ראף",
+      "Abram and Evelyn Raff",
+      "et"
+    ],
+    "right": [
+      [
+        "זוג בחלקה 66-19 באלבקרקי",
+        "Couple in Albuquerque plot 66-19",
+        null
+      ],
+      [
+        "Evelyn Raff Mennen · שם מתועד",
+        "Evelyn Raff Mennen · documented name",
+        null
+      ]
+    ],
+    "relationship": [
+      "זיהוי זוג · כתבת פטירה ותעתיק מצבות",
+      "Couple identified · obituary and burial transcription"
+    ],
+    "he": "כתבת הפטירה המקורית משנת 2000 מאמתת את זהות אוולין, את נישואיה לאברהם ואת הקשר למרים. תעתיק המצבות תואם את התאריכים. אין להסיק נישואים נוספים ללא מסמך.",
+    "en": "The 2000 original obituary confirms Evelyn, her marriage to Abram and her relationship to Meryl. The burial transcription agrees. Do not infer a subsequent marriage without a record.",
+    "sources": [
+      "https://web.archive.org/web/20011224183411/http://www.abqjournal.com:80/obits/obits2000/OB11-10.HTM#Mennen",
+      "https://interment.net/data/us/nm/bernalillo/fairview/fair_rarn.htm",
+      "https://archive.org/download/ABQJournalIndexofObituaries2000/ABQJournalIndexofObituaries2000.pdf#page=94"
+    ],
+    "previews": [
+      "evelynobitindex"
+    ],
+    "confidence": "supported"
+  },
+  {
+    "id": "weinmerchant34",
+    "branch": "dalven",
+    "profiles": [
+      "wei",
+      "ro",
+      "rw"
+    ],
+    "left": [
+      "לייב וייסמן",
+      "Leib Weissman",
+      "wei"
+    ],
+    "right": [
+      [
+        "Louis Weissman · סוחר יין?",
+        "Louis Weissman · wine merchant? ",
+        null
+      ]
+    ],
+    "relationship": [
+      "זיהוי אפשרי של אביה של נונה",
+      "Possible identity of Nona’s father"
+    ],
+    "he": "במדריך 1915 נרשם סוחר יין בשם Louis Weissman ב־3 Avenue A, וכתובת הבית 92 First Avenue. שם ועיסוק תואמים מסורת משפחתית על יין, אך אין התאמה של אשה, ילדים, מוצא או יקב. חיפוש מפקד לפי כתובת הוא השלב הבא.",
+    "en": "The 1915 directory lists Louis Weissman as a wine merchant at 3 Avenue A, with home 92 First Avenue. Name and occupation fit family tradition, but no spouse, children, origin or winery match exists. Address-based census research is next.",
+    "sources": [
+      "https://archive.org/details/newyorkcitydirec1915unse/page/1924/mode/1up",
+      "https://ldsgenealogy.com/NY/books/New-York-city-directory-1915-part-1452.htm",
+      "https://ldsgenealogy.com/NY/books/New-York-city-directory-1915-part-1819.htm"
+    ],
+    "previews": [],
+    "confidence": "possible"
+  },
+  {
+    "id": "rafulowitz35",
+    "branch": "raff",
+    "profiles": [
+      "mey",
+      "smr",
+      "hne"
+    ],
+    "left": [
+      "מאיר ראף / ראפולוביץ",
+      "Meyer Raff / Rafoloviz",
+      "mey"
+    ],
+    "right": [
+      [
+        "Annie Rafulowitz? · רישום 1907",
+        "Annie Rafulowitz? · 1907 record",
+        null
+      ]
+    ],
+    "relationship": [
+      "שם נדיר דומה · קרבה אינה מוכחת",
+      "Rare similar surname · kinship unproven"
+    ],
+    "he": "מפתח עיריית ניו יורק מציין את Annie Rafulowitz ו־Jacob Gewitz באותה תעודה 29360, מ־13 בנובמבר 1907 במנהטן. Rafulowitz דומה מאוד לאיות Rafoloviz שנמסר כשמו המקורי של מאיר. אין זיהוי של קרבה משפחתית, ואין לבלבל אותה עם אנני סמית, אשתו של מאיר שנישאה ביוני. התעודה המקורית טרם נפתחה; עליה עשויים להופיע שמות ההורים. זה רמז לחיפוש, לא תוספת לעץ.",
+    "en": "The NYC marriage index records Annie Rafulowitz and Jacob Gewitz under Manhattan certificate 29360, November 13, 1907. The rare surname resembles Rafoloviz, attributed to Meyer by family testimony. No kinship is established, and she must not be confused with Annie Smith, Meyer’s wife, whose wedding was in June. The original certificate was not accessible; it may identify parents. This is a research lead, not a family-tree addition.",
+    "sources": [
+      "https://data.cityofnewyork.us/resource/j62e-7maa.json?%24limit=100&%24where=county%3D%27MANHATTAN%27+AND+year%3D%271907%27+AND+number%3D%2729360%27",
+      "https://a860-historicalvitalrecords.nyc.gov/search"
+    ],
+    "previews": [],
+    "confidence": "possible"
+  },
+  {
+    "id": "smerel37",
+    "branch": "raff",
+    "profiles": [
+      "mey",
+      "smr",
+      "hne"
+    ],
+    "left": [
+      "שמערעל, אבי מאיר לפי העדות",
+      "Smerel, Meyer’s father in family account",
+      "smr"
+    ],
+    "right": [
+      [
+        "Smerelis Rafalovicius?",
+        "Smerelis Rafalovicius?",
+        null
+      ]
+    ],
+    "relationship": [
+      "זיהוי אפשרי של אבי מאיר",
+      "Possible identification of Meyer’s father"
+    ],
+    "he": "בתעתיק הפומבי של פנקס פטירות פאסוואליס שורה 146 מופיע Smerelis Rafalovicius (Rafalovich), בן 82, שנפטר ב־17.9.1932 ב־Gegobrast והתגורר בפומפנאי שבאזור קובנה ההיסטורי. שני השמות והגיל תואמים היטב לעדות המשפחתית על אביו של מאיר; אין שם אשה או בן ברשומה. הארכיון הרשמי מאשר את פנקס LVIA 1817/1/223. יש לבדוק רישומי לידה של מאיר בשנים 1876–1914 (LVIA 1226/1/2051, FHL 2328284 item 2) ושם האם Hene. אין להחליף את זהותו של שמערעל בלי הוכחת הורות.",
+    "en": "Public Pasvalys death-register transcription row 146 lists Smerelis Rafalovicius (Rafalovich), age 82, died 17 September 1932 at Gegobrast, resident Pumpėnai in the historical Kovno region. Name, surname, age and geography fit Meyer’s family account remarkably well; the row does not name a wife or son. The official archive inventory confirms LVIA 1817/1/223. Inspect Pumpėnai birth register LVIA 1226/1/2051 (FHL 2328284 item 2) for Meyer and mother Hene. Do not equate the two Smerels until parentage is proved.",
+    "sources": [
+      "https://kehilalinks.jewishgen.org/pasvalys/Pasvalys%20Deaths%20-%201922-1939.html",
+      "https://eais.archyvai.lt/repo-ext-api/inventories/attachments/319869286#page=19",
+      "https://jewishgen.org/databases/FHLC/lit004.html"
+    ],
+    "previews": [],
+    "confidence": "supported"
+  },
+  {
+    "id": "koenparents37",
+    "branch": "koenig",
+    "profiles": [
+      "efkoen",
+      "kgm",
+      "kleah"
+    ],
+    "left": [
+      "אפרים פישל קעניג",
+      "Ephraim Fishel Koenig",
+      "efkoen"
+    ],
+    "right": [
+      [
+        "גדליה משה קעניג?",
+        "Gedalia Moshe Koenig?",
+        "kgm"
+      ],
+      [
+        "לאה לבית לקס?",
+        "Leah née Laks?",
+        "kleah"
+      ]
+    ],
+    "relationship": [
+      "הורים אפשריים · אפרים פישל",
+      "Possible parents · Ephraim Fishel"
+    ],
+    "he": "מחקר היוחסין מציע רצף של אפרים פישל, גדליה משה ולאה, חיים וברנדל, ווואלף. המחבר עצמו מסייג בתגובות את זיהוי גדליה משה. מקורות JRI-Poland מציינים מפתחות ורישומי תושבים מתאימים. העץ אינו הופך את היחסים האלה לעובדות: כל הקשרים מקווקווים ומסומני שאלה.",
+    "en": "A genealogy proposes Ephraim Fishel, Gedalia Moshe and Leah, Chaim and Brendel, and Wolf. Its author qualifies the Gedalia identification in the comments. JRI-Poland identifies relevant indexes and resident registers. All these older links are explicitly dashed hypotheses, not established parentage.",
+    "sources": [
+      "https://toladot.blogspot.com/2018/12/blog-post_31.html",
+      "https://jri-poland.org/town/strykow/"
+    ],
+    "previews": [],
+    "confidence": "possible"
+  },
+  {
+    "id": "koenold37",
+    "branch": "koenig",
+    "profiles": [
+      "kgm",
+      "kchaim",
+      "kbr"
+    ],
+    "left": [
+      "גדליה משה קעניג?",
+      "Gedalia Moshe Koenig?",
+      "kgm"
+    ],
+    "right": [
+      [
+        "חיים קעניג?",
+        "Chaim Koenig?",
+        "kchaim"
+      ],
+      [
+        "ברנדל בת בער?",
+        "Brendel daughter of Ber?",
+        "kbr"
+      ]
+    ],
+    "relationship": [
+      "הורים אפשריים · גדליה משה",
+      "Possible parents · Gedalia Moshe"
+    ],
+    "he": "מחקר יוחסין מ־2018 מציע גדליה משה קעניג, יליד 1812 בקירוב, שנפטר ב־1891 בסטריקוב. מחבר המחקר עצמו הבהיר בתגובות כי ייתכן שזה אדם אחר בעל אותו שם ומסורת המשפחה חלוקה ביחס לתאריך. אין להוסיף הורות מאומתת לפני רישום מקור.",
+    "en": "A 2018 genealogy proposes Gedalia Moshe Koenig, born c.1812 and died 1891 in Stryków. Its author acknowledges in comments that this may be another person, and family tradition differs on the death date. Parentage is not established without the underlying record.",
+    "sources": [
+      "https://toladot.blogspot.com/2018/12/blog-post_31.html",
+      "https://jri-poland.org/town/strykow/"
+    ],
+    "previews": [],
+    "confidence": "possible"
+  },
+  {
+    "id": "koenwolf37",
+    "branch": "koenig",
+    "profiles": [
+      "kchaim",
+      "kwolf"
+    ],
+    "left": [
+      "חיים קעניג?",
+      "Chaim Koenig?",
+      "kchaim"
+    ],
+    "right": [
+      [
+        "וואלף קעניג?",
+        "Wolf Koenig?",
+        "kwolf"
+      ]
+    ],
+    "relationship": [
+      "אב אפשרי · חיים",
+      "Possible father · Chaim"
+    ],
+    "he": "השם וואלף מופיע כהצעה לאביו של חיים במחקר יוחסין. אין תאריך, מקום לידה או מקור ראשוני שנבדק.",
+    "en": "Wolf is proposed as the father of Chaim in a genealogy. No date, birthplace or primary record has been verified.",
+    "sources": [
+      "https://toladot.blogspot.com/2018/12/blog-post_31.html",
+      "https://jri-poland.org/town/strykow/"
+    ],
+    "previews": [],
+    "confidence": "possible"
+  },
+  {
+    "id": "weinberg37",
+    "branch": "koenig",
+    "profiles": [
+      "shwein",
+      "hillelwein"
+    ],
+    "left": [
+      "שמואל יעקב וינברג",
+      "Shmuel Yaakov Weinberg",
+      "shwein"
+    ],
+    "right": [
+      [
+        "הלל וינברג?",
+        "Hillel Weinberg?",
+        "hillelwein"
+      ]
+    ],
+    "relationship": [
+      "אב אפשרי · שמואל יעקב",
+      "Possible father · Shmuel Yaakov"
+    ],
+    "he": "מחקר יוחסין מ־2021 מציע את הלל וינברג מוישקוב כאבי שמואל יעקב. ספרי הכרזות נישואים מ־1889 עשויים לאמת זאת.",
+    "en": "A 2021 genealogical study proposes Hillel Weinberg of Wyszków as Shmuel Yaakov’s father; the surviving 1889 banns may establish the relationship.",
+    "sources": [
+      "https://toladot.blogspot.com/2021/10/blog-post.html",
+      "https://jri-poland.org/blog/wyszkow-marriage-banns/"
+    ],
+    "previews": [],
+    "confidence": "possible"
+  },
+  {
+    "id": "slotky37",
+    "branch": "koenig",
+    "profiles": [
+      "ah",
+      "slmos",
+      "slsara"
+    ],
+    "left": [
+      "אהרן אברהם סלוטקי",
+      "Aharon Avraham Slotky",
+      "ah"
+    ],
+    "right": [
+      [
+        "משה סלוטקי?",
+        "Moshe Slotky?",
+        "slmos"
+      ],
+      [
+        "שרה סלוטקי?",
+        "Sarah Slotky?",
+        "slsara"
+      ]
+    ],
+    "relationship": [
+      "הורים נתמכים אך מסויגים · אהרן",
+      "Supported but provisional parents · Aharon"
+    ],
+    "he": "מדריך הקבורה של אהרן אברהם רפאל חיים מציע את משה בעל נר משה ואת שרה כהוריו, יעקב וריקיל כסבים מצד האב ומרדכי יצחק אייזיק הורביץ מצד האם. קטלוגים של ספרים ומכירות מציינים משה בן יעקב ומוצא מקאליש. תצלום משפחתי וסיפור ראיון מאשרים את זיקת אהרן למשפחת גרינוולד. עד שיימצא מסמך הורות מקורי כל העומק הזה מוצג בסימן שאלה.",
+    "en": "A burial directory for Aharon Avraham Raphael Chaim names Moshe author of Ner Moshe and Sarah as parents, Yaakov and Rikil as paternal grandparents and Mordechai Yitzhak Eizik Horowitz as maternal grandfather. Independent book catalogues name Moshe son of Yaakov and associate him with Kalisz. A family portrait archive and interview corroborate Aharon’s link to the Greenwald family. Until an original parentage record is checked, earlier connectors are marked ?.",
+    "sources": [
+      "https://www.mytzadik.com/tzadik.aspx?id=2503",
+      "https://il.bidspirit.com/ui/lotPage/tiferet/source/catalog/auction/49007/lot/30494/view",
+      "https://www.halachabrura.org/library/library4.htm"
+    ],
+    "previews": [],
+    "confidence": "supported"
+  },
+  {
+    "id": "slotkyold37",
+    "branch": "koenig",
+    "profiles": [
+      "slmos",
+      "sljac",
+      "slrik"
+    ],
+    "left": [
+      "משה סלוטקי?",
+      "Moshe Slotky?",
+      "slmos"
+    ],
+    "right": [
+      [
+        "יעקב סלוטקי?",
+        "Yaakov Slotky?",
+        "sljac"
+      ],
+      [
+        "ריקיל סלוטקי?",
+        "Rikil Slotky?",
+        "slrik"
+      ]
+    ],
+    "relationship": [
+      "דור קודם אפשרי · משה",
+      "Possible earlier generation · Moshe"
+    ],
+    "he": "קטלוגים על הספר נר משה מזהים את מחברו כמשה בן יעקב. הזיהוי בענף המשפחה תלוי באימות משה כאביו של אהרן. מדריך הקבורה מזכיר את יעקב כסבו מצד אביו של אהרן.",
+    "en": "Book catalogues identify Ner Moshe’s author as Moshe son of Yaakov; connecting him to the current branch depends on verifying Moshe as Aharon’s father. The burial directory also names Yaakov as Aharon’s paternal grandfather.",
+    "sources": [
+      "https://www.mytzadik.com/tzadik.aspx?id=2503",
+      "https://www.halachabrura.org/library/library4.htm",
+      "https://il.bidspirit.com/ui/lotPage/mefoaratikut/source/catalog/auction/64437/lot/20063/view"
+    ],
+    "previews": [],
+    "confidence": "supported"
+  },
+  {
+    "id": "horowitz37",
+    "branch": "koenig",
+    "profiles": [
+      "slsara",
+      "slhor"
+    ],
+    "left": [
+      "שרה סלוטקי?",
+      "Sarah Slotky?",
+      "slsara"
+    ],
+    "right": [
+      [
+        "מרדכי יצחק אייזיק הורביץ?",
+        "Mordechai Yitzhak Eizik Horowitz?",
+        "slhor"
+      ]
+    ],
+    "relationship": [
+      "אב אפשרי · שרה",
+      "Possible father · Sarah"
+    ],
+    "he": "לפי מדריך הקבורה הוא סבו מצד האם של אהרן סלוטקי; דרוש אימות במסמך.",
+    "en": "The burial directory names him as Aharon Slotky’s maternal grandfather; further documentary confirmation is required.",
+    "sources": [
+      "https://www.mytzadik.com/tzadik.aspx?id=2503"
+    ],
+    "previews": [],
+    "confidence": "possible"
+  },
+  {
+    "id": "bernardshatzk39",
+    "branch": "raff",
+    "profiles": [
+      "bsenter"
+    ],
+    "left": [
+      "ברנרד סנטר",
+      "Bernard Senter",
+      "bsenter"
+    ],
+    "right": [
+      [
+        "שאצק ליד מינסק?",
+        "Shatsk near Minsk?",
+        null
+      ]
+    ],
+    "relationship": [
+      "מקום לידה אפשרי",
+      "Possible birth locality"
+    ],
+    "he": "המאגר לקהילות יהודיות מזהה Shatzk (יידיש), Shatsk (רוסית) ו־Szack (פולנית) במחוז Igumen, בגוברניית מינסק. המסמך של ברנרד מציין מגורים אחרונים במינסק. ההתאמה חזקה, אך יש גם יישובים אחרים בעלי שם דומה. ברשימות הרוויזיה של בלארוס יש רישומים היסטוריים של שאצק. חפש תחילה לידה בינואר 1885, משפחת Senter / Tzenter / Center ושמות הורים.",
+    "en": "JewishGen’s locality directory identifies Shatzk (Yiddish), Shatsk (Russian) and Szack (Polish) in Igumen district, Minsk guberniya. Bernard explicitly named Minsk as his last residence. That is a strong fit, but other same-named towns exist. Belarus revision-list inventories include Shatsk; seek a January 1885 birth or family household under Senter / Tzenter / Center.",
+    "sources": [
+      "https://catalog.archives.gov/medialz/partnerships/32126/0001/DD00821/32126_22247830122601/32126_22247830122601-00715.jpg",
+      "https://catalog.archives.gov/medialz/partnerships/32126/0001/DD00821/32126_22247830122601/32126_22247830122601-00714.jpg",
+      "https://jewishgen.org/Communities/jgcd.php?dist1900=Igumen&get=y&prov1900=Minsk",
+      "https://cdp.jewishgen.org/eastern-europe/belarus/shatsk",
+      "https://jewishgen.org/belarus/belarus_revisionlists.html"
+    ],
+    "previews": [
+      "bernardpet1927",
+      "bernarddecl1922"
+    ],
+    "confidence": "supported"
+  },
+  {
+    "id": "louisraff1950",
+    "branch": "raff",
+    "profiles": [
+      "mey",
+      "smr",
+      "hne"
+    ],
+    "left": [
+      "מאיר ראף / רפאלוביץ׳",
+      "Meyer Raff / Rafalovich",
+      "mey"
+    ],
+    "right": [
+      [
+        "לואיס ראף (יליד ליטא ≈1896)?",
+        "Louis Raff (born Lithuania c. 1896)?",
+        null
+      ]
+    ],
+    "relationship": [
+      "קרוב משפחה אפשרי בנאסאו",
+      "Possible collateral relative in Nassau"
+    ],
+    "he": "מפקד 1950 המקורי במחוז נאסאו (ED 30-70, גיליון 5, שורות 23–24) מתעד את Louis Raff (בן 54, יליד ליטא, מתאזרח, מוכר דגים) ורעייתו Ethel (בת 60, ילידת הונגריה). בשל שם המשפחה הזהה, ארץ הלידה ליטא והמגורים באותו מחוז נאסאו, הוא מסומן כמועמד משני בלבד לבדיקת התאזרחות או הורים; אין למזג ללא תיעוד.",
+    "en": "The original 1950 U.S. census in Nassau County (ED 30-70, sheet 5, lines 23–24) lists Louis Raff (age 54, born Lithuania, naturalized, fish clerk) and wife Ethel (age 60, born Hungary). Because of the shared surname, Lithuanian birth and Nassau County residence, he is logged solely as an unproven collateral candidate for naturalization/parentage lookup; do not merge without proof.",
+    "sources": [
+      "https://1950census.archives.gov/search/?county=Nassau&ed=30-70&name=Raff&state=NY",
+      "https://1950census.archives.gov/api/manifest?ed=30-70&state=NY"
+    ],
+    "previews": [],
+    "confidence": "possible"
+  },
+  {
+    "id": "charlessenter1950",
+    "branch": "raff",
+    "profiles": [
+      "bsenter",
+      "frein"
+    ],
+    "left": [
+      "ברנרד סנטר",
+      "Bernard Senter",
+      "bsenter"
+    ],
+    "right": [
+      [
+        "צ׳רלס סנטר (3827 Cypress Ave, יליד רוסיה ≈1891)?",
+        "Charles Senter (3827 Cypress Ave, born Russia c. 1891)?",
+        null
+      ]
+    ],
+    "relationship": [
+      "קרוב משפחה אפשרי בסיגייט",
+      "Possible collateral relative in Sea Gate"
+    ],
+    "he": "במפקד 1950 המקורי (ברוקלין, ED 24-2492, גיליון 30 / עמ׳ 31, שורות 11–13) מופיע שלושה בתים בלבד מ־3815 Cypress Ave אדם בשם Charles Senter (בן 59, יליד רוסיה, מתאזרח, סוכן נדל״ן) עם רעייתו Pauline (50, NY) ובנם Jay S. (14, NY). בשל שם המשפחה הנדיר, המוצא הרוסי והקרבה המיידית לבית ברנרד ופלורה, הוא נשמר כמועמד משני בלבד לבדיקת קשר אחאות/בני דודים; אין למזג ללא תיעוד.",
+    "en": "In the original 1950 U.S. census (Brooklyn, ED 24-2492, sheet 30 / p. 31, lines 11–13), just three doors from 3815 Cypress Ave, lives Charles Senter (age 59, born Russia, naturalized, real estate salesman) with wife Pauline (50, NY) and son Jay S. (14, NY). Given the rare surname, Russian birth and immediate proximity to Bernard & Flora’s home, he is logged solely as an unproven collateral candidate; do not merge without documentary proof.",
+    "sources": [
+      "https://1950census.archives.gov/search/?county=Kings&ed=24-2492&state=NY",
+      "https://1950census.archives.gov/api/manifest?ed=24-2492&state=NY"
+    ],
+    "previews": [],
+    "confidence": "possible"
+  },
+  {
+    "id": "louisgdalven1950",
+    "branch": "dalven",
+    "profiles": [
+      "old",
+      "ster",
+      "ch"
+    ],
+    "left": [
+      "ישראל דלוון",
+      "Israel Dalven",
+      "old"
+    ],
+    "right": [
+      [
+        "לואיס ג׳ דלוון (3065 Brighton 1st St, יליד טורקיה ≈1914)?",
+        "Louis G. Dalven (3065 Brighton 1st St, born Turkey c. 1914)?",
+        null
+      ]
+    ],
+    "relationship": [
+      "קרוב רומניוטי אפשרי בברייטון ביץ׳",
+      "Possible Romaniote collateral relative in Brighton Beach"
+    ],
+    "he": "מפקד 1950 המקורי בברוקלין (ED 24-1929, עמ׳ 32, שורות 23–26, 3065 Brighton 1st Street) מתעד את Louis G. Dalven (בן 36, יליד טורקיה, אב מיוון ואם מטורקיה, מנהל מסעדה), רעייתו Dorothy P. (31, PA) וילדיהם Gerald L. (5, NJ) ו־Sheryl G. (תינוקת אפריל 1950, NY). זהו ענף רומניוטי ודאי הסמוך לסיגייט, אך קרבתו המדויקת לישראל ואסתר דלוון טרם הוכחה; נשמר כקשר אפשרי בלבד.",
+    "en": "The original 1950 Census in Brooklyn (ED 24-1929, p. 32, lines 23–26, 3065 Brighton 1st Street) records Louis G. Dalven (age 36, born Turkey, father Greece / mother Turkey, restaurant manager), wife Dorothy P. (31, PA), and children Gerald L. (5, NJ) and Sheryl G. (newborn April 1950, NY). Definitely a Romaniote Dalven branch living right next to Sea Gate, but exact kinship to Israel & Esther Dalven is unproven; logged as possible tie only.",
+    "sources": [
+      "https://1950census.archives.gov/search/?county=Kings&ed=24-1929&state=NY",
+      "https://1950census.archives.gov/api/manifest?ed=24-1929&state=NY"
+    ],
+    "previews": [],
+    "confidence": "possible"
+  },
+  {
+    "id": "colchamiro-rachel-maiden",
+    "branch": "dalven",
+    "profiles": [
+      "c3",
+      "c9",
+      "jes",
+      "rg",
+      "ster"
+    ],
+    "he": "פער ארכיוני בשם הנעורים של אם האחים קולצ׳מירו: בתעודת הפטירה של ליאון (1933, #12463) נרשם Rachel Galano, ואילו בתעודת הנישואין של אליאס (1908, #18897) נרשם Rachael Pesack (עם אותו אב Jesse/Jeshula Colchamiro). ב־v32 הוכח כי אסתר דלוון מ־1962 בהר הכרמל שייכת לענף המקביל (ולא לאסתר קולצ׳מירו), ונבדקה המועמדת Rachel Kalchamiro (ברוקלין 1917 #14442, בת Moses Kalchamiro ו־Chana Solomon) — הפער נותר פתוח עד לאיתור תעודת הפטירה של אסתר קולצ׳מירו.",
+    "en": "Archival discrepancy in Colchamiro mother’s maiden name: Leon’s 1933 death cert (#12463) gives Rachel Galano, whereas Elias’s 1908 marriage cert (#18897) gives Rachael Pesack (same father Jesse/Jeshula Colchamiro). In v32, Mount Carmel burials proved the 1962 Esther Dalven belongs to the parallel branch, and candidate Rachel Kalchamiro (Brooklyn 1917 #14442, parents Moses Kalchamiro & Chana Solomon) was inspected — discrepancy remains open pending Esther Colchamiro’s verified death record.",
+    "confidence": "פער מתועד · טעון הכרעה",
+    "left": [
+      "רחל, אם האחים קולצ׳מירו",
+      "Rachel, mother of the Colchamiro siblings",
+      "rg"
+    ],
+    "right": [
+      [
+        "רחל גלאנו?",
+        "Rachel Galano?",
+        "rg"
+      ],
+      [
+        "רחל פסאק?",
+        "Rachael Pesack?",
+        null
+      ]
+    ],
+    "relationship": [
+      "סתירה בשם הנעורים",
+      "Conflicting maiden names"
+    ],
+    "sources": [
+      "https://a860-historicalvitalrecords.nyc.gov/view/6223104",
+      "https://a860-historicalvitalrecords.nyc.gov/view/8422623"
+    ],
+    "previews": [
+      "leon_colchamiro1933",
+      "elias_colchamiro1908"
+    ]
+  },
+  {
+    "id": "meyer-mother-mildred",
+    "branch": "raff",
+    "profiles": [
+      "mey",
+      "hne",
+      "smr"
+    ],
+    "he": "פער שם אמו של מאיר ראף: המסורת המשפחתית מסרה Hene, ואילו ברשומת בקשת ה־SS-5 במפתח NUMIDENT של מאיר (דצמבר 1936, NARA NUMIDENT ref 65228017663) נרשם Mildred (שם נעורים UNKNOWN), לצד האב Samuel Raff ומקום הלידה Kovno. שני השמות נשמרים במפורש עד לבדיקת פנקסי פומפנאי.",
+    "en": "Discrepancy in Meyer Raff’s mother’s given name: family testimony gives Hene, whereas Meyer’s Dec 1936 SS-5 application index record (NARA NUMIDENT ref 65228017663) records Mildred (maiden name UNKNOWN) alongside father Samuel Raff and birthplace Kovno. Both preserved pending Pumpėnai records.",
+    "confidence": "פער מתועד · טעון הכרעה",
+    "left": [
+      "מאיר ראף",
+      "Meyer Raff",
+      "mey"
+    ],
+    "right": [
+      [
+        "הנה (עדות משפחתית)",
+        "Hene (family testimony)",
+        "hne"
+      ],
+      [
+        "מילדרד (NUMIDENT)",
+        "Mildred (NUMIDENT)",
+        null
+      ]
+    ],
+    "relationship": [
+      "סתירה בשם האם",
+      "Conflicting maternal given names"
+    ],
+    "sources": [
+      "https://aad.archives.gov/aad/record-detail.jsp?dt=3433&rid=4805606"
+    ],
+    "previews": []
+  },
+  {
+    "id": "rachel-kalchamiro-1917",
+    "branch": "dalven",
+    "profiles": [
+      "rg",
+      "jes",
+      "ster",
+      "c3",
+      "c9"
+    ],
+    "he": "מועמדת חזקה לאם האחים קולצ׳מירו (רחל אשת ישולה): תעודת פטירה ברוקלין #14442 (18.7.1917, נבדקה ב־300 DPI) של Rachel Kalchamiro, אלמנה ילידת 4.7.1839 ביואנינה (טורקיה), 9 שנים בארה״ב, 193 Malta St ברוקלין, קבורה בהר הכרמל הישן דרך Louis Diamond; הורים רשומים Moses Kalchamiro ו־Chana Solomon. נשמרת כקשר אפשרי ללא מיזוג ל־parents כי בטופס 1917 אין שדה שם בעל.",
+    "en": "Strong candidate for the Colchamiro matriarch (wife of Jeshua): Brooklyn death cert #14442 (18 Jul 1917, 300 DPI) for Rachel Kalchamiro, widowed, b. 4 Jul 1839 Janina Turkey, 9 yrs in U.S., 193 Malta St. Brooklyn, buried Old Mt. Carmel via Louis Diamond; parents inscribed Moses Kalchamiro & Chana Solomon. Kept in possible ties without merging into parents because the 1917 form lacks a spouse field.",
+    "confidence": "מועמדת חזקה · טעונה אימות בעל/ילדים",
+    "left": [
+      "רחל קולחמירו (1839–1917)",
+      "Rachel Kalchamiro (1839–1917)",
+      null
+    ],
+    "right": [
+      [
+        "רחל, אשת ישולה?",
+        "Rachel, wife of Jeshua?",
+        "rg"
+      ]
+    ],
+    "relationship": [
+      "זהות אפשרית של אם המשפחה",
+      "Possible identity of matriarch"
+    ],
+    "sources": [
+      "https://a860-historicalvitalrecords.nyc.gov/view/5097238"
+    ],
+    "previews": [
+      "rachel_kalchamiro1917"
+    ]
+  },
+  {
+    "id": "gershon-dalven-1943",
+    "branch": "dalven",
+    "profiles": [
+      "old",
+      "josdalven"
+    ],
+    "he": "מועמד חזק לאח (או אח־למחצה) של ישראל דלוון: תעודת פטירה ברונקס #8374 (14.8.1943, 300 DPI) של Gershon Dalven, גיל 68 (יליד ~1875 יוון), רוכל, 22 שנה בארה״ב, 201 Marcy Pl, אלמן מ־Sarrina, אביו Joseph Dalven (זהה לאבי ישראל!), אמו Jennie Dalven (יוון), מוסרת בתו Eleanor Dalven, קבור בהר הכרמל באגודת Brotherhood of Janina (חלקה 2-8-3-4-26). נשמר כקשר אפשרי עד להוכחת אחאות ישירה.",
+    "en": "Strong candidate brother (or half-brother) of Israel Dalven: Bronx death cert #8374 (14 Aug 1943, 300 DPI) for Gershon Dalven, age 68 (b. ~1875 Greece), peddler, 22 yrs in U.S., 201 Marcy Pl., widower of Sarrina, father Joseph Dalven (matching Israel’s father!), mother Jennie Dalven (Greece), informant daughter Eleanor Dalven, buried Mt. Carmel Brotherhood of Janina (plot 2-8-3-4-26). Kept in possible ties pending direct sibling proof.",
+    "confidence": "מועמד חזק · טעון אימות אחאות",
+    "left": [
+      "גרשון דלוון (1875 בקירוב–1943)",
+      "Gershon Dalven (c.1875–1943)",
+      null
+    ],
+    "right": [
+      [
+        "ישראל דלוון — אח אפשרי",
+        "Israel Dalven — possible brother",
+        "old"
+      ]
+    ],
+    "relationship": [
+      "אח או אח למחצה?",
+      "Possible brother or half-brother"
+    ],
+    "sources": [
+      "https://a860-historicalvitalrecords.nyc.gov/view/7102622",
+      "https://a860-historicalvitalrecords.nyc.gov/view/6010170"
+    ],
+    "previews": [
+      "gershon_dalven1943",
+      "israel_dalven1929"
+    ]
+  },
+  {
+    "id": "hyman-senter-1926",
+    "branch": "raff",
+    "profiles": [
+      "hymsenter",
+      "bsenter",
+      "jensculler"
+    ],
+    "he": "מועמד חזק מאוד לחיים סנטר אבי ברנרד: תעודת פטירה ברונקס #8866 (21.12.1926, 300 DPI) של Hyman Senter, גיל 76 (יליד 1850 רוסיה), מורה (Teacher — תואם עורך החופה מ־1914), 24 שנה בארה״ב וב־NYC (הגעה ~1902), נשוי, כתובת 838 Hewitt Pl ברונקס, הורים Leiba Senter ו־Esther (רוסיה), קבור ב־Mt. Zion Cemetery. נשמר כקשר אפשרי ללא קידום ל־parents עד להצלבת שם האישה (Jennie) או קישור מפקד בין 236 Clinton St ל־838 Hewitt Pl.",
+    "en": "Strong candidate for Bernard’s father Hyman Senter: Bronx death cert #8866 (21 Dec 1926, 300 DPI) for Hyman Senter, age 76 (b. 1850 Russia), Teacher (matching 1914 wedding officiant), 24 yrs in U.S./NYC (arr. ~1902), married, 838 Hewitt Pl. Bronx, parents Leiba Senter & Esther (Russia), buried Mt. Zion Cemetery. Kept in possible ties pending spouse/census link between 236 Clinton St. and 838 Hewitt Pl.",
+    "confidence": "מועמד חזק · טעון אימות אישה/מפקד",
+    "left": [
+      "חיים סנטר (1850–1926)",
+      "Hyman Senter (1850–1926)",
+      null
+    ],
+    "right": [
+      [
+        "חיים סנטר, אבי ברנרד?",
+        "Hyman Senter, Bernard’s father?",
+        "hymsenter"
+      ]
+    ],
+    "relationship": [
+      "זהות אפשרית של האב",
+      "Possible identity of father"
+    ],
+    "sources": [
+      "https://a860-historicalvitalrecords.nyc.gov/view/5737003",
+      "https://a860-historicalvitalrecords.nyc.gov/view/8602220"
+    ],
+    "previews": [
+      "hyman_senter1926",
+      "senter_rein1914"
+    ]
+  },
+  {
+    "id": "v32-gps-exclusions",
+    "branch": "raff",
+    "profiles": [
+      "benrein",
+      "annamiller",
+      "rw",
+      "mey",
+      "av"
+    ],
+    "he": "הוצאות GPS מאומתות (v32, 300 DPI + NARA + הר חברון): (1) Benjamin Rein (ברוקלין 4.8.1932, #16100) — יליד אוסטריה 30.7.1857, קצב, בעלה של Pauline Rein, בן Morris Rein ו־Anna Singer (אינו אבי פלורה מסובאלק); (2) Rachael Weissman (ברוקלין 26.1.1939, #2402, הר חברון 1ST FILESHTER) — בת Joseph Antman ו־Rachael Antman (שם נעורים Antman, אינה רחל גרינברג); (3) Max Rein ב־NARA NUMIDENT (ref 65230429452) — אביו Joseph Rein (אינו Benjamin); (4) קברי הר חברון Mayer Raff (1947, 1st Kristinopoler / גליציה) ו־Abraham Raff (1965, Roznoyer) אינם ענף קובנה/פומפנאי שלנו.",
+    "en": "Verified v32 GPS exclusions (300 DPI + NARA + Mt. Hebron): (1) Benjamin Rein (Brooklyn 4 Aug 1932, #16100) — b. 30 Jul 1857 Austria, butcher, wife Pauline Rein, parents Morris Rein & Anna Singer (not Suwałki); (2) Rachael Weissman (Brooklyn 26 Jan 1939, #2402, Mt. Hebron 1st Fileshter) — parents Joseph Antman & Rachael Antman (née Antman, not Rachel Greenberg); (3) Max Rein NARA NUMIDENT claim (ref 65230429452) — father Joseph Rein (not Benjamin); (4) Mt. Hebron Mayer Raff (1947, 1st Kristinopoler / Galicia) & Abraham Raff (1965, Roznoyer) are not our Kovno/Pumpėnai branch.",
+    "confidence": "הוצא במפורש · GPS",
+    "left": [
+      "שמָות דומים שנבדקו",
+      "Namesakes examined",
+      null
+    ],
+    "right": [
+      [
+        "אינם מזוהים כבני המשפחה שלנו",
+        "Not identified as our family",
+        null
+      ]
+    ],
+    "relationship": [
+      "שלילת זיהויים שגויים",
+      "Excluded false matches"
+    ],
+    "sources": [
+      "https://a860-historicalvitalrecords.nyc.gov/view/6191146",
+      "https://a860-historicalvitalrecords.nyc.gov/view/6806611",
+      "https://www.mounthebroncemetery.com/interments/"
+    ],
+    "previews": []
+  },
+  {
+    "id": "shmerel-gena-grunt-pumpenai",
+    "branch": "raff",
+    "profiles": [
+      "smr",
+      "hne",
+      "mey"
+    ],
+    "he": "המועמד החזק ביותר עד כה להורי מאיר ראף (שמערעל והנה): באשכול הארכיוני של פומפנאי/גגוברסטאס (LVIA 1817/1/223 + KRA/I-140 + WikiTree Rafalovich-1/2 & Grunt-6) מתועדים Shmerel Chaim Rafalovich ו־Gena Gita לבית Grunt (כאשר Gena / Гена היא התעתיק הרוסי התקני לשם הנה!), הוריה של Rive Leah Rafalovich Wasserman (ילידת ~1876 גגוברסטאס), ולצדם תינוק Smerelis Rafalovicius (בן 6 שבועות, 30.10.1937, בן Kasriel ו־Taube Kremeraite בפומפנאי) שנקרא ע״ש שמערעל שנפטר ב־1932. טרם ממוזג ל־parents עד שתיבדק רשומת לידת מאיר (1884) ב־LVIA 1226/1/2051 / FHL 2205128/3–4.",
+    "en": "Strongest archival candidate yet for Meyer Raff's parents (Smerel & Hene): the Pumpėnai/Gegobrostas cluster (LVIA 1817/1/223 + KRA/I-140 + WikiTree Rafalovich-1/2 & Grunt-6) documents Shmerel Chaim Rafalovich and Gena Gita née Grunt (Russian Гена = standard transliteration of Yiddish Hene!), parents of Rive Leah Rafalovich Wasserman (b. ~1876 Gegobrostas), alongside 1937 infant Smerelis Rafalovicius (son of Kasriel & Taube Kremeraite in Pumpėnai, named after the elder Smerelis d. 1932). Kept unmerged pending Meyer's 1884 birth entry in LVIA 1226/1/2051 / FHL 2205128/3–4.",
+    "confidence": "מועמד חזק מאוד · ליטא (ללא מיזוג)",
+    "left": [
+      "שמערעל והנה ראף",
+      "Smerel & Hene Raff",
+      "smr"
+    ],
+    "right": [
+      [
+        "Shmerel Chaim Rafalovich & Gena Gita (Grunt) · פומפנאי",
+        "Shmerel Chaim Rafalovich & Gena Gita (Grunt) · Pumpėnai",
+        null
+      ]
+    ],
+    "relationship": [
+      "זיהוי הורים אפשרי (פומפנאי)",
+      "Candidate parental identity (Pumpėnai)"
+    ],
+    "sources": [
+      "https://kehilalinks.jewishgen.org/pasvalys/Pasvalys%20Deaths%20-%201922-1939.html",
+      "https://www.wikitree.com/wiki/Rafalovich-1",
+      "https://www.wikitree.com/wiki/Grunt-6"
+    ],
+    "previews": []
+  },
+  {
+    "id": "isador-senter-wwi-1918",
+    "branch": "raff",
+    "profiles": [
+      "bsenter",
+      "hymsenter",
+      "jensculler"
+    ],
+    "he": "מועמד חזק לאח של ברנרד סנטר: בעלון הממשלתי הרשמי של WWI (Official U.S. Bulletin מס׳ 431, 7.10.1918) נרשם הטוראי Isador (Isidore) Senter מברוקלין שנפל בקרב, כאשר קרוב המשפחה הרשום שלו הוא Bernard Senter, 5306 Third Avenue, Brooklyn, N.Y. טרם ממוזג כבן של חיים וג׳ני סנטר עד לאיתור כרטיס גיוס/תיק שירות עם שמות ההורים.",
+    "en": "Strong candidate brother of Bernard Senter: Official U.S. Bulletin (No. 431, 7 Oct 1918) records Pvt. Isador (Isidore) Senter of Brooklyn, Killed in Action in WWI, listing next-of-kin Bernard Senter, 5306 Third Avenue, Brooklyn, N.Y. Kept unmerged pending WWI draft/service abstract naming parents Hyman & Jennie Senter.",
+    "confidence": "מועמד חזק · מקור ממשלתי WWI",
+    "left": [
+      "ברנרד סנטר",
+      "Bernard Senter",
+      "bsenter"
+    ],
+    "right": [
+      [
+        "Isador Senter (נפל ב־WWI, 1918) · NOK 5306 3rd Ave",
+        "Pvt. Isador Senter (KIA WWI, 1918) · NOK 5306 3rd Ave",
+        null
+      ]
+    ],
+    "relationship": [
+      "אח אפשרי (WWI)",
+      "Candidate brother (WWI)"
+    ],
+    "sources": [
+      "https://www.worldwar1centennial.org/images/official-bulletin/pdf/18-10/2-431-october-07-1918-ww1-official-bulletin.pdf",
+      "https://whereweserved.com/memorial/wwi/isador-senter-brooklyn-new-york/"
+    ],
+    "previews": []
+  },
+  {
+    "id": "preveza-joseph-dalian-amelia",
+    "branch": "dalven",
+    "profiles": [
+      "old",
+      "josdalven",
+      "amel"
+    ],
+    "he": "מקבילת פרבזה מסויגת: מאגר Les Fleurs de L'Orient (farhi.org wc206_387 / wc284_092) רושם את Joseph Dalian ו־Amelia כהורי Morris Dalian Dalven (יליד 1860 פרבזה, אבי הענף המקביל). דמיון בולט לאב ישראל דלוון (Joseph Dalven) ולשם בתו אמיליה, לצד 4 נישואי Dalven בברונקס (1928–1937). נשמר בנפרד ללא מיזוג (ובציון שגיאה ב־farhi.org שייחס למוריס את תאריך פטירת בנו 13.11.1928).",
+    "en": "Provisional Preveza parallel lead: Les Fleurs de L'Orient (farhi.org wc206_387 / wc284_092) lists Joseph Dalian & Amelia as parents of Morris Dalian Dalven (b. 1860 Preveza, head of the parallel Preveza branch) — a striking naming parallel to Israel Dalven's father Joseph Dalven and daughter Amelia, alongside 4 Bronx Dalven marriages (1928–1937). Kept strictly unmerged (noting farhi.org's conflation of son Joseph's 13 Nov 1928 death date onto father Morris).",
+    "confidence": "מאגר משני · מסויג (ללא מיזוג)",
+    "left": [
+      "יוסף וישראל דלוון",
+      "Joseph & Israel Dalven",
+      "josdalven"
+    ],
+    "right": [
+      [
+        "Joseph Dalian & Amelia · הורי מוריס (1860 פרבזה)",
+        "Joseph Dalian & Amelia · parents of Morris (1860 Preveza)",
+        null
+      ]
+    ],
+    "relationship": [
+      "ענף מקביל אפשרי בפרבזה",
+      "Possible parallel Preveza branch"
+    ],
+    "sources": [
+      "https://www.farhi.org/wc206/wc206_387.html",
+      "https://www.farhi.org/wc284/wc284_092.html"
+    ],
+    "previews": []
+  },
+  {
+    "id": "v33-numident-exclusions",
+    "branch": "dalven",
+    "profiles": [
+      "sop",
+      "ro",
+      "wei",
+      "rw"
+    ],
+    "he": "הוצאת GPS ובדיקות שליליות (v33): (1) Sophie Dalven ב־NARA NUMIDENT (dt=3447 rid=5503901, ref 74311917574, ילידת 14.9.1917 ניו יורק, נפטרה 30.9.1998) היא Sophie Novick (הורים Samuel Novick & Bertha Banks) — נשללת כסופי דלוון (sop) אשת Morris Hazan; (2) הצלבת כל 583×2,248 נישואי Weissman×Greenberg ב־NYC Open Data (1890–1915) הניבה 0 התאמות ללייב/לואיס ורחל.",
+    "en": "v33 GPS exclusion & negative search: (1) NARA NUMIDENT Sophie Dalven (dt=3447 rid=5503901, ref 74311917574, b. 14 Sep 1917 NY, d. 30 Sep 1998) is née Sophie Novick (parents Samuel Novick & Bertha Banks) — excluded as Israel & Esther's daughter Sophie (sop, m. Morris Hazan); (2) full NYC Open Data 1890–1915 Weissman×Greenberg marriage cross-join (583×2,248) returned 0 matches for Louis/Leib & Rachel.",
+    "confidence": "הוצא במפורש · GPS",
+    "left": [
+      "סופי דלוון · לייב ורחל",
+      "Sophie Dalven · Leib & Rachel",
+      "sop"
+    ],
+    "right": [
+      [
+        "Sophie Novick (1917–1998) · 0 התאמות נישואי NYC",
+        "Sophie Novick (1917–1998) · 0 NYC marriage matches",
+        null
+      ]
+    ],
+    "relationship": [
+      "שלילת זיהוי שגוי ×",
+      "Excluded false match ×"
+    ],
+    "sources": [
+      "https://aad.archives.gov/aad/record-detail.jsp?dt=3447&rid=5503901",
+      "https://data.cityofnewyork.us/resource/j62e-7maa.json"
+    ],
+    "previews": []
+  }
+]
