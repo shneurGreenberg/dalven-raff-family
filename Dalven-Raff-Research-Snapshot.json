@@ -3,7 +3,7 @@
     "project_id": "appgprj_6b2bea2b2d648191824524ceb9bf4801",
     "live_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site",
     "audience": "public (unchanged; existing owner authorization)",
-    "version": 35,
+    "version": 36,
     "version_id": "appgprj_6b2bea2b2d648191824524ceb9bf4801~appgver_c0e49957d3f88191b98fa0fffe5ad3bc",
     "commit_sha": "423cf45f2091ca429a1ee93b21ca34b13fd2d6ba",
     "deployment_id": "appgdep_6b2cfca712208191a8102ed8fb2123b6",
@@ -55,7 +55,11 @@
       "v35_inline_js_syntax": "passed (all 5 embedded <script> blocks)",
       "v35_ui_upgrade": "Added 14 collateral/extended relative profiles (177->191) with verified-only parents (117->121) and strict ? separation for unproven candidates; built interactive Sunburst Fan Chart (Slices, 270°/360°, zero empty slots, pan/zoom/pinch, hover HUD) alongside Pedigree/Descendants/Chronicle; added Extended Family Strip (spouses, siblings, cousins, ? leads); enriched Map (#atlas) with 5 new stops (67 total, 56 non-Koenig core stops) and per-stop Relatives Grid; enabled open no-approval instant family notes & photo uploads in Worker + GitHub Pages + live GitHub Issues Cloud Sync (family-note label) + JSON export.",
       "v35_live_qa": "passed (0 uncaught JS errors; #kin Fan Chart 29 slices across 6 jewel-tone rings, 0 empty placeholders, 270/360 toggle, wheel zoom & drag pan, HUD & hint zero overlap; #p-bsenter 6 extended chips incl. Pvt. Isador Senter?, #p-isadorsenter 3 chips, #p-joe 22 chips, #p-maxrein 8 chips, #p-richdalven 8 chips; #atlas 56/56 non-Koenig core stops incl. Berkeley CA with 5 stop relative cards & 48 animated routes; #time scrubber 1/60 starting 1840 Ioannina with 0 Koenig; #home .guide15 AAA contrast verified; #p-maxrein instant no-approval note live immediately + Cloud/WhatsApp/JSON share bar + #review Open Family Wall banner; 360x800 HE & 390x844 EN zero horizontal overflow including Fan Chart mode)",
-      "v35_sites_deployment": "not_deployed_to_chatgpt_sites (no authorized Sites access; full v35 handoff ZIP + unified patch provided against base SHA 423cf45f2091ca429a1ee93b21ca34b13fd2d6ba; deployed live to GitHub Pages https://shneurgreenberg.github.io/dalven-raff-family/)"
+      "v35_sites_deployment": "not_deployed_to_chatgpt_sites (no authorized Sites access; full v35 handoff ZIP + unified patch provided against base SHA 423cf45f2091ca429a1ee93b21ca34b13fd2d6ba; deployed live to GitHub Pages https://shneurgreenberg.github.io/dalven-raff-family/)",
+      "v36_build": "passed (index.html 19.84 MB -> 2.30 MB raw / 630.4 KB gzipped; 142 external lazy media assets)",
+      "v36_worker_validation": "passed",
+      "v36_inline_js_syntax": "passed (all 5 embedded <script> blocks)",
+      "v36_live_qa": "passed 5/5 (0 console errors; 0 broken ./assets/img/* images across #home, #album & #p-frein modal; clean #home with single autocomplete bar & hidden duplicate xnav/guide15; mobile 360x800 5-tab bottom nav & 0 horizontal overflow; calm 4-tab profiles #p-mi & #p-bsenter with only 2 header buttons & lazy-mounted Tree/Fan tab; drag-to-center & zoom photo cropper live-tested with sample_portrait.jpg + 1-click upload toast & 0 nagging popups; 1-step note save toast)"
     },
     "counts": {
       "people": 191,
@@ -127,8 +131,8 @@
     "base_version": 30,
     "base_commit_sha": "423cf45f2091ca429a1ee93b21ca34b13fd2d6ba",
     "deployment_status": "succeeded",
-    "updated_at_utc": "2026-12-24T13:32:00Z",
-    "imported_handoff_revision": 35
+    "updated_at_utc": "2026-12-24T14:35:00Z",
+    "imported_handoff_revision": 36
   },
   "people": [
     {

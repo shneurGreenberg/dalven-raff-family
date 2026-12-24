@@ -1,3 +1,16 @@
+## v36 (2026-12-24) — 96.8% Faster Page Loads (19.84 MB → 630 KB gzipped), Mobile-First Redesign with Bottom Nav Bar, Calm 4-Tab Person Profiles & Drag-to-Center/Zoom Photo Cropper
+- **Date / agent / base SHA:** 2026-12-24 · Antigravity · base SHA `423cf45f2091ca429a1ee93b21ca34b13fd2d6ba` (continuing directly from v35, GitHub `bafede7`).
+- **31× Faster Page Loads (Static GitHub Pages build):**
+  - Extracted all **142 unique embedded media files** (`137` images + `5` OGG audio recordings, `12.60 MB` binary / `18.7 MB` base64) out of `index.html` into cached lazy `./assets/img/` and `./assets/audio/` files with `loading="lazy" decoding="async"` and `preload="none"`.
+  - `index.html` shrank from **`19.84 MB` → `2.30 MB` raw (`630.4 KB` gzipped — 96.8% smaller over the wire!)**; `site-source/worker/index.js` remains self-contained for ChatGPT Sites compatibility.
+- **Simple, Family-Friendly Mobile-First UX (zero information removed):**
+  - Added native-app **5-tab Mobile Bottom Navigation Bar** (`בית`, `העץ`, `מפה`, `חיפוש`, `אלבום`) and slim top bar on phones (`<= 768px`).
+  - Decluttered `#home` (removed 3 stacked redundant nav/search blocks; kept ONE instant autocomplete search bar above the Hero + clean bottom shortcuts) and decluttered `#kin`.
+  - Redesigned all **191 person profiles (`#p-*`)** with ONLY 2 crisp header buttons (`📷 הוסף תמונה`, `✎ הוסף הערה`) and **4 calm tabs** (`סיפור ותמונות` by default · `🌳 עץ ופלחים` lazy-mounted on tap · `👥 קרובים` grouped cards · `📄 מקורות`), eliminating duplicate controls and heavy upfront tree scroll.
+- **Interactive Drag-to-Center & Zoom Photo Cropper + 1-Click Upload:**
+  - Upgraded `#photoDialog` with live drag-to-reposition centering guides, smooth `1×–3×` zoom slider, aspect ratios (`1:1`, `4:3`, `3:4`), and `↺ מרכז` reset — rendering the exact centered crop on canvas with ONE `העלאה` tap (removed mandatory consent checkbox and multi-option post-upload nagging; quiet toast confirmation only).
+- **Verification:** `npm run build`, `npm run validate`, `node --check worker/index.js`, all 5 embedded `<script>` checks, and live desktop + `360x800` mobile QA passed `5/5` with `0` console errors, `0` broken images, and `0` horizontal overflow.
+
 ## v35 (2026-12-24) — 14 Collateral/Extended Relative Profiles + Dr. Richard Dalven (UC Berkeley), Sheldon & Charlotte Rein (Newsday 2008), Port Washington Raff Archives, JCC Paramus 1958, Mount Hebron Sweep + Interactive Fan Chart (Slices), Enriched Map Relatives & Open No-Approval Family Contributions
 - **Date / agent / base SHA:** 2026-12-24 · Antigravity · base SHA `423cf45f2091ca429a1ee93b21ca34b13fd2d6ba` (continuing directly from v34, GitHub `6cf86f3`).
 - **New collateral/extended relative profiles (177 → 191) & strict-GPS verified parent links (117 → 121):**
