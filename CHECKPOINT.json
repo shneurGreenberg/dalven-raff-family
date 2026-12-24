@@ -2,7 +2,7 @@
   "project_id": "appgprj_6b2bea2b2d648191824524ceb9bf4801",
   "live_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site",
   "audience": "public (unchanged; existing owner authorization)",
-  "version": 33,
+  "version": 34,
   "version_id": "appgprj_6b2bea2b2d648191824524ceb9bf4801~appgver_c0e49957d3f88191b98fa0fffe5ad3bc",
   "commit_sha": "423cf45f2091ca429a1ee93b21ca34b13fd2d6ba",
   "deployment_id": "appgdep_6b2cfca712208191a8102ed8fb2123b6",
@@ -43,15 +43,20 @@
     "v33_export_snapshot": "passed (177 people; 133 journal; 41 possible ties; 60 locations; 60 events; 40 document previews; 558 sources)",
     "v33_ui_upgrade": "Heritage Museum CSS design system + Unlimited-Generation Ancestry Explorer (Pedigree Chart + Generational Chronicle + Fullscreen + Zoom + ? toggle + #kin 1..7 & All unlocked)",
     "v33_sites_deployment": "not_deployed_to_chatgpt_sites (no authorized Sites access; full v33 handoff ZIP + unified patch provided against base SHA 423cf45f2091ca429a1ee93b21ca34b13fd2d6ba; deployed live to user GitHub Pages)",
-    "v33_live_qa": "passed (0 console errors; desktop 1280x900 HE/EN & mobile 360x800/390x844 HE/EN zero horizontal overflow; all 6 ancestor generations / 30 nodes / 29 SVG connectors verified on #p-s and #kin; 1903 S.S. Moltke manifest modal and 60 timeline events verified)"
+    "v33_live_qa": "passed (0 console errors; desktop 1280x900 HE/EN & mobile 360x800/390x844 HE/EN zero horizontal overflow; all 6 ancestor generations / 30 nodes / 29 SVG connectors verified on #p-s and #kin; 1903 S.S. Moltke manifest modal and 60 timeline events verified)",
+    "v34_build": "passed",
+    "v34_worker_validation": "passed",
+    "v34_inline_js_syntax": "passed (all 5 embedded <script> blocks)",
+    "v34_ui_upgrade": "Replaced old radial tree in #kin with interactive Pan+Zoom+Trackpad-Pinch+Wheel tree (0 empty nodes, 0 overlaps); added instant bilingual search autocomplete (#query & #kin); upgraded Animated Journey Atlas (#atlas) with branch route arcs & Tour Player; filtered Koenig out of displayed Map & Timeline (preserving all 177 profiles & 117 parent links); enforced AAA contrast & modern animations site-wide.",
+    "v34_live_qa": "passed (0 console errors across all routes; #kin old radial hidden & new Pan/Zoom/Pinch tree verified with wheel zoom 92%->178%, drag pan dx=120 dy=60, 0 overlaps, 0 empty circles, MIN_SCALE 0.16 Fit-All; #people & #kin autocomplete 8 matches; #atlas 21 animated curved routes, 0 Koenig stops, Koenig removed from journey dropdown; #time 0 Koenig in scrubber 1/57 & list; #p-frein Pretoria p.128 & 1950 Max Rein scans verified; 360x800 & 390x844 HE/EN zero horizontal overflow)"
   },
   "counts": {
     "people": 177,
-    "journal_records": 133,
-    "timeline_events": 60,
-    "map_stops": 60,
-    "document_previews": 40,
-    "possible_ties": 41,
+    "journal_records": 137,
+    "timeline_events": 62,
+    "map_stops": 62,
+    "document_previews": 42,
+    "possible_ties": 43,
     "album_images": 30
   },
   "priority": [
@@ -66,19 +71,19 @@
       "id": "RAFF-PUMP-01",
       "status": "open",
       "priority": "highest",
-      "next": "MAJOR v33 LEAD: WikiTree Rafalovich-1/2 & Grunt-6 + LVIA 1817/1/223 Rows 146/231/268 identify Shmerel Chaim Rafalovich & Gena Gita (Grunt) in Pumpėnai/Gegobrostas (Russian Gena = Yiddish Hene!) plus Kasriel Rafalovicius naming 1937 infant Smerelis. Verify Meyer Raff (b. 15 May 1884) as their son in Pumpėnai births LVIA 1226/1/2051 / FHL 2205128 items 3–4 / FHL 2328284 item 2 and Kaunas archives KRA/I-140/1/1 p.372, KRA/I-140/1/2 p.209, KRA/I-215/1/3–4."
+      "next": "LitvakSIG Kaunas catalog (kaunas-catalog-m-to-r) identifies 1876 Pumpėnai Heads of Households & Sons Index (KRA I-215/1/2), 1876 Family List (I-215/1/3), 1887 Family List (I-215/1/4), 1900 Passports (I-215/1/1). Combine with WikiTree Shmerel Chaim Rafalovich & Gena Gita (Grunt) + LVIA 1817/1/223 Rows 146/231/268 + Mount Zion PONEVISH Raff burials (7829644, 7865026) and verify Meyer Raff (b. 15 May 1884) in LVIA 1226/1/2051 / FHL 2205128/3–4."
     },
     {
       "id": "SENTER-MINSK-01",
       "status": "open",
       "priority": "high",
-      "next": "MAJOR v33 LEAD: Official U.S. Bulletin (7 Oct 1918 #431) lists Bernard Senter, 5306 Third Ave, Brooklyn as NOK for Pvt. Isador Senter (KIA WWI). Pull Isador Senter WWI service/draft abstract for parents (Hyman & Jennie), check 1920 Census at 5306 Third Ave, and inspect queued NYC HVR certs (1916 #15559, 1917 #3510, 1919 #1969, 1922 #27965, 1944 #1924 Gussie Senter) once a860 Akamai 403 clears or via NARA/FHL."
+      "next": "MAJOR v34 BREAKTHROUGH: Mount Zion Cemetery SHATZKER Society (A13L-13-264) buries Herman/Hyman Senter (id=7856027, Grave 6, 22 Dec 1926, matching Bronx #8866 view/5737003) just two graves from WWI KIA Isidore Senter (id=7840306, Grave 8, 10 Apr 1921, NOK Bernard Senter at 5306 Third Ave!), plus Gussie (1944, 7894940), Helen (1941, 7889937), Meyer (1933, 7872589). Pull Isidore Senter WWI abstract & 1920 Census (5306 Third Ave & 838 Hewitt Pl) to confirm direct proof linking 1926 Hyman to 1914 officiant Hyman (view/8602220)."
     },
     {
       "id": "SENTER-AUG-01",
       "status": "open",
       "priority": "high",
-      "next": "Inspect queued NYC HVR Anna Rein death candidates (Kings 1923 #2179 age 57, Kings 1918 #9388 age 59, Kings 1946 #11877 Hannah age 71) + NARA T715 roll 270 (Pretoria 24 Apr 1902) + JRI-Poland Suwałki/Augustów for Benjamin Rein (Rinkewicz) & Anna Miller."
+      "next": "Located 1902 S.S. Pretoria manifest (T715 Roll 270 p.128, Hamburg 10 Apr -> NY 24 Apr 1902, Archive.org); scan Lists 1–53+ to spot Freide Rinkewicz personal line. 1950 Census verified brother Max Rein (58, optical goods), Celia (62) & son Sheldon (24) at 126 Fountain Ave Brooklyn (ED 24-3329 sh.1). Next: inspect NYC Anna Rein death candidates (1923 #2179, 1918 #9388, 1946 #11877) and JRI-Poland Augustów/Suwałki."
     },
     {
       "id": "WEISSMAN-1915",
@@ -115,6 +120,6 @@
   "base_version": 30,
   "base_commit_sha": "423cf45f2091ca429a1ee93b21ca34b13fd2d6ba",
   "deployment_status": "succeeded",
-  "updated_at_utc": "2026-12-24T11:45:00Z",
-  "imported_handoff_revision": 33
+  "updated_at_utc": "2026-12-24T12:50:00Z",
+  "imported_handoff_revision": 34
 }

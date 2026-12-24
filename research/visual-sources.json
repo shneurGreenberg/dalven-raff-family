@@ -788,5 +788,44 @@
       "https://07f36a13-92be-4055-985b-8b296f516854.filesusr.com/ugd/666023_20453a196c1d4805bfab97faf60089cc.pdf"
     ],
     "preview_path": "research/document-previews/elias_moltke1903.webp"
+  },
+  {
+    "id": "pretoria1902_p128",
+    "w": 1500,
+    "h": 439,
+    "profiles": [
+      "frein",
+      "benrein",
+      "annamiller"
+    ],
+    "he": "מניפסט האונייה S.S. Pretoria — הפלגת המבורג (10.4.1902) → ניו יורק (24.4.1902, עמ׳ 128)",
+    "en": "S.S. Pretoria Manifest — Sailed Hamburg (10 Apr 1902) → New York (24 Apr 1902, p. 128)",
+    "metahe": "NARA T715 roll 270 (Archive.org עמ׳ 128, List 53) · מניפסט ההפלגה המדויקת של פריידה רינקביץ׳ (השורה האישית טרם אותרה; תעודת ההגעה מאשרת שם, אונייה ותאריך).",
+    "metaen": "NARA T715 roll 270 (Archive.org p. 128, List 53) · Exact voyage manifest for Freide Rinkewicz (personal line pending page-by-page review; Certificate of Arrival confirms name, vessel, and date).",
+    "url": "https://archive.org/download/passengercrewlis0270unit/passengercrewlis0270unit.pdf#page=128",
+    "matches": [
+      "https://archive.org/download/passengercrewlis0270unit/passengercrewlis0270unit.pdf#page=128",
+      "https://catalog.archives.gov/id/123492206"
+    ],
+    "preview_path": "research/document-previews/pretoria1902_p128.webp"
+  },
+  {
+    "id": "max_rein1950",
+    "w": 1600,
+    "h": 860,
+    "profiles": [
+      "frein",
+      "benrein",
+      "annamiller"
+    ],
+    "he": "מפקד 1950 המקורי — מקס ריין, סיליה ובנם שלדון (ברוקלין, ED 24-3329 גיליון 1)",
+    "en": "Original 1950 Census — Max Rein, Celia & son Sheldon (Brooklyn, ED 24-3329 Sheet 1)",
+    "metahe": "10 באפריל 1950 · 126 Fountain Ave (קומה 3), ברוקלין, שורות 8–10: Max Rein (58, רוסיה, עובד בעסקי אופטיקה), Celia (62, רוסיה) ובנם Sheldon (24, NY).",
+    "metaen": "10 Apr 1950 · 126 Fountain Ave (3rd fl.), Brooklyn, lines 8–10: Max Rein (58, Russia, Retail & Wholesale optical goods), Celia (62, Russia), and son Sheldon (24, NY).",
+    "url": "https://1950census.archives.gov/search/?county=Kings&ed=24-3329&name=Rein&page=1&state=NY",
+    "matches": [
+      "https://1950census.archives.gov/search/?county=Kings&ed=24-3329&name=Rein&page=1&state=NY"
+    ],
+    "preview_path": "research/document-previews/max_rein1950.webp"
   }
 ]

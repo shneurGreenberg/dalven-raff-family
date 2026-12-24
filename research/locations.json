@@ -1024,5 +1024,41 @@
     "extra_fields": [
       0
     ]
+  },
+  {
+    "index": 60,
+    "longitude": -73.9032,
+    "latitude": 40.7336,
+    "name_he": "בית העלמין Mount Zion · חלקת אגודת SHATZKER (1921–1944)",
+    "name_en": "Mount Zion Cemetery · SHATZKER Society Plot (1921–1944)",
+    "date_label": "1926",
+    "people": [
+      "hymsenter",
+      "bsenter",
+      "et"
+    ],
+    "note_he": "חלקת אגודת יוצאי שאצק (Path A13L, Gate 13, Map 264, מאספת, קווינס): Herman (Hyman) Senter (קבר 6, 22.12.1926) טמון שני קברים בלבד מחלל WWI Isidore Senter (קבר 8, 10.4.1921, NOK ברנרד סנטר), לצד Gussie, Helen ו־Meyer Senter.",
+    "note_en": "Shatsk Landsmanshaft plot (Path A13L, Gate 13, Map 264, Maspeth, Queens): Herman (Hyman) Senter (Grave 6, 22 Dec 1926) lies just two graves from WWI KIA Isidore Senter (Grave 8, 10 Apr 1921, NOK Bernard Senter), alongside Gussie, Helen, and Meyer Senter.",
+    "extra_fields": [
+      0
+    ]
+  },
+  {
+    "index": 61,
+    "longitude": -73.8736,
+    "latitude": 40.6776,
+    "name_he": "126 Fountain Ave, ברוקלין · מקס, סיליה ושלדון ריין (1950)",
+    "name_en": "126 Fountain Ave, Brooklyn · Max, Celia & Sheldon Rein (1950)",
+    "date_label": "1950",
+    "people": [
+      "frein",
+      "benrein",
+      "annamiller"
+    ],
+    "note_he": "מפקד 1950 המקורי (Kings ED 24-3329 גיליון 1 שורות 8–10): מקס ריין (אחיה של פלורה סנטר, בן 58, יליד רוסיה, עובד בעסקי אופטיקה), רעייתו סיליה (62) ובנם שלדון (24).",
+    "note_en": "Original 1950 Census (Kings ED 24-3329 Sheet 1 lines 8–10): Max Rein (brother of Flora Senter, 58, Russia, Retail & Wholesale optical goods), wife Celia (62), and son Sheldon (24).",
+    "extra_fields": [
+      0
+    ]
   }
 ]

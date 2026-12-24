@@ -4103,5 +4103,165 @@
       "ביקורת שלילית מאומתת + הוצאת GPS (ללא עקיפת 403)",
       "Verified negative audit + GPS exclusion (403 respected)"
     ]
+  },
+  {
+    "num": 46,
+    "profiles": [
+      "hymsenter",
+      "bsenter",
+      "jensculler",
+      "et"
+    ],
+    "stop": 60,
+    "type": "מקור ראשוני",
+    "title": "פריצת דרך ב־Mount Zion (אגודת SHATZKER): חיים/הרמן סנטר (1926) לצד חלל WWI איזידור סנטר (1921)",
+    "englishTitle": "Mount Zion Cemetery (SHATZKER Society) Breakthrough: Herman/Hyman Senter (1926) beside WWI KIA Isidore Senter (1921)",
+    "he": "הצלבה ארכיונית דרמטית בענף סנטר (נשמר כממצא מחקרי ללא שינוי בגרף ההורות): (1) רישום הקבורה של Herman (Hyman) Senter בבית העלמין Mount Zion (id=7856027, נקבר 22.12.1926 — יום לאחר פטירתו בתעודת ברונקס #8866, view/5737003) מציין כי נטמן ב־Path A13L, Gate 13, Grave 6, Map 264, בחלקת אגודת SHATZKER — התאמה ישירה לעיירת הולדתו של ברנרד סנטר (Shatzk/Shatsk)! (2) בדיקת כל קברי Senter ב־Mount Zion חשפה כי שני קברים ממנו בלבד באותה חלקת SHATZKER (Path A13L, Gate 13, Grave 8, Map 264, id=7840306) טמון ISIDORE SENTER (נקבר 10.4.1921 — מועד החזרת חללי WWI מאירופה; רשום ב־NYS Military Museum Roll of Honor ובעלון 7.10.1918 כחייל שנפל בקרב שקרוב משפחתו הרשום היה Bernard Senter, 5306 Third Ave, Brooklyn!). באותה חלקת SHATZKER בדיוק טמונים גם Gussie Senter (id=7894940, 13.2.1944, ברונקס #1924 גיל 83), Helen Senter (id=7889937, 25.7.1941, ברונקס #7029 גיל 70) ו־Meyer Senter (id=7872589, 19.6.1933, מנהטן #14280 גיל 50). עדיין דרושה הוכחה ישירה המקשרת את חיים מ־1926 לחיים שחיתן את ברנרד ב־1914 (view/8602220), ולכן לא נוספו קשרי הורות חדשים.",
+    "en": "Major Mount Zion Cemetery triangulation on the Senter branch (logged strictly as research evidence with no new parent edges): (1) Herman (Hyman) Senter's Mount Zion burial (id=7856027, buried 22 Dec 1926 — one day after Bronx Death #8866, view/5737003) lies in Path A13L, Gate 13, Grave 6, Map 264, in the SHATZKER landsmanshaft society — directly matching Bernard Senter's sworn birthplace Shatzk/Shatsk! (2) A full Mount Zion Senter sweep revealed that just two graves away in the EXACT same SHATZKER row (Path A13L, Gate 13, Grave 8, Map 264, id=7840306) lies ISIDORE SENTER (buried 10 Apr 1921 — WWI repatriation from France; documented in NYS Military Museum Roll of Honor and the 7 Oct 1918 Official U.S. Bulletin with next-of-kin Bernard Senter, 5306 Third Ave., Brooklyn!). Also in the same SHATZKER plot: Gussie Senter (id=7894940, 13 Feb 1944, Bronx #1924 age 83), Helen Senter (id=7889937, 25 Jul 1941, Bronx #7029 age 70), and Meyer Senter (id=7872589, 19 Jun 1933, Manhattan #14280 age 50). Direct proof linking 1926 Hyman to 1914 wedding officiant Hyman (view/8602220) is still pending; parents graph unchanged.",
+    "sources": [
+      "https://www.mountzioncemetery.com/interment/?id=7856027",
+      "https://www.mountzioncemetery.com/interment/?id=7840306",
+      "https://www.mountzioncemetery.com/interment/?id=7894940",
+      "https://a860-historicalvitalrecords.nyc.gov/view/5737003",
+      "https://a860-historicalvitalrecords.nyc.gov/view/8602220",
+      "https://museum.dmna.ny.gov/soldiers-and-sailors/service-records/roll-honor-citizens-state-new-york-who-died-while-service-united-states-during-world-war/S"
+    ],
+    "record": [
+      [
+        "Mount Zion SHATZKER",
+        "A13L-13-6-264 (id=7856027)",
+        "HERMAN (Hyman) SENTER · buried 22 Dec 1926"
+      ],
+      [
+        "Mount Zion SHATZKER",
+        "A13L-13-8-264 (id=7840306)",
+        "ISIDORE SENTER · buried 10 Apr 1921 (WWI KIA; NOK Bernard Senter)"
+      ],
+      [
+        "קברי SHATZKER נוספים",
+        "A13L-13-*-264",
+        "Gussie (1944, 7894940) · Helen (1941, 7889937) · Meyer (1933, 7872589)"
+      ]
+    ],
+    "confidence31": [
+      "הצלבת אגודת מוצא (SHATZKER) + קבורה סמוכה · ללא מיזוג להורות",
+      "Landsmanshaft (SHATZKER) + adjacent plot triangulation · unmerged"
+    ]
+  },
+  {
+    "num": 46,
+    "profiles": [
+      "smr",
+      "hne",
+      "mey"
+    ],
+    "stop": 10,
+    "type": "יומן",
+    "title": "מפתח ארכיון קובנה (LitvakSIG) לפומפנאי 1876 + קברי ראף באגודת פוניבז׳ (Mount Zion)",
+    "englishTitle": "LitvakSIG Kaunas Catalog for Pumpėnai 1876 Heads of Households + Mount Zion Ponevish Society Raff Burials",
+    "he": "שני כיוונים ארכיוניים מדויקים להרחבת דור נוסף במשפחת רפאלוביץ׳/ראף (ללא שינוי בגרף ההורות): (1) במפתח ארכיון מחוז קובנה של LitvakSIG (kaunas-catalog-m-to-r) אותרו תיקי פומפנאי (Pompiany, מחוז פוניבז׳) לשנת 1876: אינדקס אלפביתי של ראשי משפחות ובניהם (I-215/1/2), רשימת משפחות 1876 (I-215/1/3), רשימת משפחות 1887 (I-215/1/4), פנקס דרכונים 1900 (I-215/1/1), וכן פנקסי מס/תושבים/גיוס 1846–1912 (I-49/1/1381, 3296, 4103, 17524, 21507, 23517, 30507) — המפתח הישיר לזיהוי אביו של שמריהו (שמערעל). (2) סריקת Mount Zion Cemetery העלתה שני קברי RAFF בחלקת אגודת PONEVISH (פוניבז׳ — המחוז של פומפנאי!): Fanny Raff (id=7829644, 20.1.1918) ו־Liba Raff (id=7865026, 19.6.1930) בשביל 15L-ROAD-182 — נשמר ככיוון חיפוש צדדי בלבד.",
+    "en": "Two concrete archival leads to push the Rafalovich/Raff line one generation earlier (no parent links altered): (1) LitvakSIG's Kaunas Regional Archive catalog (kaunas-catalog-m-to-r) lists the 1876 Pumpėnai (Pompiany, Panevėžys district) Alphabetical Index of Heads of Households & Sons (I-215/1/2), 1876 Family List (I-215/1/3), 1887 Family List (I-215/1/4), 1900 Passport Issuance Book (I-215/1/1), plus 1846–1912 box-tax/resident/conscription records (I-49/1/1381, 3296, 4103, 17524, 21507, 23517, 30507) — the direct path to identify Smerel's father. (2) A Mount Zion Cemetery search also surfaced two RAFF burials in the PONEVISH (Panevėžys district) society (15L-ROAD-182): Fanny Raff (id=7829644, 20 Jan 1918) and Liba Raff (id=7865026, 19 Jun 1930) — logged strictly as an unproven collateral lead.",
+    "sources": [
+      "https://www.litvaksig.org/information-and-tools/online-journal/kaunas-catalog-m-to-r",
+      "https://www.mountzioncemetery.com/interment/?id=7829644",
+      "https://www.mountzioncemetery.com/interment/?id=7865026"
+    ],
+    "record": [
+      [
+        "LitvakSIG 1876",
+        "KRA I-215/1/2 & 1/3",
+        "Pumpėnai Heads of Households & Sons (1876) + 1887 (I-215/1/4)"
+      ],
+      [
+        "Mount Zion PONEVISH",
+        "15L-ROAD-182",
+        "Fanny Raff (1918, 7829644) & Liba Raff (1930, 7865026) — unmerged"
+      ]
+    ],
+    "confidence31": [
+      "מפתח ארכיון רשמי (כיוון דור קדום) · לא זיהוי מוכח",
+      "Official archive catalog (next-generation lead) · unproven"
+    ]
+  },
+  {
+    "num": 46,
+    "profiles": [
+      "frein",
+      "benrein",
+      "annamiller"
+    ],
+    "stop": 61,
+    "type": "מקור ראשוני",
+    "title": "מניפסט S.S. Pretoria (24.4.1902, עמ׳ 128) + מפקד 1950 המקורי של מקס וסיליה ריין (126 Fountain Ave, ברוקלין)",
+    "englishTitle": "S.S. Pretoria Manifest (24 Apr 1902, p. 128) + Original 1950 Census for Max & Celia Rein (126 Fountain Ave, Brooklyn)",
+    "he": "שני מקורות פדרליים מרכזיים בצד של פלורה (פריידה) רינקביץ׳־סנטר: (1) אותר ונבדק מניפסט האונייה S.S. Pretoria ב־Archive.org (NARA T715 roll 270, עמ׳ 128, List 53: הפליגה מהמבורג ב־10.4.1902 והגיעה לניו יורק ב־24.4.1902). השורה האישית של Freide Rinkewicz טרם זוהתה בין עמודי ההפלגה, אך תעודת ההגעה בתיק ההתאזרחות (NAID 123492206) מאשרת במפורש את שמה, האונייה והתאריך. (2) מפקד ארה״ב 1950 המקורי (ברוקלין, Kings ED 24-3329, גיליון 1, 10.4.1950, שורות 8–10, 126 Fountain Ave קומה 3): Max Rein (בן 58, יליד רוסיה, מתאזרח, שליח ב־Retail & Wholesale optical goods — אותו ענף אופטיקה של גיסו ברנרד סנטר!), רעייתו Celia (בת 62, ילידת רוסיה, מתאזרחת; נישאו 22.2.1923 ברוקלין #2410) ובנם Sheldon Rein (בן 24, יליד ניו יורק). בנוסף נשללה במפקד 1950 בת־השם Celea Rein (ED 24-2363, אלמנה ילידת רומניה).",
+    "en": "Two key federal records on Flora (Freide) Rinkewicz Senter's family: (1) Located and inspected the S.S. Pretoria passenger manifest on Archive.org (NARA T715 roll 270, p. 128, List 53: sailed Hamburg 10 Apr 1902, arrived New York 24 Apr 1902). Freide Rinkewicz's personal line has not yet been spotted across the voyage lists, while her Certificate of Arrival in NAID 123492206 confirms her name, vessel, and date. (2) Original 1950 U.S. Federal Census visually verified (Brooklyn, Kings ED 24-3329, Sheet 1, 10 Apr 1950, lines 8–10, 126 Fountain Ave 3rd fl.): Max Rein (58, Russia, naturalized, Messenger in Retail & Wholesale optical goods — the exact optical trade of brother-in-law Bernard Senter!), wife Celia (62, Russia, naturalized; m. 22 Feb 1923 Brooklyn #2410), and son Sheldon Rein (24, NY). Excluded namesake widow Celea Rein (b. Rumania, ED 24-2363).",
+    "sources": [
+      "https://archive.org/download/passengercrewlis0270unit/passengercrewlis0270unit.pdf#page=128",
+      "https://catalog.archives.gov/id/123492206",
+      "https://1950census.archives.gov/search/?county=Kings&ed=24-3329&name=Rein&page=1&state=NY"
+    ],
+    "previews": [
+      "pretoria1902_p128",
+      "max_rein1950"
+    ],
+    "record": [
+      [
+        "S.S. Pretoria 1902",
+        "T715 Roll 270 p.128",
+        "Hamburg 10 Apr → NY 24 Apr 1902 (personal line pending)"
+      ],
+      [
+        "1950 Census Brooklyn",
+        "ED 24-3329 sh.1 L8–10",
+        "Max Rein (58, optical goods), Celia (62), Sheldon (24) · 126 Fountain Ave"
+      ]
+    ],
+    "confidence31": [
+      "מקור ראשוני פדרלי (מניפסט 1902 ומפקד 1950) · מאומת",
+      "Primary federal sources (1902 manifest & 1950 census) · verified"
+    ]
+  },
+  {
+    "num": 46,
+    "profiles": [
+      "c3",
+      "jes",
+      "ster",
+      "mey",
+      "ann",
+      "sop",
+      "amel",
+      "mild",
+      "estsmith"
+    ],
+    "stop": 59,
+    "type": "יומן",
+    "title": "קהילה קדושה יואנינה (הרב ליאון קולצ׳מירו 1932) + סריקת מפקד 1950 מלאה (Queens/Kings/Nassau)",
+    "englishTitle": "Kehila Kedosha Janina (Rabbi Leon Colchamiro, 1932) + Exhaustive 1950 Census Sweep (Queens/Kings/Nassau)",
+    "he": "(1) מוזיאון וארכיון קהילה קדושה יואנינה (kkjsm.org/romaniote-history, 280 Broome St) מאמתים כי ליאון קולצ׳מירו (c3, אחיה של אסתר קולצ׳מירו דלוון) היה אחד ממייסדי בית הכנסת ורבניו, ובשנת 1932 פיקח וסייע להקמת ארגון הנשים Sisterhood of Janina. (2) סריקה שיטתית של אינדקס מפקד 1950 (1950census.archives.gov) במחוזות Queens, Kings ו־Nassau: נשללו במוצהר J. Samuel & Yhetta Perlman (ED 30-494, קנדה), Morris & Sarah Hazan (ED 24-3686) ו־Morris & Anna Hazan (ED 24-2404), ו־Donald Vogel (ED 41-761, רווק); חיפוש שלילי במפתח ה־AI ל־Annie/Meyer Raff (148 קווינס + 75 נאסאו), Esther Dalven (43 קווינס + 132 ברוקלין), Sophie Hazan (163 קווינס + 289 ברוקלין), Fred/Amelia Dubin (292 ברוקלין) ו־Mildred Vogel — מה שממקד את ההמשך בקריאה ידנית לפי כתובות (33-00 Northern Blvd / LIC, 43-09 47th Ave) ובברוקלין/מנהטן/NJ.",
+    "en": "(1) Kehila Kedosha Janina Synagogue & Museum archives (kkjsm.org/romaniote-history, 280 Broome St.) confirm Leon Colchamiro (c3, brother of Esther Colchamiro Dalven) was one of the congregation's founders and Rabbis, and in 1932 supervised the founding of the Sisterhood of Janina. (2) Systematic 1950 U.S. Census AI-index sweep (1950census.archives.gov) across Queens, Kings & Nassau: explicitly excluded Canadian J. Samuel & Yhetta Perlman (ED 30-494), Morris & Sarah Hazan (ED 24-3686), Morris & Anna Hazan (ED 24-2404), and unmarried Donald Vogel (ED 41-761); negative AI-index searches logged for Annie/Meyer Raff (148 Queens + 75 Nassau), Esther Dalven (43 Queens + 132 Kings), Sophie Hazan (163 Queens + 289 Kings), Fred/Amelia Dubin (292 Kings), and Mildred Vogel — focusing next steps on address-based manual sheet lookup (LIC / Queens / Manhattan / NJ).",
+    "sources": [
+      "https://www.kkjsm.org/romaniote-history",
+      "https://1950census.archives.gov/search/?county=Kings&ed=24-3686&name=Hazan&page=1&state=NY",
+      "https://1950census.archives.gov/search/?county=Nassau&ed=30-494&name=Perlman&page=1&state=NY",
+      "https://1950census.archives.gov/search/?county=Queens&ed=41-761&name=Uogel%20Donald&page=1&state=NY"
+    ],
+    "record": [
+      [
+        "KKJ Museum",
+        "280 Broome St.",
+        "Rabbi Leon Colchamiro — Founder & Rabbi; 1932 Sisterhood of Janina"
+      ],
+      [
+        "1950 Census Audit",
+        "Queens/Kings/Nassau",
+        "Excluded ED 30-494 Perlman, ED 24-3686/2404 Hazan, ED 41-761 Vogel"
+      ]
+    ],
+    "confidence31": [
+      "ארכיון מוסדי (KKJ) + ביקורת שלילית והוצאות 1950",
+      "Institutional archive (KKJ) + 1950 census negative audit & exclusions"
+    ]
   }
 ]

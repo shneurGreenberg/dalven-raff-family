@@ -1467,5 +1467,74 @@
       "https://data.cityofnewyork.us/resource/j62e-7maa.json"
     ],
     "previews": []
+  },
+  {
+    "id": "mount-zion-shatzker-senter-cluster",
+    "branch": "raff",
+    "profiles": [
+      "hymsenter",
+      "bsenter",
+      "jensculler"
+    ],
+    "he": "הצלבת Mount Zion Cemetery — אגודת SHATZKER (Path A13L, Gate 13, Map 264): Herman (Hyman) Senter (id=7856027, קבר 6, 22.12.1926, תואם לברונקס #8866) טמון שני קברים בלבד מ־Isidore Senter (id=7840306, קבר 8, 10.4.1921 — חלל WWI שברנרד סנטר ב־5306 Third Ave היה קרוב משפחתו הרשום!), לצד Gussie (1944), Helen (1941) ו־Meyer (1933) באותה חלקה. מחזק מאוד את הזיקה לשאצק, אך טרם הוכח ישירות שזהו חיים שחיתן את ברנרד ב־1914 — ולכן נשמר ללא מיזוג ל־parents.",
+    "en": "Mount Zion Cemetery — SHATZKER Society cluster (Path A13L, Gate 13, Map 264): Herman (Hyman) Senter (id=7856027, Grave 6, 22 Dec 1926, matching Bronx #8866) is buried just two graves from Isidore Senter (id=7840306, Grave 8, 10 Apr 1921 — WWI KIA whose next-of-kin was Bernard Senter at 5306 Third Ave!), alongside Gussie (1944), Helen (1941), and Meyer (1933). Strongly corroborates the Shatsk link; kept unmerged pending direct proof linking 1926 Hyman to 1914 officiant Hyman.",
+    "confidence": "הצלבת אגודת מוצא חזקה מאוד · ללא מיזוג",
+    "left": [
+      "חיים וברנרד סנטר",
+      "Hyman & Bernard Senter",
+      "hymsenter"
+    ],
+    "right": [
+      [
+        "חלקת SHATZKER בהר ציון: Herman (קבר 6) + Isidore (קבר 8)",
+        "Mount Zion SHATZKER plot: Herman (Grave 6) + Isidore (Grave 8)",
+        null
+      ]
+    ],
+    "relationship": [
+      "קישור אגודת שאצק וקבורה סמוכה",
+      "Shatsk society & adjacent plot match"
+    ],
+    "sources": [
+      "https://www.mountzioncemetery.com/interment/?id=7856027",
+      "https://www.mountzioncemetery.com/interment/?id=7840306",
+      "https://a860-historicalvitalrecords.nyc.gov/view/5737003",
+      "https://a860-historicalvitalrecords.nyc.gov/view/8602220"
+    ],
+    "previews": []
+  },
+  {
+    "id": "mount-zion-ponevish-raff-lead",
+    "branch": "raff",
+    "profiles": [
+      "mey",
+      "smr",
+      "hne"
+    ],
+    "he": "כיוון משני מ־Mount Zion Cemetery (אגודת PONEVISH — פוניבז׳, מחוז פומפנאי): Fanny Raff (id=7829644, 20.1.1918) ו־Liba Raff (id=7865026, 19.6.1930) בשביל 15L-ROAD-182, לצד מפתח LitvakSIG לראשי משפחות ובניהם בפומפנאי 1876 (KRA I-215/1/2). כיווני מחקר בלבד, לא זיהוי מוכח.",
+    "en": "Collateral Mount Zion Cemetery lead (PONEVISH society — Panevėžys district of Pumpėnai): Fanny Raff (id=7829644, 20 Jan 1918) and Liba Raff (id=7865026, 19 Jun 1930) in Path 15L-ROAD-182, paired with LitvakSIG's 1876 Pumpėnai Heads of Households & Sons index (KRA I-215/1/2). Research leads only, unproven.",
+    "confidence": "כיוון מחקר · אגודת פוניבז׳ (ללא מיזוג)",
+    "left": [
+      "מאיר ושמערעל ראף",
+      "Meyer & Smerel Raff",
+      "mey"
+    ],
+    "right": [
+      [
+        "אגודת PONEVISH (Fanny & Liba Raff) · פומפנאי 1876 I-215/1/2",
+        "PONEVISH Society (Fanny & Liba Raff) · Pumpėnai 1876 I-215/1/2",
+        null
+      ]
+    ],
+    "relationship": [
+      "כיוון אזור פוניבז׳ / דור קדום",
+      "Panevėžys lead / earlier generation"
+    ],
+    "sources": [
+      "https://www.litvaksig.org/information-and-tools/online-journal/kaunas-catalog-m-to-r",
+      "https://www.mountzioncemetery.com/interment/?id=7829644",
+      "https://www.mountzioncemetery.com/interment/?id=7865026"
+    ],
+    "previews": []
   }
 ]
