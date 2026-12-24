@@ -3,7 +3,7 @@
     "project_id": "appgprj_6b2bea2b2d648191824524ceb9bf4801",
     "live_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site",
     "audience": "public (unchanged; existing owner authorization)",
-    "version": 39,
+    "version": 40,
     "version_id": "appgprj_6b2bea2b2d648191824524ceb9bf4801~appgver_c0e49957d3f88191b98fa0fffe5ad3bc",
     "commit_sha": "423cf45f2091ca429a1ee93b21ca34b13fd2d6ba",
     "deployment_id": "appgdep_6b2cfca712208191a8102ed8fb2123b6",
@@ -64,15 +64,18 @@
       "v37_live_qa": "passed 3/3 (0 console errors, 0 github 403s, 360x800 mobile bottom nav crisp contrast & 4-tab profile zero clipping/overflow, #review live cloud sync verified)",
       "v38_portraits_merged": "preserved all 14 Google Photos portraits from origin/main ac91e59 (s, b9, n9x0, f, a, n0x2, n0x3, n0x4, n0x7, tzvi, kal, haya, n3x5, n5x0) in BOTH worker/index.js and static index.html",
       "v39_build": "passed (221 profiles, 145 parent links reaching Gen -7 on Greenberg-Lustigman-Topel-Erlich-Estain, 45 visual previews incl. 3 original hand-drawn charts, 73 map stops / 62 core stops, 69 timeline events; static index.html ~656KB gzipped + Supabase sync)",
-      "v39_live_qa": "passed 5/5 (0 console errors; #kin 7 gens / 41 documented ancestors & 41-slice Fan Chart; #p-sim parents/spouse/sister/children + Chart 1 modal; #atlas 62/62 core stops; 360x800 mobile 0 overflow)"
+      "v39_live_qa": "passed 5/5 (0 console errors; #kin 7 gens / 41 documented ancestors & 41-slice Fan Chart; #p-sim parents/spouse/sister/children + Chart 1 modal; #atlas 62/62 core stops; 360x800 mobile 0 overflow)",
+      "v40_build": "passed (221 profiles, 54 portraits incl. Moshe Yitzchak Greenberg from Poland + 14 Google Photos portraits, 145 verified/chart parent links, 150 journal entries, 50 visual previews, 52 ties, 75 map stops / 64 core stops, 73 timeline events; static index.html ~2.13 MB raw / ~670 KB gzipped + 164 lazy media files + live Supabase sync)",
+      "v40_worker_validation": "passed",
+      "v40_inline_js_syntax": "passed (all 5 embedded <script> blocks in worker & static)"
     },
     "counts": {
       "people": 221,
-      "journal_records": 144,
-      "timeline_events": 69,
-      "map_stops": 73,
-      "document_previews": 45,
-      "possible_ties": 47,
+      "journal_records": 150,
+      "timeline_events": 73,
+      "map_stops": 75,
+      "document_previews": 50,
+      "possible_ties": 52,
       "album_images": 30
     },
     "priority": [
@@ -83,6 +86,24 @@
       "Koenig and other collateral: secondary, preserve but do not prioritize"
     ],
     "next_tasks": [
+      {
+        "id": "GREENBERG-BIALA-01",
+        "status": "open",
+        "priority": "highest",
+        "next": "v40 BREAKTHROUGH: NARA NUMIDENT SS-5 (dt=3428 rid=6758823 & 6758824) verified Simcha Yosef (Samuel) Greenberg born 12 Jun 1911 in Biała Podlaska, Poland to Frank (Ephraim) Greenberg & Frances Lustigman! Next: (1) Check NARA Death File dt=3402 for Samuel Greenberg (1911, 7 hits) for exact DOD & ZIP; (2) Search 1920/1930/1940/1950 U.S. Census for 'Frank Greenberg' + 'Frances' + 'Samuel' + 'Mildred' (b. Dec 1932) in Bronx/Kings/NY/Queens & Baltimore; (3) Search JRI-Poland Biała Podlaska, Piszczac (Chana b. 1915, father Szmul M Greenberg × mother Pesa M Lustigman), Sławatycze (1846 Blumenkrantz), Kovel (David Topel b. 1890), and Drohobych (Erlich/Estain)."
+      },
+      {
+        "id": "LUSTIGMAN-FOIA-01",
+        "status": "open",
+        "priority": "highest",
+        "next": "Submit FOIA request to NARA Kansas City for Alien Case File NAID 608741207 (Moshe Lustigman, b. 3 May 1905 Poland, arr. NY 1 Sep 1954, nat. 28 Dec 1959 NY) + pull SDNY Petition #31600 Vol 127 (Hersh Lustigman, NAID 60592183) & Declarations #607237–38 (Chaim & Chana Lustigman) to recover the Lustigman patriarch's (lust0) given name. Also inspect 1950 Census sheet images for Bronx ED 3-790 p.2 (Max & Rose Lustigman + Jopel/Topel) and Baltimore ED 4-759 p.24 (Harry & Eve Jopel/Topel; Herman & Goldie)."
+      },
+      {
+        "id": "GREENBERG-HOLOCAUST-01",
+        "status": "open",
+        "priority": "high",
+        "next": "Search Yad Vashem Central Database of Shoah Victims' Names & USHMM for Pages of Testimony for Chana (Greenberg) Fogel, Fradel (Greenberg) Friedman/Elbaum & son Chaim Leib Elbaum, Zalman Lustigman (Kovel), Chaya Henya (Lustigman) & Rafael Friedman (Biała Podlaska), and CEMLA Buenos Aires arrival records for Yosef Greenberg (Argentina). Also add Grandmother Doris (Dvora) Rosenthal's family branch once shared."
+      },
       {
         "id": "RAFF-PUMP-01",
         "status": "open",
@@ -136,8 +157,8 @@
     "base_version": 30,
     "base_commit_sha": "423cf45f2091ca429a1ee93b21ca34b13fd2d6ba",
     "deployment_status": "succeeded",
-    "updated_at_utc": "2026-12-24T17:17:00Z",
-    "imported_handoff_revision": 39,
+    "updated_at_utc": "2026-12-24T17:40:00Z",
+    "imported_handoff_revision": 40,
     "supabase": {
       "project_id": "obrcddgzttvzcjcyvadc",
       "name": "dalven-raff-family",
@@ -279,23 +300,23 @@
     {
       "id": "sim",
       "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-sim",
-      "name_he": "שמחה יוסף גרינברג",
-      "name_en": "Simcha Yosef Greenberg",
-      "subtitle_he": "סמואל · בן אפרים ופריידל לאה לוסטיגמן · בעל דבורה (דוריס) רוזנטל",
-      "subtitle_en": "Samuel · Son of Ephraim & Fraidel Leah Lustigman · Husband of Doris Rosenthal",
-      "aliases": "Simcha Yosef Samuel Greenberg Doris Dvora Rosenthal Mildred Eidelman",
-      "story_he": "שניאור מסר את שמו כאביו של משה יצחק. לדבריו, שמחה יוסף לא היה חסיד חב״ד. מוצא המשפחה מפולין אפשרי, אך טרם ידוע היישוב. אין כרגע תיעוד שקושר אותו למשפחת השלוחים בעלת אותו שם.//עדכון v38 (שלושת תרשימי המשפחה + הצלבת Beth Tfiloh ו־Legacy.com): שמחה יוסף (סמואל) גרינברג הוא בנם של אפרים (דוד) גרינברג ושל פריידל לאה (פרנסיס) לבית לוסטיגמן מפולין, ואחיה של ד״ר מילדרד (מולי פייגה) גרינברג איידלמן (1932–2018, רופאה מסילבר ספרינג, מרילנד). נשא את דבורה (דוריס) לבית רוזנטל (Doris Rosenthal), וילדיהם הם משה יצחק גרינברג (לוד, 7 ילדים עם יהודית לבית כהן), שרה/שבע (ליבליך) וחיה רחל (צימרמן). שושלת הוריו מתועדת כעת עד 7 דורות לאחור בפולין (קובל, ביאלה פודלסקה ודרוהוביץ׳).",
+      "name_he": "שמחה יוסף (סמואל) גרינברג",
+      "name_en": "שמחה יוסף (סמואל) גרינברג",
+      "subtitle_he": "נולד 12.6.1911 בביאלה פודלסקה, פולין · בן אפרים (פרנק) ופריידל לאה לוסטיגמן",
+      "subtitle_en": "נולד 12.6.1911 בביאלה פודלסקה, פולין · בן אפרים (פרנק) ופריידל לאה לוסטיגמן",
+      "aliases": "Simcha Yosef Samuel Greenberg Biala Podlaska 1911 Frank Frances Lustigman Doris Dvora Rosenthal Mildred Eidelman",
+      "story_he": "אביו של משה יצחק גרינברג (לוד), שרה ליבליך וחיה רחל צימרמן, ובעלה של דבורה (דוריס) לבית רוזנטל. פריצת דרך בגרסה 40: שתי רשומות NARA NUMIDENT SS-5 ראשוניות (dt=3428 rid=6758823 ממרץ 1952 ו־rid=6758824 מנובמבר 1999) מאמתות לראשונה את תאריך הולדתו המדויק — 12 ביוני 1911 (תוקן מ־12.6.1912), את עיר הולדתו בפולין — ביאלה פודלסקה (BIALA PODLAS, Poland), ואת שמות הוריו: Frank Greenberg (אפרים/פרוים) ו־Frances Lustigman (פריידל לאה)! מונצח לצדם בספר היזכור של קהילת Beth Tfiloh בבולטימור.",
       "branch": "גרינברג",
-      "source_summary": "עדות שניאור גרינברג משיחות המחקר, דצמבר 2026",
-      "open_question": "מה שם אשתו ובאיזה מקום נולדו ילדיהם?",
+      "source_summary": "NARA NUMIDENT SS-5 (dt=3428 rid=6758823, 6758824) · תרשימי משפחה 1–2 · ספר יזכור Beth Tfiloh",
+      "open_question": "איתור תאריך פטירתו של שמחה יוסף ב־NARA Death File (dt=3402) ומפקד 1940/1950 של משק הבית.",
       "raw_lookup_fields": [
-        "שמחה יוסף גרינברג",
-        "סמואל · בן אפרים ופריידל לאה לוסטיגמן · בעל דבורה (דוריס) רוזנטל",
-        "Simcha Yosef Samuel Greenberg Doris Dvora Rosenthal Mildred Eidelman",
-        "שניאור מסר את שמו כאביו של משה יצחק. לדבריו, שמחה יוסף לא היה חסיד חב״ד. מוצא המשפחה מפולין אפשרי, אך טרם ידוע היישוב. אין כרגע תיעוד שקושר אותו למשפחת השלוחים בעלת אותו שם.//עדכון v38 (שלושת תרשימי המשפחה + הצלבת Beth Tfiloh ו־Legacy.com): שמחה יוסף (סמואל) גרינברג הוא בנם של אפרים (דוד) גרינברג ושל פריידל לאה (פרנסיס) לבית לוסטיגמן מפולין, ואחיה של ד״ר מילדרד (מולי פייגה) גרינברג איידלמן (1932–2018, רופאה מסילבר ספרינג, מרילנד). נשא את דבורה (דוריס) לבית רוזנטל (Doris Rosenthal), וילדיהם הם משה יצחק גרינברג (לוד, 7 ילדים עם יהודית לבית כהן), שרה/שבע (ליבליך) וחיה רחל (צימרמן). שושלת הוריו מתועדת כעת עד 7 דורות לאחור בפולין (קובל, ביאלה פודלסקה ודרוהוביץ׳).",
+        "שמחה יוסף (סמואל) גרינברג",
+        "נולד 12.6.1911 בביאלה פודלסקה, פולין · בן אפרים (פרנק) ופריידל לאה לוסטיגמן",
+        "Simcha Yosef Samuel Greenberg Biala Podlaska 1911 Frank Frances Lustigman Doris Dvora Rosenthal Mildred Eidelman",
+        "אביו של משה יצחק גרינברג (לוד), שרה ליבליך וחיה רחל צימרמן, ובעלה של דבורה (דוריס) לבית רוזנטל. פריצת דרך בגרסה 40: שתי רשומות NARA NUMIDENT SS-5 ראשוניות (dt=3428 rid=6758823 ממרץ 1952 ו־rid=6758824 מנובמבר 1999) מאמתות לראשונה את תאריך הולדתו המדויק — 12 ביוני 1911 (תוקן מ־12.6.1912), את עיר הולדתו בפולין — ביאלה פודלסקה (BIALA PODLAS, Poland), ואת שמות הוריו: Frank Greenberg (אפרים/פרוים) ו־Frances Lustigman (פריידל לאה)! מונצח לצדם בספר היזכור של קהילת Beth Tfiloh בבולטימור.",
         "גרינברג",
-        "עדות שניאור גרינברג משיחות המחקר, דצמבר 2026",
-        "מה שם אשתו ובאיזה מקום נולדו ילדיהם?",
+        "NARA NUMIDENT SS-5 (dt=3428 rid=6758823, 6758824) · תרשימי משפחה 1–2 · ספר יזכור Beth Tfiloh",
+        "איתור תאריך פטירתו של שמחה יוסף ב־NARA Death File (dt=3402) ומפקד 1940/1950 של משק הבית.",
         "His great-grandson identified him as the father of משה יצחק and recalled that he was outside Chabad. The Polish connection remains unconfirmed.",
         "Everyone Family tree → שי Greenberg branch  Father of משה יצחק Path from שניאור       Here Shneur identified him as Moshe Yitzchak’s father and said Simcha Yosef was not a Chabad Hasid. The family may have come from Poland, but the town is unknown. No documentation currently connects him with the family of emissaries bearing the same name. Evidence and sources Family interviews with שניאור גרינברג · December 2026 Research questions What was his wife’s name and where were their children born? Add a memory or correction Family of שמחה Parents  Children "
       ]
@@ -305,20 +326,20 @@
       "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-ef",
       "name_he": "אפרים (דוד) גרינברג",
       "name_en": "Ephraim (David) Greenberg",
-      "subtitle_he": "אבי שמחה יוסף ומילדרד · בן משה יצחק מפולין · בעל פריידל לאה לוסטיגמן",
-      "subtitle_en": "אבי שמחה יוסף ומילדרד · בן משה יצחק מפולין · בעל פריידל לאה לוסטיגמן",
-      "aliases": "Ephraim David Greenberg Frances Fraidel Leah Lustigman Poland",
-      "story_he": "אביהם של שמחה יוסף (סמואל) גרינברג ושל ד״ר מילדרד (מולי פייגה) איידלמן, ובנו של משה יצחק גרינברג מפולין (תרשים 1 ותרשים 2, דצמבר 2026). נשא את פריידל לאה (פרנסיס) לבית לוסטיגמן (בת יצחק לוסטיגמן הכהן ומולי פייגה טופל). אחיו: חיה (אידה) טופל, יוסף גרינברג (ארגנטינה), חנה פוגל ופראדל אלבוים. שמו ושם רעייתו (Ephraim Greenberg & Frances Greenberg) מאומתים באופן עצמאי בספר היזכור של קהילת Beth Tfiloh לצד בתם ד״ר מילדרד איידלמן ובנם שמחה יוסף (סמואל) גרינברג.",
+      "subtitle_he": "אפרים / פרנק (דוד) גרינברג · מביאלה פודלסקה · אבי שמחה יוסף (1911) ומילדרד (1932)",
+      "subtitle_en": "אפרים / פרנק (דוד) גרינברג · מביאלה פודלסקה · אבי שמחה יוסף (1911) ומילדרד (1932)",
+      "aliases": "Ephraim Frank Froim David Greenberg Biala Podlaska Frances Fraidel Leah Lustigman Poland",
+      "story_he": "בנו של משה יצחק גרינברג מפולין ורעייתו חיה רחל, ובעלה של פריידל לאה (פרנסיס) לוסטיגמן. רשומת ה־SS-5 של בנו שמחה יוסף (NARA dt=3428 rid=6758824) מאמתת כי שמו האמריקאי היה Frank Greenberg וכי בשנת 1911 חיה המשפחה בביאלה פודלסקה, פולין. מונצח לצד רעייתו Frances ובנו Samuel בספר היזכור של קהילת Beth Tfiloh בבולטימור (הקדשת משפחת Adam & Faith Harrison, נכדתו).",
       "branch": "גרינברג",
-      "source_summary": "עדות שניאור גרינברג משיחות המחקר, דצמבר 2026",
+      "source_summary": "NARA NUMIDENT SS-5 של בנו (rid=6758824) · תרשימי משפחה 1–2 · ספר יזכור Beth Tfiloh",
       "open_question": "דרוש מקור הנוקב בשמו של אבי שמחה יוסף.",
       "raw_lookup_fields": [
         "אפרים (דוד) גרינברג",
-        "אבי שמחה יוסף ומילדרד · בן משה יצחק מפולין · בעל פריידל לאה לוסטיגמן",
-        "Ephraim David Greenberg Frances Fraidel Leah Lustigman Poland",
-        "אביהם של שמחה יוסף (סמואל) גרינברג ושל ד״ר מילדרד (מולי פייגה) איידלמן, ובנו של משה יצחק גרינברג מפולין (תרשים 1 ותרשים 2, דצמבר 2026). נשא את פריידל לאה (פרנסיס) לבית לוסטיגמן (בת יצחק לוסטיגמן הכהן ומולי פייגה טופל). אחיו: חיה (אידה) טופל, יוסף גרינברג (ארגנטינה), חנה פוגל ופראדל אלבוים. שמו ושם רעייתו (Ephraim Greenberg & Frances Greenberg) מאומתים באופן עצמאי בספר היזכור של קהילת Beth Tfiloh לצד בתם ד״ר מילדרד איידלמן ובנם שמחה יוסף (סמואל) גרינברג.",
+        "אפרים / פרנק (דוד) גרינברג · מביאלה פודלסקה · אבי שמחה יוסף (1911) ומילדרד (1932)",
+        "Ephraim Frank Froim David Greenberg Biala Podlaska Frances Fraidel Leah Lustigman Poland",
+        "בנו של משה יצחק גרינברג מפולין ורעייתו חיה רחל, ובעלה של פריידל לאה (פרנסיס) לוסטיגמן. רשומת ה־SS-5 של בנו שמחה יוסף (NARA dt=3428 rid=6758824) מאמתת כי שמו האמריקאי היה Frank Greenberg וכי בשנת 1911 חיה המשפחה בביאלה פודלסקה, פולין. מונצח לצד רעייתו Frances ובנו Samuel בספר היזכור של קהילת Beth Tfiloh בבולטימור (הקדשת משפחת Adam & Faith Harrison, נכדתו).",
         "גרינברג",
-        "עדות שניאור גרינברג משיחות המחקר, דצמבר 2026",
+        "NARA NUMIDENT SS-5 של בנו (rid=6758824) · תרשימי משפחה 1–2 · ספר יזכור Beth Tfiloh",
         "דרוש מקור הנוקב בשמו של אבי שמחה יוסף.",
         "The name of the father of שמחה יוסף is a tentative recollection. Keep him distinct from relatives sharing a name.",
         "Everyone Family tree → אג Greenberg branch · verification needed  Hypothesis · earlier generation Path from שניאור         Here Shneur thinks this may have been the name of Simcha Yosef’s father. This is a hypothesis only. He should not be confused with Ephraim Yehoshua, Shneur’s father. Evidence and sources Family interviews with שניאור גרינברג · December 2026 Research questions Find a record naming the father of שמחה יוסף. Add a memory or correction Family of אפריים Children "
@@ -4832,20 +4853,20 @@
       "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-fraidellust",
       "name_he": "פריידל לאה (פרנסיס) גרינברג",
       "name_en": "Fraidel Leah (Frances) Lustigman Greenberg",
-      "subtitle_he": "לבית לוסטיגמן · אם שמחה יוסף ומילדרד · בת יצחק ומולי פייגה",
-      "subtitle_en": "née Lustigman · Mother of Simcha Yosef & Mildred · Daughter of Yitzchok & Mollie Faiga",
-      "aliases": "Fraidel Leah Frances Francis Lustigman Greenberg Poland",
+      "subtitle_he": "לבית לוסטיגמן · ביאלה פודלסקה · אם שמחה יוסף (1911) ומילדרד (1932)",
+      "subtitle_en": "לבית לוסטיגמן · ביאלה פודלסקה · אם שמחה יוסף (1911) ומילדרד (1932)",
+      "aliases": "Fraidel Leah Frances Francis Lustigman Greenberg Biala Podlaska Frank Ephraim Poland",
       "story_he": "בתם של יצחק לוסטיגמן הכהן ומולי פייגה לבית טופל (ארליך) מפולין, ורעייתו של אפרים (דוד) גרינברג. אמם של שמחה יוסף (סמואל) גרינברג ושל ד״ר מילדרד (מולי פייגה) איידלמן. שמה האמריקאי Frances Greenberg מופיע לצד Ephraim Greenberg בספר היזכור של קהילת Beth Tfiloh — הצלבה עצמאית המחזקת את שלושת תרשימי המשפחה (תרשימים 1, 2 ו־3).",
       "branch": "גרינברג",
-      "source_summary": "תרשימי משפחה 1–3 (דצמבר 2026) · ספר יזכור Beth Tfiloh Congregation",
+      "source_summary": "NARA NUMIDENT SS-5 של בנה שמחה יוסף (rid=6758824) · תרשימי משפחה 1–3 · ספר יזכור Beth Tfiloh",
       "open_question": "איתור תאריכי לידה, הגירה מפולין ופטירה במפקדי ארה״ב 1930–1950.",
       "raw_lookup_fields": [
         "פריידל לאה (פרנסיס) גרינברג",
-        "לבית לוסטיגמן · אם שמחה יוסף ומילדרד · בת יצחק ומולי פייגה",
-        "Fraidel Leah Frances Francis Lustigman Greenberg Poland",
+        "לבית לוסטיגמן · ביאלה פודלסקה · אם שמחה יוסף (1911) ומילדרד (1932)",
+        "Fraidel Leah Frances Francis Lustigman Greenberg Biala Podlaska Frank Ephraim Poland",
         "בתם של יצחק לוסטיגמן הכהן ומולי פייגה לבית טופל (ארליך) מפולין, ורעייתו של אפרים (דוד) גרינברג. אמם של שמחה יוסף (סמואל) גרינברג ושל ד״ר מילדרד (מולי פייגה) איידלמן. שמה האמריקאי Frances Greenberg מופיע לצד Ephraim Greenberg בספר היזכור של קהילת Beth Tfiloh — הצלבה עצמאית המחזקת את שלושת תרשימי המשפחה (תרשימים 1, 2 ו־3).",
         "גרינברג",
-        "תרשימי משפחה 1–3 (דצמבר 2026) · ספר יזכור Beth Tfiloh Congregation",
+        "NARA NUMIDENT SS-5 של בנה שמחה יוסף (rid=6758824) · תרשימי משפחה 1–3 · ספר יזכור Beth Tfiloh",
         "איתור תאריכי לידה, הגירה מפולין ופטירה במפקדי ארה״ב 1930–1950.",
         "פריידל לאה (פרנסיס) גרינברג Fraidel Leah (Frances) Lustigman Greenberg",
         "פריידל לאה (פרנסיס) גרינברג",
@@ -4910,20 +4931,20 @@
       "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-myg1",
       "name_he": "משה יצחק גרינברג (פולין)",
       "name_en": "Moshe Yitzchak Greenberg (Poland)",
-      "subtitle_he": "אבי אפרים גרינברג · סבו של שמחה יוסף · על שמו נקרא סבא משה יצחק",
-      "subtitle_en": "Father of Ephraim Greenberg · Grandfather of Simcha Yosef · Namesake of Moshe Yitzchak",
-      "aliases": "Moshe Yitzchak Greenberg Poland Rochel Chaya Rochel",
-      "story_he": "בנו של אפרים גרינברג הקדום ואחיה של שרה (גרינברג) בלומנקרנץ בפולין. על שמו נקרא נכדו משה יצחק גרינברג משיכון חב״ד בלוד (סבו של שניאור)! לפי תרשים 1 נשא תחילה את רחל (Rochel) ולאחר מכן את חיה רחל (Chaya Rochel). מילדיו: חיה (אידה) טופל, אפרים (דוד) גרינברג, יוסף גרינברג (שעבר לארגנטינה), חנה פוגל ופראדל (פרידמן/אלבוים).",
+      "subtitle_he": "אבי אפרים (פרנק) גרינברג · צולם בפולין · גלויה מקורית ביידיש נשמרה במשפחה",
+      "subtitle_en": "אבי אפרים (פרנק) גרינברג · צולם בפולין · גלויה מקורית ביידיש נשמרה במשפחה",
+      "aliases": "Moshe Yitzchak Greenberg Poland Biala Podlaska Rochel Chaya Rochel postcard Yiddish",
+      "story_he": "בנו של אפרים גרינברג הקדום ואחיה של שרה (גרינברג) בלומנקרנץ בפולין, ועל שמו נקרא נכדו משה יצחק גרינברג משיכון חב״ד בלוד. בגרסה 40 שולב תצלום הגלויה המקורי שלו מפולין (בכובע קשקט יהודי לפני בתי עץ) ופענוח ההקדשה ביידיש על גב הגלויה (נייר צילום LK): \"חיה [או: חוה], איינס פאר אייך / און איינס פאר פריידלען / איך בעט דיר זייער / שיק איבער צו פריידלען / די געשטאלט פון / הייליגן [זיסן/ליבן?] / זיידן\" — בקשה לשלוח עותק אחד לחיה (אידה טופל?) ולהעביר את השני לפריידל (פריידל לאה גרינברג) — \"את דמותו של הסבא הקדוש\"!",
       "branch": "גרינברג",
-      "source_summary": "תרשים משפחת גרינברג בכתב יד (תרשים 1, דצמבר 2026)",
+      "source_summary": "תצלום גלויה מקורי מפולין בכתב יד יידיש · תרשים משפחה 1 (דצמבר 2026)",
       "open_question": "זיהוי העיירה המדויקת בפולין של משה יצחק ואביו אפרים גרינברג.",
       "raw_lookup_fields": [
         "משה יצחק גרינברג (פולין)",
-        "אבי אפרים גרינברג · סבו של שמחה יוסף · על שמו נקרא סבא משה יצחק",
-        "Moshe Yitzchak Greenberg Poland Rochel Chaya Rochel",
-        "בנו של אפרים גרינברג הקדום ואחיה של שרה (גרינברג) בלומנקרנץ בפולין. על שמו נקרא נכדו משה יצחק גרינברג משיכון חב״ד בלוד (סבו של שניאור)! לפי תרשים 1 נשא תחילה את רחל (Rochel) ולאחר מכן את חיה רחל (Chaya Rochel). מילדיו: חיה (אידה) טופל, אפרים (דוד) גרינברג, יוסף גרינברג (שעבר לארגנטינה), חנה פוגל ופראדל (פרידמן/אלבוים).",
+        "אבי אפרים (פרנק) גרינברג · צולם בפולין · גלויה מקורית ביידיש נשמרה במשפחה",
+        "Moshe Yitzchak Greenberg Poland Biala Podlaska Rochel Chaya Rochel postcard Yiddish",
+        "בנו של אפרים גרינברג הקדום ואחיה של שרה (גרינברג) בלומנקרנץ בפולין, ועל שמו נקרא נכדו משה יצחק גרינברג משיכון חב״ד בלוד. בגרסה 40 שולב תצלום הגלויה המקורי שלו מפולין (בכובע קשקט יהודי לפני בתי עץ) ופענוח ההקדשה ביידיש על גב הגלויה (נייר צילום LK): \"חיה [או: חוה], איינס פאר אייך / און איינס פאר פריידלען / איך בעט דיר זייער / שיק איבער צו פריידלען / די געשטאלט פון / הייליגן [זיסן/ליבן?] / זיידן\" — בקשה לשלוח עותק אחד לחיה (אידה טופל?) ולהעביר את השני לפריידל (פריידל לאה גרינברג) — \"את דמותו של הסבא הקדוש\"!",
         "גרינברג",
-        "תרשים משפחת גרינברג בכתב יד (תרשים 1, דצמבר 2026)",
+        "תצלום גלויה מקורי מפולין בכתב יד יידיש · תרשים משפחה 1 (דצמבר 2026)",
         "זיהוי העיירה המדויקת בפולין של משה יצחק ואביו אפרים גרינברג.",
         "משה יצחק גרינברג (פולין) Moshe Yitzchak Greenberg (Poland)",
         "משה יצחק גרינברג (פולין)",
@@ -5016,18 +5037,18 @@
       "name_en": "Moshe Blumenkrantz",
       "subtitle_he": "בן שרה (גרינברג) בלומנקרנץ · אבי יעקב, אשר (מאה שערים) וחיים ולוול",
       "subtitle_en": "Son of Sara (Greenberg) Blumenkrantz · Father of Yakov, Usher (Meah Shearim) & Chaim Velvel",
-      "aliases": "Moshe Blumenkrantz Yakov Usher Chaim Velvel Meah Shearim Bnei Brak",
+      "aliases": "Moshe Blumenkrantz Yakov Usher Chaim Velvel Slavitch Slawatycze Meah Shearim Bnei Brak",
       "story_he": "בנה של שרה (גרינברג) בלומנקרנץ ובן דודו הראשון של אפרים (דוד) גרינברג. לפי תרשים 1, בניו היו: (1) יעקב בלומנקרנץ (נשא את אסתר, ממוצא Slavitch? — בנותיו נחמה, חיה, יהודית כהן ושרה נדב, וצאצאים בברוקלין, בולטימור ולייקווד); (2) אשר בלומנקרנץ ורבקה במאה שערים (צאצאים: טובה מילר, חוה, יעקב קורן/בלומנקרנץ); (3) חיים ולוול בלומנקרנץ (בני ברק).",
       "branch": "גרינברג",
-      "source_summary": "תרשים משפחת גרינברג בכתב יד (תרשים 1, דצמבר 2026)",
+      "source_summary": "תרשים משפחה 1 · מרשם יהודי סלאוואטיטש 1846/47 (mbp.org.pl)",
       "open_question": "אימות מדויק של עיר המוצא (Slavitch / Slawatycze?) ותאריכים.",
       "raw_lookup_fields": [
         "משה בלומנקרנץ",
         "בן שרה (גרינברג) בלומנקרנץ · אבי יעקב, אשר (מאה שערים) וחיים ולוול",
-        "Moshe Blumenkrantz Yakov Usher Chaim Velvel Meah Shearim Bnei Brak",
+        "Moshe Blumenkrantz Yakov Usher Chaim Velvel Slavitch Slawatycze Meah Shearim Bnei Brak",
         "בנה של שרה (גרינברג) בלומנקרנץ ובן דודו הראשון של אפרים (דוד) גרינברג. לפי תרשים 1, בניו היו: (1) יעקב בלומנקרנץ (נשא את אסתר, ממוצא Slavitch? — בנותיו נחמה, חיה, יהודית כהן ושרה נדב, וצאצאים בברוקלין, בולטימור ולייקווד); (2) אשר בלומנקרנץ ורבקה במאה שערים (צאצאים: טובה מילר, חוה, יעקב קורן/בלומנקרנץ); (3) חיים ולוול בלומנקרנץ (בני ברק).",
         "גרינברג",
-        "תרשים משפחת גרינברג בכתב יד (תרשים 1, דצמבר 2026)",
+        "תרשים משפחה 1 · מרשם יהודי סלאוואטיטש 1846/47 (mbp.org.pl)",
         "אימות מדויק של עיר המוצא (Slavitch / Slawatycze?) ותאריכים.",
         "משה בלומנקרנץ Moshe Blumenkrantz",
         "משה בלומנקרנץ",
@@ -5380,18 +5401,18 @@
       "name_en": "Moshe Lustigman (Bronx)",
       "subtitle_he": "אחיו של יצחק לוסטיגמן הכהן · היגר לברונקס, ניו יורק",
       "subtitle_en": "Brother of Yitzchok Lustigman HaKohen · Settled in the Bronx, NY",
-      "aliases": "Moshe Morris Lustigman Bronx New York",
+      "aliases": "Moshe Morris Max Lustigman Bronx New York 608741207 Poland 1905",
       "story_he": "אחיו של יצחק לוסטיגמן הכהן (דודה של פריידל לאה גרינברג). לפי תרשים 2 התגורר בברונקס, ניו יורק — כיוון מפתח לאיתור שם אבי משפחת לוסטיגמן דרך תעודת פטירה או התאזרחות בברונקס!",
       "branch": "גרינברג",
-      "source_summary": "תרשים משפחת לוסטיגמן בכתב יד (תרשים 2, דצמבר 2026)",
+      "source_summary": "תרשים משפחה 2 · קצה חוט NARA A-File 608741207 (יליד 1905 פולין) · מפקד 1950 ברונקס ED 3-790",
       "open_question": "איתור משה/מוריס לוסטיגמן במפקדי הברונקס 1930–1950.",
       "raw_lookup_fields": [
         "משה לוסטיגמן (ברונקס)",
         "אחיו של יצחק לוסטיגמן הכהן · היגר לברונקס, ניו יורק",
-        "Moshe Morris Lustigman Bronx New York",
+        "Moshe Morris Max Lustigman Bronx New York 608741207 Poland 1905",
         "אחיו של יצחק לוסטיגמן הכהן (דודה של פריידל לאה גרינברג). לפי תרשים 2 התגורר בברונקס, ניו יורק — כיוון מפתח לאיתור שם אבי משפחת לוסטיגמן דרך תעודת פטירה או התאזרחות בברונקס!",
         "גרינברג",
-        "תרשים משפחת לוסטיגמן בכתב יד (תרשים 2, דצמבר 2026)",
+        "תרשים משפחה 2 · קצה חוט NARA A-File 608741207 (יליד 1905 פולין) · מפקד 1950 ברונקס ED 3-790",
         "איתור משה/מוריס לוסטיגמן במפקדי הברונקס 1930–1950.",
         "משה לוסטיגמן (ברונקס) Moshe Lustigman (Bronx)",
         "משה לוסטיגמן (ברונקס)",
@@ -7780,6 +7801,210 @@
       "sources": [],
       "previews": [
         "topel_erlich_chart3"
+      ]
+    },
+    {
+      "id": "moshe-lustigman-nara-608741207",
+      "branch": "greenberg",
+      "profiles": [
+        "moshelust",
+        "yitzlust",
+        "lust0"
+      ],
+      "he": "מועמד מוביל למשה לוסטיגמן מהברונקס (אחי יצחק לוסטיגמן הכהן): תיק הגירה NARA A-File NAID 608741207 — Moshe Lustigman, יליד 3.5.1905 בפולין, נכנס לניו יורק 1.9.1954, התאזרח בניו יורק 28.12.1959; וכן מפקד 1950 ברונקס ED 3-790 עמ׳ 2 (Max & Rose Lustigman). בקשת FOIA ל־NARA Kansas City צפויה לחשוף את שמות הוריו ועיירת הולדתו!",
+      "en": "Prime candidate for Moshe Lustigman of the Bronx (brother of Yitzchok Lustigman HaKohen): NARA Alien Case File NAID 608741207 — Moshe Lustigman, b. 3 May 1905 Poland, arrived NY 1 Sep 1954, naturalized NY 28 Dec 1959; plus 1950 Census Bronx ED 3-790 p.2 (Max & Rose Lustigman). FOIA to NARA Kansas City will reveal parents & shtetl.",
+      "confidence": "תיק NARA ראשוני · מועמד מוביל ל־FOIA (ללא מיזוג)",
+      "left": [
+        "משה לוסטיגמן (ברונקס)",
+        "Moshe Lustigman (Bronx)",
+        "moshelust"
+      ],
+      "right": [
+        [
+          "Moshe Lustigman (1905–1959, NARA 608741207)",
+          "Moshe Lustigman (b. 1905 Poland, NARA 608741207)",
+          null
+        ]
+      ],
+      "relationship": [
+        "זיהוי אפשרי דרך תיק A-File",
+        "Possible match via NARA A-File"
+      ],
+      "sources": [
+        "https://catalog.archives.gov/id/608741207"
+      ],
+      "sourceNames": [
+        [
+          "NARA NAID 608741207 — Moshe Lustigman",
+          "NARA NAID 608741207 — Moshe Lustigman"
+        ]
+      ],
+      "previews": [
+        "lustigman_chart2"
+      ]
+    },
+    {
+      "id": "piszczac-greenberg-lustigman-cluster",
+      "branch": "greenberg",
+      "profiles": [
+        "sim",
+        "ef",
+        "fraidellust",
+        "yitzlust",
+        "chayahenya"
+      ],
+      "he": "אשכול גרינברג–לוסטיגמן בעיירה פישצ׳ץ (Piszczac, 18 ק״מ מביאלה פודלסקה!): NARA SS-5 rid=5834866 מתעד את Chana Lustigman (ילידת 15.2.1915, Piszczac, אב Szmul M Greenberg, אם Pesa M Lustigman!) ו־rid=5834859 מתעד את Charles Lustigman (יליד 5.2.1915, Piszczac, אב Joseph Lustigman, אם Sara Kniznick). מצביע על קשר משפחתי עמוק בין גרינברג ללוסטיגמן באזור ביאלה פודלסקה–פישצ׳ץ!",
+      "en": "Greenberg–Lustigman intermarriage cluster in Piszczac (18 km SE of Biała Podlaska!): NARA SS-5 rid=5834866 documents Chana Lustigman (b. 15 Feb 1915 Piszczac, father Szmul M Greenberg, mother Pesa M Lustigman!) and rid=5834859 documents Charles Lustigman (b. 5 Feb 1915 Piszczac, father Joseph Lustigman, mother Sara Kniznick). Points to deep Greenberg–Lustigman kinship in the Biała Podlaska–Piszczac area.",
+      "confidence": "רשומות NARA SS-5 ראשוניות · אשכול קרוב־משפחה (ללא מיזוג)",
+      "left": [
+        "שמחה יוסף ואפרים גרינברג (ביאלה פודלסקה)",
+        "Samuel & Ephraim Greenberg (Biała Podlaska)",
+        "sim"
+      ],
+      "right": [
+        [
+          "חנה (שמואל גרינברג × פסה לוסטיגמן) וצ׳ארלס לוסטיגמן, פישצ׳ץ 1915",
+          "Chana (Szmul Greenberg × Pesa Lustigman) & Charles Lustigman, Piszczac 1915",
+          null
+        ]
+      ],
+      "relationship": [
+        "ענף קרוב אפשרי (18 ק״מ מביאלה פודלסקה)",
+        "Possible collateral branch (18 km from Biała Podlaska)"
+      ],
+      "sources": [
+        "https://aad.archives.gov/aad/record-detail.jsp?dt=3430&rid=5834866",
+        "https://aad.archives.gov/aad/record-detail.jsp?dt=3430&rid=5834859"
+      ],
+      "sourceNames": [
+        [
+          "NARA SS-5 Chana Lustigman (rid=5834866)",
+          "NARA SS-5 Chana Lustigman (rid=5834866)"
+        ],
+        [
+          "NARA SS-5 Charles Lustigman (rid=5834859)",
+          "NARA SS-5 Charles Lustigman (rid=5834859)"
+        ]
+      ],
+      "previews": []
+    },
+    {
+      "id": "slawatycze-1846-blumenkrantz-cluster",
+      "branch": "greenberg",
+      "profiles": [
+        "sarablum",
+        "mosheblum",
+        "efg0"
+      ],
+      "he": "מרשם יהודי אזור הגבול בפלך לובלין 1846/1847 (mbp.org.pl) מתעד את Szaja Ejzykowicz Blumenkrantz ואמו האלמנה Estera Ejzykowicz Blumenkrantz במועצת סלאוואטיטש (gmina Sławatycze, הכפר Dołhobrody) — תואם במדויק להערת 'from Slavitch' בענף יעקב ומשה בלומנקרנץ (תרשים 1) ובמרחק 35 ק״מ מביאלה פודלסקה!",
+      "en": "1846/47 Lublin Governorate border-zone Jewish register (mbp.org.pl) documents Szaja Ejzykowicz Blumenkrantz and widow Estera Ejzykowicz Blumenkrantz in gmina Sławatycze (Dołhobrody) — matching 'from Slavitch' on Chart 1 for Yakov & Moshe Blumenkrantz, just 35 km south of Biała Podlaska.",
+      "confidence": "ארכיון פולני 1846/47 · התאמת עיירה ושם משפחה (ללא מיזוג)",
+      "left": [
+        "שרה ומשה בלומנקרנץ (Slavitch)",
+        "Sara & Moshe Blumenkrantz (Slavitch)",
+        "mosheblum"
+      ],
+      "right": [
+        [
+          "Szaja & Estera Ejzykowicz Blumenkrantz (סלאוואטיטש 1846/47)",
+          "Szaja & Estera Ejzykowicz Blumenkrantz (Sławatycze 1846/47)",
+          null
+        ]
+      ],
+      "relationship": [
+        "שורשים קדומים אפשריים בסלאוואטיטש",
+        "Possible earlier Blumenkrantz roots in Sławatycze"
+      ],
+      "sources": [],
+      "previews": [
+        "greenberg_chart1"
+      ]
+    },
+    {
+      "id": "kovel-david-topel-1890-draft",
+      "branch": "greenberg",
+      "profiles": [
+        "metopel",
+        "mollietopel",
+        "harrytopel",
+        "zalmanlust"
+      ],
+      "he": "כרטיס גיוס מלה״ע ה־2 (1942, NARA NAID 501007093, ny-2380582-5728.tif) מתעד את David Topel, יליד 13.8.1890 ב־'Kovalk, Russia' (= קובל, ווהלין!), תושב ברוקלין (460 Stagg Walk / 1684 W. 8th St.). מוכיח כי משפחת טופל חיה בקובל כבר ב־1890 — לצד זלמן וגולדי לוסטיגמן! בנוסף אותר בבולטימור 1950 ED 4-759 עמ׳ 24 משק הבית של Harry & Eve Jopel [Topel] ו־Herman & Goldie Jopel.",
+      "en": "1942 WWII Draft Card (NARA NAID 501007093, ny-2380582-5728.tif) records David Topel, b. 13 Aug 1890 in 'Kovalk [Kovel], Russia', living in Brooklyn (460 Stagg Walk / 1684 W. 8th St.) — proving the Topel surname existed in Kovel in 1890 alongside the Lustigman branch! Also logged: 1950 Baltimore ED 4-759 p.24 'Jopel [Topel]' Harry & Eve, Herman & Goldie.",
+      "confidence": "כרטיס NARA ראשוני (סרוק) · ענף מקביל בקובל (ללא מיזוג)",
+      "left": [
+        "משה אליהו הכהן טופל ומולי פייגה",
+        "Moshe Eliyahu HaCohen Topel & Mollie Faiga",
+        "metopel"
+      ],
+      "right": [
+        [
+          "דוד טופל (יליד קובל 1890, ברוקלין 1942)",
+          "David Topel (b. 1890 Kovel, Brooklyn 1942)",
+          null
+        ]
+      ],
+      "relationship": [
+        "קרוב משפחה אפשרי לבית טופל מקובל",
+        "Possible Topel collateral relative from Kovel"
+      ],
+      "sources": [
+        "https://catalog.archives.gov/id/501007093"
+      ],
+      "sourceNames": [
+        [
+          "NARA NAID 501007093 — David Topel (1890, Kovel)",
+          "NARA NAID 501007093 — David Topel (1890, Kovel)"
+        ]
+      ],
+      "previews": [
+        "david_topel_1942_draft_kovel"
+      ]
+    },
+    {
+      "id": "nyc-lustigman-sdny-marriages",
+      "branch": "greenberg",
+      "profiles": [
+        "moshelust",
+        "yitzlust",
+        "lust0"
+      ],
+      "he": "אשכול התאזרחות ונישואין בניו יורק לבית לוסטיגמן: Hersh Lustigman (SDNY Vol 127 #31600, NAID 60592183; נישואי מנהטן 19.12.1923 #8198 עם Yetta Applebaum, NAID 61179089 #367832), Chaim & Chana Lustigman (SDNY #607237–38, NAID 63183651/53), Abe Lustigman (NARA SS-5 rid=5834848, אב Morris Lustigman), ונישואי מנהטן 1.7.1930 #17244 Murray Lustigman + Fannie Greenberg.",
+      "en": "NY Lustigman naturalization & marriage cluster: Hersh Lustigman (SDNY Vol 127 #31600, NAID 60592183; Manhattan marriage 19 Dec 1923 #8198 to Yetta Applebaum, NAID 61179089 #367832), Chaim & Chana Lustigman (SDNY #607237–38, NAID 63183651/53), Abe Lustigman (NARA SS-5 rid=5834848, father Morris), and Manhattan marriage 1 Jul 1930 #17244 Murray Lustigman + Fannie Greenberg.",
+      "confidence": "כרטיסי SDNY סרוקים ומפתח NYC · ממתין לתיקים המלאים (ללא מיזוג)",
+      "left": [
+        "אב משפחת לוסטיגמן ובניו",
+        "Lustigman Patriarch & Sons",
+        "lust0"
+      ],
+      "right": [
+        [
+          "Hersh (#31600), Chaim & Chana (#607237–38) & Murray Lustigman (NY)",
+          "Hersh (#31600), Chaim & Chana (#607237–38) & Murray Lustigman (NY)",
+          null
+        ]
+      ],
+      "relationship": [
+        "קרובי לוסטיגמן אפשריים בניו יורק",
+        "Possible Lustigman relatives in New York"
+      ],
+      "sources": [
+        "https://catalog.archives.gov/id/60592183",
+        "https://catalog.archives.gov/id/63183651"
+      ],
+      "sourceNames": [
+        [
+          "NARA NAID 60592183 (Hersh #31600)",
+          "NARA NAID 60592183 (Hersh #31600)"
+        ],
+        [
+          "NARA NAID 63183651 (Chaim #607237)",
+          "NARA NAID 63183651 (Chaim #607237)"
+        ]
+      ],
+      "previews": [
+        "hersh_lustigman_sdny_31600",
+        "chaim_chana_lustigman_sdny"
       ]
     }
   ],
@@ -12349,6 +12574,351 @@
         "תרשים משפחתי מקורי · ממתין להצלבה ב־Gesher Galicia / JRI-Poland",
         "Original family chart · queued for Gesher Galicia / JRI-Poland corroboration"
       ]
+    },
+    {
+      "num": 49,
+      "profiles": [
+        "sim",
+        "ef",
+        "fraidellust",
+        "mildeidel",
+        "mo",
+        "dorisg"
+      ],
+      "stop": 68,
+      "type": "מקור ראשוני פדרלי (NARA)",
+      "title": "פריצת דרך NARA NUMIDENT SS-5: שמחה יוסף (Samuel) גרינברג נולד 12.6.1911 בביאלה פודלסקה, פולין (הורים: Frank Greenberg & Frances Lustigman)",
+      "englishTitle": "Breakthrough — NARA NUMIDENT SS-5: Samuel (Simcha Yosef) Greenberg Born 12 June 1911 in Biała Podlaska, Poland (Parents: Frank Greenberg & Frances Lustigman)",
+      "he": "חיפוש שיטתי במאגר NARA AAD NUMIDENT (סדרה s=5057, קובץ SS-5 E–G dt=3428) איתר שתי רשומות פדרליות ראשוניות של סבא שמחה יוסף (Samuel) גרינברג (ללא מספרי SSN): (1) בקשת SS-5 מקורית ממרץ 1952 (rid=6758823, Ref #65201012957): Samuel Greenberg, תאריך לידה 12.6.1912, ארץ לידה Poland, אב Frank Greenberg, אם Frances Lustigman. (2) רשומת החלפה/תיקון מ־23 בנובמבר 1999 (rid=6758824, Ref #99327028576): Samuel Greenberg, תאריך לידה מתוקן 12 ביוני 1911 (במקום 12.6.1912), ועיר לידה מפורשת: BIALA PODLAS, Poland (= ביאלה פודלסקה, מחוז לובלין, פולין!), אב Frank Greenberg (= אנגליזציה סטנדרטית של אפרים/פרוים גרינברג), אם Frances Lustigman (= פריידל לאה לוסטיגמן). ממצא זה מאמת באישור ממשלתי ראשוני את התרשימים המשפחתיים, חושף לראשונה את תאריך הלידה המדויק ואת עיר המוצא המדויקת בפולין (ביאלה פודלסקה — אותה עיר שבה חיה אחות אמו חיה הניה לוסטיגמן פרידמן!), ומספק את השם האמריקאי Frank Greenberg לחיפוש במפקדי ארה״ב 1920–1950.",
+      "en": "Systematic search of NARA AAD NUMIDENT (Series s=5057, SS-5 E–G dt=3428; 9-digit SSNs strictly omitted) recovered two primary federal records for Grandfather Samuel (Simcha Yosef) Greenberg: (1) Original SS-5 application, March 1952 (rid=6758823, Ref #65201012957): Samuel Greenberg, DOB 12 June 1912, birthplace Poland, father Frank Greenberg, mother Frances Lustigman. (2) Replacement/corrected entry, 23 Nov 1999 (rid=6758824, Ref #99327028576): Samuel Greenberg, corrected DOB 12 June 1911 (prior DOB 12 June 1912), exact Polish birthplace BIALA PODLAS, Poland (Biała Podlaska, Lublin Voivodeship!), father Frank Greenberg (standard Americanization of Ephraim/Froim Greenberg), mother Frances Lustigman (Fraidel Leah Lustigman). This primary federal source corroborates the family charts, unlocks Samuel's exact birth date and ancestral Polish city (matching Aunt Chaya Henya Lustigman Friedman's hometown on Chart 2!), and reveals Ephraim's American given name 'Frank' for 1920–1950 U.S. Census searches.",
+      "sources": [
+        "https://aad.archives.gov/aad/record-detail.jsp?dt=3428&rid=6758823",
+        "https://aad.archives.gov/aad/record-detail.jsp?dt=3428&rid=6758824"
+      ],
+      "sourceNames": [
+        [
+          "NARA NUMIDENT SS-5 (1952 · rid=6758823)",
+          "NARA NUMIDENT SS-5 (1952 · rid=6758823)"
+        ],
+        [
+          "NARA NUMIDENT SS-5 תיקון (1999 · Biała Podlaska · rid=6758824)",
+          "NARA NUMIDENT SS-5 Correction (1999 · Biała Podlaska · rid=6758824)"
+        ]
+      ],
+      "previews": [
+        "greenberg_chart1",
+        "lustigman_chart2"
+      ],
+      "record": [
+        [
+          "Samuel Greenberg (1952 SS-5)",
+          "rid=6758823 · Ref #65201012957",
+          "DOB 12 Jun 1912 · Poland · Father: Frank Greenberg · Mother: Frances Lustigman"
+        ],
+        [
+          "Samuel Greenberg (1999 Correction)",
+          "rid=6758824 · Ref #99327028576",
+          "DOB 12 Jun 1911 · Birthplace: BIALA PODLAS, Poland · Frank Greenberg & Frances Lustigman"
+        ]
+      ],
+      "confidence31": [
+        "מקור ראשוני פדרלי (NARA NUMIDENT) · אימות ודאי",
+        "Primary federal record (NARA NUMIDENT) · verified match"
+      ]
+    },
+    {
+      "num": 49,
+      "profiles": [
+        "myg1",
+        "chayatopel",
+        "fraidellust",
+        "ef",
+        "sim"
+      ],
+      "stop": 68,
+      "type": "מסמך ותצלום משפחתי מקורי",
+      "title": "תצלום הגלויה המקורי מפולין של משה יצחק גרינברג (myg1) + תעתיק מלא ביידיש מגב הגלויה",
+      "englishTitle": "Original Pre-War Polish Photo-Postcard of Moshe Yitzchak Greenberg (myg1) + Full Handwritten Yiddish Transcription",
+      "he": "נמסרו שני צדדיו של תצלום־גלויה מקורי מפולין משנות ה־20–30 (נייר צילום אירופי POST CARD / CARTE POSTALE עם סמל LK במשבצת הבול): בחזית נראה משה יצחק גרינברג (אבי אפרים וסבו של שמחה יוסף) עם זקן בהיר וכובע קשקט יהודי לפני מבני עץ של עיירה. על גב הגלויה נכתב ביידיש בדיו חום: (1) ״חיה [או: חוה], איינס פאר אייך״ — חיה, אחד בשבילכם; (2) ״און איינס פאר פריידלען״ — ואחד בשביל פריידל; (3) ״איך בעט דיר זייער״ — אני מבקש/ת ממך מאוד; (4) ״שיק איבער צו פריידלען״ — שלחי הלאה לפריידל; (5) ״די געשטאלט פון״ — את דמותו/תמונתו של; (6) ״הייליגן [זיסן/ליבן?]״ — הקדוש [והמתוק/האהוב]; (7) ״זיידן״ — הסבא! הגלויה מתעדת שנשלחו שני עותקים מפולין לאמריקה — עותק אחד לחיה (כנראה אחותו של אפרים, חיה/אידה גרינברג טופל) עם בקשה להעביר את העותק השני לפריידל (פריידל לאה לוסטיגמן גרינברג) — וכך ניצלה תמונת משה יצחק ועברה למשפחת שמחה יוסף! (שתיים מן המילים בכתב היד המסולסל בשורות 1 ו־6 מסומנות בזהירות לפי GPS.)",
+      "en": "Both sides of an original interwar Polish photo-postcard (1920s–30s European POST CARD / CARTE POSTALE stock with LK stamp-box monogram) were added to the family archive. The obverse depicts Moshe Yitzchak Greenberg (father of Ephraim, grandfather of Simcha Yosef) wearing a Jewish kashket cap before wooden shtetl structures. The reverse bears a 7-line handwritten Yiddish note in brown ink: (1) 'Chaya [or Chava], eyns far aykh' (Chaya, one for you); (2) 'un eyns far Fraydlen' (and one for Fraidel); (3) 'ikh bet dir zeyer' (I ask you very much); (4) 'shik iber tsu Fraydlen' (send over to Fraidel); (5) 'di geshtalt fun' (the likeness/portrait of); (6) 'heyligen [zisen/liben?]' (the holy [sweet/beloved]); (7) 'zeydn' (grandfather!). This proves two copies were mailed from Poland to America — one to Chaya (likely Ephraim's sister Chaya/Ida Greenberg Topel) with a plea to forward the second to Fraidel (Fraidel Leah Lustigman Greenberg), preserving Moshe Yitzchak's likeness for Simcha Yosef's descendants.",
+      "sources": [],
+      "previews": [
+        "myg1_portrait_poland",
+        "myg1_postcard_back"
+      ],
+      "record": [
+        [
+          "Obverse (Portrait)",
+          "LK Interwar Polish Postcard",
+          "Moshe Yitzchak Greenberg in kashket cap before wooden shtetl houses"
+        ],
+        [
+          "Reverse (Yiddish)",
+          "7-line handwritten ink note",
+          "'Chaya, one for you & one for Fraidel... send to Fraidel the likeness of the holy grandfather'"
+        ]
+      ],
+      "confidence31": [
+        "תצלום ומסמך משפחתי ראשוני · 2 מילים מסולסלות מסומנות בהסתייגות",
+        "Primary family artifact · 2 cursive words transparently noted"
+      ]
+    },
+    {
+      "num": 49,
+      "profiles": [
+        "sim",
+        "ef",
+        "fraidellust",
+        "chayahenya",
+        "yitzlust",
+        "zalmanlust",
+        "sarablum",
+        "mosheblum",
+        "metopel"
+      ],
+      "stop": 68,
+      "type": "הצלבה גאוגרפית־ארכיונית",
+      "title": "משולש המוצא במזרח פולין: ביאלה פודלסקה ↔ פישצ׳ץ ↔ סלאוואטיטש ↔ קובל (גרינברג, לוסטיגמן, בלומנקרנץ, טופל)",
+      "englishTitle": "Eastern Poland Convergence Corridor: Biała Podlaska ↔ Piszczac ↔ Sławatycze ↔ Kovel (Greenberg, Lustigman, Blumenkrantz, Topel)",
+      "he": "ארבעה מקורות ארכיוניים עצמאיים מתכנסים כעת למשולש גאוגרפי אחד של ~50 ק״מ במזרח פולין (פלך לובלין / נהר הבוג / ווהלין): (1) ביאלה פודלסקה — עיר לידתו המאומתת של שמחה יוסף גרינברג (1911, NARA rid=6758824), עיר מגוריה של דודתו חיה הניה לוסטיגמן ורפאל פרידמן (תרשים 2), ומקום מפעל הנקניק הכשר של Lustigman & Goldsztejn בכיכר וולנושצ׳י 19 (ספר היזכור של ביאלה פודלסקה ו־Virtual Shtetl, לצד דוד ומוניה לוסטיגמן). (2) פישצ׳ץ (Piszczac, 18 ק״מ דרומית־מזרחית לביאלה פודלסקה!) — שתי רשומות NARA SS-5 חושפות קשר נישואין נוסף בין גרינברג ללוסטיגמן: Chana Lustigman (ילידת 15.2.1915, Piszczac, אב Szmul M Greenberg, אם Pesa M Lustigman, dt=3430 rid=5834866) ו־Charles Lustigman (יליד 5.2.1915, Piszczac Chełm, אב Joseph Lustigman, אם Sara Kniznick, dt=3430 rid=5834859; מפקד 1950 מנהטן ED 31-1281 עמ׳ 6). (3) סלאוואטיטש (Sławatycze / ״Slavitch״ בתרשים 1, 35 ק״מ מדרום לביאלה פודלסקה על נהר הבוג!) — מרשם יהודי אזור הגבול של פלך לובלין מ־1846/1847 (mbp.org.pl) מתעד את Szaja Ejzykowicz Blumenkrantz ו־Estera Ejzykowicz Blumenkrantz במועצת סלאוואטיטש (Dołhobrody)! (4) קובל (Kovel, 90 ק״מ מעבר לבוג) — עיירת זלמן וגולדי לוסטיגמן (תרשים 2), וכרטיס הגיוס מ־1942 (NARA NAID 501007093, ny-2380582-5728.tif) מתעד את David Topel, יליד 13.8.1890 ב־Kovalk/Kovel, Russia!",
+      "en": "Four independent archival sources now lock the paternal Greenberg–Lustigman–Blumenkrantz–Topel branches into a single ~50 km corridor along the Bug River in eastern Poland/Volhynia: (1) Biała Podlaska — Samuel Greenberg's verified 1911 birthplace (NARA rid=6758824), home of Aunt Chaya Henya Lustigman & Rafael Friedman (Chart 2), and site of the Lustigman & Goldsztejn kosher ritual meat factory at 19 Wolności Sq. (Biała Podlaska Yizkor Book & Virtual Shtetl, also citing Dovid & Monya Lustigman). (2) Piszczac (18 km SE of Biała Podlaska!) — NARA NUMIDENT reveals a second Greenberg–Lustigman marriage right next door: Chana Lustigman (b. 15 Feb 1915 Piszczac, father Szmul M Greenberg, mother Pesa M Lustigman, dt=3430 rid=5834866) & Charles Lustigman (b. 5 Feb 1915 Piszczac, father Joseph Lustigman, mother Sara Kniznick, dt=3430 rid=5834859; 1950 Census Manhattan ED 31-1281 p.6). (3) Sławatycze ('Slavitch' on Chart 1, 35 km S of Biała Podlaska on the Bug!) — 1846/47 Lublin Governorate border-zone register (mbp.org.pl) lists Szaja & Estera Ejzykowicz Blumenkrantz in gmina Sławatycze (Dołhobrody). (4) Kovel (across the Bug) — home of Zalman & Goldie Lustigman (Chart 2), corroborated by a 1942 Brooklyn WWII Draft Card (NARA NAID 501007093, ny-2380582-5728.tif) for David Topel, born 13 Aug 1890 in 'Kovalk [Kovel], Russia'!",
+      "sources": [
+        "https://www.jewishgen.org/yizkor/Biala_Podlaska/Biala_Podlaska.html",
+        "https://www.jewishgen.org/yizkor/kovel/kovel.html",
+        "https://aad.archives.gov/aad/record-detail.jsp?dt=3430&rid=5834866",
+        "https://aad.archives.gov/aad/record-detail.jsp?dt=3430&rid=5834859",
+        "https://catalog.archives.gov/id/501007093"
+      ],
+      "sourceNames": [
+        [
+          "ספר היזכור של ביאלה פודלסקה (JewishGen)",
+          "Biała Podlaska Yizkor Book (JewishGen)"
+        ],
+        [
+          "ספר היזכור של קובל (JewishGen)",
+          "Kovel Yizkor Book (JewishGen)"
+        ],
+        [
+          "NARA SS-5 Chana Lustigman (Piszczac · rid=5834866)",
+          "NARA SS-5 Chana Lustigman (Piszczac · rid=5834866)"
+        ],
+        [
+          "NARA SS-5 Charles Lustigman (Piszczac · rid=5834859)",
+          "NARA SS-5 Charles Lustigman (Piszczac · rid=5834859)"
+        ],
+        [
+          "NARA NAID 501007093 — David Topel (1890, Kovel)",
+          "NARA NAID 501007093 — David Topel (1890, Kovel)"
+        ]
+      ],
+      "previews": [
+        "david_topel_1942_draft_kovel",
+        "lustigman_chart2"
+      ],
+      "record": [
+        [
+          "Biała Podlaska",
+          "1911 · Interwar",
+          "Samuel Greenberg birthplace (NARA rid=6758824); Lustigman & Goldsztejn, 19 Wolności Sq."
+        ],
+        [
+          "Piszczac (18 km SE)",
+          "1915 · NARA SS-5",
+          "Chana Lustigman (father Szmul M Greenberg, mother Pesa M Lustigman); Charles Lustigman"
+        ],
+        [
+          "Sławatycze (35 km S)",
+          "1846/47 · mbp.org.pl",
+          "Szaja & Estera Ejzykowicz Blumenkrantz, gmina Sławatycze (Dołhobrody) = 'Slavitch'"
+        ],
+        [
+          "Kovel (Volhynia)",
+          "1890 · NARA 501007093",
+          "David Topel, b. 13 Aug 1890 'Kovalk, Russia' (1942 Brooklyn WWII Draft Card)"
+        ]
+      ],
+      "confidence31": [
+        "הצלבה ארכיונית מרובת־מקורות · לא מוזג מעבר לעדויות ישירות",
+        "Multi-archive geographic convergence · collateral leads unmerged per GPS"
+      ]
+    },
+    {
+      "num": 49,
+      "profiles": [
+        "moshelust",
+        "yitzlust",
+        "lust0",
+        "fraidellust"
+      ],
+      "stop": 67,
+      "type": "ארכיון NARA + מפקד 1950",
+      "title": "אשכול משה לוסטיגמן בברונקס וניו יורק: תיק NARA A-File 608741207 (יליד פולין 1905), מפקד 1950 ED 3-790, כרטיסי SDNY ונישואי NYC",
+      "englishTitle": "Moshe Lustigman (Bronx) & NY Lustigman Archival Cluster: NARA A-File 608741207 (b. 1905 Poland), 1950 Census ED 3-790, SDNY Cards & NYC Marriages",
+      "he": "סריקה רחבה של מאגרי NARA, מפקד 1950 ו־NYC Open Data (j62e-7maa) העלתה שורה של מועמדים חזקים לשחזור שמו הפרטי של אב משפחת לוסטיגמן (lust0) דרך ענף הברונקס של משה לוסטיגמן: (1) NARA Alien Case File NAID 608741207: Moshe Lustigman, נולד 3 במאי 1905 בפולין, נכנס לניו יורק ב־1 בספטמבר 1954, התאזרח בניו יורק ב־28 בדצמבר 1959 — יעד FOIA מס׳ 1 (NARA Kansas City) לקבלת שמות ההורים, העיירה ותמונה! (2) מפקד 1950 בברונקס: ED 3-790 עמ׳ 2 (Max & Rose Lustigman — באותו מחוז בדיוק שבו מופיעה משפחת Topel/Jopel!) ו־ED 3-961 עמ׳ 12 (Hersh & Pauline Lustigman). (3) כרטיסי התאזרחות SDNY סרוקים: Hersh Lustigman (Vol 127, Petition #31600, NAID 60592183), Yetta Lustigman (#367832, NAID 61179089), Chaim & Chana Lustigman (הצהרות עוקבות #607237–38, NAID 63183651/53), Benjamin Lustigman (#315174, NAID 61179077). (4) NARA SS-5 dt=3430 rid=5834848: Abe Lustigman (יליד 2.9.1880 פולין, אב Morris Lustigman, אם Etta Kishalinsky). (5) 5 רישומי נישואין ב־NYC Open Data, כולל 19.12.1923 מנהטן #8198 (Hersh Lustigman + Yetta Applebaum) ו־1.7.1930 מנהטן #17244 (Murray Lustigman + Fannie Greenberg — מפגש שמות מפתיע!). כל המועמדים נשמרים כקצות חוט בלבד עד לבדיקת התיקים המלאים.",
+      "en": "A broad sweep of NARA Catalog, NARA NUMIDENT, the 1950 U.S. Census, and NYC Open Data Marriages (j62e-7maa) surfaced prime leads to recover the Lustigman patriarch's given name via Moshe Lustigman's Bronx branch: (1) NARA Alien Case File NAID 608741207: Moshe Lustigman, born 3 May 1905 Poland, arrived NY 1 Sep 1954, naturalized NY 28 Dec 1959 — #1 FOIA target (NARA Kansas City) for parents, shtetl, and portrait! (2) 1950 Census Bronx: ED 3-790 p.2 (Max & Rose Lustigman — in the exact same ED where 'Jopel/Topel' appears!) and ED 3-961 p.12 (Hersh & Pauline Lustigman). (3) Digitized SDNY Naturalization Index Cards: Hersh Lustigman (Vol 127 Petition #31600, NAID 60592183), Yetta Lustigman (#367832, NAID 61179089), consecutive spouses Chaim (#607237) & Chana (#607238) Lustigman (NAID 63183651/53), Benjamin Lustigman (#315174, NAID 61179077). (4) NARA SS-5 dt=3430 rid=5834848: Abe Lustigman (b. 2 Sep 1880 Poland, father Morris Lustigman, mother Etta Kishalinsky). (5) 5 NYC Open Data marriages including 19 Dec 1923 Manhattan #8198 (Hersh Lustigman + Yetta Applebaum) and 1 Jul 1930 Manhattan #17244 (Murray Lustigman + Fannie Greenberg). All preserved strictly as unmerged leads pending full dossiers.",
+      "sources": [
+        "https://catalog.archives.gov/id/608741207",
+        "https://catalog.archives.gov/id/60592183",
+        "https://catalog.archives.gov/id/63183651",
+        "https://aad.archives.gov/aad/record-detail.jsp?dt=3430&rid=5834848",
+        "https://1950census.archives.gov/search/?ed=3-790&name=Kustgman&page=1&state=NY"
+      ],
+      "sourceNames": [
+        [
+          "NARA A-File NAID 608741207 — Moshe Lustigman (1905)",
+          "NARA A-File NAID 608741207 — Moshe Lustigman (1905)"
+        ],
+        [
+          "NARA NAID 60592183 — Hersh Lustigman SDNY #31600",
+          "NARA NAID 60592183 — Hersh Lustigman SDNY #31600"
+        ],
+        [
+          "NARA NAID 63183651 — Chaim Lustigman SDNY #607237",
+          "NARA NAID 63183651 — Chaim Lustigman SDNY #607237"
+        ],
+        [
+          "NARA SS-5 Abe Lustigman (אב Morris · rid=5834848)",
+          "NARA SS-5 Abe Lustigman (Father Morris · rid=5834848)"
+        ],
+        [
+          "מפקד 1950 ברונקס ED 3-790 (Max & Rose Lustigman)",
+          "1950 Census Bronx ED 3-790 (Max & Rose Lustigman)"
+        ]
+      ],
+      "previews": [
+        "hersh_lustigman_sdny_31600",
+        "chaim_chana_lustigman_sdny"
+      ],
+      "record": [
+        [
+          "NAID 608741207",
+          "A-File (FOIA #1)",
+          "Moshe Lustigman, b. 3 May 1905 Poland, arr. NY 1 Sep 1954, nat. 28 Dec 1959"
+        ],
+        [
+          "1950 Census Bronx",
+          "ED 3-790 p.2 & ED 3-961 p.12",
+          "Max & Rose Lustigman (+ Jopel/Topel in ED 3-790); Hersh & Pauline Lustigman"
+        ],
+        [
+          "SDNY & NYC Marriages",
+          "1923 #8198 · 1930 #17244",
+          "Hersh Lustigman (#31600) + Yetta (#367832); Murray Lustigman + Fannie Greenberg"
+        ]
+      ],
+      "confidence31": [
+        "רשומות ארכיון מאומתות · מועמדים לא מוזגים (GPS)",
+        "Verified archival records · unmerged candidates per GPS"
+      ]
+    },
+    {
+      "num": 49,
+      "profiles": [
+        "mildeidel",
+        "marteidel",
+        "sim",
+        "ef",
+        "fraidellust",
+        "harrytopel",
+        "chayatopel"
+      ],
+      "stop": 70,
+      "type": "מפקד 1950 + בתי עלמין וקהילה",
+      "title": "סריקת מרילנד (בולטימור וסילבר ספרינג), בתי עלמין וטופל: חיבור Faith Harrison ל־Beth Tfiloh, מפקד 1950 בולטימור ED 4-759 ומאונט חברון",
+      "englishTitle": "Maryland (Baltimore & Silver Spring), Cemeteries & Topel Sweep: Faith Harrison Link to Beth Tfiloh, 1950 Baltimore ED 4-759 & Mount Hebron",
+      "he": "הצלבה מלאה בין מודעת הפטירה של ד״ר מילדרד ג׳ איידלמן (The Washington Post / Legacy.com, דצמבר 2018 — בתם של אפרים ופריידל לאה גרינברג ואחותו של שמחה יוסף, נפטרה 13.12.2018 בגיל 85 בסילבר ספרינג, לוויה ב־Torchinsky Hebrew Funeral Home) לבין ספר היזכור של קהילת Beth Tfiloh בבולטימור פתרה את הקשר המשפחתי: בתה Faith (Adam) Harrison היא שהקדישה את ההנצחה המשותפת לסבה וסבתה Ephraim & Frances Greenberg, לדודה Samuel Greenberg ולהוריה Martin & Mildred Eidelman! בנוסף אותרו: (1) במפקד 1950 בולטימור ED 4-759 עמ׳ 24 — משקי הבית של Jopel/Topel (Harry & Eve; Herman & Goldie) לצד Edelman באותו ED (ממתין לפתיחת התצלום לקריאת כתובת וארץ לידה); (2) 7 נישואי Topel בברונקס 1924–1937 (NYC Open Data j62e-7maa); (3) רישומי קבורה אפשריים (לא מוזגים!) בבית העלמין Mount Hebron בניו יורק: Ephraim Greenberg (12.7.1954, אגודת OHAV ISRAEL AN MESHBOSH; וגם 2.9.1918), אשכול Topel באגודות POSTEVER & LOMZER, ו־Moses Blumenkrantz (9.10.1949, אגודת AD BLUMENKRANZ S&B).",
+      "en": "Cross-checking Dr. Mildred G. Eidelman's Washington Post / Legacy.com obituary (died 13 Dec 2018 age 85, Silver Spring MD, Torchinsky Hebrew Funeral Home) against Baltimore's Beth Tfiloh Congregation Book of Remembrance resolved the exact link: her daughter Faith (Adam) Harrison submitted the joint memorial honoring grandparents Ephraim & Frances Greenberg, uncle Samuel Greenberg, and parents Martin & Mildred Eidelman. Additional leads logged without merging: (1) 1950 Census Baltimore City ED 4-759 p.24 lists 'Jopel' [Topel] Harry & Eve and Herman & Goldie alongside Edelman (queued for sheet image inspection); (2) 7 Bronx Topel marriages 1924–1937 (NYC Open Data j62e-7maa); (3) Unmerged Mount Hebron Cemetery candidates: Ephraim Greenberg (12 Jul 1954, Ohav Israel An Meshbosh; and 2 Sep 1918), 8 Topel burials (Postever/Lomzer societies), and Moses Blumenkrantz (9 Oct 1949, Ad Blumenkranz S&B).",
+      "sources": [
+        "https://1950census.archives.gov/search/?ed=4-759&name=Jopel&page=1&state=MD",
+        "https://catalog.archives.gov/id/61019664"
+      ],
+      "sourceNames": [
+        [
+          "מפקד 1950 בולטימור ED 4-759 (Jopel/Topel & Edelman)",
+          "1950 Census Baltimore ED 4-759 (Jopel/Topel & Edelman)"
+        ],
+        [
+          "NARA NAID 61019664 — Frances Greenberg SDNY #170282",
+          "NARA NAID 61019664 — Frances Greenberg SDNY #170282"
+        ]
+      ],
+      "previews": [
+        "greenberg_chart1"
+      ],
+      "record": [
+        [
+          "Beth Tfiloh / Washington Post",
+          "Dec 2018",
+          "Faith (Adam) Harrison confirmed as Mildred Eidelman's daughter memorializing Ephraim, Frances & Samuel Greenberg"
+        ],
+        [
+          "1950 Baltimore ED 4-759 p.24",
+          "Topel / Edelman",
+          "Harry & Eve Jopel (Topel) + Herman & Goldie Jopel (Topel) + Edelman in same ED"
+        ],
+        [
+          "Mount Hebron Cemetery",
+          "Unmerged candidates",
+          "Ephraim Greenberg (1954 / 1918), Topel (Postever/Lomzer), Moses Blumenkrantz (1949)"
+        ]
+      ],
+      "confidence31": [
+        "הצלבת מודעת פטירה וקהילה (ודאי) + מועמדי מפקד/קבורה (לא מוזגים)",
+        "Obituary/Yizkor link verified + census/cemetery candidates strictly unmerged"
+      ]
+    },
+    {
+      "num": 49,
+      "profiles": [
+        "ef",
+        "fraidellust",
+        "harrytopel",
+        "chayatopel",
+        "mildeidel",
+        "dorisg"
+      ],
+      "stop": 68,
+      "type": "החרגות GPS וחיפושים שליליים",
+      "title": "יומן החרגות וחיפושים שליליים (GPS · גרסה 40): מניעת שגיאות זהות בשמות גרינברג, טופל, קליינברג ואיידלמן",
+      "englishTitle": "GPS Exclusions & Negative Search Log (v40): Preventing Same-Name Conflation for Greenberg, Topel, Kleinberg & Eidelman",
+      "he": "לשמירה קפדנית על תקן ההוכחה הגנאלוגי (GPS), תועדו ונפסלו מועמדים בעלי שם זהה שהוכחו כבני משפחות אחרות: (1) NARA NAID 72122436 / 122779191: Ephraim Greenberg יליד 5.8.1882 ברוסיה, הגיע לניו יורק באוגוסט 1897 והתאזרח ב־6.8.1904 (138 Madison St., Carter) — הוחרג (מוקדם מדי לאפרים שהוליד את שמחה יוסף בביאלה פודלסקה ב־1911!). (2) NARA NAID 501007093 תמונה 727: Harry Topelberg (יליד 25.12.1894, טירספול, אישה Mary) — הוחרג (התאמת OCR חלקית ל־Harry Topel). (3) NARA NUMIDENT dt=3434 rid=8863256: Harry Topel יליד 20.4.1922 בולטימור (הורים Samuel Topel & Yetta Klavansky) — הוחרג. (4) NARA NUMIDENT dt=3428/3434: Mildred Eidelman/Shafer ילידת 8.4.1928 פילדלפיה — הוחרגה (מילדרד שלנו נולדה 24.12.1932 ונפטרה 13.12.2018, מחוץ לטווח 1936–2007 של NUMIDENT). (5) NYC Marriages: 1903 מנהטן #3552 (Ephram Greenberg + Esther Levy) ו־1920 מנהטן #29158 (George Kleinberg + Gussie Gemunder) — הוחרגו. היקפי חיפוש שליליים שתועדו: NARA NUMIDENT dt=3428 FIRST=EPHRAIM LAST=GREENBERG (0 מ־7.6 מיליון — השתמש בשם Frank!); DORIS ROSENTHAL GREENBERG (0); HARRY TOPEL POLAND (0); מפקד 1950 בולטימור ל־Ephraim/Frances/Frank/Mildred Greenberg (0 התאמות משולבות ב־top 100).",
+      "en": "Per GPS standards, verified same-name exclusions were logged to prevent future conflation: (1) NARA NAID 72122436 / 122779191: Ephraim Greenberg b. 5 Aug 1882 Russia, arrived NY Aug 1897, naturalized 6 Aug 1904 (138 Madison St.) — EXCLUDED (already in US 1897 vs our Ephraim in Biała Podlaska 1911!). (2) NARA NAID 501007093 img 727: Harry Topelberg (b. 25 Dec 1894 Tiraspol, wife Mary) — EXCLUDED (OCR substring match for 'Harry Topel'). (3) NARA NUMIDENT dt=3434 rid=8863256: Harry Topel b. 20 Apr 1922 Baltimore (parents Samuel Topel & Yetta Klavansky) — EXCLUDED. (4) NARA NUMIDENT: Mildred Eidelman/Shafer b. 8 Apr 1928 Philadelphia — EXCLUDED (our Mildred b. 24 Dec 1932 d. 13 Dec 2018 falls outside NUMIDENT's 1936–2007 death scope). (5) NYC Marriages: 1903 Manhattan #3552 (Ephram Greenberg + Esther Levy) and 1920 Manhattan #29158 (George Kleinberg + Gussie Gemunder) — EXCLUDED. Negative search scopes documented: NARA dt=3428 FIRST=EPHRAIM LAST=GREENBERG (0 of 7.6M — used 'Frank'!); DORIS ROSENTHAL GREENBERG (0); HARRY TOPEL POLAND (0); 1950 Baltimore Census checks for Ephraim/Frances/Frank/Mildred Greenberg (0 co-occurring matches in top 100).",
+      "sources": [
+        "https://catalog.archives.gov/id/72122436",
+        "https://aad.archives.gov/aad/record-detail.jsp?dt=3434&rid=8863256"
+      ],
+      "sourceNames": [
+        [
+          "NARA NAID 72122436 — החרגה: Ephraim Greenberg (1882)",
+          "NARA NAID 72122436 — Exclusion: Ephraim Greenberg (1882)"
+        ],
+        [
+          "NARA NUMIDENT rid=8863256 — החרגה: Harry Topel (1922)",
+          "NARA NUMIDENT rid=8863256 — Exclusion: Harry Topel (1922)"
+        ]
+      ],
+      "previews": [],
+      "record": [
+        [
+          "Excluded Ephraim (1882)",
+          "NAID 72122436",
+          "Arrived NY 1897, nat. 1904 — distinct from Frank/Ephraim in Biała Podlaska 1911"
+        ],
+        [
+          "Excluded Harry Topelberg",
+          "NAID 501007093 img 727",
+          "Born 1894 Tiraspol, wife Mary — OCR false hit"
+        ],
+        [
+          "Negative Scope",
+          "NUMIDENT dt=3428",
+          "0 'Ephraim Greenberg' SS-5s (used 'Frank Greenberg'!); Mildred d. 2018 outside 2007 cutoff"
+        ]
+      ],
+      "confidence31": [
+        "החרגות GPS מאומתות · חיסכון בזמן למחקר עתידי",
+        "Verified GPS exclusions · prevents duplicate dead-ends"
+      ]
     }
   ],
   "locations": [
@@ -13572,16 +14142,19 @@
       "index": 68,
       "longitude": 23.1165,
       "latitude": 52.0324,
-      "name_he": "ביאלה פודלסקה, פולין · חיה הניה לוסטיגמן ורפאל פרידמן",
-      "name_en": "Biała Podlaska, Poland · Chaya Henya Lustigman & Rafael Friedman",
-      "date_label": "1910",
+      "name_he": "ביאלה פודלסקה, פולין · מקום לידת שמחה יוסף גרינברג (1911) וענף לוסטיגמן",
+      "name_en": "Biała Podlaska, Poland · Birthplace of Samuel Greenberg (1911) & Lustigman Branch",
+      "date_label": "1911",
       "people": [
+        "sim",
+        "ef",
+        "fraidellust",
         "chayahenya",
         "yitzlust",
-        "fraidellust"
+        "myg1"
       ],
-      "note_he": "ביאלה פודלסקה (Biala Podlaska, מזרח פולין): עיר מגוריהם של חיה הניה לבית לוסטיגמן (אחות פריידל לאה גרינברג) ובעלה רפאל פרידמן (תרשים 2).",
-      "note_en": "Biała Podlaska, eastern Poland: home of Chaya Henya née Lustigman (sister of Fraidel Leah Greenberg) and husband Rafael Friedman (Chart 2).",
+      "note_he": "ביאלה פודלסקה (BIALA PODLAS, מזרח פולין): עיר הולדתו המאומתת של שמחה יוסף (סמואל) גרינברג ב־12.6.1911 (NARA SS-5 rid=6758824), עיר מגוריה של דודתו חיה הניה לוסטיגמן ורפאל פרידמן (תרשים 2), ומקום מפעל Lustigman & Goldsztejn בכיכר וולנושצ׳י 19.",
+      "note_en": "Biała Podlaska (eastern Poland): verified birthplace of Simcha Yosef (Samuel) Greenberg on 12 June 1911 (NARA SS-5 rid=6758824), home of Aunt Chaya Henya Lustigman & Rafael Friedman (Chart 2), and site of the Lustigman & Goldsztejn kosher meat factory at 19 Wolności Sq.",
       "extra_fields": [
         1
       ]
@@ -13663,6 +14236,45 @@
       "extra_fields": [
         1
       ]
+    },
+    {
+      "index": 73,
+      "longitude": 23.3814,
+      "latitude": 51.9722,
+      "name_he": "פישצ׳ץ (Piszczac), פולין · קשרי גרינברג–לוסטיגמן (1915 · 18 ק״מ מביאלה פודלסקה)",
+      "name_en": "Piszczac, Poland · Greenberg–Lustigman Cluster (1915 · 18 km from Biała Podlaska)",
+      "date_label": "1915",
+      "people": [
+        "sim",
+        "ef",
+        "fraidellust",
+        "yitzlust",
+        "chayahenya"
+      ],
+      "note_he": "פישצ׳ץ (18 ק״מ דרומית־מזרחית לביאלה פודלסקה): רשומות NARA SS-5 (rid=5834866, 5834859) חושפות קשר נישואין מקביל בין גרינברג ללוסטיגמן (חנה לוסטיגמן, ילידת 1915, בת שמואל גרינברג ופסה לוסטיגמן; וצ׳ארלס לוסטיגמן).",
+      "note_en": "Piszczac (18 km SE of Biała Podlaska): NARA SS-5 records (rid=5834866, 5834859) reveal a parallel Greenberg–Lustigman intermarriage (Chana Lustigman, b. 1915 to Szmul M Greenberg & Pesa M Lustigman; and Charles Lustigman).",
+      "extra_fields": [
+        1
+      ]
+    },
+    {
+      "index": 74,
+      "longitude": 23.5539,
+      "latitude": 51.7636,
+      "name_he": "סלאוואטיטש (Sławatycze), פולין · משפחת בלומנקרנץ (1846 · 'Slavitch')",
+      "name_en": "Sławatycze ('Slavitch'), Poland · Blumenkrantz Roots (1846)",
+      "date_label": "1846",
+      "people": [
+        "sarablum",
+        "mosheblum",
+        "efg0",
+        "myg1"
+      ],
+      "note_he": "סלאוואטיטש על נהר הבוג (35 ק״מ מדרום לביאלה פודלסקה): רישום יהודי פלך לובלין 1846/47 (mbp.org.pl) מתעד את משפחת Blumenkrantz (Szaja & Estera Ejzykowicz) במועצת סלאוואטיטש — התאמה מדהימה להערת 'from Slavitch' על תרשים 1!",
+      "note_en": "Sławatycze on the Bug River (35 km S of Biała Podlaska): 1846/47 Lublin Governorate register (mbp.org.pl) documents the Blumenkrantz family (Szaja & Estera Ejzykowicz) in gmina Sławatycze — matching 'from Slavitch' on Chart 1!",
+      "extra_fields": [
+        1
+      ]
     }
   ],
   "timeline": [
@@ -13684,6 +14296,16 @@
       "title_en": "Cloth merchants in Ioannina",
       "description_he": "לידת ישולה בן מתתיה לפי תולדות הקהילה.",
       "description_en": "לידת ישולה בן מתתיה לפי תולדות הקהילה."
+    },
+    {
+      "profile_or_view": "p-mosheblum",
+      "date_he": "1846",
+      "date_en": "1846",
+      "title_he": "משפחת בלומנקרנץ מתועדת בסלאוואטיטש (\"Slavitch\"), פולין",
+      "title_en": "Blumenkrantz Family Documented in Sławatycze (\"Slavitch\"), Poland",
+      "description_he": "מרשם יהודי אזור הגבול של פלך לובלין 1846/47 (mbp.org.pl) מתעד את Szaja ו־Estera Ejzykowicz Blumenkrantz במועצת סלאוואטיטש על נהר הבוג (35 ק״מ מביאלה פודלסקה) — תואם להערת \"from Slavitch\" בתרשים 1.",
+      "description_en": "The 1846/47 Lublin Governorate border-zone register (mbp.org.pl) lists Szaja & Estera Ejzykowicz Blumenkrantz in gmina Sławatycze on the Bug River (35 km from Biała Podlaska), matching \"from Slavitch\" on Chart 1.",
+      "original_insert_before": "1860"
     },
     {
       "profile_or_view": "p-rg",
@@ -13822,6 +14444,16 @@
       "description_en": "יוסף ורחל הפליגו איתה. סופי הצטרפה מאוחר יותר."
     },
     {
+      "profile_or_view": "p-sim",
+      "date_he": "1911",
+      "date_en": "1911",
+      "title_he": "לידת שמחה יוסף (סמואל) גרינברג בביאלה פודלסקה, פולין (12.6.1911)",
+      "title_en": "Birth of Simcha Yosef (Samuel) Greenberg in Biała Podlaska, Poland (12 Jun 1911)",
+      "description_he": "פריצת דרך ב־NARA NUMIDENT (SS-5 rid=6758823 & 6758824): מאמתת כי שמחה יוסף (Samuel) גרינברג נולד ב־12 ביוני 1911 בביאלה פודלסקה (BIALA PODLAS), פולין, לאפרים (Frank) גרינברג ולפריידל לאה (Frances) לוסטיגמן!",
+      "description_en": "NARA NUMIDENT breakthrough (SS-5 rid=6758823 & 6758824): verifies Samuel (Simcha Yosef) Greenberg was born 12 June 1911 in Biała Podlaska, Poland to Frank (Ephraim) Greenberg and Frances (Fraidel Leah) Lustigman!",
+      "original_insert_before": "1912"
+    },
+    {
       "profile_or_view": "p-bsenter",
       "date_he": "1914",
       "date_en": "1914",
@@ -13910,6 +14542,16 @@
       "description_he": "שנתון תיכון פורט וושינגטון The Portmeek (1927) מתעד את מילדרד ראף כתלמידת Post-Graduate, וארכיון מכבי האש (pwfdhistory.com) משמר מודעה של Meyer Raff's Department Store ברחוב מיין.",
       "description_en": "Port Washington High School's 1927 yearbook The Portmeek documents Mildred Raff, while Firemen's Day archives (pwfdhistory.com) preserve an ad for Meyer Raff's Department Store on Main Street.",
       "original_insert_before": "1928"
+    },
+    {
+      "profile_or_view": "p-myg1",
+      "date_he": "1928?",
+      "date_en": "1928?",
+      "title_he": "גלויית התצלום המקורית של משה יצחק גרינברג מפולין (בכתיב יידיש)",
+      "title_en": "Original Pre-War Photo-Postcard of Moshe Yitzchak Greenberg from Poland",
+      "description_he": "גלויית צילום (נייר LK) שנשלחה בשני עותקים מפולין לאמריקה עם הקדשה ביידיש: \"חיה, אחד בשבילכם ואחד בשביל פריידל — שלחי הלאה לפריידל את דמותו של הסבא הקדוש\".",
+      "description_en": "LK photo-postcard mailed in two copies from Poland to America inscribed in Yiddish: \"Chaya, one for you and one for Fraidel — send over to Fraidel the likeness of the holy grandfather.\"",
+      "original_insert_before": "1929"
     },
     {
       "profile_or_view": "p-old",
@@ -14156,6 +14798,16 @@
       "description_he": "ב־4 באוקטובר מופיע ברשימת עורכי הדין שהתקבלו ללשכת בית המשפט.",
       "description_en": "On October 4 he appears among attorneys admitted to the court bar.",
       "original_insert_before": "1973"
+    },
+    {
+      "profile_or_view": "p-moshelust",
+      "date_he": "1954",
+      "date_en": "1954",
+      "title_he": "קצה חוט NARA A-File 608741207 — מועמד משה לוסטיגמן (יליד פולין 1905)",
+      "title_en": "NARA A-File 608741207 Lead — Candidate Moshe Lustigman (b. 1905 Poland)",
+      "description_he": "תיק התאזרחות פדרלי NARA 608741207 מתעד את Moshe Lustigman (יליד 3.5.1905 פולין, הגיע לניו יורק 1.9.1954, התאזרח 28.12.1959) — יעד FOIA מוביל לשחזור הורי ענף לוסטיגמן בברונקס (לא מוזג).",
+      "description_en": "Federal Alien Case File NARA 608741207 records Moshe Lustigman (b. 3 May 1905 Poland, arrived NY 1 Sep 1954, naturalized 28 Dec 1959) — top FOIA target to recover the Bronx Lustigman parents (unmerged).",
+      "original_insert_before": "1955"
     },
     {
       "profile_or_view": "p-ch",
@@ -15248,6 +15900,99 @@
       "url": "",
       "matches": [],
       "preview_path": "research/document-previews/topel_erlich_chart3.webp"
+    },
+    {
+      "id": "myg1_portrait_poland",
+      "w": 900,
+      "h": 1162,
+      "profiles": [
+        "myg1",
+        "ef",
+        "sim",
+        "efg0",
+        "sarablum",
+        "chayatopel",
+        "mo"
+      ],
+      "he": "תצלום מקורי מפולין — משה יצחק גרינברג (אבי אפרים · סבו של שמחה יוסף)",
+      "en": "Original Pre-War Photograph from Poland — Moshe Yitzchak Greenberg (Father of Ephraim · Grandfather of Simcha Yosef)",
+      "metahe": "תצלום גלויה מקורי מפולין (שנות ה־20–30, נייר צילום LK): משה יצחק גרינברג בכובע קשקט וזקן לבן לפני מבני עץ בעיירה. נשלח בשני עותקים מפולין לאמריקה — עותק אחד לחיה ועותק שני לפריידל (ראו גב הגלויה).",
+      "metaen": "Original interwar photographic postcard from Poland (1920s–30s, LK stock): Moshe Yitzchak Greenberg wearing a traditional kashket cap before wooden shtetl structures. Sent in two copies from Poland to America — one for Chaya and one to forward to Fraidel (see postcard reverse).",
+      "url": "",
+      "matches": [],
+      "preview_path": "research/document-previews/myg1_portrait_poland.webp"
+    },
+    {
+      "id": "myg1_postcard_back",
+      "w": 1100,
+      "h": 1425,
+      "profiles": [
+        "myg1",
+        "chayatopel",
+        "fraidellust",
+        "ef",
+        "sim"
+      ],
+      "he": "גב הגלויה המקורית מפולין — כיתוב ביידיש על תמונת משה יצחק גרינברג (״הייליגן זיידן״)",
+      "en": "Reverse of Original Polish Photo-Postcard — Handwritten Yiddish Note About Moshe Yitzchak Greenberg ('Heyligen Zeydn')",
+      "metahe": "תעתיק יידיש: ״חיה [או: חוה], איינס פאר אייך / און איינס פאר פריידלען / איך בעט דיר זייער / שיק איבער צו פריידלען / די געשטאלט פון / הייליגן [זיסן/ליבן?] / זיידן״. תרגום: ״חיה, אחד בשבילכם ואחד בשביל פריידל. אני מבקש/ת ממך מאוד, שלחי הלאה לפריידל את דמותו של הסבא הקדוש [והמתוק/האהוב]״. נייר POST CARD / CARTE POSTALE עם סמל LK.",
+      "metaen": "Yiddish transcription: 'Chaya [or Chava], eyns far aykh / un eyns far Fraydlen / ikh bet dir zeyer / shik iber tsu Fraydlen / di geshtalt fun / heyligen [zisen/liben?] / zeydn'. Translation: 'Chaya, one [copy] for you and one for Fraidel. I ask you very much: send over to Fraidel the likeness of the holy [sweet/beloved] grandfather.' LK interwar POST CARD / CARTE POSTALE stock.",
+      "url": "",
+      "matches": [],
+      "preview_path": "research/document-previews/myg1_postcard_back.webp"
+    },
+    {
+      "id": "david_topel_1942_draft_kovel",
+      "w": 1400,
+      "h": 661,
+      "profiles": [
+        "metopel",
+        "mollietopel",
+        "harrytopel",
+        "zalmanlust",
+        "goldielust"
+      ],
+      "he": "כרטיס גיוס מלה״ע ה־2 (1942, NARA NAID 501007093) — דוד טופל, יליד 13.8.1890 בקובל (Kovalk, Russia)!",
+      "en": "WWII 4th Registration Draft Card (1942, NARA NAID 501007093) — David Topel, born 13 Aug 1890 in Kovel ('Kovalk, Russia')!",
+      "metahe": "מקור ראשוני (NARA RG 147, Kings County, ny-2380582-5728.tif, Serial U-376): David Topel, בן 52, נולד 13.8.1890 ב־Kovalk, Russia (= קובל, ווהלין!), התגורר ב־460 Stagg Walk וב־1684 W. 8th St., Brooklyn. קצה חוט מקביל חזק הקושר את שם המשפחה טופל ישירות לקובל (עיר ענף לוסטיגמן בתרשים 2). לא מוזג לעץ ההורות.",
+      "metaen": "Primary source (NARA RG 147, Kings County, ny-2380582-5728.tif, Serial U-376): David Topel, age 52, born 13 Aug 1890 in 'Kovalk, Russia' (Kovel, Volhynia!), resided at 460 Stagg Walk & 1684 W. 8th St., Brooklyn. Strong collateral lead tying the Topel surname directly to Kovel (home of Zalman Lustigman on Chart 2). Unmerged per GPS.",
+      "url": "https://catalog.archives.gov/id/501007093",
+      "matches": [],
+      "preview_path": "research/document-previews/david_topel_1942_draft_kovel.webp"
+    },
+    {
+      "id": "hersh_lustigman_sdny_31600",
+      "w": 1000,
+      "h": 620,
+      "profiles": [
+        "moshelust",
+        "yitzlust",
+        "lust0"
+      ],
+      "he": "כרטיס מפתח התאזרחות SDNY (NARA NAID 60592183) — Hersh Lustigman, כרך 127, בקשה #31600",
+      "en": "SDNY Naturalization Index Card (NARA NAID 60592183) — Hersh Lustigman, Vol 127, Petition #31600",
+      "metahe": "מקור ראשוני (NARA M1676 Roll 45, NAID 60592183): Hersh Lustigman, כרך 127, בקשה #31600 (SDNY). תואם לנישואי NYC 19.12.1923 מנהטן #8198 (Hersh Lustigman + Yetta Applebaum) וכרטיס Yetta Lustigman (#367832, NAID 61179089). קצה חוט מרכזי להזמנת התיק המלא — לא מוזג.",
+      "metaen": "Primary source (NARA M1676 Roll 45, NAID 60592183): Hersh Lustigman, Vol 127, Petition #31600 (SDNY). Corresponds to NYC Marriage 19 Dec 1923 Manhattan #8198 (Hersh Lustigman + Yetta Applebaum) and Yetta Lustigman card (#367832, NAID 61179089). Unmerged collateral lead.",
+      "url": "https://catalog.archives.gov/id/60592183",
+      "matches": [],
+      "preview_path": "research/document-previews/hersh_lustigman_sdny_31600.webp"
+    },
+    {
+      "id": "chaim_chana_lustigman_sdny",
+      "w": 1000,
+      "h": 1240,
+      "profiles": [
+        "moshelust",
+        "yitzlust",
+        "lust0"
+      ],
+      "he": "כרטיסי הצהרות כוונה עוקבים ב־SDNY (NARA NAID 63183651 & 63183653) — חיים (#607237) וחנה (#607238) לוסטיגמן",
+      "en": "Consecutive SDNY Declarations of Intention (NARA NAID 63183651 & 63183653) — Chaim (#607237) & Chana (#607238) Lustigman",
+      "metahe": "מקור ראשוני (NARA M1675 Roll 99): כרטיסים עוקבים של בני הזוג Chaim Lustigman (הצהרה #607237) ו־Chana Lustigman (הצהרה #607238) בבית המשפט הפדרלי SDNY בניו יורק. חלק מאשכול לוסטיגמן בניו יורק הממתין להזמנת התיקים המלאים (לא מוזג).",
+      "metaen": "Primary source (NARA M1675 Roll 99): consecutive index cards for spouses Chaim Lustigman (Declaration #607237) and Chana Lustigman (Declaration #607238) in SDNY, New York. Part of the NY Lustigman archival cluster queued for full petition retrieval (unmerged).",
+      "url": "https://catalog.archives.gov/id/63183651",
+      "matches": [],
+      "preview_path": "research/document-previews/chaim_chana_lustigman_sdny.webp"
     }
   ],
   "portrait_references": {

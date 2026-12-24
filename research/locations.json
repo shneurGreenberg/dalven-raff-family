@@ -1219,16 +1219,19 @@
     "index": 68,
     "longitude": 23.1165,
     "latitude": 52.0324,
-    "name_he": "ביאלה פודלסקה, פולין · חיה הניה לוסטיגמן ורפאל פרידמן",
-    "name_en": "Biała Podlaska, Poland · Chaya Henya Lustigman & Rafael Friedman",
-    "date_label": "1910",
+    "name_he": "ביאלה פודלסקה, פולין · מקום לידת שמחה יוסף גרינברג (1911) וענף לוסטיגמן",
+    "name_en": "Biała Podlaska, Poland · Birthplace of Samuel Greenberg (1911) & Lustigman Branch",
+    "date_label": "1911",
     "people": [
+      "sim",
+      "ef",
+      "fraidellust",
       "chayahenya",
       "yitzlust",
-      "fraidellust"
+      "myg1"
     ],
-    "note_he": "ביאלה פודלסקה (Biala Podlaska, מזרח פולין): עיר מגוריהם של חיה הניה לבית לוסטיגמן (אחות פריידל לאה גרינברג) ובעלה רפאל פרידמן (תרשים 2).",
-    "note_en": "Biała Podlaska, eastern Poland: home of Chaya Henya née Lustigman (sister of Fraidel Leah Greenberg) and husband Rafael Friedman (Chart 2).",
+    "note_he": "ביאלה פודלסקה (BIALA PODLAS, מזרח פולין): עיר הולדתו המאומתת של שמחה יוסף (סמואל) גרינברג ב־12.6.1911 (NARA SS-5 rid=6758824), עיר מגוריה של דודתו חיה הניה לוסטיגמן ורפאל פרידמן (תרשים 2), ומקום מפעל Lustigman & Goldsztejn בכיכר וולנושצ׳י 19.",
+    "note_en": "Biała Podlaska (eastern Poland): verified birthplace of Simcha Yosef (Samuel) Greenberg on 12 June 1911 (NARA SS-5 rid=6758824), home of Aunt Chaya Henya Lustigman & Rafael Friedman (Chart 2), and site of the Lustigman & Goldsztejn kosher meat factory at 19 Wolności Sq.",
     "extra_fields": [
       1
     ]
@@ -1307,6 +1310,45 @@
     ],
     "note_he": "ישראל: אליעזר לוסטיגמן עלה לחיפה (לצד אחיו בריל והרשל בישראל), ובני ענף שרה ומשה בלומנקרנץ (אשר ורבקה בלומנקרנץ במאה שערים, וחיים ולוול בבני ברק) התיישבו בירושלים ובבני ברק.",
     "note_en": "Israel: Eliezer Lustigman settled in Haifa (alongside brothers Beryl and Hershel in Israel), while descendants of Sara & Moshe Blumenkrantz settled in Meah Shearim, Jerusalem (Usher & Rivka) and Bnei Brak (Chaim Velvel).",
+    "extra_fields": [
+      1
+    ]
+  },
+  {
+    "index": 73,
+    "longitude": 23.3814,
+    "latitude": 51.9722,
+    "name_he": "פישצ׳ץ (Piszczac), פולין · קשרי גרינברג–לוסטיגמן (1915 · 18 ק״מ מביאלה פודלסקה)",
+    "name_en": "Piszczac, Poland · Greenberg–Lustigman Cluster (1915 · 18 km from Biała Podlaska)",
+    "date_label": "1915",
+    "people": [
+      "sim",
+      "ef",
+      "fraidellust",
+      "yitzlust",
+      "chayahenya"
+    ],
+    "note_he": "פישצ׳ץ (18 ק״מ דרומית־מזרחית לביאלה פודלסקה): רשומות NARA SS-5 (rid=5834866, 5834859) חושפות קשר נישואין מקביל בין גרינברג ללוסטיגמן (חנה לוסטיגמן, ילידת 1915, בת שמואל גרינברג ופסה לוסטיגמן; וצ׳ארלס לוסטיגמן).",
+    "note_en": "Piszczac (18 km SE of Biała Podlaska): NARA SS-5 records (rid=5834866, 5834859) reveal a parallel Greenberg–Lustigman intermarriage (Chana Lustigman, b. 1915 to Szmul M Greenberg & Pesa M Lustigman; and Charles Lustigman).",
+    "extra_fields": [
+      1
+    ]
+  },
+  {
+    "index": 74,
+    "longitude": 23.5539,
+    "latitude": 51.7636,
+    "name_he": "סלאוואטיטש (Sławatycze), פולין · משפחת בלומנקרנץ (1846 · 'Slavitch')",
+    "name_en": "Sławatycze ('Slavitch'), Poland · Blumenkrantz Roots (1846)",
+    "date_label": "1846",
+    "people": [
+      "sarablum",
+      "mosheblum",
+      "efg0",
+      "myg1"
+    ],
+    "note_he": "סלאוואטיטש על נהר הבוג (35 ק״מ מדרום לביאלה פודלסקה): רישום יהודי פלך לובלין 1846/47 (mbp.org.pl) מתעד את משפחת Blumenkrantz (Szaja & Estera Ejzykowicz) במועצת סלאוואטיטש — התאמה מדהימה להערת 'from Slavitch' על תרשים 1!",
+    "note_en": "Sławatycze on the Bug River (35 km S of Biała Podlaska): 1846/47 Lublin Governorate register (mbp.org.pl) documents the Blumenkrantz family (Szaja & Estera Ejzykowicz) in gmina Sławatycze — matching 'from Slavitch' on Chart 1!",
     "extra_fields": [
       1
     ]

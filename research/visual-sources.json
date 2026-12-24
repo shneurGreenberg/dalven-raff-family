@@ -911,5 +911,98 @@
     "url": "",
     "matches": [],
     "preview_path": "research/document-previews/topel_erlich_chart3.webp"
+  },
+  {
+    "id": "myg1_portrait_poland",
+    "w": 900,
+    "h": 1162,
+    "profiles": [
+      "myg1",
+      "ef",
+      "sim",
+      "efg0",
+      "sarablum",
+      "chayatopel",
+      "mo"
+    ],
+    "he": "תצלום מקורי מפולין — משה יצחק גרינברג (אבי אפרים · סבו של שמחה יוסף)",
+    "en": "Original Pre-War Photograph from Poland — Moshe Yitzchak Greenberg (Father of Ephraim · Grandfather of Simcha Yosef)",
+    "metahe": "תצלום גלויה מקורי מפולין (שנות ה־20–30, נייר צילום LK): משה יצחק גרינברג בכובע קשקט וזקן לבן לפני מבני עץ בעיירה. נשלח בשני עותקים מפולין לאמריקה — עותק אחד לחיה ועותק שני לפריידל (ראו גב הגלויה).",
+    "metaen": "Original interwar photographic postcard from Poland (1920s–30s, LK stock): Moshe Yitzchak Greenberg wearing a traditional kashket cap before wooden shtetl structures. Sent in two copies from Poland to America — one for Chaya and one to forward to Fraidel (see postcard reverse).",
+    "url": "",
+    "matches": [],
+    "preview_path": "research/document-previews/myg1_portrait_poland.webp"
+  },
+  {
+    "id": "myg1_postcard_back",
+    "w": 1100,
+    "h": 1425,
+    "profiles": [
+      "myg1",
+      "chayatopel",
+      "fraidellust",
+      "ef",
+      "sim"
+    ],
+    "he": "גב הגלויה המקורית מפולין — כיתוב ביידיש על תמונת משה יצחק גרינברג (״הייליגן זיידן״)",
+    "en": "Reverse of Original Polish Photo-Postcard — Handwritten Yiddish Note About Moshe Yitzchak Greenberg ('Heyligen Zeydn')",
+    "metahe": "תעתיק יידיש: ״חיה [או: חוה], איינס פאר אייך / און איינס פאר פריידלען / איך בעט דיר זייער / שיק איבער צו פריידלען / די געשטאלט פון / הייליגן [זיסן/ליבן?] / זיידן״. תרגום: ״חיה, אחד בשבילכם ואחד בשביל פריידל. אני מבקש/ת ממך מאוד, שלחי הלאה לפריידל את דמותו של הסבא הקדוש [והמתוק/האהוב]״. נייר POST CARD / CARTE POSTALE עם סמל LK.",
+    "metaen": "Yiddish transcription: 'Chaya [or Chava], eyns far aykh / un eyns far Fraydlen / ikh bet dir zeyer / shik iber tsu Fraydlen / di geshtalt fun / heyligen [zisen/liben?] / zeydn'. Translation: 'Chaya, one [copy] for you and one for Fraidel. I ask you very much: send over to Fraidel the likeness of the holy [sweet/beloved] grandfather.' LK interwar POST CARD / CARTE POSTALE stock.",
+    "url": "",
+    "matches": [],
+    "preview_path": "research/document-previews/myg1_postcard_back.webp"
+  },
+  {
+    "id": "david_topel_1942_draft_kovel",
+    "w": 1400,
+    "h": 661,
+    "profiles": [
+      "metopel",
+      "mollietopel",
+      "harrytopel",
+      "zalmanlust",
+      "goldielust"
+    ],
+    "he": "כרטיס גיוס מלה״ע ה־2 (1942, NARA NAID 501007093) — דוד טופל, יליד 13.8.1890 בקובל (Kovalk, Russia)!",
+    "en": "WWII 4th Registration Draft Card (1942, NARA NAID 501007093) — David Topel, born 13 Aug 1890 in Kovel ('Kovalk, Russia')!",
+    "metahe": "מקור ראשוני (NARA RG 147, Kings County, ny-2380582-5728.tif, Serial U-376): David Topel, בן 52, נולד 13.8.1890 ב־Kovalk, Russia (= קובל, ווהלין!), התגורר ב־460 Stagg Walk וב־1684 W. 8th St., Brooklyn. קצה חוט מקביל חזק הקושר את שם המשפחה טופל ישירות לקובל (עיר ענף לוסטיגמן בתרשים 2). לא מוזג לעץ ההורות.",
+    "metaen": "Primary source (NARA RG 147, Kings County, ny-2380582-5728.tif, Serial U-376): David Topel, age 52, born 13 Aug 1890 in 'Kovalk, Russia' (Kovel, Volhynia!), resided at 460 Stagg Walk & 1684 W. 8th St., Brooklyn. Strong collateral lead tying the Topel surname directly to Kovel (home of Zalman Lustigman on Chart 2). Unmerged per GPS.",
+    "url": "https://catalog.archives.gov/id/501007093",
+    "matches": [],
+    "preview_path": "research/document-previews/david_topel_1942_draft_kovel.webp"
+  },
+  {
+    "id": "hersh_lustigman_sdny_31600",
+    "w": 1000,
+    "h": 620,
+    "profiles": [
+      "moshelust",
+      "yitzlust",
+      "lust0"
+    ],
+    "he": "כרטיס מפתח התאזרחות SDNY (NARA NAID 60592183) — Hersh Lustigman, כרך 127, בקשה #31600",
+    "en": "SDNY Naturalization Index Card (NARA NAID 60592183) — Hersh Lustigman, Vol 127, Petition #31600",
+    "metahe": "מקור ראשוני (NARA M1676 Roll 45, NAID 60592183): Hersh Lustigman, כרך 127, בקשה #31600 (SDNY). תואם לנישואי NYC 19.12.1923 מנהטן #8198 (Hersh Lustigman + Yetta Applebaum) וכרטיס Yetta Lustigman (#367832, NAID 61179089). קצה חוט מרכזי להזמנת התיק המלא — לא מוזג.",
+    "metaen": "Primary source (NARA M1676 Roll 45, NAID 60592183): Hersh Lustigman, Vol 127, Petition #31600 (SDNY). Corresponds to NYC Marriage 19 Dec 1923 Manhattan #8198 (Hersh Lustigman + Yetta Applebaum) and Yetta Lustigman card (#367832, NAID 61179089). Unmerged collateral lead.",
+    "url": "https://catalog.archives.gov/id/60592183",
+    "matches": [],
+    "preview_path": "research/document-previews/hersh_lustigman_sdny_31600.webp"
+  },
+  {
+    "id": "chaim_chana_lustigman_sdny",
+    "w": 1000,
+    "h": 1240,
+    "profiles": [
+      "moshelust",
+      "yitzlust",
+      "lust0"
+    ],
+    "he": "כרטיסי הצהרות כוונה עוקבים ב־SDNY (NARA NAID 63183651 & 63183653) — חיים (#607237) וחנה (#607238) לוסטיגמן",
+    "en": "Consecutive SDNY Declarations of Intention (NARA NAID 63183651 & 63183653) — Chaim (#607237) & Chana (#607238) Lustigman",
+    "metahe": "מקור ראשוני (NARA M1675 Roll 99): כרטיסים עוקבים של בני הזוג Chaim Lustigman (הצהרה #607237) ו־Chana Lustigman (הצהרה #607238) בבית המשפט הפדרלי SDNY בניו יורק. חלק מאשכול לוסטיגמן בניו יורק הממתין להזמנת התיקים המלאים (לא מוזג).",
+    "metaen": "Primary source (NARA M1675 Roll 99): consecutive index cards for spouses Chaim Lustigman (Declaration #607237) and Chana Lustigman (Declaration #607238) in SDNY, New York. Part of the NY Lustigman archival cluster queued for full petition retrieval (unmerged).",
+    "url": "https://catalog.archives.gov/id/63183651",
+    "matches": [],
+    "preview_path": "research/document-previews/chaim_chana_lustigman_sdny.webp"
   }
 ]

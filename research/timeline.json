@@ -19,6 +19,16 @@
     "description_en": "לידת ישולה בן מתתיה לפי תולדות הקהילה."
   },
   {
+    "profile_or_view": "p-mosheblum",
+    "date_he": "1846",
+    "date_en": "1846",
+    "title_he": "משפחת בלומנקרנץ מתועדת בסלאוואטיטש (\"Slavitch\"), פולין",
+    "title_en": "Blumenkrantz Family Documented in Sławatycze (\"Slavitch\"), Poland",
+    "description_he": "מרשם יהודי אזור הגבול של פלך לובלין 1846/47 (mbp.org.pl) מתעד את Szaja ו־Estera Ejzykowicz Blumenkrantz במועצת סלאוואטיטש על נהר הבוג (35 ק״מ מביאלה פודלסקה) — תואם להערת \"from Slavitch\" בתרשים 1.",
+    "description_en": "The 1846/47 Lublin Governorate border-zone register (mbp.org.pl) lists Szaja & Estera Ejzykowicz Blumenkrantz in gmina Sławatycze on the Bug River (35 km from Biała Podlaska), matching \"from Slavitch\" on Chart 1.",
+    "original_insert_before": "1860"
+  },
+  {
     "profile_or_view": "p-rg",
     "date_he": "1865",
     "date_en": "1865",
@@ -155,6 +165,16 @@
     "description_en": "יוסף ורחל הפליגו איתה. סופי הצטרפה מאוחר יותר."
   },
   {
+    "profile_or_view": "p-sim",
+    "date_he": "1911",
+    "date_en": "1911",
+    "title_he": "לידת שמחה יוסף (סמואל) גרינברג בביאלה פודלסקה, פולין (12.6.1911)",
+    "title_en": "Birth of Simcha Yosef (Samuel) Greenberg in Biała Podlaska, Poland (12 Jun 1911)",
+    "description_he": "פריצת דרך ב־NARA NUMIDENT (SS-5 rid=6758823 & 6758824): מאמתת כי שמחה יוסף (Samuel) גרינברג נולד ב־12 ביוני 1911 בביאלה פודלסקה (BIALA PODLAS), פולין, לאפרים (Frank) גרינברג ולפריידל לאה (Frances) לוסטיגמן!",
+    "description_en": "NARA NUMIDENT breakthrough (SS-5 rid=6758823 & 6758824): verifies Samuel (Simcha Yosef) Greenberg was born 12 June 1911 in Biała Podlaska, Poland to Frank (Ephraim) Greenberg and Frances (Fraidel Leah) Lustigman!",
+    "original_insert_before": "1912"
+  },
+  {
     "profile_or_view": "p-bsenter",
     "date_he": "1914",
     "date_en": "1914",
@@ -243,6 +263,16 @@
     "description_he": "שנתון תיכון פורט וושינגטון The Portmeek (1927) מתעד את מילדרד ראף כתלמידת Post-Graduate, וארכיון מכבי האש (pwfdhistory.com) משמר מודעה של Meyer Raff's Department Store ברחוב מיין.",
     "description_en": "Port Washington High School's 1927 yearbook The Portmeek documents Mildred Raff, while Firemen's Day archives (pwfdhistory.com) preserve an ad for Meyer Raff's Department Store on Main Street.",
     "original_insert_before": "1928"
+  },
+  {
+    "profile_or_view": "p-myg1",
+    "date_he": "1928?",
+    "date_en": "1928?",
+    "title_he": "גלויית התצלום המקורית של משה יצחק גרינברג מפולין (בכתיב יידיש)",
+    "title_en": "Original Pre-War Photo-Postcard of Moshe Yitzchak Greenberg from Poland",
+    "description_he": "גלויית צילום (נייר LK) שנשלחה בשני עותקים מפולין לאמריקה עם הקדשה ביידיש: \"חיה, אחד בשבילכם ואחד בשביל פריידל — שלחי הלאה לפריידל את דמותו של הסבא הקדוש\".",
+    "description_en": "LK photo-postcard mailed in two copies from Poland to America inscribed in Yiddish: \"Chaya, one for you and one for Fraidel — send over to Fraidel the likeness of the holy grandfather.\"",
+    "original_insert_before": "1929"
   },
   {
     "profile_or_view": "p-old",
@@ -489,6 +519,16 @@
     "description_he": "ב־4 באוקטובר מופיע ברשימת עורכי הדין שהתקבלו ללשכת בית המשפט.",
     "description_en": "On October 4 he appears among attorneys admitted to the court bar.",
     "original_insert_before": "1973"
+  },
+  {
+    "profile_or_view": "p-moshelust",
+    "date_he": "1954",
+    "date_en": "1954",
+    "title_he": "קצה חוט NARA A-File 608741207 — מועמד משה לוסטיגמן (יליד פולין 1905)",
+    "title_en": "NARA A-File 608741207 Lead — Candidate Moshe Lustigman (b. 1905 Poland)",
+    "description_he": "תיק התאזרחות פדרלי NARA 608741207 מתעד את Moshe Lustigman (יליד 3.5.1905 פולין, הגיע לניו יורק 1.9.1954, התאזרח 28.12.1959) — יעד FOIA מוביל לשחזור הורי ענף לוסטיגמן בברונקס (לא מוזג).",
+    "description_en": "Federal Alien Case File NARA 608741207 records Moshe Lustigman (b. 3 May 1905 Poland, arrived NY 1 Sep 1954, naturalized 28 Dec 1959) — top FOIA target to recover the Bronx Lustigman parents (unmerged).",
+    "original_insert_before": "1955"
   },
   {
     "profile_or_view": "p-ch",

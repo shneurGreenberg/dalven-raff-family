@@ -2,7 +2,7 @@
   "project_id": "appgprj_6b2bea2b2d648191824524ceb9bf4801",
   "live_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site",
   "audience": "public (unchanged; existing owner authorization)",
-  "version": 39,
+  "version": 40,
   "version_id": "appgprj_6b2bea2b2d648191824524ceb9bf4801~appgver_c0e49957d3f88191b98fa0fffe5ad3bc",
   "commit_sha": "423cf45f2091ca429a1ee93b21ca34b13fd2d6ba",
   "deployment_id": "appgdep_6b2cfca712208191a8102ed8fb2123b6",
@@ -63,15 +63,19 @@
     "v37_live_qa": "passed 3/3 (0 console errors, 0 github 403s, 360x800 mobile bottom nav crisp contrast & 4-tab profile zero clipping/overflow, #review live cloud sync verified)",
     "v38_portraits_merged": "preserved all 14 Google Photos portraits from origin/main ac91e59 (s, b9, n9x0, f, a, n0x2, n0x3, n0x4, n0x7, tzvi, kal, haya, n3x5, n5x0) in BOTH worker/index.js and static index.html",
     "v39_build": "passed (221 profiles, 145 parent links reaching Gen -7 on Greenberg-Lustigman-Topel-Erlich-Estain, 45 visual previews incl. 3 original hand-drawn charts, 73 map stops / 62 core stops, 69 timeline events; static index.html ~656KB gzipped + Supabase sync)",
-    "v39_live_qa": "passed 5/5 (0 console errors; #kin 7 gens / 41 documented ancestors & 41-slice Fan Chart; #p-sim parents/spouse/sister/children + Chart 1 modal; #atlas 62/62 core stops; 360x800 mobile 0 overflow)"
+    "v39_live_qa": "passed 5/5 (0 console errors; #kin 7 gens / 41 documented ancestors & 41-slice Fan Chart; #p-sim parents/spouse/sister/children + Chart 1 modal; #atlas 62/62 core stops; 360x800 mobile 0 overflow)",
+    "v40_build": "passed (221 profiles, 54 portraits incl. Moshe Yitzchak Greenberg from Poland + 14 Google Photos portraits, 145 verified/chart parent links, 150 journal entries, 50 visual previews, 52 ties, 75 map stops / 64 core stops, 73 timeline events; static index.html ~2.13 MB raw / ~670 KB gzipped + 164 lazy media files + live Supabase sync)",
+    "v40_worker_validation": "passed",
+    "v40_inline_js_syntax": "passed (all 5 embedded <script> blocks in worker & static)",
+    "v40_live_qa": "passed 5/5 (0 console errors, 0 broken images; #p-myg1 mast portrait + Yiddish postcard callout + both obverse/reverse modals verified; #p-sim NARA SS-5 Biala Podlaska 12 Jun 1911 callout + 4 tabs verified; #kin 7 gens / 41 ancestors with myg1 portrait in tree & 41-slice Fan Chart; #atlas 64/64 core stops incl. Biala Podlaska, Piszczac, Slawatycze, Kovel with 0 Koenig; mobile 360x800 bottom nav crisp & 0 horizontal overflow)"
   },
   "counts": {
     "people": 221,
-    "journal_records": 144,
-    "timeline_events": 69,
-    "map_stops": 73,
-    "document_previews": 45,
-    "possible_ties": 47,
+    "journal_records": 150,
+    "timeline_events": 73,
+    "map_stops": 75,
+    "document_previews": 50,
+    "possible_ties": 52,
     "album_images": 30
   },
   "priority": [
@@ -82,6 +86,24 @@
     "Koenig and other collateral: secondary, preserve but do not prioritize"
   ],
   "next_tasks": [
+    {
+      "id": "GREENBERG-BIALA-01",
+      "status": "open",
+      "priority": "highest",
+      "next": "v40 BREAKTHROUGH: NARA NUMIDENT SS-5 (dt=3428 rid=6758823 & 6758824) verified Simcha Yosef (Samuel) Greenberg born 12 Jun 1911 in Biała Podlaska, Poland to Frank (Ephraim) Greenberg & Frances Lustigman! Next: (1) Check NARA Death File dt=3402 for Samuel Greenberg (1911, 7 hits) for exact DOD & ZIP; (2) Search 1920/1930/1940/1950 U.S. Census for 'Frank Greenberg' + 'Frances' + 'Samuel' + 'Mildred' (b. Dec 1932) in Bronx/Kings/NY/Queens & Baltimore; (3) Search JRI-Poland Biała Podlaska, Piszczac (Chana b. 1915, father Szmul M Greenberg × mother Pesa M Lustigman), Sławatycze (1846 Blumenkrantz), Kovel (David Topel b. 1890), and Drohobych (Erlich/Estain)."
+    },
+    {
+      "id": "LUSTIGMAN-FOIA-01",
+      "status": "open",
+      "priority": "highest",
+      "next": "Submit FOIA request to NARA Kansas City for Alien Case File NAID 608741207 (Moshe Lustigman, b. 3 May 1905 Poland, arr. NY 1 Sep 1954, nat. 28 Dec 1959 NY) + pull SDNY Petition #31600 Vol 127 (Hersh Lustigman, NAID 60592183) & Declarations #607237–38 (Chaim & Chana Lustigman) to recover the Lustigman patriarch's (lust0) given name. Also inspect 1950 Census sheet images for Bronx ED 3-790 p.2 (Max & Rose Lustigman + Jopel/Topel) and Baltimore ED 4-759 p.24 (Harry & Eve Jopel/Topel; Herman & Goldie)."
+    },
+    {
+      "id": "GREENBERG-HOLOCAUST-01",
+      "status": "open",
+      "priority": "high",
+      "next": "Search Yad Vashem Central Database of Shoah Victims' Names & USHMM for Pages of Testimony for Chana (Greenberg) Fogel, Fradel (Greenberg) Friedman/Elbaum & son Chaim Leib Elbaum, Zalman Lustigman (Kovel), Chaya Henya (Lustigman) & Rafael Friedman (Biała Podlaska), and CEMLA Buenos Aires arrival records for Yosef Greenberg (Argentina). Also add Grandmother Doris (Dvora) Rosenthal's family branch once shared."
+    },
     {
       "id": "RAFF-PUMP-01",
       "status": "open",
@@ -135,8 +157,8 @@
   "base_version": 30,
   "base_commit_sha": "423cf45f2091ca429a1ee93b21ca34b13fd2d6ba",
   "deployment_status": "succeeded",
-  "updated_at_utc": "2026-12-24T17:17:00Z",
-  "imported_handoff_revision": 39,
+  "updated_at_utc": "2026-12-24T17:40:00Z",
+  "imported_handoff_revision": 40,
   "supabase": {
     "project_id": "obrcddgzttvzcjcyvadc",
     "name": "dalven-raff-family",

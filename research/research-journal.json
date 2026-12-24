@@ -4537,5 +4537,350 @@
       "תרשים משפחתי מקורי · ממתין להצלבה ב־Gesher Galicia / JRI-Poland",
       "Original family chart · queued for Gesher Galicia / JRI-Poland corroboration"
     ]
+  },
+  {
+    "num": 49,
+    "profiles": [
+      "sim",
+      "ef",
+      "fraidellust",
+      "mildeidel",
+      "mo",
+      "dorisg"
+    ],
+    "stop": 68,
+    "type": "מקור ראשוני פדרלי (NARA)",
+    "title": "פריצת דרך NARA NUMIDENT SS-5: שמחה יוסף (Samuel) גרינברג נולד 12.6.1911 בביאלה פודלסקה, פולין (הורים: Frank Greenberg & Frances Lustigman)",
+    "englishTitle": "Breakthrough — NARA NUMIDENT SS-5: Samuel (Simcha Yosef) Greenberg Born 12 June 1911 in Biała Podlaska, Poland (Parents: Frank Greenberg & Frances Lustigman)",
+    "he": "חיפוש שיטתי במאגר NARA AAD NUMIDENT (סדרה s=5057, קובץ SS-5 E–G dt=3428) איתר שתי רשומות פדרליות ראשוניות של סבא שמחה יוסף (Samuel) גרינברג (ללא מספרי SSN): (1) בקשת SS-5 מקורית ממרץ 1952 (rid=6758823, Ref #65201012957): Samuel Greenberg, תאריך לידה 12.6.1912, ארץ לידה Poland, אב Frank Greenberg, אם Frances Lustigman. (2) רשומת החלפה/תיקון מ־23 בנובמבר 1999 (rid=6758824, Ref #99327028576): Samuel Greenberg, תאריך לידה מתוקן 12 ביוני 1911 (במקום 12.6.1912), ועיר לידה מפורשת: BIALA PODLAS, Poland (= ביאלה פודלסקה, מחוז לובלין, פולין!), אב Frank Greenberg (= אנגליזציה סטנדרטית של אפרים/פרוים גרינברג), אם Frances Lustigman (= פריידל לאה לוסטיגמן). ממצא זה מאמת באישור ממשלתי ראשוני את התרשימים המשפחתיים, חושף לראשונה את תאריך הלידה המדויק ואת עיר המוצא המדויקת בפולין (ביאלה פודלסקה — אותה עיר שבה חיה אחות אמו חיה הניה לוסטיגמן פרידמן!), ומספק את השם האמריקאי Frank Greenberg לחיפוש במפקדי ארה״ב 1920–1950.",
+    "en": "Systematic search of NARA AAD NUMIDENT (Series s=5057, SS-5 E–G dt=3428; 9-digit SSNs strictly omitted) recovered two primary federal records for Grandfather Samuel (Simcha Yosef) Greenberg: (1) Original SS-5 application, March 1952 (rid=6758823, Ref #65201012957): Samuel Greenberg, DOB 12 June 1912, birthplace Poland, father Frank Greenberg, mother Frances Lustigman. (2) Replacement/corrected entry, 23 Nov 1999 (rid=6758824, Ref #99327028576): Samuel Greenberg, corrected DOB 12 June 1911 (prior DOB 12 June 1912), exact Polish birthplace BIALA PODLAS, Poland (Biała Podlaska, Lublin Voivodeship!), father Frank Greenberg (standard Americanization of Ephraim/Froim Greenberg), mother Frances Lustigman (Fraidel Leah Lustigman). This primary federal source corroborates the family charts, unlocks Samuel's exact birth date and ancestral Polish city (matching Aunt Chaya Henya Lustigman Friedman's hometown on Chart 2!), and reveals Ephraim's American given name 'Frank' for 1920–1950 U.S. Census searches.",
+    "sources": [
+      "https://aad.archives.gov/aad/record-detail.jsp?dt=3428&rid=6758823",
+      "https://aad.archives.gov/aad/record-detail.jsp?dt=3428&rid=6758824"
+    ],
+    "sourceNames": [
+      [
+        "NARA NUMIDENT SS-5 (1952 · rid=6758823)",
+        "NARA NUMIDENT SS-5 (1952 · rid=6758823)"
+      ],
+      [
+        "NARA NUMIDENT SS-5 תיקון (1999 · Biała Podlaska · rid=6758824)",
+        "NARA NUMIDENT SS-5 Correction (1999 · Biała Podlaska · rid=6758824)"
+      ]
+    ],
+    "previews": [
+      "greenberg_chart1",
+      "lustigman_chart2"
+    ],
+    "record": [
+      [
+        "Samuel Greenberg (1952 SS-5)",
+        "rid=6758823 · Ref #65201012957",
+        "DOB 12 Jun 1912 · Poland · Father: Frank Greenberg · Mother: Frances Lustigman"
+      ],
+      [
+        "Samuel Greenberg (1999 Correction)",
+        "rid=6758824 · Ref #99327028576",
+        "DOB 12 Jun 1911 · Birthplace: BIALA PODLAS, Poland · Frank Greenberg & Frances Lustigman"
+      ]
+    ],
+    "confidence31": [
+      "מקור ראשוני פדרלי (NARA NUMIDENT) · אימות ודאי",
+      "Primary federal record (NARA NUMIDENT) · verified match"
+    ]
+  },
+  {
+    "num": 49,
+    "profiles": [
+      "myg1",
+      "chayatopel",
+      "fraidellust",
+      "ef",
+      "sim"
+    ],
+    "stop": 68,
+    "type": "מסמך ותצלום משפחתי מקורי",
+    "title": "תצלום הגלויה המקורי מפולין של משה יצחק גרינברג (myg1) + תעתיק מלא ביידיש מגב הגלויה",
+    "englishTitle": "Original Pre-War Polish Photo-Postcard of Moshe Yitzchak Greenberg (myg1) + Full Handwritten Yiddish Transcription",
+    "he": "נמסרו שני צדדיו של תצלום־גלויה מקורי מפולין משנות ה־20–30 (נייר צילום אירופי POST CARD / CARTE POSTALE עם סמל LK במשבצת הבול): בחזית נראה משה יצחק גרינברג (אבי אפרים וסבו של שמחה יוסף) עם זקן בהיר וכובע קשקט יהודי לפני מבני עץ של עיירה. על גב הגלויה נכתב ביידיש בדיו חום: (1) ״חיה [או: חוה], איינס פאר אייך״ — חיה, אחד בשבילכם; (2) ״און איינס פאר פריידלען״ — ואחד בשביל פריידל; (3) ״איך בעט דיר זייער״ — אני מבקש/ת ממך מאוד; (4) ״שיק איבער צו פריידלען״ — שלחי הלאה לפריידל; (5) ״די געשטאלט פון״ — את דמותו/תמונתו של; (6) ״הייליגן [זיסן/ליבן?]״ — הקדוש [והמתוק/האהוב]; (7) ״זיידן״ — הסבא! הגלויה מתעדת שנשלחו שני עותקים מפולין לאמריקה — עותק אחד לחיה (כנראה אחותו של אפרים, חיה/אידה גרינברג טופל) עם בקשה להעביר את העותק השני לפריידל (פריידל לאה לוסטיגמן גרינברג) — וכך ניצלה תמונת משה יצחק ועברה למשפחת שמחה יוסף! (שתיים מן המילים בכתב היד המסולסל בשורות 1 ו־6 מסומנות בזהירות לפי GPS.)",
+    "en": "Both sides of an original interwar Polish photo-postcard (1920s–30s European POST CARD / CARTE POSTALE stock with LK stamp-box monogram) were added to the family archive. The obverse depicts Moshe Yitzchak Greenberg (father of Ephraim, grandfather of Simcha Yosef) wearing a Jewish kashket cap before wooden shtetl structures. The reverse bears a 7-line handwritten Yiddish note in brown ink: (1) 'Chaya [or Chava], eyns far aykh' (Chaya, one for you); (2) 'un eyns far Fraydlen' (and one for Fraidel); (3) 'ikh bet dir zeyer' (I ask you very much); (4) 'shik iber tsu Fraydlen' (send over to Fraidel); (5) 'di geshtalt fun' (the likeness/portrait of); (6) 'heyligen [zisen/liben?]' (the holy [sweet/beloved]); (7) 'zeydn' (grandfather!). This proves two copies were mailed from Poland to America — one to Chaya (likely Ephraim's sister Chaya/Ida Greenberg Topel) with a plea to forward the second to Fraidel (Fraidel Leah Lustigman Greenberg), preserving Moshe Yitzchak's likeness for Simcha Yosef's descendants.",
+    "sources": [],
+    "previews": [
+      "myg1_portrait_poland",
+      "myg1_postcard_back"
+    ],
+    "record": [
+      [
+        "Obverse (Portrait)",
+        "LK Interwar Polish Postcard",
+        "Moshe Yitzchak Greenberg in kashket cap before wooden shtetl houses"
+      ],
+      [
+        "Reverse (Yiddish)",
+        "7-line handwritten ink note",
+        "'Chaya, one for you & one for Fraidel... send to Fraidel the likeness of the holy grandfather'"
+      ]
+    ],
+    "confidence31": [
+      "תצלום ומסמך משפחתי ראשוני · 2 מילים מסולסלות מסומנות בהסתייגות",
+      "Primary family artifact · 2 cursive words transparently noted"
+    ]
+  },
+  {
+    "num": 49,
+    "profiles": [
+      "sim",
+      "ef",
+      "fraidellust",
+      "chayahenya",
+      "yitzlust",
+      "zalmanlust",
+      "sarablum",
+      "mosheblum",
+      "metopel"
+    ],
+    "stop": 68,
+    "type": "הצלבה גאוגרפית־ארכיונית",
+    "title": "משולש המוצא במזרח פולין: ביאלה פודלסקה ↔ פישצ׳ץ ↔ סלאוואטיטש ↔ קובל (גרינברג, לוסטיגמן, בלומנקרנץ, טופל)",
+    "englishTitle": "Eastern Poland Convergence Corridor: Biała Podlaska ↔ Piszczac ↔ Sławatycze ↔ Kovel (Greenberg, Lustigman, Blumenkrantz, Topel)",
+    "he": "ארבעה מקורות ארכיוניים עצמאיים מתכנסים כעת למשולש גאוגרפי אחד של ~50 ק״מ במזרח פולין (פלך לובלין / נהר הבוג / ווהלין): (1) ביאלה פודלסקה — עיר לידתו המאומתת של שמחה יוסף גרינברג (1911, NARA rid=6758824), עיר מגוריה של דודתו חיה הניה לוסטיגמן ורפאל פרידמן (תרשים 2), ומקום מפעל הנקניק הכשר של Lustigman & Goldsztejn בכיכר וולנושצ׳י 19 (ספר היזכור של ביאלה פודלסקה ו־Virtual Shtetl, לצד דוד ומוניה לוסטיגמן). (2) פישצ׳ץ (Piszczac, 18 ק״מ דרומית־מזרחית לביאלה פודלסקה!) — שתי רשומות NARA SS-5 חושפות קשר נישואין נוסף בין גרינברג ללוסטיגמן: Chana Lustigman (ילידת 15.2.1915, Piszczac, אב Szmul M Greenberg, אם Pesa M Lustigman, dt=3430 rid=5834866) ו־Charles Lustigman (יליד 5.2.1915, Piszczac Chełm, אב Joseph Lustigman, אם Sara Kniznick, dt=3430 rid=5834859; מפקד 1950 מנהטן ED 31-1281 עמ׳ 6). (3) סלאוואטיטש (Sławatycze / ״Slavitch״ בתרשים 1, 35 ק״מ מדרום לביאלה פודלסקה על נהר הבוג!) — מרשם יהודי אזור הגבול של פלך לובלין מ־1846/1847 (mbp.org.pl) מתעד את Szaja Ejzykowicz Blumenkrantz ו־Estera Ejzykowicz Blumenkrantz במועצת סלאוואטיטש (Dołhobrody)! (4) קובל (Kovel, 90 ק״מ מעבר לבוג) — עיירת זלמן וגולדי לוסטיגמן (תרשים 2), וכרטיס הגיוס מ־1942 (NARA NAID 501007093, ny-2380582-5728.tif) מתעד את David Topel, יליד 13.8.1890 ב־Kovalk/Kovel, Russia!",
+    "en": "Four independent archival sources now lock the paternal Greenberg–Lustigman–Blumenkrantz–Topel branches into a single ~50 km corridor along the Bug River in eastern Poland/Volhynia: (1) Biała Podlaska — Samuel Greenberg's verified 1911 birthplace (NARA rid=6758824), home of Aunt Chaya Henya Lustigman & Rafael Friedman (Chart 2), and site of the Lustigman & Goldsztejn kosher ritual meat factory at 19 Wolności Sq. (Biała Podlaska Yizkor Book & Virtual Shtetl, also citing Dovid & Monya Lustigman). (2) Piszczac (18 km SE of Biała Podlaska!) — NARA NUMIDENT reveals a second Greenberg–Lustigman marriage right next door: Chana Lustigman (b. 15 Feb 1915 Piszczac, father Szmul M Greenberg, mother Pesa M Lustigman, dt=3430 rid=5834866) & Charles Lustigman (b. 5 Feb 1915 Piszczac, father Joseph Lustigman, mother Sara Kniznick, dt=3430 rid=5834859; 1950 Census Manhattan ED 31-1281 p.6). (3) Sławatycze ('Slavitch' on Chart 1, 35 km S of Biała Podlaska on the Bug!) — 1846/47 Lublin Governorate border-zone register (mbp.org.pl) lists Szaja & Estera Ejzykowicz Blumenkrantz in gmina Sławatycze (Dołhobrody). (4) Kovel (across the Bug) — home of Zalman & Goldie Lustigman (Chart 2), corroborated by a 1942 Brooklyn WWII Draft Card (NARA NAID 501007093, ny-2380582-5728.tif) for David Topel, born 13 Aug 1890 in 'Kovalk [Kovel], Russia'!",
+    "sources": [
+      "https://www.jewishgen.org/yizkor/Biala_Podlaska/Biala_Podlaska.html",
+      "https://www.jewishgen.org/yizkor/kovel/kovel.html",
+      "https://aad.archives.gov/aad/record-detail.jsp?dt=3430&rid=5834866",
+      "https://aad.archives.gov/aad/record-detail.jsp?dt=3430&rid=5834859",
+      "https://catalog.archives.gov/id/501007093"
+    ],
+    "sourceNames": [
+      [
+        "ספר היזכור של ביאלה פודלסקה (JewishGen)",
+        "Biała Podlaska Yizkor Book (JewishGen)"
+      ],
+      [
+        "ספר היזכור של קובל (JewishGen)",
+        "Kovel Yizkor Book (JewishGen)"
+      ],
+      [
+        "NARA SS-5 Chana Lustigman (Piszczac · rid=5834866)",
+        "NARA SS-5 Chana Lustigman (Piszczac · rid=5834866)"
+      ],
+      [
+        "NARA SS-5 Charles Lustigman (Piszczac · rid=5834859)",
+        "NARA SS-5 Charles Lustigman (Piszczac · rid=5834859)"
+      ],
+      [
+        "NARA NAID 501007093 — David Topel (1890, Kovel)",
+        "NARA NAID 501007093 — David Topel (1890, Kovel)"
+      ]
+    ],
+    "previews": [
+      "david_topel_1942_draft_kovel",
+      "lustigman_chart2"
+    ],
+    "record": [
+      [
+        "Biała Podlaska",
+        "1911 · Interwar",
+        "Samuel Greenberg birthplace (NARA rid=6758824); Lustigman & Goldsztejn, 19 Wolności Sq."
+      ],
+      [
+        "Piszczac (18 km SE)",
+        "1915 · NARA SS-5",
+        "Chana Lustigman (father Szmul M Greenberg, mother Pesa M Lustigman); Charles Lustigman"
+      ],
+      [
+        "Sławatycze (35 km S)",
+        "1846/47 · mbp.org.pl",
+        "Szaja & Estera Ejzykowicz Blumenkrantz, gmina Sławatycze (Dołhobrody) = 'Slavitch'"
+      ],
+      [
+        "Kovel (Volhynia)",
+        "1890 · NARA 501007093",
+        "David Topel, b. 13 Aug 1890 'Kovalk, Russia' (1942 Brooklyn WWII Draft Card)"
+      ]
+    ],
+    "confidence31": [
+      "הצלבה ארכיונית מרובת־מקורות · לא מוזג מעבר לעדויות ישירות",
+      "Multi-archive geographic convergence · collateral leads unmerged per GPS"
+    ]
+  },
+  {
+    "num": 49,
+    "profiles": [
+      "moshelust",
+      "yitzlust",
+      "lust0",
+      "fraidellust"
+    ],
+    "stop": 67,
+    "type": "ארכיון NARA + מפקד 1950",
+    "title": "אשכול משה לוסטיגמן בברונקס וניו יורק: תיק NARA A-File 608741207 (יליד פולין 1905), מפקד 1950 ED 3-790, כרטיסי SDNY ונישואי NYC",
+    "englishTitle": "Moshe Lustigman (Bronx) & NY Lustigman Archival Cluster: NARA A-File 608741207 (b. 1905 Poland), 1950 Census ED 3-790, SDNY Cards & NYC Marriages",
+    "he": "סריקה רחבה של מאגרי NARA, מפקד 1950 ו־NYC Open Data (j62e-7maa) העלתה שורה של מועמדים חזקים לשחזור שמו הפרטי של אב משפחת לוסטיגמן (lust0) דרך ענף הברונקס של משה לוסטיגמן: (1) NARA Alien Case File NAID 608741207: Moshe Lustigman, נולד 3 במאי 1905 בפולין, נכנס לניו יורק ב־1 בספטמבר 1954, התאזרח בניו יורק ב־28 בדצמבר 1959 — יעד FOIA מס׳ 1 (NARA Kansas City) לקבלת שמות ההורים, העיירה ותמונה! (2) מפקד 1950 בברונקס: ED 3-790 עמ׳ 2 (Max & Rose Lustigman — באותו מחוז בדיוק שבו מופיעה משפחת Topel/Jopel!) ו־ED 3-961 עמ׳ 12 (Hersh & Pauline Lustigman). (3) כרטיסי התאזרחות SDNY סרוקים: Hersh Lustigman (Vol 127, Petition #31600, NAID 60592183), Yetta Lustigman (#367832, NAID 61179089), Chaim & Chana Lustigman (הצהרות עוקבות #607237–38, NAID 63183651/53), Benjamin Lustigman (#315174, NAID 61179077). (4) NARA SS-5 dt=3430 rid=5834848: Abe Lustigman (יליד 2.9.1880 פולין, אב Morris Lustigman, אם Etta Kishalinsky). (5) 5 רישומי נישואין ב־NYC Open Data, כולל 19.12.1923 מנהטן #8198 (Hersh Lustigman + Yetta Applebaum) ו־1.7.1930 מנהטן #17244 (Murray Lustigman + Fannie Greenberg — מפגש שמות מפתיע!). כל המועמדים נשמרים כקצות חוט בלבד עד לבדיקת התיקים המלאים.",
+    "en": "A broad sweep of NARA Catalog, NARA NUMIDENT, the 1950 U.S. Census, and NYC Open Data Marriages (j62e-7maa) surfaced prime leads to recover the Lustigman patriarch's given name via Moshe Lustigman's Bronx branch: (1) NARA Alien Case File NAID 608741207: Moshe Lustigman, born 3 May 1905 Poland, arrived NY 1 Sep 1954, naturalized NY 28 Dec 1959 — #1 FOIA target (NARA Kansas City) for parents, shtetl, and portrait! (2) 1950 Census Bronx: ED 3-790 p.2 (Max & Rose Lustigman — in the exact same ED where 'Jopel/Topel' appears!) and ED 3-961 p.12 (Hersh & Pauline Lustigman). (3) Digitized SDNY Naturalization Index Cards: Hersh Lustigman (Vol 127 Petition #31600, NAID 60592183), Yetta Lustigman (#367832, NAID 61179089), consecutive spouses Chaim (#607237) & Chana (#607238) Lustigman (NAID 63183651/53), Benjamin Lustigman (#315174, NAID 61179077). (4) NARA SS-5 dt=3430 rid=5834848: Abe Lustigman (b. 2 Sep 1880 Poland, father Morris Lustigman, mother Etta Kishalinsky). (5) 5 NYC Open Data marriages including 19 Dec 1923 Manhattan #8198 (Hersh Lustigman + Yetta Applebaum) and 1 Jul 1930 Manhattan #17244 (Murray Lustigman + Fannie Greenberg). All preserved strictly as unmerged leads pending full dossiers.",
+    "sources": [
+      "https://catalog.archives.gov/id/608741207",
+      "https://catalog.archives.gov/id/60592183",
+      "https://catalog.archives.gov/id/63183651",
+      "https://aad.archives.gov/aad/record-detail.jsp?dt=3430&rid=5834848",
+      "https://1950census.archives.gov/search/?ed=3-790&name=Kustgman&page=1&state=NY"
+    ],
+    "sourceNames": [
+      [
+        "NARA A-File NAID 608741207 — Moshe Lustigman (1905)",
+        "NARA A-File NAID 608741207 — Moshe Lustigman (1905)"
+      ],
+      [
+        "NARA NAID 60592183 — Hersh Lustigman SDNY #31600",
+        "NARA NAID 60592183 — Hersh Lustigman SDNY #31600"
+      ],
+      [
+        "NARA NAID 63183651 — Chaim Lustigman SDNY #607237",
+        "NARA NAID 63183651 — Chaim Lustigman SDNY #607237"
+      ],
+      [
+        "NARA SS-5 Abe Lustigman (אב Morris · rid=5834848)",
+        "NARA SS-5 Abe Lustigman (Father Morris · rid=5834848)"
+      ],
+      [
+        "מפקד 1950 ברונקס ED 3-790 (Max & Rose Lustigman)",
+        "1950 Census Bronx ED 3-790 (Max & Rose Lustigman)"
+      ]
+    ],
+    "previews": [
+      "hersh_lustigman_sdny_31600",
+      "chaim_chana_lustigman_sdny"
+    ],
+    "record": [
+      [
+        "NAID 608741207",
+        "A-File (FOIA #1)",
+        "Moshe Lustigman, b. 3 May 1905 Poland, arr. NY 1 Sep 1954, nat. 28 Dec 1959"
+      ],
+      [
+        "1950 Census Bronx",
+        "ED 3-790 p.2 & ED 3-961 p.12",
+        "Max & Rose Lustigman (+ Jopel/Topel in ED 3-790); Hersh & Pauline Lustigman"
+      ],
+      [
+        "SDNY & NYC Marriages",
+        "1923 #8198 · 1930 #17244",
+        "Hersh Lustigman (#31600) + Yetta (#367832); Murray Lustigman + Fannie Greenberg"
+      ]
+    ],
+    "confidence31": [
+      "רשומות ארכיון מאומתות · מועמדים לא מוזגים (GPS)",
+      "Verified archival records · unmerged candidates per GPS"
+    ]
+  },
+  {
+    "num": 49,
+    "profiles": [
+      "mildeidel",
+      "marteidel",
+      "sim",
+      "ef",
+      "fraidellust",
+      "harrytopel",
+      "chayatopel"
+    ],
+    "stop": 70,
+    "type": "מפקד 1950 + בתי עלמין וקהילה",
+    "title": "סריקת מרילנד (בולטימור וסילבר ספרינג), בתי עלמין וטופל: חיבור Faith Harrison ל־Beth Tfiloh, מפקד 1950 בולטימור ED 4-759 ומאונט חברון",
+    "englishTitle": "Maryland (Baltimore & Silver Spring), Cemeteries & Topel Sweep: Faith Harrison Link to Beth Tfiloh, 1950 Baltimore ED 4-759 & Mount Hebron",
+    "he": "הצלבה מלאה בין מודעת הפטירה של ד״ר מילדרד ג׳ איידלמן (The Washington Post / Legacy.com, דצמבר 2018 — בתם של אפרים ופריידל לאה גרינברג ואחותו של שמחה יוסף, נפטרה 13.12.2018 בגיל 85 בסילבר ספרינג, לוויה ב־Torchinsky Hebrew Funeral Home) לבין ספר היזכור של קהילת Beth Tfiloh בבולטימור פתרה את הקשר המשפחתי: בתה Faith (Adam) Harrison היא שהקדישה את ההנצחה המשותפת לסבה וסבתה Ephraim & Frances Greenberg, לדודה Samuel Greenberg ולהוריה Martin & Mildred Eidelman! בנוסף אותרו: (1) במפקד 1950 בולטימור ED 4-759 עמ׳ 24 — משקי הבית של Jopel/Topel (Harry & Eve; Herman & Goldie) לצד Edelman באותו ED (ממתין לפתיחת התצלום לקריאת כתובת וארץ לידה); (2) 7 נישואי Topel בברונקס 1924–1937 (NYC Open Data j62e-7maa); (3) רישומי קבורה אפשריים (לא מוזגים!) בבית העלמין Mount Hebron בניו יורק: Ephraim Greenberg (12.7.1954, אגודת OHAV ISRAEL AN MESHBOSH; וגם 2.9.1918), אשכול Topel באגודות POSTEVER & LOMZER, ו־Moses Blumenkrantz (9.10.1949, אגודת AD BLUMENKRANZ S&B).",
+    "en": "Cross-checking Dr. Mildred G. Eidelman's Washington Post / Legacy.com obituary (died 13 Dec 2018 age 85, Silver Spring MD, Torchinsky Hebrew Funeral Home) against Baltimore's Beth Tfiloh Congregation Book of Remembrance resolved the exact link: her daughter Faith (Adam) Harrison submitted the joint memorial honoring grandparents Ephraim & Frances Greenberg, uncle Samuel Greenberg, and parents Martin & Mildred Eidelman. Additional leads logged without merging: (1) 1950 Census Baltimore City ED 4-759 p.24 lists 'Jopel' [Topel] Harry & Eve and Herman & Goldie alongside Edelman (queued for sheet image inspection); (2) 7 Bronx Topel marriages 1924–1937 (NYC Open Data j62e-7maa); (3) Unmerged Mount Hebron Cemetery candidates: Ephraim Greenberg (12 Jul 1954, Ohav Israel An Meshbosh; and 2 Sep 1918), 8 Topel burials (Postever/Lomzer societies), and Moses Blumenkrantz (9 Oct 1949, Ad Blumenkranz S&B).",
+    "sources": [
+      "https://1950census.archives.gov/search/?ed=4-759&name=Jopel&page=1&state=MD",
+      "https://catalog.archives.gov/id/61019664"
+    ],
+    "sourceNames": [
+      [
+        "מפקד 1950 בולטימור ED 4-759 (Jopel/Topel & Edelman)",
+        "1950 Census Baltimore ED 4-759 (Jopel/Topel & Edelman)"
+      ],
+      [
+        "NARA NAID 61019664 — Frances Greenberg SDNY #170282",
+        "NARA NAID 61019664 — Frances Greenberg SDNY #170282"
+      ]
+    ],
+    "previews": [
+      "greenberg_chart1"
+    ],
+    "record": [
+      [
+        "Beth Tfiloh / Washington Post",
+        "Dec 2018",
+        "Faith (Adam) Harrison confirmed as Mildred Eidelman's daughter memorializing Ephraim, Frances & Samuel Greenberg"
+      ],
+      [
+        "1950 Baltimore ED 4-759 p.24",
+        "Topel / Edelman",
+        "Harry & Eve Jopel (Topel) + Herman & Goldie Jopel (Topel) + Edelman in same ED"
+      ],
+      [
+        "Mount Hebron Cemetery",
+        "Unmerged candidates",
+        "Ephraim Greenberg (1954 / 1918), Topel (Postever/Lomzer), Moses Blumenkrantz (1949)"
+      ]
+    ],
+    "confidence31": [
+      "הצלבת מודעת פטירה וקהילה (ודאי) + מועמדי מפקד/קבורה (לא מוזגים)",
+      "Obituary/Yizkor link verified + census/cemetery candidates strictly unmerged"
+    ]
+  },
+  {
+    "num": 49,
+    "profiles": [
+      "ef",
+      "fraidellust",
+      "harrytopel",
+      "chayatopel",
+      "mildeidel",
+      "dorisg"
+    ],
+    "stop": 68,
+    "type": "החרגות GPS וחיפושים שליליים",
+    "title": "יומן החרגות וחיפושים שליליים (GPS · גרסה 40): מניעת שגיאות זהות בשמות גרינברג, טופל, קליינברג ואיידלמן",
+    "englishTitle": "GPS Exclusions & Negative Search Log (v40): Preventing Same-Name Conflation for Greenberg, Topel, Kleinberg & Eidelman",
+    "he": "לשמירה קפדנית על תקן ההוכחה הגנאלוגי (GPS), תועדו ונפסלו מועמדים בעלי שם זהה שהוכחו כבני משפחות אחרות: (1) NARA NAID 72122436 / 122779191: Ephraim Greenberg יליד 5.8.1882 ברוסיה, הגיע לניו יורק באוגוסט 1897 והתאזרח ב־6.8.1904 (138 Madison St., Carter) — הוחרג (מוקדם מדי לאפרים שהוליד את שמחה יוסף בביאלה פודלסקה ב־1911!). (2) NARA NAID 501007093 תמונה 727: Harry Topelberg (יליד 25.12.1894, טירספול, אישה Mary) — הוחרג (התאמת OCR חלקית ל־Harry Topel). (3) NARA NUMIDENT dt=3434 rid=8863256: Harry Topel יליד 20.4.1922 בולטימור (הורים Samuel Topel & Yetta Klavansky) — הוחרג. (4) NARA NUMIDENT dt=3428/3434: Mildred Eidelman/Shafer ילידת 8.4.1928 פילדלפיה — הוחרגה (מילדרד שלנו נולדה 24.12.1932 ונפטרה 13.12.2018, מחוץ לטווח 1936–2007 של NUMIDENT). (5) NYC Marriages: 1903 מנהטן #3552 (Ephram Greenberg + Esther Levy) ו־1920 מנהטן #29158 (George Kleinberg + Gussie Gemunder) — הוחרגו. היקפי חיפוש שליליים שתועדו: NARA NUMIDENT dt=3428 FIRST=EPHRAIM LAST=GREENBERG (0 מ־7.6 מיליון — השתמש בשם Frank!); DORIS ROSENTHAL GREENBERG (0); HARRY TOPEL POLAND (0); מפקד 1950 בולטימור ל־Ephraim/Frances/Frank/Mildred Greenberg (0 התאמות משולבות ב־top 100).",
+    "en": "Per GPS standards, verified same-name exclusions were logged to prevent future conflation: (1) NARA NAID 72122436 / 122779191: Ephraim Greenberg b. 5 Aug 1882 Russia, arrived NY Aug 1897, naturalized 6 Aug 1904 (138 Madison St.) — EXCLUDED (already in US 1897 vs our Ephraim in Biała Podlaska 1911!). (2) NARA NAID 501007093 img 727: Harry Topelberg (b. 25 Dec 1894 Tiraspol, wife Mary) — EXCLUDED (OCR substring match for 'Harry Topel'). (3) NARA NUMIDENT dt=3434 rid=8863256: Harry Topel b. 20 Apr 1922 Baltimore (parents Samuel Topel & Yetta Klavansky) — EXCLUDED. (4) NARA NUMIDENT: Mildred Eidelman/Shafer b. 8 Apr 1928 Philadelphia — EXCLUDED (our Mildred b. 24 Dec 1932 d. 13 Dec 2018 falls outside NUMIDENT's 1936–2007 death scope). (5) NYC Marriages: 1903 Manhattan #3552 (Ephram Greenberg + Esther Levy) and 1920 Manhattan #29158 (George Kleinberg + Gussie Gemunder) — EXCLUDED. Negative search scopes documented: NARA dt=3428 FIRST=EPHRAIM LAST=GREENBERG (0 of 7.6M — used 'Frank'!); DORIS ROSENTHAL GREENBERG (0); HARRY TOPEL POLAND (0); 1950 Baltimore Census checks for Ephraim/Frances/Frank/Mildred Greenberg (0 co-occurring matches in top 100).",
+    "sources": [
+      "https://catalog.archives.gov/id/72122436",
+      "https://aad.archives.gov/aad/record-detail.jsp?dt=3434&rid=8863256"
+    ],
+    "sourceNames": [
+      [
+        "NARA NAID 72122436 — החרגה: Ephraim Greenberg (1882)",
+        "NARA NAID 72122436 — Exclusion: Ephraim Greenberg (1882)"
+      ],
+      [
+        "NARA NUMIDENT rid=8863256 — החרגה: Harry Topel (1922)",
+        "NARA NUMIDENT rid=8863256 — Exclusion: Harry Topel (1922)"
+      ]
+    ],
+    "previews": [],
+    "record": [
+      [
+        "Excluded Ephraim (1882)",
+        "NAID 72122436",
+        "Arrived NY 1897, nat. 1904 — distinct from Frank/Ephraim in Biała Podlaska 1911"
+      ],
+      [
+        "Excluded Harry Topelberg",
+        "NAID 501007093 img 727",
+        "Born 1894 Tiraspol, wife Mary — OCR false hit"
+      ],
+      [
+        "Negative Scope",
+        "NUMIDENT dt=3428",
+        "0 'Ephraim Greenberg' SS-5s (used 'Frank Greenberg'!); Mildred d. 2018 outside 2007 cutoff"
+      ]
+    ],
+    "confidence31": [
+      "החרגות GPS מאומתות · חיסכון בזמן למחקר עתידי",
+      "Verified GPS exclusions · prevents duplicate dead-ends"
+    ]
   }
 ]

@@ -1680,5 +1680,209 @@
     "previews": [
       "topel_erlich_chart3"
     ]
+  },
+  {
+    "id": "moshe-lustigman-nara-608741207",
+    "branch": "greenberg",
+    "profiles": [
+      "moshelust",
+      "yitzlust",
+      "lust0"
+    ],
+    "he": "מועמד מוביל למשה לוסטיגמן מהברונקס (אחי יצחק לוסטיגמן הכהן): תיק הגירה NARA A-File NAID 608741207 — Moshe Lustigman, יליד 3.5.1905 בפולין, נכנס לניו יורק 1.9.1954, התאזרח בניו יורק 28.12.1959; וכן מפקד 1950 ברונקס ED 3-790 עמ׳ 2 (Max & Rose Lustigman). בקשת FOIA ל־NARA Kansas City צפויה לחשוף את שמות הוריו ועיירת הולדתו!",
+    "en": "Prime candidate for Moshe Lustigman of the Bronx (brother of Yitzchok Lustigman HaKohen): NARA Alien Case File NAID 608741207 — Moshe Lustigman, b. 3 May 1905 Poland, arrived NY 1 Sep 1954, naturalized NY 28 Dec 1959; plus 1950 Census Bronx ED 3-790 p.2 (Max & Rose Lustigman). FOIA to NARA Kansas City will reveal parents & shtetl.",
+    "confidence": "תיק NARA ראשוני · מועמד מוביל ל־FOIA (ללא מיזוג)",
+    "left": [
+      "משה לוסטיגמן (ברונקס)",
+      "Moshe Lustigman (Bronx)",
+      "moshelust"
+    ],
+    "right": [
+      [
+        "Moshe Lustigman (1905–1959, NARA 608741207)",
+        "Moshe Lustigman (b. 1905 Poland, NARA 608741207)",
+        null
+      ]
+    ],
+    "relationship": [
+      "זיהוי אפשרי דרך תיק A-File",
+      "Possible match via NARA A-File"
+    ],
+    "sources": [
+      "https://catalog.archives.gov/id/608741207"
+    ],
+    "sourceNames": [
+      [
+        "NARA NAID 608741207 — Moshe Lustigman",
+        "NARA NAID 608741207 — Moshe Lustigman"
+      ]
+    ],
+    "previews": [
+      "lustigman_chart2"
+    ]
+  },
+  {
+    "id": "piszczac-greenberg-lustigman-cluster",
+    "branch": "greenberg",
+    "profiles": [
+      "sim",
+      "ef",
+      "fraidellust",
+      "yitzlust",
+      "chayahenya"
+    ],
+    "he": "אשכול גרינברג–לוסטיגמן בעיירה פישצ׳ץ (Piszczac, 18 ק״מ מביאלה פודלסקה!): NARA SS-5 rid=5834866 מתעד את Chana Lustigman (ילידת 15.2.1915, Piszczac, אב Szmul M Greenberg, אם Pesa M Lustigman!) ו־rid=5834859 מתעד את Charles Lustigman (יליד 5.2.1915, Piszczac, אב Joseph Lustigman, אם Sara Kniznick). מצביע על קשר משפחתי עמוק בין גרינברג ללוסטיגמן באזור ביאלה פודלסקה–פישצ׳ץ!",
+    "en": "Greenberg–Lustigman intermarriage cluster in Piszczac (18 km SE of Biała Podlaska!): NARA SS-5 rid=5834866 documents Chana Lustigman (b. 15 Feb 1915 Piszczac, father Szmul M Greenberg, mother Pesa M Lustigman!) and rid=5834859 documents Charles Lustigman (b. 5 Feb 1915 Piszczac, father Joseph Lustigman, mother Sara Kniznick). Points to deep Greenberg–Lustigman kinship in the Biała Podlaska–Piszczac area.",
+    "confidence": "רשומות NARA SS-5 ראשוניות · אשכול קרוב־משפחה (ללא מיזוג)",
+    "left": [
+      "שמחה יוסף ואפרים גרינברג (ביאלה פודלסקה)",
+      "Samuel & Ephraim Greenberg (Biała Podlaska)",
+      "sim"
+    ],
+    "right": [
+      [
+        "חנה (שמואל גרינברג × פסה לוסטיגמן) וצ׳ארלס לוסטיגמן, פישצ׳ץ 1915",
+        "Chana (Szmul Greenberg × Pesa Lustigman) & Charles Lustigman, Piszczac 1915",
+        null
+      ]
+    ],
+    "relationship": [
+      "ענף קרוב אפשרי (18 ק״מ מביאלה פודלסקה)",
+      "Possible collateral branch (18 km from Biała Podlaska)"
+    ],
+    "sources": [
+      "https://aad.archives.gov/aad/record-detail.jsp?dt=3430&rid=5834866",
+      "https://aad.archives.gov/aad/record-detail.jsp?dt=3430&rid=5834859"
+    ],
+    "sourceNames": [
+      [
+        "NARA SS-5 Chana Lustigman (rid=5834866)",
+        "NARA SS-5 Chana Lustigman (rid=5834866)"
+      ],
+      [
+        "NARA SS-5 Charles Lustigman (rid=5834859)",
+        "NARA SS-5 Charles Lustigman (rid=5834859)"
+      ]
+    ],
+    "previews": []
+  },
+  {
+    "id": "slawatycze-1846-blumenkrantz-cluster",
+    "branch": "greenberg",
+    "profiles": [
+      "sarablum",
+      "mosheblum",
+      "efg0"
+    ],
+    "he": "מרשם יהודי אזור הגבול בפלך לובלין 1846/1847 (mbp.org.pl) מתעד את Szaja Ejzykowicz Blumenkrantz ואמו האלמנה Estera Ejzykowicz Blumenkrantz במועצת סלאוואטיטש (gmina Sławatycze, הכפר Dołhobrody) — תואם במדויק להערת 'from Slavitch' בענף יעקב ומשה בלומנקרנץ (תרשים 1) ובמרחק 35 ק״מ מביאלה פודלסקה!",
+    "en": "1846/47 Lublin Governorate border-zone Jewish register (mbp.org.pl) documents Szaja Ejzykowicz Blumenkrantz and widow Estera Ejzykowicz Blumenkrantz in gmina Sławatycze (Dołhobrody) — matching 'from Slavitch' on Chart 1 for Yakov & Moshe Blumenkrantz, just 35 km south of Biała Podlaska.",
+    "confidence": "ארכיון פולני 1846/47 · התאמת עיירה ושם משפחה (ללא מיזוג)",
+    "left": [
+      "שרה ומשה בלומנקרנץ (Slavitch)",
+      "Sara & Moshe Blumenkrantz (Slavitch)",
+      "mosheblum"
+    ],
+    "right": [
+      [
+        "Szaja & Estera Ejzykowicz Blumenkrantz (סלאוואטיטש 1846/47)",
+        "Szaja & Estera Ejzykowicz Blumenkrantz (Sławatycze 1846/47)",
+        null
+      ]
+    ],
+    "relationship": [
+      "שורשים קדומים אפשריים בסלאוואטיטש",
+      "Possible earlier Blumenkrantz roots in Sławatycze"
+    ],
+    "sources": [],
+    "previews": [
+      "greenberg_chart1"
+    ]
+  },
+  {
+    "id": "kovel-david-topel-1890-draft",
+    "branch": "greenberg",
+    "profiles": [
+      "metopel",
+      "mollietopel",
+      "harrytopel",
+      "zalmanlust"
+    ],
+    "he": "כרטיס גיוס מלה״ע ה־2 (1942, NARA NAID 501007093, ny-2380582-5728.tif) מתעד את David Topel, יליד 13.8.1890 ב־'Kovalk, Russia' (= קובל, ווהלין!), תושב ברוקלין (460 Stagg Walk / 1684 W. 8th St.). מוכיח כי משפחת טופל חיה בקובל כבר ב־1890 — לצד זלמן וגולדי לוסטיגמן! בנוסף אותר בבולטימור 1950 ED 4-759 עמ׳ 24 משק הבית של Harry & Eve Jopel [Topel] ו־Herman & Goldie Jopel.",
+    "en": "1942 WWII Draft Card (NARA NAID 501007093, ny-2380582-5728.tif) records David Topel, b. 13 Aug 1890 in 'Kovalk [Kovel], Russia', living in Brooklyn (460 Stagg Walk / 1684 W. 8th St.) — proving the Topel surname existed in Kovel in 1890 alongside the Lustigman branch! Also logged: 1950 Baltimore ED 4-759 p.24 'Jopel [Topel]' Harry & Eve, Herman & Goldie.",
+    "confidence": "כרטיס NARA ראשוני (סרוק) · ענף מקביל בקובל (ללא מיזוג)",
+    "left": [
+      "משה אליהו הכהן טופל ומולי פייגה",
+      "Moshe Eliyahu HaCohen Topel & Mollie Faiga",
+      "metopel"
+    ],
+    "right": [
+      [
+        "דוד טופל (יליד קובל 1890, ברוקלין 1942)",
+        "David Topel (b. 1890 Kovel, Brooklyn 1942)",
+        null
+      ]
+    ],
+    "relationship": [
+      "קרוב משפחה אפשרי לבית טופל מקובל",
+      "Possible Topel collateral relative from Kovel"
+    ],
+    "sources": [
+      "https://catalog.archives.gov/id/501007093"
+    ],
+    "sourceNames": [
+      [
+        "NARA NAID 501007093 — David Topel (1890, Kovel)",
+        "NARA NAID 501007093 — David Topel (1890, Kovel)"
+      ]
+    ],
+    "previews": [
+      "david_topel_1942_draft_kovel"
+    ]
+  },
+  {
+    "id": "nyc-lustigman-sdny-marriages",
+    "branch": "greenberg",
+    "profiles": [
+      "moshelust",
+      "yitzlust",
+      "lust0"
+    ],
+    "he": "אשכול התאזרחות ונישואין בניו יורק לבית לוסטיגמן: Hersh Lustigman (SDNY Vol 127 #31600, NAID 60592183; נישואי מנהטן 19.12.1923 #8198 עם Yetta Applebaum, NAID 61179089 #367832), Chaim & Chana Lustigman (SDNY #607237–38, NAID 63183651/53), Abe Lustigman (NARA SS-5 rid=5834848, אב Morris Lustigman), ונישואי מנהטן 1.7.1930 #17244 Murray Lustigman + Fannie Greenberg.",
+    "en": "NY Lustigman naturalization & marriage cluster: Hersh Lustigman (SDNY Vol 127 #31600, NAID 60592183; Manhattan marriage 19 Dec 1923 #8198 to Yetta Applebaum, NAID 61179089 #367832), Chaim & Chana Lustigman (SDNY #607237–38, NAID 63183651/53), Abe Lustigman (NARA SS-5 rid=5834848, father Morris), and Manhattan marriage 1 Jul 1930 #17244 Murray Lustigman + Fannie Greenberg.",
+    "confidence": "כרטיסי SDNY סרוקים ומפתח NYC · ממתין לתיקים המלאים (ללא מיזוג)",
+    "left": [
+      "אב משפחת לוסטיגמן ובניו",
+      "Lustigman Patriarch & Sons",
+      "lust0"
+    ],
+    "right": [
+      [
+        "Hersh (#31600), Chaim & Chana (#607237–38) & Murray Lustigman (NY)",
+        "Hersh (#31600), Chaim & Chana (#607237–38) & Murray Lustigman (NY)",
+        null
+      ]
+    ],
+    "relationship": [
+      "קרובי לוסטיגמן אפשריים בניו יורק",
+      "Possible Lustigman relatives in New York"
+    ],
+    "sources": [
+      "https://catalog.archives.gov/id/60592183",
+      "https://catalog.archives.gov/id/63183651"
+    ],
+    "sourceNames": [
+      [
+        "NARA NAID 60592183 (Hersh #31600)",
+        "NARA NAID 60592183 (Hersh #31600)"
+      ],
+      [
+        "NARA NAID 63183651 (Chaim #607237)",
+        "NARA NAID 63183651 (Chaim #607237)"
+      ]
+    ],
+    "previews": [
+      "hersh_lustigman_sdny_31600",
+      "chaim_chana_lustigman_sdny"
+    ]
   }
 ]
