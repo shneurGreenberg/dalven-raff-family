@@ -2,7 +2,7 @@
   "project_id": "appgprj_6b2bea2b2d648191824524ceb9bf4801",
   "live_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site",
   "audience": "public (unchanged; existing owner authorization)",
-  "version": 37,
+  "version": 39,
   "version_id": "appgprj_6b2bea2b2d648191824524ceb9bf4801~appgver_c0e49957d3f88191b98fa0fffe5ad3bc",
   "commit_sha": "423cf45f2091ca429a1ee93b21ca34b13fd2d6ba",
   "deployment_id": "appgdep_6b2cfca712208191a8102ed8fb2123b6",
@@ -60,15 +60,18 @@
     "v36_inline_js_syntax": "passed (all 5 embedded <script> blocks)",
     "v36_live_qa": "passed 5/5 (0 console errors; 0 broken ./assets/img/* images across #home, #album & #p-frein modal; clean #home with single autocomplete bar & hidden duplicate xnav/guide15; mobile 360x800 5-tab bottom nav & 0 horizontal overflow; calm 4-tab profiles #p-mi & #p-bsenter with only 2 header buttons & lazy-mounted Tree/Fan tab; drag-to-center & zoom photo cropper live-tested with sample_portrait.jpg + 1-click upload toast & 0 nagging popups; 1-step note save toast)",
     "v37_supabase_sync": "passed (Storage upload 200, Public GET 200, PostgREST INSERT 201, SELECT 200, anon DELETE 401 blocked, CORS * 200, security advisors 0 lints)",
-    "v37_live_qa": "passed 3/3 (0 console errors, 0 github 403s, 360x800 mobile bottom nav crisp contrast & 4-tab profile zero clipping/overflow, #review live cloud sync verified)"
+    "v37_live_qa": "passed 3/3 (0 console errors, 0 github 403s, 360x800 mobile bottom nav crisp contrast & 4-tab profile zero clipping/overflow, #review live cloud sync verified)",
+    "v38_portraits_merged": "preserved all 14 Google Photos portraits from origin/main ac91e59 (s, b9, n9x0, f, a, n0x2, n0x3, n0x4, n0x7, tzvi, kal, haya, n3x5, n5x0) in BOTH worker/index.js and static index.html",
+    "v39_build": "passed (221 profiles, 145 parent links reaching Gen -7 on Greenberg-Lustigman-Topel-Erlich-Estain, 45 visual previews incl. 3 original hand-drawn charts, 73 map stops / 62 core stops, 69 timeline events; static index.html ~656KB gzipped + Supabase sync)",
+    "v39_live_qa": "passed 5/5 (0 console errors; #kin 7 gens / 41 documented ancestors & 41-slice Fan Chart; #p-sim parents/spouse/sister/children + Chart 1 modal; #atlas 62/62 core stops; 360x800 mobile 0 overflow)"
   },
   "counts": {
-    "people": 191,
-    "journal_records": 141,
-    "timeline_events": 65,
-    "map_stops": 67,
-    "document_previews": 42,
-    "possible_ties": 45,
+    "people": 221,
+    "journal_records": 144,
+    "timeline_events": 69,
+    "map_stops": 73,
+    "document_previews": 45,
+    "possible_ties": 47,
     "album_images": 30
   },
   "priority": [
@@ -132,8 +135,8 @@
   "base_version": 30,
   "base_commit_sha": "423cf45f2091ca429a1ee93b21ca34b13fd2d6ba",
   "deployment_status": "succeeded",
-  "updated_at_utc": "2026-12-24T14:49:00Z",
-  "imported_handoff_revision": 37,
+  "updated_at_utc": "2026-12-24T17:17:00Z",
+  "imported_handoff_revision": 39,
   "supabase": {
     "project_id": "obrcddgzttvzcjcyvadc",
     "name": "dalven-raff-family",

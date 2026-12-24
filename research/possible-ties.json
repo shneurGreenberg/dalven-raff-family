@@ -1614,5 +1614,71 @@
       "https://www.jccparamus.org/"
     ],
     "previews": []
+  },
+  {
+    "id": "greenberg-yakov-rochel-blima-note",
+    "branch": "greenberg",
+    "profiles": [
+      "efg0",
+      "myg1",
+      "sarablum"
+    ],
+    "he": "הערת השוליים בראש תרשים 1 מעל משבצת '?' מעל אפרים גרינברג הקדום: 'Yakov & Rochel Blima or Roda Blima'. נשמרת כהשערת דור 7 קדומה ללא מיזוג עד לאימות ברישומי פולין.",
+    "en": "Top margin note on Chart 1 next to the '?' box above Ephraim Greenberg Sr.: 'Yakov & Rochel Blima or Roda Blima'. Preserved strictly as an unmerged Gen -7 lead pending Polish records.",
+    "confidence": "הערת שוליים בתרשים המשפחה · דור 7 אפשרי (ללא מיזוג)",
+    "left": [
+      "אפרים גרינברג הקדום",
+      "Ephraim Greenberg Sr.",
+      "efg0"
+    ],
+    "right": [
+      [
+        "יעקב ורחל בלימה / רודה בלימה?",
+        "Yakov & Rochel Blima / Roda Blima?",
+        null
+      ]
+    ],
+    "relationship": [
+      "דור קדום אפשרי מעל אפרים גרינברג",
+      "Possible earlier generation above Ephraim Sr."
+    ],
+    "sources": [],
+    "previews": [
+      "greenberg_chart1"
+    ]
+  },
+  {
+    "id": "erlich-drohobych-beziatusk-leads",
+    "branch": "greenberg",
+    "profiles": [
+      "leibelest",
+      "goldieerl",
+      "metopel",
+      "mollietopel",
+      "harrytopel"
+    ],
+    "he": "שולי תרשים 3 מציינים קרובים ויישובים נוספים בענף ארליך–טופל: בן הדוד Leibel Erlich בדרוהוביץ׳ (פולין), Yakov Erlich, Klieger, Mottel Friedman, ובת לבית טופל שנישאה לחזקאל לוי שוחט מ־Beziatusk (ביאליסטוק?) שבתם אסתר לוי נישאה לג׳ורג׳ קליינברג.",
+    "en": "Chart 3 notes collateral Erlich–Topel relatives & Polish towns: cousin Leibel Erlich in Drohobych (Poland), Yakov Erlich, Klieger, Mottel Friedman, and a Topel daughter married to Haskiel Levy Schochet from 'Beziatusk' (Białystok?) whose daughter Esther Levi married George Kleinberg.",
+    "confidence": "כיווני ארכיון בפולין (דרוהוביץ׳ · ביאליסטוק?)",
+    "left": [
+      "גולדי ארליך ומולי פייגה טופל",
+      "Goldie Erlich & Mollie Faiga Topel",
+      "goldieerl"
+    ],
+    "right": [
+      [
+        "לייבל ארליך (דרוהוביץ׳) · חזקאל לוי שוחט (Beziatusk)",
+        "Leibel Erlich (Drohobych) · Haskiel Levy Schochet (Beziatusk)",
+        null
+      ]
+    ],
+    "relationship": [
+      "קרובי ענף ארליך–טופל בפולין",
+      "Collateral Erlich–Topel relatives in Poland"
+    ],
+    "sources": [],
+    "previews": [
+      "topel_erlich_chart3"
+    ]
   }
 ]

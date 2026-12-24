@@ -28,7 +28,8 @@
     "ju"
   ],
   "mo": [
-    "sim"
+    "sim",
+    "dorisg"
   ],
   "is": [
     "ch",
@@ -478,5 +479,91 @@
   "richdalven": [
     "joe",
     "ruthnewton"
+  ],
+  "saraliblich": [
+    "sim",
+    "dorisg"
+  ],
+  "chayazim": [
+    "sim",
+    "dorisg"
+  ],
+  "sim": [
+    "ef",
+    "fraidellust"
+  ],
+  "mildeidel": [
+    "ef",
+    "fraidellust"
+  ],
+  "ef": [
+    "myg1",
+    "chayarochg"
+  ],
+  "chayatopel": [
+    "myg1"
+  ],
+  "yosefgarg": [
+    "myg1",
+    "chayarochg"
+  ],
+  "chanafogel": [
+    "myg1",
+    "chayarochg"
+  ],
+  "fradelelbaum": [
+    "myg1",
+    "chayarochg"
+  ],
+  "myg1": [
+    "efg0"
+  ],
+  "sarablum": [
+    "efg0"
+  ],
+  "mosheblum": [
+    "sarablum"
+  ],
+  "chayaetblum": [
+    "sarablum"
+  ],
+  "fraidellust": [
+    "yitzlust",
+    "mollietopel"
+  ],
+  "zalmanlust": [
+    "yitzlust",
+    "mollietopel"
+  ],
+  "chayahenya": [
+    "yitzlust",
+    "mollietopel"
+  ],
+  "goldielust": [
+    "yitzlust",
+    "mollietopel"
+  ],
+  "freidalieb": [
+    "yitzlust",
+    "mollietopel"
+  ],
+  "yitzlust": [
+    "lust0"
+  ],
+  "moshelust": [
+    "lust0"
+  ],
+  "eliezerlust": [
+    "lust0"
+  ],
+  "beryllust": [
+    "lust0"
+  ],
+  "mollietopel": [
+    "metopel",
+    "goldieerl"
+  ],
+  "goldieerl": [
+    "leibelest"
   ]
 }

@@ -3,7 +3,7 @@
     "project_id": "appgprj_6b2bea2b2d648191824524ceb9bf4801",
     "live_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site",
     "audience": "public (unchanged; existing owner authorization)",
-    "version": 36,
+    "version": 39,
     "version_id": "appgprj_6b2bea2b2d648191824524ceb9bf4801~appgver_c0e49957d3f88191b98fa0fffe5ad3bc",
     "commit_sha": "423cf45f2091ca429a1ee93b21ca34b13fd2d6ba",
     "deployment_id": "appgdep_6b2cfca712208191a8102ed8fb2123b6",
@@ -59,15 +59,20 @@
       "v36_build": "passed (index.html 19.84 MB -> 2.30 MB raw / 630.4 KB gzipped; 142 external lazy media assets)",
       "v36_worker_validation": "passed",
       "v36_inline_js_syntax": "passed (all 5 embedded <script> blocks)",
-      "v36_live_qa": "passed 5/5 (0 console errors; 0 broken ./assets/img/* images across #home, #album & #p-frein modal; clean #home with single autocomplete bar & hidden duplicate xnav/guide15; mobile 360x800 5-tab bottom nav & 0 horizontal overflow; calm 4-tab profiles #p-mi & #p-bsenter with only 2 header buttons & lazy-mounted Tree/Fan tab; drag-to-center & zoom photo cropper live-tested with sample_portrait.jpg + 1-click upload toast & 0 nagging popups; 1-step note save toast)"
+      "v36_live_qa": "passed 5/5 (0 console errors; 0 broken ./assets/img/* images across #home, #album & #p-frein modal; clean #home with single autocomplete bar & hidden duplicate xnav/guide15; mobile 360x800 5-tab bottom nav & 0 horizontal overflow; calm 4-tab profiles #p-mi & #p-bsenter with only 2 header buttons & lazy-mounted Tree/Fan tab; drag-to-center & zoom photo cropper live-tested with sample_portrait.jpg + 1-click upload toast & 0 nagging popups; 1-step note save toast)",
+      "v37_supabase_sync": "passed (Storage upload 200, Public GET 200, PostgREST INSERT 201, SELECT 200, anon DELETE 401 blocked, CORS * 200, security advisors 0 lints)",
+      "v37_live_qa": "passed 3/3 (0 console errors, 0 github 403s, 360x800 mobile bottom nav crisp contrast & 4-tab profile zero clipping/overflow, #review live cloud sync verified)",
+      "v38_portraits_merged": "preserved all 14 Google Photos portraits from origin/main ac91e59 (s, b9, n9x0, f, a, n0x2, n0x3, n0x4, n0x7, tzvi, kal, haya, n3x5, n5x0) in BOTH worker/index.js and static index.html",
+      "v39_build": "passed (221 profiles, 145 parent links reaching Gen -7 on Greenberg-Lustigman-Topel-Erlich-Estain, 45 visual previews incl. 3 original hand-drawn charts, 73 map stops / 62 core stops, 69 timeline events; static index.html ~656KB gzipped + Supabase sync)",
+      "v39_live_qa": "passed 5/5 (0 console errors; #kin 7 gens / 41 documented ancestors & 41-slice Fan Chart; #p-sim parents/spouse/sister/children + Chart 1 modal; #atlas 62/62 core stops; 360x800 mobile 0 overflow)"
     },
     "counts": {
-      "people": 191,
-      "journal_records": 141,
-      "timeline_events": 65,
-      "map_stops": 67,
-      "document_previews": 42,
-      "possible_ties": 45,
+      "people": 221,
+      "journal_records": 144,
+      "timeline_events": 69,
+      "map_stops": 73,
+      "document_previews": 45,
+      "possible_ties": 47,
       "album_images": 30
     },
     "priority": [
@@ -131,8 +136,16 @@
     "base_version": 30,
     "base_commit_sha": "423cf45f2091ca429a1ee93b21ca34b13fd2d6ba",
     "deployment_status": "succeeded",
-    "updated_at_utc": "2026-12-24T14:35:00Z",
-    "imported_handoff_revision": 36
+    "updated_at_utc": "2026-12-24T17:17:00Z",
+    "imported_handoff_revision": 39,
+    "supabase": {
+      "project_id": "obrcddgzttvzcjcyvadc",
+      "name": "dalven-raff-family",
+      "region": "eu-central-1",
+      "table": "public.family_contributions",
+      "storage_bucket": "family-photos",
+      "security_advisors_lints": 0
+    }
   },
   "people": [
     {
@@ -219,7 +232,7 @@
       "subtitle_he": "שיכון חב״ד בלוד · נפטר ב־2003",
       "subtitle_en": "Chabad neighbourhood, Lod · died 2003",
       "aliases": "",
-      "story_he": "משה יצחק התגורר בשיכון חב״ד בלוד עם משפחתו. לפי עדות שניאור, אביו היה שמחה יוסף. הוא ויהודית היו הורים לשבעה ילדים המוזכרים בשמם בהודעת הפטירה.//ביום שישי י״ט במרחשוון תשס״ד, 14 בנובמבר 2003, נפטר בגיל 57. מכאן ששנת לידתו המשוערת היא 1945 או 1946. הלווייתו יצאה מביתו בלוד לעבר הר המנוחות בירושלים.",
+      "story_he": "משה יצחק התגורר בשיכון חב״ד בלוד עם משפחתו. לפי עדות שניאור, אביו היה שמחה יוסף. הוא ויהודית היו הורים לשבעה ילדים המוזכרים בשמם בהודעת הפטירה.//ביום שישי י״ט במרחשוון תשס״ד, 14 בנובמבר 2003, נפטר בגיל 57. מכאן ששנת לידתו המשוערת היא 1945 או 1946. הלווייתו יצאה מביתו בלוד לעבר הר המנוחות בירושלים.//עדכון v38: לפי תרשים 1 נקרא על שם סבא־רבא משה יצחק גרינברג מפולין; בנם של שמחה יוסף (סמואל) ודבורה (דוריס) רוזנטל, אחיהם של שרה (שבע) ליבליך וחיה רחל צימרמן, ונשוי ליהודית לבית כהן (7 ילדים).",
       "branch": "גרינברג",
       "source_summary": "עדות שניאור גרינברג משיחות המחקר, דצמבר 2026 COL · הודעת הפטירה של משה יצחק ושמות המשפחה, 2003",
       "open_question": "צילום המצבה או הכתובה עשוי לאמת את שם אביו ואת שמו המלא.",
@@ -227,7 +240,7 @@
         "משה יצחק גרינברג",
         "שיכון חב״ד בלוד · נפטר ב־2003",
         "",
-        "משה יצחק התגורר בשיכון חב״ד בלוד עם משפחתו. לפי עדות שניאור, אביו היה שמחה יוסף. הוא ויהודית היו הורים לשבעה ילדים המוזכרים בשמם בהודעת הפטירה.//ביום שישי י״ט במרחשוון תשס״ד, 14 בנובמבר 2003, נפטר בגיל 57. מכאן ששנת לידתו המשוערת היא 1945 או 1946. הלווייתו יצאה מביתו בלוד לעבר הר המנוחות בירושלים.",
+        "משה יצחק התגורר בשיכון חב״ד בלוד עם משפחתו. לפי עדות שניאור, אביו היה שמחה יוסף. הוא ויהודית היו הורים לשבעה ילדים המוזכרים בשמם בהודעת הפטירה.//ביום שישי י״ט במרחשוון תשס״ד, 14 בנובמבר 2003, נפטר בגיל 57. מכאן ששנת לידתו המשוערת היא 1945 או 1946. הלווייתו יצאה מביתו בלוד לעבר הר המנוחות בירושלים.//עדכון v38: לפי תרשים 1 נקרא על שם סבא־רבא משה יצחק גרינברג מפולין; בנם של שמחה יוסף (סמואל) ודבורה (דוריס) רוזנטל, אחיהם של שרה (שבע) ליבליך וחיה רחל צימרמן, ונשוי ליהודית לבית כהן (7 ילדים).",
         "גרינברג",
         "עדות שניאור גרינברג משיחות המחקר, דצמבר 2026 COL · הודעת הפטירה של משה יצחק ושמות המשפחה, 2003",
         "צילום המצבה או הכתובה עשוי לאמת את שם אביו ואת שמו המלא.",
@@ -244,18 +257,18 @@
       "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-ju",
       "name_he": "יהודית גרינברג",
       "name_en": "Yehudit Greenberg",
-      "subtitle_he": "סבתו של שניאור מצד אביו",
-      "subtitle_en": "Paternal grandmother of שניאור",
-      "aliases": "",
-      "story_he": "יהודית, רעייתו של משה יצחק ואמו של אפריים, נזכרת לצד שבעת הילדים בהודעת הפטירה מלוד. שניאור סיפר בדצמבר 2026 שסבתו יהודית בחיים. טרם נמסרו פרטים על משפחת מוצאה.",
+      "subtitle_he": "לבית כהן · סבתו של שניאור מצד אביו · רעיית משה יצחק גרינברג",
+      "subtitle_en": "née Cohen · Paternal grandmother of Shneur · Wife of Moshe Yitzchak",
+      "aliases": "Yehudit Cohen Greenberg",
+      "story_he": "יהודית, רעייתו של משה יצחק ואמו של אפריים, נזכרת לצד שבעת הילדים בהודעת הפטירה מלוד. שניאור סיפר בדצמבר 2026 שסבתו יהודית בחיים. טרם נמסרו פרטים על משפחת מוצאה.//עדכון v38: לפי תרשים משפחת גרינברג (תרשים 1), שם נעוריה הוא כהן (Yehudit Cohen).",
       "branch": "גרינברג",
       "source_summary": "עדות שניאור גרינברג משיחות המחקר, דצמבר 2026 COL · הודעת הפטירה של משה יצחק ושמות המשפחה, 2003",
       "open_question": "היכן גדלה יהודית ומה היה שם נעוריה?",
       "raw_lookup_fields": [
         "יהודית גרינברג",
-        "סבתו של שניאור מצד אביו",
-        "",
-        "יהודית, רעייתו של משה יצחק ואמו של אפריים, נזכרת לצד שבעת הילדים בהודעת הפטירה מלוד. שניאור סיפר בדצמבר 2026 שסבתו יהודית בחיים. טרם נמסרו פרטים על משפחת מוצאה.",
+        "לבית כהן · סבתו של שניאור מצד אביו · רעיית משה יצחק גרינברג",
+        "Yehudit Cohen Greenberg",
+        "יהודית, רעייתו של משה יצחק ואמו של אפריים, נזכרת לצד שבעת הילדים בהודעת הפטירה מלוד. שניאור סיפר בדצמבר 2026 שסבתו יהודית בחיים. טרם נמסרו פרטים על משפחת מוצאה.//עדכון v38: לפי תרשים משפחת גרינברג (תרשים 1), שם נעוריה הוא כהן (Yehudit Cohen).",
         "גרינברג",
         "עדות שניאור גרינברג משיחות המחקר, דצמבר 2026 COL · הודעת הפטירה של משה יצחק ושמות המשפחה, 2003",
         "היכן גדלה יהודית ומה היה שם נעוריה?",
@@ -268,18 +281,18 @@
       "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-sim",
       "name_he": "שמחה יוסף גרינברג",
       "name_en": "Simcha Yosef Greenberg",
-      "subtitle_he": "אביו של משה יצחק",
-      "subtitle_en": "Father of משה יצחק",
-      "aliases": "",
-      "story_he": "שניאור מסר את שמו כאביו של משה יצחק. לדבריו, שמחה יוסף לא היה חסיד חב״ד. מוצא המשפחה מפולין אפשרי, אך טרם ידוע היישוב. אין כרגע תיעוד שקושר אותו למשפחת השלוחים בעלת אותו שם.",
+      "subtitle_he": "סמואל · בן אפרים ופריידל לאה לוסטיגמן · בעל דבורה (דוריס) רוזנטל",
+      "subtitle_en": "Samuel · Son of Ephraim & Fraidel Leah Lustigman · Husband of Doris Rosenthal",
+      "aliases": "Simcha Yosef Samuel Greenberg Doris Dvora Rosenthal Mildred Eidelman",
+      "story_he": "שניאור מסר את שמו כאביו של משה יצחק. לדבריו, שמחה יוסף לא היה חסיד חב״ד. מוצא המשפחה מפולין אפשרי, אך טרם ידוע היישוב. אין כרגע תיעוד שקושר אותו למשפחת השלוחים בעלת אותו שם.//עדכון v38 (שלושת תרשימי המשפחה + הצלבת Beth Tfiloh ו־Legacy.com): שמחה יוסף (סמואל) גרינברג הוא בנם של אפרים (דוד) גרינברג ושל פריידל לאה (פרנסיס) לבית לוסטיגמן מפולין, ואחיה של ד״ר מילדרד (מולי פייגה) גרינברג איידלמן (1932–2018, רופאה מסילבר ספרינג, מרילנד). נשא את דבורה (דוריס) לבית רוזנטל (Doris Rosenthal), וילדיהם הם משה יצחק גרינברג (לוד, 7 ילדים עם יהודית לבית כהן), שרה/שבע (ליבליך) וחיה רחל (צימרמן). שושלת הוריו מתועדת כעת עד 7 דורות לאחור בפולין (קובל, ביאלה פודלסקה ודרוהוביץ׳).",
       "branch": "גרינברג",
       "source_summary": "עדות שניאור גרינברג משיחות המחקר, דצמבר 2026",
       "open_question": "מה שם אשתו ובאיזה מקום נולדו ילדיהם?",
       "raw_lookup_fields": [
         "שמחה יוסף גרינברג",
-        "אביו של משה יצחק",
-        "",
-        "שניאור מסר את שמו כאביו של משה יצחק. לדבריו, שמחה יוסף לא היה חסיד חב״ד. מוצא המשפחה מפולין אפשרי, אך טרם ידוע היישוב. אין כרגע תיעוד שקושר אותו למשפחת השלוחים בעלת אותו שם.",
+        "סמואל · בן אפרים ופריידל לאה לוסטיגמן · בעל דבורה (דוריס) רוזנטל",
+        "Simcha Yosef Samuel Greenberg Doris Dvora Rosenthal Mildred Eidelman",
+        "שניאור מסר את שמו כאביו של משה יצחק. לדבריו, שמחה יוסף לא היה חסיד חב״ד. מוצא המשפחה מפולין אפשרי, אך טרם ידוע היישוב. אין כרגע תיעוד שקושר אותו למשפחת השלוחים בעלת אותו שם.//עדכון v38 (שלושת תרשימי המשפחה + הצלבת Beth Tfiloh ו־Legacy.com): שמחה יוסף (סמואל) גרינברג הוא בנם של אפרים (דוד) גרינברג ושל פריידל לאה (פרנסיס) לבית לוסטיגמן מפולין, ואחיה של ד״ר מילדרד (מולי פייגה) גרינברג איידלמן (1932–2018, רופאה מסילבר ספרינג, מרילנד). נשא את דבורה (דוריס) לבית רוזנטל (Doris Rosenthal), וילדיהם הם משה יצחק גרינברג (לוד, 7 ילדים עם יהודית לבית כהן), שרה/שבע (ליבליך) וחיה רחל (צימרמן). שושלת הוריו מתועדת כעת עד 7 דורות לאחור בפולין (קובל, ביאלה פודלסקה ודרוהוביץ׳).",
         "גרינברג",
         "עדות שניאור גרינברג משיחות המחקר, דצמבר 2026",
         "מה שם אשתו ובאיזה מקום נולדו ילדיהם?",
@@ -290,20 +303,20 @@
     {
       "id": "ef",
       "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-ef",
-      "name_he": "אפריים גרינברג",
-      "name_en": "Ephraim Greenberg",
-      "subtitle_he": "השערה · הדור שמעל שמחה יוסף",
-      "subtitle_en": "Hypothesis · earlier generation",
-      "aliases": "",
-      "story_he": "שניאור זוכר שאולי זה היה שמו של אביו של שמחה יוסף. הקשר מוצג כהשערה בלבד. אין לזהותו עם אפריים יהושע, אביו של שניאור.",
+      "name_he": "אפרים (דוד) גרינברג",
+      "name_en": "Ephraim (David) Greenberg",
+      "subtitle_he": "אבי שמחה יוסף ומילדרד · בן משה יצחק מפולין · בעל פריידל לאה לוסטיגמן",
+      "subtitle_en": "אבי שמחה יוסף ומילדרד · בן משה יצחק מפולין · בעל פריידל לאה לוסטיגמן",
+      "aliases": "Ephraim David Greenberg Frances Fraidel Leah Lustigman Poland",
+      "story_he": "אביהם של שמחה יוסף (סמואל) גרינברג ושל ד״ר מילדרד (מולי פייגה) איידלמן, ובנו של משה יצחק גרינברג מפולין (תרשים 1 ותרשים 2, דצמבר 2026). נשא את פריידל לאה (פרנסיס) לבית לוסטיגמן (בת יצחק לוסטיגמן הכהן ומולי פייגה טופל). אחיו: חיה (אידה) טופל, יוסף גרינברג (ארגנטינה), חנה פוגל ופראדל אלבוים. שמו ושם רעייתו (Ephraim Greenberg & Frances Greenberg) מאומתים באופן עצמאי בספר היזכור של קהילת Beth Tfiloh לצד בתם ד״ר מילדרד איידלמן ובנם שמחה יוסף (סמואל) גרינברג.",
       "branch": "גרינברג",
       "source_summary": "עדות שניאור גרינברג משיחות המחקר, דצמבר 2026",
       "open_question": "דרוש מקור הנוקב בשמו של אבי שמחה יוסף.",
       "raw_lookup_fields": [
-        "אפריים גרינברג",
-        "השערה · הדור שמעל שמחה יוסף",
-        "",
-        "שניאור זוכר שאולי זה היה שמו של אביו של שמחה יוסף. הקשר מוצג כהשערה בלבד. אין לזהותו עם אפריים יהושע, אביו של שניאור.",
+        "אפרים (דוד) גרינברג",
+        "אבי שמחה יוסף ומילדרד · בן משה יצחק מפולין · בעל פריידל לאה לוסטיגמן",
+        "Ephraim David Greenberg Frances Fraidel Leah Lustigman Poland",
+        "אביהם של שמחה יוסף (סמואל) גרינברג ושל ד״ר מילדרד (מולי פייגה) איידלמן, ובנו של משה יצחק גרינברג מפולין (תרשים 1 ותרשים 2, דצמבר 2026). נשא את פריידל לאה (פרנסיס) לבית לוסטיגמן (בת יצחק לוסטיגמן הכהן ומולי פייגה טופל). אחיו: חיה (אידה) טופל, יוסף גרינברג (ארגנטינה), חנה פוגל ופראדל אלבוים. שמו ושם רעייתו (Ephraim Greenberg & Frances Greenberg) מאומתים באופן עצמאי בספר היזכור של קהילת Beth Tfiloh לצד בתם ד״ר מילדרד איידלמן ובנם שמחה יוסף (סמואל) גרינברג.",
         "גרינברג",
         "עדות שניאור גרינברג משיחות המחקר, דצמבר 2026",
         "דרוש מקור הנוקב בשמו של אבי שמחה יוסף.",
@@ -4735,6 +4748,786 @@
         "Major candidate sister of Meyer Raff (mey) in Lithuania: per LitvakSIG and WikiTree citations (KRA/I-140/1/1 p.372, I-140/1/2 p.209, Lithuanian Internal Passport 2260/329160), born ~1876 in Gegobrostas / Pumpėnai as daughter of Shmerel Chaim Rafalovich and Gena Gita Grunt (Russian Гена corresponds to Yiddish Hene!). Murdered in the Holocaust on 26 Aug 1941 at Žadeikiai Forest. Retained with (?) outside verified parents until Meyer Raff's birth is directly verified in LVIA 1226/1/2051 or 1876 Pumpėnai lists (KRA I-215/1/2).",
         "Major candidate sister of Meyer Raff (mey) in Lithuania: per LitvakSIG and WikiTree citations (KRA/I-140/1/1 p.372, I-140/1/2 p.209, Lithuanian Internal Passport 2260/329160), born ~1876 in Gegobrostas / Pumpėnai as daughter of Shmerel Chaim Rafalovich and Gena Gita Grunt (Russian Гена corresponds to Yiddish Hene!). Murdered in the Holocaust on 26 Aug 1941 at Žadeikiai Forest. Retained with (?) outside verified parents until Meyer Raff's birth is directly verified in LVIA 1226/1/2051 or 1876 Pumpėnai lists (KRA I-215/1/2)."
       ]
+    },
+    {
+      "id": "dorisg",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-dorisg",
+      "name_he": "דבורה (דוריס) גרינברג",
+      "name_en": "Doris (Dvora) Rosenthal Greenberg",
+      "subtitle_he": "לבית רוזנטל · רעייתו של שמחה יוסף גרינברג · אמו של משה יצחק",
+      "subtitle_en": "née Rosenthal · Wife of Simcha Yosef Greenberg · Mother of Moshe Yitzchak",
+      "aliases": "Doris Rosenthal Dvora Greenberg Samuel Simcha Yosef",
+      "story_he": "רעייתו של שמחה יוסף (סמואל) גרינברג ואמם של משה יצחק גרינברג (לוד), שרה/שבע (ליבליך) וחיה רחל (צימרמן). לפי תרשימי המשפחה בכתב יד (תרשים 1 ותרשים 2, דצמבר 2026), שמה העברי היה דבורה ושם נעוריה רוזנטל (Rosenthal). פרטי משפחת מוצאה של סבתא דבורה ממתינים להעברה בסבב הבא.",
+      "branch": "גרינברג",
+      "source_summary": "תרשימי משפחת גרינברג–לוסטיגמן בכתב יד (דצמבר 2026)",
+      "open_question": "הוספת ענף ההורים של סבתא דבורה (דוריס) רוזנטל.",
+      "raw_lookup_fields": [
+        "דבורה (דוריס) גרינברג",
+        "לבית רוזנטל · רעייתו של שמחה יוסף גרינברג · אמו של משה יצחק",
+        "Doris Rosenthal Dvora Greenberg Samuel Simcha Yosef",
+        "רעייתו של שמחה יוסף (סמואל) גרינברג ואמם של משה יצחק גרינברג (לוד), שרה/שבע (ליבליך) וחיה רחל (צימרמן). לפי תרשימי המשפחה בכתב יד (תרשים 1 ותרשים 2, דצמבר 2026), שמה העברי היה דבורה ושם נעוריה רוזנטל (Rosenthal). פרטי משפחת מוצאה של סבתא דבורה ממתינים להעברה בסבב הבא.",
+        "גרינברג",
+        "תרשימי משפחת גרינברג–לוסטיגמן בכתב יד (דצמבר 2026)",
+        "הוספת ענף ההורים של סבתא דבורה (דוריס) רוזנטל.",
+        "דבורה (דוריס) גרינברג Doris (Dvora) Rosenthal Greenberg",
+        "דבורה (דוריס) גרינברג",
+        "Wife of Simcha Yosef (Samuel) Greenberg and mother of Moshe Yitzchak Greenberg (Lod), Sara/Sheva (Liblich), and Chaya Rochel (Zimmerman). Per the hand-drawn family charts (Charts 1 & 2, Dec 2026), her Hebrew name was Dvora and maiden surname Rosenthal. Her maternal family branch is queued for the next round.",
+        "Wife of Simcha Yosef (Samuel) Greenberg and mother of Moshe Yitzchak Greenberg (Lod), Sara/Sheva (Liblich), and Chaya Rochel (Zimmerman). Per the hand-drawn family charts (Charts 1 & 2, Dec 2026), her Hebrew name was Dvora and maiden surname Rosenthal. Her maternal family branch is queued for the next round."
+      ]
+    },
+    {
+      "id": "saraliblich",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-saraliblich",
+      "name_he": "שרה (שבע) ליבליך",
+      "name_en": "Sara (Sheva) Greenberg Liblich",
+      "subtitle_he": "בת שמחה יוסף ודבורה גרינברג · אחות משה יצחק",
+      "subtitle_en": "Daughter of Simcha Yosef & Doris Greenberg · Sister of Moshe Yitzchak",
+      "aliases": "Sara Sheva Greenberg Liblich",
+      "story_he": "בתם של שמחה יוסף (סמואל) ודבורה (דוריס) גרינברג, ואחותם של משה יצחק גרינברג וחיה רחל צימרמן. נישאה למשפחת ליבליך (Liblich) ולהם שני ילדים לפי תרשים המשפחה (תרשים 1).",
+      "branch": "גרינברג",
+      "source_summary": "תרשים משפחת גרינברג בכתב יד (תרשים 1, דצמבר 2026)",
+      "open_question": "פרטים היסטוריים נוספים אם תרצה המשפחה להוסיף.",
+      "raw_lookup_fields": [
+        "שרה (שבע) ליבליך",
+        "בת שמחה יוסף ודבורה גרינברג · אחות משה יצחק",
+        "Sara Sheva Greenberg Liblich",
+        "בתם של שמחה יוסף (סמואל) ודבורה (דוריס) גרינברג, ואחותם של משה יצחק גרינברג וחיה רחל צימרמן. נישאה למשפחת ליבליך (Liblich) ולהם שני ילדים לפי תרשים המשפחה (תרשים 1).",
+        "גרינברג",
+        "תרשים משפחת גרינברג בכתב יד (תרשים 1, דצמבר 2026)",
+        "פרטים היסטוריים נוספים אם תרצה המשפחה להוסיף.",
+        "שרה (שבע) ליבליך Sara (Sheva) Greenberg Liblich",
+        "שרה (שבע) ליבליך",
+        "Daughter of Simcha Yosef (Samuel) and Doris (Dvora) Greenberg, sister of Moshe Yitzchak Greenberg and Chaya Rochel Zimmerman. Married into the Liblich family (2 children noted on Chart 1).",
+        "Daughter of Simcha Yosef (Samuel) and Doris (Dvora) Greenberg, sister of Moshe Yitzchak Greenberg and Chaya Rochel Zimmerman. Married into the Liblich family (2 children noted on Chart 1)."
+      ]
+    },
+    {
+      "id": "chayazim",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-chayazim",
+      "name_he": "חיה רחל צימרמן",
+      "name_en": "Chaya Rochel Greenberg Zimmerman",
+      "subtitle_he": "בת שמחה יוסף ודבורה גרינברג · אחות משה יצחק",
+      "subtitle_en": "Daughter of Simcha Yosef & Doris Greenberg · Sister of Moshe Yitzchak",
+      "aliases": "Chaya Rochel Greenberg Zimmerman",
+      "story_he": "בתם של שמחה יוסף (סמואל) ודבורה (דוריס) גרינברג, ואחותם של משה יצחק גרינברג ושרה (שבע) ליבליך. נישאה למשפחת צימרמן (Zimmerman) ולהם שישה ילדים לפי תרשים המשפחה (תרשים 1).",
+      "branch": "גרינברג",
+      "source_summary": "תרשים משפחת גרינברג בכתב יד (תרשים 1, דצמבר 2026)",
+      "open_question": "פרטים היסטוריים נוספים לפי רצון המשפחה.",
+      "raw_lookup_fields": [
+        "חיה רחל צימרמן",
+        "בת שמחה יוסף ודבורה גרינברג · אחות משה יצחק",
+        "Chaya Rochel Greenberg Zimmerman",
+        "בתם של שמחה יוסף (סמואל) ודבורה (דוריס) גרינברג, ואחותם של משה יצחק גרינברג ושרה (שבע) ליבליך. נישאה למשפחת צימרמן (Zimmerman) ולהם שישה ילדים לפי תרשים המשפחה (תרשים 1).",
+        "גרינברג",
+        "תרשים משפחת גרינברג בכתב יד (תרשים 1, דצמבר 2026)",
+        "פרטים היסטוריים נוספים לפי רצון המשפחה.",
+        "חיה רחל צימרמן Chaya Rochel Greenberg Zimmerman",
+        "חיה רחל צימרמן",
+        "Daughter of Simcha Yosef (Samuel) and Doris (Dvora) Greenberg, sister of Moshe Yitzchak Greenberg and Sara (Sheva) Liblich. Married into the Zimmerman family (6 children noted on Chart 1).",
+        "Daughter of Simcha Yosef (Samuel) and Doris (Dvora) Greenberg, sister of Moshe Yitzchak Greenberg and Sara (Sheva) Liblich. Married into the Zimmerman family (6 children noted on Chart 1)."
+      ]
+    },
+    {
+      "id": "fraidellust",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-fraidellust",
+      "name_he": "פריידל לאה (פרנסיס) גרינברג",
+      "name_en": "Fraidel Leah (Frances) Lustigman Greenberg",
+      "subtitle_he": "לבית לוסטיגמן · אם שמחה יוסף ומילדרד · בת יצחק ומולי פייגה",
+      "subtitle_en": "née Lustigman · Mother of Simcha Yosef & Mildred · Daughter of Yitzchok & Mollie Faiga",
+      "aliases": "Fraidel Leah Frances Francis Lustigman Greenberg Poland",
+      "story_he": "בתם של יצחק לוסטיגמן הכהן ומולי פייגה לבית טופל (ארליך) מפולין, ורעייתו של אפרים (דוד) גרינברג. אמם של שמחה יוסף (סמואל) גרינברג ושל ד״ר מילדרד (מולי פייגה) איידלמן. שמה האמריקאי Frances Greenberg מופיע לצד Ephraim Greenberg בספר היזכור של קהילת Beth Tfiloh — הצלבה עצמאית המחזקת את שלושת תרשימי המשפחה (תרשימים 1, 2 ו־3).",
+      "branch": "גרינברג",
+      "source_summary": "תרשימי משפחה 1–3 (דצמבר 2026) · ספר יזכור Beth Tfiloh Congregation",
+      "open_question": "איתור תאריכי לידה, הגירה מפולין ופטירה במפקדי ארה״ב 1930–1950.",
+      "raw_lookup_fields": [
+        "פריידל לאה (פרנסיס) גרינברג",
+        "לבית לוסטיגמן · אם שמחה יוסף ומילדרד · בת יצחק ומולי פייגה",
+        "Fraidel Leah Frances Francis Lustigman Greenberg Poland",
+        "בתם של יצחק לוסטיגמן הכהן ומולי פייגה לבית טופל (ארליך) מפולין, ורעייתו של אפרים (דוד) גרינברג. אמם של שמחה יוסף (סמואל) גרינברג ושל ד״ר מילדרד (מולי פייגה) איידלמן. שמה האמריקאי Frances Greenberg מופיע לצד Ephraim Greenberg בספר היזכור של קהילת Beth Tfiloh — הצלבה עצמאית המחזקת את שלושת תרשימי המשפחה (תרשימים 1, 2 ו־3).",
+        "גרינברג",
+        "תרשימי משפחה 1–3 (דצמבר 2026) · ספר יזכור Beth Tfiloh Congregation",
+        "איתור תאריכי לידה, הגירה מפולין ופטירה במפקדי ארה״ב 1930–1950.",
+        "פריידל לאה (פרנסיס) גרינברג Fraidel Leah (Frances) Lustigman Greenberg",
+        "פריידל לאה (פרנסיס) גרינברג",
+        "Daughter of Yitzchok Lustigman HaKohen and Mollie Faiga Topel (Erlich) of Poland, wife of Ephraim (David) Greenberg, and mother of Simcha Yosef (Samuel) Greenberg and Dr. Mildred (Mollie Faiga) Eidelman. Independently corroborated as Frances Greenberg alongside Ephraim Greenberg in the Beth Tfiloh Congregation Book of Remembrance, confirming Charts 1–3.",
+        "Daughter of Yitzchok Lustigman HaKohen and Mollie Faiga Topel (Erlich) of Poland, wife of Ephraim (David) Greenberg, and mother of Simcha Yosef (Samuel) Greenberg and Dr. Mildred (Mollie Faiga) Eidelman. Independently corroborated as Frances Greenberg alongside Ephraim Greenberg in the Beth Tfiloh Congregation Book of Remembrance, confirming Charts 1–3."
+      ]
+    },
+    {
+      "id": "mildeidel",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-mildeidel",
+      "name_he": "ד״ר מילדרד (מולי פייגה) איידלמן",
+      "name_en": "Dr. Mildred (Mollie Faiga) Greenberg Eidelman, M.D.",
+      "subtitle_he": "אחותו של שמחה יוסף גרינברג · 24.12.1932 – 13.12.2018 · סילבר ספרינג, מרילנד",
+      "subtitle_en": "Sister of Simcha Yosef Greenberg · 24 Dec 1932 – 13 Dec 2018 · Silver Spring, MD",
+      "aliases": "Mildred Greenberg Eidelman Mollie Faiga Milly Silver Spring Maryland MD",
+      "story_he": "בתם של אפרים (דוד) ופריידל לאה (פרנסיס) גרינברג ואחותו של שמחה יוסף (סמואל) גרינברג. נקראה מולי פייגה על שם סבתה מולי פייגה טופל לוסטיגמן. מודעת הפטירה שלה (Legacy.com, דצמבר 2018) וספר היזכור של Beth Tfiloh מאמתים באופן עצמאי את כל פרטי תרשים המשפחה: ד״ר מילדרד ג׳ איידלמן, רופאה (M.D.) מסילבר ספרינג, מרילנד (24.12.1932 – 13.12.2018, בת 85), אלמנת ד״ר מרטין איידלמן, ואם לארבעה ילדים (Mark, Gary, Elissa, Faith) ועשרה נכדים — התאמה מדויקת של 100% לתרשים 1!",
+      "branch": "גרינברג",
+      "source_summary": "מודעת פטירה Legacy.com (דצמבר 2018) · ספר יזכור Beth Tfiloh · תרשימי משפחה 1 ו־2",
+      "open_question": "אימות שנת לידתו ומקום הולדתו של אחיה שמחה יוסף במפקד 1940/1950.",
+      "raw_lookup_fields": [
+        "ד״ר מילדרד (מולי פייגה) איידלמן",
+        "אחותו של שמחה יוסף גרינברג · 24.12.1932 – 13.12.2018 · סילבר ספרינג, מרילנד",
+        "Mildred Greenberg Eidelman Mollie Faiga Milly Silver Spring Maryland MD",
+        "בתם של אפרים (דוד) ופריידל לאה (פרנסיס) גרינברג ואחותו של שמחה יוסף (סמואל) גרינברג. נקראה מולי פייגה על שם סבתה מולי פייגה טופל לוסטיגמן. מודעת הפטירה שלה (Legacy.com, דצמבר 2018) וספר היזכור של Beth Tfiloh מאמתים באופן עצמאי את כל פרטי תרשים המשפחה: ד״ר מילדרד ג׳ איידלמן, רופאה (M.D.) מסילבר ספרינג, מרילנד (24.12.1932 – 13.12.2018, בת 85), אלמנת ד״ר מרטין איידלמן, ואם לארבעה ילדים (Mark, Gary, Elissa, Faith) ועשרה נכדים — התאמה מדויקת של 100% לתרשים 1!",
+        "גרינברג",
+        "מודעת פטירה Legacy.com (דצמבר 2018) · ספר יזכור Beth Tfiloh · תרשימי משפחה 1 ו־2",
+        "אימות שנת לידתו ומקום הולדתו של אחיה שמחה יוסף במפקד 1940/1950.",
+        "ד״ר מילדרד (מולי פייגה) איידלמן Dr. Mildred (Mollie Faiga) Greenberg Eidelman, M.D.",
+        "ד״ר מילדרד (מולי פייגה) איידלמן",
+        "Daughter of Ephraim (David) and Fraidel Leah (Frances) Greenberg and sister of Simcha Yosef (Samuel) Greenberg, named Mollie Faiga after her maternal grandmother. Independently corroborated by her December 2018 obituary (Legacy.com) and Beth Tfiloh Yizkor listings: Dr. Mildred G. Eidelman, M.D. (24 Dec 1932 – 13 Dec 2018, age 85) of Silver Spring, Maryland, widow of Dr. Martin Eidelman, mother of four children (Mark, Gary, Elissa, Faith) and ten grandchildren — a 100% exact match to Chart 1.",
+        "Daughter of Ephraim (David) and Fraidel Leah (Frances) Greenberg and sister of Simcha Yosef (Samuel) Greenberg, named Mollie Faiga after her maternal grandmother. Independently corroborated by her December 2018 obituary (Legacy.com) and Beth Tfiloh Yizkor listings: Dr. Mildred G. Eidelman, M.D. (24 Dec 1932 – 13 Dec 2018, age 85) of Silver Spring, Maryland, widow of Dr. Martin Eidelman, mother of four children (Mark, Gary, Elissa, Faith) and ten grandchildren — a 100% exact match to Chart 1."
+      ]
+    },
+    {
+      "id": "marteidel",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-marteidel",
+      "name_he": "ד״ר מרטין איידלמן",
+      "name_en": "Dr. Martin Eidelman",
+      "subtitle_he": "בעלה של ד״ר מילדרד (מולי פייגה) גרינברג · סילבר ספרינג, מרילנד",
+      "subtitle_en": "Husband of Dr. Mildred (Mollie Faiga) Greenberg · Silver Spring, MD",
+      "aliases": "Martin Eidelman Mildred Greenberg Silver Spring Maryland",
+      "story_he": "בעלה של ד״ר מילדרד (מולי פייגה) גרינברג איידלמן (אחותו של שמחה יוסף גרינברג). מתועד בתרשימי המשפחה 1 ו־2, במודעת הפטירה של מילדרד (Legacy.com, 2018) ובספר היזכור של Beth Tfiloh.",
+      "branch": "גרינברג",
+      "source_summary": "מודעת פטירה Legacy.com (2018) · ספר יזכור Beth Tfiloh · תרשימי משפחה 1 ו־2",
+      "open_question": "תאריכי לידה ופטירה מדויקים של ד״ר מרטין איידלמן.",
+      "raw_lookup_fields": [
+        "ד״ר מרטין איידלמן",
+        "בעלה של ד״ר מילדרד (מולי פייגה) גרינברג · סילבר ספרינג, מרילנד",
+        "Martin Eidelman Mildred Greenberg Silver Spring Maryland",
+        "בעלה של ד״ר מילדרד (מולי פייגה) גרינברג איידלמן (אחותו של שמחה יוסף גרינברג). מתועד בתרשימי המשפחה 1 ו־2, במודעת הפטירה של מילדרד (Legacy.com, 2018) ובספר היזכור של Beth Tfiloh.",
+        "גרינברג",
+        "מודעת פטירה Legacy.com (2018) · ספר יזכור Beth Tfiloh · תרשימי משפחה 1 ו־2",
+        "תאריכי לידה ופטירה מדויקים של ד״ר מרטין איידלמן.",
+        "ד״ר מרטין איידלמן Dr. Martin Eidelman",
+        "ד״ר מרטין איידלמן",
+        "Husband of Dr. Mildred (Mollie Faiga) Greenberg Eidelman (sister of Simcha Yosef Greenberg). Documented on Charts 1 & 2, Mildred's 2018 obituary (Legacy.com), and Beth Tfiloh Yizkor records.",
+        "Husband of Dr. Mildred (Mollie Faiga) Greenberg Eidelman (sister of Simcha Yosef Greenberg). Documented on Charts 1 & 2, Mildred's 2018 obituary (Legacy.com), and Beth Tfiloh Yizkor records."
+      ]
+    },
+    {
+      "id": "myg1",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-myg1",
+      "name_he": "משה יצחק גרינברג (פולין)",
+      "name_en": "Moshe Yitzchak Greenberg (Poland)",
+      "subtitle_he": "אבי אפרים גרינברג · סבו של שמחה יוסף · על שמו נקרא סבא משה יצחק",
+      "subtitle_en": "Father of Ephraim Greenberg · Grandfather of Simcha Yosef · Namesake of Moshe Yitzchak",
+      "aliases": "Moshe Yitzchak Greenberg Poland Rochel Chaya Rochel",
+      "story_he": "בנו של אפרים גרינברג הקדום ואחיה של שרה (גרינברג) בלומנקרנץ בפולין. על שמו נקרא נכדו משה יצחק גרינברג משיכון חב״ד בלוד (סבו של שניאור)! לפי תרשים 1 נשא תחילה את רחל (Rochel) ולאחר מכן את חיה רחל (Chaya Rochel). מילדיו: חיה (אידה) טופל, אפרים (דוד) גרינברג, יוסף גרינברג (שעבר לארגנטינה), חנה פוגל ופראדל (פרידמן/אלבוים).",
+      "branch": "גרינברג",
+      "source_summary": "תרשים משפחת גרינברג בכתב יד (תרשים 1, דצמבר 2026)",
+      "open_question": "זיהוי העיירה המדויקת בפולין של משה יצחק ואביו אפרים גרינברג.",
+      "raw_lookup_fields": [
+        "משה יצחק גרינברג (פולין)",
+        "אבי אפרים גרינברג · סבו של שמחה יוסף · על שמו נקרא סבא משה יצחק",
+        "Moshe Yitzchak Greenberg Poland Rochel Chaya Rochel",
+        "בנו של אפרים גרינברג הקדום ואחיה של שרה (גרינברג) בלומנקרנץ בפולין. על שמו נקרא נכדו משה יצחק גרינברג משיכון חב״ד בלוד (סבו של שניאור)! לפי תרשים 1 נשא תחילה את רחל (Rochel) ולאחר מכן את חיה רחל (Chaya Rochel). מילדיו: חיה (אידה) טופל, אפרים (דוד) גרינברג, יוסף גרינברג (שעבר לארגנטינה), חנה פוגל ופראדל (פרידמן/אלבוים).",
+        "גרינברג",
+        "תרשים משפחת גרינברג בכתב יד (תרשים 1, דצמבר 2026)",
+        "זיהוי העיירה המדויקת בפולין של משה יצחק ואביו אפרים גרינברג.",
+        "משה יצחק גרינברג (פולין) Moshe Yitzchak Greenberg (Poland)",
+        "משה יצחק גרינברג (פולין)",
+        "Son of Ephraim Greenberg Sr. and brother of Sara (Greenberg) Blumenkrantz in Poland — the exact namesake of Shneur's grandfather Moshe Yitzchak Greenberg of Lod! Per Chart 1, he married first Rochel and second Chaya Rochel. Children: Chaya (Ida) Topel, Ephraim (David) Greenberg, Yosef Greenberg (Argentina), Chana Fogel, and Fradel (Friedman/Elbaum).",
+        "Son of Ephraim Greenberg Sr. and brother of Sara (Greenberg) Blumenkrantz in Poland — the exact namesake of Shneur's grandfather Moshe Yitzchak Greenberg of Lod! Per Chart 1, he married first Rochel and second Chaya Rochel. Children: Chaya (Ida) Topel, Ephraim (David) Greenberg, Yosef Greenberg (Argentina), Chana Fogel, and Fradel (Friedman/Elbaum)."
+      ]
+    },
+    {
+      "id": "chayarochg",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-chayarochg",
+      "name_he": "חיה רחל גרינברג (פולין)",
+      "name_en": "Chaya Rochel Greenberg (Poland)",
+      "subtitle_he": "רעייתו של משה יצחק גרינברג (פולין) · אם אפרים גרינברג",
+      "subtitle_en": "Wife of Moshe Yitzchak Greenberg (Poland) · Mother of Ephraim Greenberg",
+      "aliases": "Chaya Rochel Rochel Greenberg Poland",
+      "story_he": "רעייתו השנייה של משה יצחק גרינברג מפולין (לאחר אשתו הראשונה רחל; תרשים 1 מציין 'mother Rochel' מעל חיה/אידה טופל). על שמה נקראה נינתה חיה רחל (גרינברג) צימרמן.",
+      "branch": "גרינברג",
+      "source_summary": "תרשים משפחת גרינברג בכתב יד (תרשים 1, דצמבר 2026)",
+      "open_question": "אימות שם משפחת נעוריה של רחל וחיה רחל ברישומי פולין.",
+      "raw_lookup_fields": [
+        "חיה רחל גרינברג (פולין)",
+        "רעייתו של משה יצחק גרינברג (פולין) · אם אפרים גרינברג",
+        "Chaya Rochel Rochel Greenberg Poland",
+        "רעייתו השנייה של משה יצחק גרינברג מפולין (לאחר אשתו הראשונה רחל; תרשים 1 מציין 'mother Rochel' מעל חיה/אידה טופל). על שמה נקראה נינתה חיה רחל (גרינברג) צימרמן.",
+        "גרינברג",
+        "תרשים משפחת גרינברג בכתב יד (תרשים 1, דצמבר 2026)",
+        "אימות שם משפחת נעוריה של רחל וחיה רחל ברישומי פולין.",
+        "חיה רחל גרינברג (פולין) Chaya Rochel Greenberg (Poland)",
+        "חיה רחל גרינברג (פולין)",
+        "Second wife of Moshe Yitzchak Greenberg of Poland (after first wife Rochel, noted above Chaya/Ida Topel on Chart 1). Namesake of great-granddaughter Chaya Rochel (Greenberg) Zimmerman.",
+        "Second wife of Moshe Yitzchak Greenberg of Poland (after first wife Rochel, noted above Chaya/Ida Topel on Chart 1). Namesake of great-granddaughter Chaya Rochel (Greenberg) Zimmerman."
+      ]
+    },
+    {
+      "id": "efg0",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-efg0",
+      "name_he": "אפרים גרינברג הקדום (פולין)",
+      "name_en": "Ephraim Greenberg Sr. (Poland)",
+      "subtitle_he": "האב הקדמון המתועד הראשון בענף גרינברג · אבי משה יצחק ושרה בלומנקרנץ",
+      "subtitle_en": "Earliest named Greenberg ancestor in Poland · Father of Moshe Yitzchak & Sara Blumenkrantz",
+      "aliases": "Ephraim Greenberg Poland Yakov Rochel Blima Roda Blima",
+      "story_he": "האב הקדמון המוקדם ביותר בשם המפורש בראש עץ משפחת גרינברג מפולין (תרשים 1 — דור 6 מעל שניאור!). אביהם של משה יצחק גרינברג ושל שרה (גרינברג) בלומנקרנץ. מעליו בתרשים מופיעה משבצת עם סימן שאלה והערה בצד: 'Yakov & Rochel Blima or Roda Blima' — נשמרת כהשערת מחקר נפרדת (ללא מיזוג) עד לאימות ארכיוני.",
+      "branch": "גרינברג",
+      "source_summary": "תרשים משפחת גרינברג בכתב יד (תרשים 1, דצמבר 2026)",
+      "open_question": "איתור עיירת המוצא בפולין ובדיקת הקשר להערה 'Yakov & Rochel Blima / Roda Blima'.",
+      "raw_lookup_fields": [
+        "אפרים גרינברג הקדום (פולין)",
+        "האב הקדמון המתועד הראשון בענף גרינברג · אבי משה יצחק ושרה בלומנקרנץ",
+        "Ephraim Greenberg Poland Yakov Rochel Blima Roda Blima",
+        "האב הקדמון המוקדם ביותר בשם המפורש בראש עץ משפחת גרינברג מפולין (תרשים 1 — דור 6 מעל שניאור!). אביהם של משה יצחק גרינברג ושל שרה (גרינברג) בלומנקרנץ. מעליו בתרשים מופיעה משבצת עם סימן שאלה והערה בצד: 'Yakov & Rochel Blima or Roda Blima' — נשמרת כהשערת מחקר נפרדת (ללא מיזוג) עד לאימות ארכיוני.",
+        "גרינברג",
+        "תרשים משפחת גרינברג בכתב יד (תרשים 1, דצמבר 2026)",
+        "איתור עיירת המוצא בפולין ובדיקת הקשר להערה 'Yakov & Rochel Blima / Roda Blima'.",
+        "אפרים גרינברג הקדום (פולין) Ephraim Greenberg Sr. (Poland)",
+        "אפרים גרינברג הקדום (פולין)",
+        "Earliest named patriarch at the top of the Polish Greenberg tree (Chart 1 — Generation -6 from Shneur!). Father of Moshe Yitzchak Greenberg and Sara (Greenberg) Blumenkrantz. A margin note above him mentions '? Yakov & Rochel Blima or Roda Blima' — preserved strictly as an unmerged research lead pending Polish archival verification.",
+        "Earliest named patriarch at the top of the Polish Greenberg tree (Chart 1 — Generation -6 from Shneur!). Father of Moshe Yitzchak Greenberg and Sara (Greenberg) Blumenkrantz. A margin note above him mentions '? Yakov & Rochel Blima or Roda Blima' — preserved strictly as an unmerged research lead pending Polish archival verification."
+      ]
+    },
+    {
+      "id": "sarablum",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-sarablum",
+      "name_he": "שרה בלומנקרנץ",
+      "name_en": "Sara Greenberg Blumenkrantz",
+      "subtitle_he": "לבית גרינברג · אחות משה יצחק גרינברג · אם משה וחיה עטל בלומנקרנץ",
+      "subtitle_en": "née Greenberg · Sister of Moshe Yitzchak Greenberg · Mother of Moshe & Chaya Ettel Blumenkrantz",
+      "aliases": "Sara Greenberg Blumenkrantz Poland",
+      "story_he": "בתו של אפרים גרינברג הקדום ואחותו של משה יצחק גרינברג מפולין (מסומנת 'sibling' בתרשים 1). נישאה למשפחת בלומנקרנץ (Blumenkrantz) והיא אמם של חיה עטל בלומנקרנץ ומשה בלומנקרנץ — אבי הענף הרחב של משפחת בלומנקרנץ במאה שערים, בבני ברק, בברוקלין, בבולטימור ובלייקווד.",
+      "branch": "גרינברג",
+      "source_summary": "תרשים משפחת גרינברג בכתב יד (תרשים 1, דצמבר 2026)",
+      "open_question": "שם בעלה של שרה בלומנקרנץ ועיירת המוצא בפולין.",
+      "raw_lookup_fields": [
+        "שרה בלומנקרנץ",
+        "לבית גרינברג · אחות משה יצחק גרינברג · אם משה וחיה עטל בלומנקרנץ",
+        "Sara Greenberg Blumenkrantz Poland",
+        "בתו של אפרים גרינברג הקדום ואחותו של משה יצחק גרינברג מפולין (מסומנת 'sibling' בתרשים 1). נישאה למשפחת בלומנקרנץ (Blumenkrantz) והיא אמם של חיה עטל בלומנקרנץ ומשה בלומנקרנץ — אבי הענף הרחב של משפחת בלומנקרנץ במאה שערים, בבני ברק, בברוקלין, בבולטימור ובלייקווד.",
+        "גרינברג",
+        "תרשים משפחת גרינברג בכתב יד (תרשים 1, דצמבר 2026)",
+        "שם בעלה של שרה בלומנקרנץ ועיירת המוצא בפולין.",
+        "שרה בלומנקרנץ Sara Greenberg Blumenkrantz",
+        "שרה בלומנקרנץ",
+        "Daughter of Ephraim Greenberg Sr. and sister of Moshe Yitzchak Greenberg in Poland (marked 'sibling' on Chart 1). Married into the Blumenkrantz family; mother of Chaya Ettel Blumenkrantz and Moshe Blumenkrantz (ancestor of the Blumenkrantz branches in Meah Shearim, Bnei Brak, Brooklyn, Baltimore, and Lakewood).",
+        "Daughter of Ephraim Greenberg Sr. and sister of Moshe Yitzchak Greenberg in Poland (marked 'sibling' on Chart 1). Married into the Blumenkrantz family; mother of Chaya Ettel Blumenkrantz and Moshe Blumenkrantz (ancestor of the Blumenkrantz branches in Meah Shearim, Bnei Brak, Brooklyn, Baltimore, and Lakewood)."
+      ]
+    },
+    {
+      "id": "mosheblum",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-mosheblum",
+      "name_he": "משה בלומנקרנץ",
+      "name_en": "Moshe Blumenkrantz",
+      "subtitle_he": "בן שרה (גרינברג) בלומנקרנץ · אבי יעקב, אשר (מאה שערים) וחיים ולוול",
+      "subtitle_en": "Son of Sara (Greenberg) Blumenkrantz · Father of Yakov, Usher (Meah Shearim) & Chaim Velvel",
+      "aliases": "Moshe Blumenkrantz Yakov Usher Chaim Velvel Meah Shearim Bnei Brak",
+      "story_he": "בנה של שרה (גרינברג) בלומנקרנץ ובן דודו הראשון של אפרים (דוד) גרינברג. לפי תרשים 1, בניו היו: (1) יעקב בלומנקרנץ (נשא את אסתר, ממוצא Slavitch? — בנותיו נחמה, חיה, יהודית כהן ושרה נדב, וצאצאים בברוקלין, בולטימור ולייקווד); (2) אשר בלומנקרנץ ורבקה במאה שערים (צאצאים: טובה מילר, חוה, יעקב קורן/בלומנקרנץ); (3) חיים ולוול בלומנקרנץ (בני ברק).",
+      "branch": "גרינברג",
+      "source_summary": "תרשים משפחת גרינברג בכתב יד (תרשים 1, דצמבר 2026)",
+      "open_question": "אימות מדויק של עיר המוצא (Slavitch / Slawatycze?) ותאריכים.",
+      "raw_lookup_fields": [
+        "משה בלומנקרנץ",
+        "בן שרה (גרינברג) בלומנקרנץ · אבי יעקב, אשר (מאה שערים) וחיים ולוול",
+        "Moshe Blumenkrantz Yakov Usher Chaim Velvel Meah Shearim Bnei Brak",
+        "בנה של שרה (גרינברג) בלומנקרנץ ובן דודו הראשון של אפרים (דוד) גרינברג. לפי תרשים 1, בניו היו: (1) יעקב בלומנקרנץ (נשא את אסתר, ממוצא Slavitch? — בנותיו נחמה, חיה, יהודית כהן ושרה נדב, וצאצאים בברוקלין, בולטימור ולייקווד); (2) אשר בלומנקרנץ ורבקה במאה שערים (צאצאים: טובה מילר, חוה, יעקב קורן/בלומנקרנץ); (3) חיים ולוול בלומנקרנץ (בני ברק).",
+        "גרינברג",
+        "תרשים משפחת גרינברג בכתב יד (תרשים 1, דצמבר 2026)",
+        "אימות מדויק של עיר המוצא (Slavitch / Slawatycze?) ותאריכים.",
+        "משה בלומנקרנץ Moshe Blumenkrantz",
+        "משה בלומנקרנץ",
+        "Son of Sara (Greenberg) Blumenkrantz and first cousin of Ephraim (David) Greenberg. Per Chart 1, his sons were: (1) Yakov Blumenkrantz m. Esther (descendants in Brooklyn, Baltimore & Lakewood); (2) Usher Blumenkrantz & Rivka in Meah Shearim (Tova Miller, Chava, Yakov Koren/Blumenkrantz); (3) Chaim Velvel Blumenkrantz (Bnei Brak).",
+        "Son of Sara (Greenberg) Blumenkrantz and first cousin of Ephraim (David) Greenberg. Per Chart 1, his sons were: (1) Yakov Blumenkrantz m. Esther (descendants in Brooklyn, Baltimore & Lakewood); (2) Usher Blumenkrantz & Rivka in Meah Shearim (Tova Miller, Chava, Yakov Koren/Blumenkrantz); (3) Chaim Velvel Blumenkrantz (Bnei Brak)."
+      ]
+    },
+    {
+      "id": "chayaetblum",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-chayaetblum",
+      "name_he": "חיה עטל בלומנקרנץ",
+      "name_en": "Chaya Ettel Blumenkrantz",
+      "subtitle_he": "בת שרה (גרינברג) בלומנקרנץ · אחות משה בלומנקרנץ",
+      "subtitle_en": "Daughter of Sara (Greenberg) Blumenkrantz · Sister of Moshe Blumenkrantz",
+      "aliases": "Chaya Ettel Blumenkrantz",
+      "story_he": "בתה של שרה (גרינברג) בלומנקרנץ ואחותו של משה בלומנקרנץ (תרשים 1).",
+      "branch": "גרינברג",
+      "source_summary": "תרשים משפחת גרינברג בכתב יד (תרשים 1, דצמבר 2026)",
+      "open_question": "קורותיה וגורלה.",
+      "raw_lookup_fields": [
+        "חיה עטל בלומנקרנץ",
+        "בת שרה (גרינברג) בלומנקרנץ · אחות משה בלומנקרנץ",
+        "Chaya Ettel Blumenkrantz",
+        "בתה של שרה (גרינברג) בלומנקרנץ ואחותו של משה בלומנקרנץ (תרשים 1).",
+        "גרינברג",
+        "תרשים משפחת גרינברג בכתב יד (תרשים 1, דצמבר 2026)",
+        "קורותיה וגורלה.",
+        "חיה עטל בלומנקרנץ Chaya Ettel Blumenkrantz",
+        "חיה עטל בלומנקרנץ",
+        "Daughter of Sara (Greenberg) Blumenkrantz and sister of Moshe Blumenkrantz (Chart 1).",
+        "Daughter of Sara (Greenberg) Blumenkrantz and sister of Moshe Blumenkrantz (Chart 1)."
+      ]
+    },
+    {
+      "id": "chayatopel",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-chayatopel",
+      "name_he": "חיה (אידה) טופל",
+      "name_en": "Chaya (Ida) Greenberg Topel",
+      "subtitle_he": "לבית גרינברג · אחותו של אפרים גרינברג · רעיית הרשל (הארי) טופל",
+      "subtitle_en": "née Greenberg · Sister of Ephraim Greenberg · Wife of Hershel (Harry) Topel",
+      "aliases": "Chaya Ida Greenberg Topel Hershel Harry Topel",
+      "story_he": "בתו של משה יצחק גרינברג (ואשתו הראשונה רחל, לפי ההערה 'mother Rochel' בתרשים 1) ואחותו של אפרים (דוד) גרינברג. נישאה להרשל (הארי) טופל — בן דודה הראשון של מולי פייגה טופל לוסטיגמן (קשר משפחתי כפול בין תרשים 1 לתרשים 3!). לזוג נולדו שישה ילדים (וביניהם מרים ו־5 אחים/אחיות לבית טופל).",
+      "branch": "גרינברג",
+      "source_summary": "תרשימי משפחה 1 ו־3 בכתב יד (דצמבר 2026)",
+      "open_question": "אימות שמות ששת ילדיהם ומפקדי ארה״ב של הארי ואידה טופל.",
+      "raw_lookup_fields": [
+        "חיה (אידה) טופל",
+        "לבית גרינברג · אחותו של אפרים גרינברג · רעיית הרשל (הארי) טופל",
+        "Chaya Ida Greenberg Topel Hershel Harry Topel",
+        "בתו של משה יצחק גרינברג (ואשתו הראשונה רחל, לפי ההערה 'mother Rochel' בתרשים 1) ואחותו של אפרים (דוד) גרינברג. נישאה להרשל (הארי) טופל — בן דודה הראשון של מולי פייגה טופל לוסטיגמן (קשר משפחתי כפול בין תרשים 1 לתרשים 3!). לזוג נולדו שישה ילדים (וביניהם מרים ו־5 אחים/אחיות לבית טופל).",
+        "גרינברג",
+        "תרשימי משפחה 1 ו־3 בכתב יד (דצמבר 2026)",
+        "אימות שמות ששת ילדיהם ומפקדי ארה״ב של הארי ואידה טופל.",
+        "חיה (אידה) טופל Chaya (Ida) Greenberg Topel",
+        "חיה (אידה) טופל",
+        "Daughter of Moshe Yitzchak Greenberg (and first wife Rochel, per 'mother Rochel' note on Chart 1) and sister of Ephraim (David) Greenberg. Married Hershel (Harry) Topel — first cousin of Mollie Faiga Topel Lustigman (double kinship link bridging Chart 1 and Chart 3!). Parents of six Topel children including Miriam.",
+        "Daughter of Moshe Yitzchak Greenberg (and first wife Rochel, per 'mother Rochel' note on Chart 1) and sister of Ephraim (David) Greenberg. Married Hershel (Harry) Topel — first cousin of Mollie Faiga Topel Lustigman (double kinship link bridging Chart 1 and Chart 3!). Parents of six Topel children including Miriam."
+      ]
+    },
+    {
+      "id": "harrytopel",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-harrytopel",
+      "name_he": "הרשל (הארי) טופל",
+      "name_en": "Hershel (Harry) Topel",
+      "subtitle_he": "בעלה של חיה (אידה) גרינברג · בן דודה הראשון של מולי פייגה טופל",
+      "subtitle_en": "Husband of Chaya (Ida) Greenberg · First cousin of Mollie Faiga Topel",
+      "aliases": "Hershel Harry Topel Ida Chaya Greenberg",
+      "story_he": "בעלה של חיה (אידה) גרינברג (אחותו של אפרים גרינברג). לפי תרשים 3, היה בנם של אחיה של גולדי ארליך טופל (צאצא לייבל אסטיין) ובן דודה הראשון של מולי פייגה טופל לוסטיגמן — קשר נישואין כפול בין ענף גרינברג לענף טופל–ארליך!",
+      "branch": "גרינברג",
+      "source_summary": "תרשימי משפחה 1 ו־3 בכתב יד (דצמבר 2026)",
+      "open_question": "איתור שם אביו (אחיה של גולדי ארליך) ורישומי ההגירה לארה״ב.",
+      "raw_lookup_fields": [
+        "הרשל (הארי) טופל",
+        "בעלה של חיה (אידה) גרינברג · בן דודה הראשון של מולי פייגה טופל",
+        "Hershel Harry Topel Ida Chaya Greenberg",
+        "בעלה של חיה (אידה) גרינברג (אחותו של אפרים גרינברג). לפי תרשים 3, היה בנם של אחיה של גולדי ארליך טופל (צאצא לייבל אסטיין) ובן דודה הראשון של מולי פייגה טופל לוסטיגמן — קשר נישואין כפול בין ענף גרינברג לענף טופל–ארליך!",
+        "גרינברג",
+        "תרשימי משפחה 1 ו־3 בכתב יד (דצמבר 2026)",
+        "איתור שם אביו (אחיה של גולדי ארליך) ורישומי ההגירה לארה״ב.",
+        "הרשל (הארי) טופל Hershel (Harry) Topel",
+        "הרשל (הארי) טופל",
+        "Husband of Chaya (Ida) Greenberg (sister of Ephraim Greenberg). Per Chart 3, he was the son of Goldie Erlich's brother (descendant of Leibel Estain) and first cousin to Mollie Faiga Topel Lustigman — a double marriage link connecting the Greenberg and Topel–Erlich families.",
+        "Husband of Chaya (Ida) Greenberg (sister of Ephraim Greenberg). Per Chart 3, he was the son of Goldie Erlich's brother (descendant of Leibel Estain) and first cousin to Mollie Faiga Topel Lustigman — a double marriage link connecting the Greenberg and Topel–Erlich families."
+      ]
+    },
+    {
+      "id": "yosefgarg",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-yosefgarg",
+      "name_he": "יוסף גרינברג (ארגנטינה)",
+      "name_en": "Yosef Greenberg (Argentina)",
+      "subtitle_he": "אחיו של אפרים גרינברג · היגר לארגנטינה",
+      "subtitle_en": "Brother of Ephraim Greenberg · Emigrated to Argentina",
+      "aliases": "Yosef Greenberg Argentina Rabbi",
+      "story_he": "בנו של משה יצחק גרינברג מפולין ואחיו של אפרים (דוד) גרינברג. לפי תרשים 1 היגר לארגנטינה והותיר שני ילדים (אחד מהם רב).",
+      "branch": "גרינברג",
+      "source_summary": "תרשים משפחת גרינברג בכתב יד (תרשים 1, דצמבר 2026)",
+      "open_question": "איתור רישומי ההגירה של יוסף גרינברג לבואנוס איירס (CEMLA).",
+      "raw_lookup_fields": [
+        "יוסף גרינברג (ארגנטינה)",
+        "אחיו של אפרים גרינברג · היגר לארגנטינה",
+        "Yosef Greenberg Argentina Rabbi",
+        "בנו של משה יצחק גרינברג מפולין ואחיו של אפרים (דוד) גרינברג. לפי תרשים 1 היגר לארגנטינה והותיר שני ילדים (אחד מהם רב).",
+        "גרינברג",
+        "תרשים משפחת גרינברג בכתב יד (תרשים 1, דצמבר 2026)",
+        "איתור רישומי ההגירה של יוסף גרינברג לבואנוס איירס (CEMLA).",
+        "יוסף גרינברג (ארגנטינה) Yosef Greenberg (Argentina)",
+        "יוסף גרינברג (ארגנטינה)",
+        "Son of Moshe Yitzchak Greenberg of Poland and brother of Ephraim (David) Greenberg. Per Chart 1, emigrated to Argentina and had two children (one noted as a Rabbi).",
+        "Son of Moshe Yitzchak Greenberg of Poland and brother of Ephraim (David) Greenberg. Per Chart 1, emigrated to Argentina and had two children (one noted as a Rabbi)."
+      ]
+    },
+    {
+      "id": "chanafogel",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-chanafogel",
+      "name_he": "חנה פוגל (לבית גרינברג)",
+      "name_en": "Chana Greenberg Fogel",
+      "subtitle_he": "אחותו של אפרים גרינברג · נספתה בשואה (לפי תרשים המשפחה)",
+      "subtitle_en": "Sister of Ephraim Greenberg · Perished in the Holocaust (per family chart)",
+      "aliases": "Chana Greenberg Fogel Holocaust Poland",
+      "story_he": "בתו של משה יצחק גרינברג מפולין ואחותו של אפרים (דוד) גרינברג. נישאה למשפחת פוגל (Fogel) והיה לה בן. לפי תרשים המשפחה (תרשים 1), נספתה בשואה בפולין. הי״ד.",
+      "branch": "גרינברג",
+      "source_summary": "תרשים משפחת גרינברג בכתב יד (תרשים 1, דצמבר 2026)",
+      "open_question": "בדיקת דפי עד ביד ושם עבור חנה פוגל לבית גרינברג.",
+      "raw_lookup_fields": [
+        "חנה פוגל (לבית גרינברג)",
+        "אחותו של אפרים גרינברג · נספתה בשואה (לפי תרשים המשפחה)",
+        "Chana Greenberg Fogel Holocaust Poland",
+        "בתו של משה יצחק גרינברג מפולין ואחותו של אפרים (דוד) גרינברג. נישאה למשפחת פוגל (Fogel) והיה לה בן. לפי תרשים המשפחה (תרשים 1), נספתה בשואה בפולין. הי״ד.",
+        "גרינברג",
+        "תרשים משפחת גרינברג בכתב יד (תרשים 1, דצמבר 2026)",
+        "בדיקת דפי עד ביד ושם עבור חנה פוגל לבית גרינברג.",
+        "חנה פוגל (לבית גרינברג) Chana Greenberg Fogel",
+        "חנה פוגל (לבית גרינברג)",
+        "Daughter of Moshe Yitzchak Greenberg of Poland and sister of Ephraim (David) Greenberg. Married into the Fogel family and had a son. Noted on Chart 1 as having perished in the Holocaust in Poland.",
+        "Daughter of Moshe Yitzchak Greenberg of Poland and sister of Ephraim (David) Greenberg. Married into the Fogel family and had a son. Noted on Chart 1 as having perished in the Holocaust in Poland."
+      ]
+    },
+    {
+      "id": "fradelelbaum",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-fradelelbaum",
+      "name_he": "פראדל גרינברג (אלבוים / פרידמן)",
+      "name_en": "Fradel Greenberg (Friedman / Elbaum)",
+      "subtitle_he": "אחותו של אפרים גרינברג · נספתה בשואה עם בנה חיים לייב אלבוים",
+      "subtitle_en": "Sister of Ephraim Greenberg · Perished in the Holocaust with son Chaim Leib Elbaum",
+      "aliases": "Fradel Greenberg Friedman Elbaum Chaim Leib Elbaum Holocaust Poland",
+      "story_he": "בתו של משה יצחק גרינברג מפולין ואחותו של אפרים (דוד) גרינברג. לפי תרשים 1 נישאה לפרידמן ולאלבוים (Elbaum), ונספתה בשואה בפולין יחד עם בנה חיים לייב אלבוים (Chaim Leib Elbaum). הי״ד.",
+      "branch": "גרינברג",
+      "source_summary": "תרשים משפחת גרינברג בכתב יד (תרשים 1, דצמבר 2026)",
+      "open_question": "חיפוש דפי עד ביד ושם עבור פראדל וחיים לייב אלבוים.",
+      "raw_lookup_fields": [
+        "פראדל גרינברג (אלבוים / פרידמן)",
+        "אחותו של אפרים גרינברג · נספתה בשואה עם בנה חיים לייב אלבוים",
+        "Fradel Greenberg Friedman Elbaum Chaim Leib Elbaum Holocaust Poland",
+        "בתו של משה יצחק גרינברג מפולין ואחותו של אפרים (דוד) גרינברג. לפי תרשים 1 נישאה לפרידמן ולאלבוים (Elbaum), ונספתה בשואה בפולין יחד עם בנה חיים לייב אלבוים (Chaim Leib Elbaum). הי״ד.",
+        "גרינברג",
+        "תרשים משפחת גרינברג בכתב יד (תרשים 1, דצמבר 2026)",
+        "חיפוש דפי עד ביד ושם עבור פראדל וחיים לייב אלבוים.",
+        "פראדל גרינברג (אלבוים / פרידמן) Fradel Greenberg (Friedman / Elbaum)",
+        "פראדל גרינברג (אלבוים / פרידמן)",
+        "Daughter of Moshe Yitzchak Greenberg of Poland and sister of Ephraim (David) Greenberg. Per Chart 1, married Friedman and Elbaum, and perished in the Holocaust in Poland together with her son Chaim Leib Elbaum.",
+        "Daughter of Moshe Yitzchak Greenberg of Poland and sister of Ephraim (David) Greenberg. Per Chart 1, married Friedman and Elbaum, and perished in the Holocaust in Poland together with her son Chaim Leib Elbaum."
+      ]
+    },
+    {
+      "id": "yitzlust",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-yitzlust",
+      "name_he": "יצחק לוסטיגמן הכהן",
+      "name_en": "Yitzchok Lustigman HaKohen",
+      "subtitle_he": "אבי פריידל לאה (פרנסיס) גרינברג · סבו של שמחה יוסף · קובל, פולין",
+      "subtitle_en": "Father of Fraidel Leah (Frances) Greenberg · Grandfather of Simcha Yosef · Kovel, Poland",
+      "aliases": "Yitzchok Lustigman HaKohen Kohen Kovel Poland",
+      "story_he": "אביה של פריידל לאה (פרנסיס) גרינברג וסבו מצד האם של שמחה יוסף גרינברג (תרשים 2 ותרשים 3 — מסומן במפורש 'HaKohen / Kohen'!). נשא את מולי פייגה לבית טופל (ארליך). אחיו: הרשל (ישראל), בריל (ישראל), אליעזר (חיפה), משה (ברונקס) וחיה לוסטיגמן. ילדיו של יצחק ומולי פייגה: גולדי/סוניה (קובל), זלמן (קובל, פולין), חיה הניה פרידמן (ביאלה פודלסקה), פריידל לאה (פרנסיס) גרינברג, פריידה ליבליך ובת נוספת שנפטרה.",
+      "branch": "גרינברג",
+      "source_summary": "תרשימי משפחה 2 ו־3 בכתב יד (דצמבר 2026)",
+      "open_question": "חיפוש רישומי לידה/נישואין של יצחק לוסטיגמן בארכיוני קובל וביאלה פודלסקה (JRI-Poland).",
+      "raw_lookup_fields": [
+        "יצחק לוסטיגמן הכהן",
+        "אבי פריידל לאה (פרנסיס) גרינברג · סבו של שמחה יוסף · קובל, פולין",
+        "Yitzchok Lustigman HaKohen Kohen Kovel Poland",
+        "אביה של פריידל לאה (פרנסיס) גרינברג וסבו מצד האם של שמחה יוסף גרינברג (תרשים 2 ותרשים 3 — מסומן במפורש 'HaKohen / Kohen'!). נשא את מולי פייגה לבית טופל (ארליך). אחיו: הרשל (ישראל), בריל (ישראל), אליעזר (חיפה), משה (ברונקס) וחיה לוסטיגמן. ילדיו של יצחק ומולי פייגה: גולדי/סוניה (קובל), זלמן (קובל, פולין), חיה הניה פרידמן (ביאלה פודלסקה), פריידל לאה (פרנסיס) גרינברג, פריידה ליבליך ובת נוספת שנפטרה.",
+        "גרינברג",
+        "תרשימי משפחה 2 ו־3 בכתב יד (דצמבר 2026)",
+        "חיפוש רישומי לידה/נישואין של יצחק לוסטיגמן בארכיוני קובל וביאלה פודלסקה (JRI-Poland).",
+        "יצחק לוסטיגמן הכהן Yitzchok Lustigman HaKohen",
+        "יצחק לוסטיגמן הכהן",
+        "Father of Fraidel Leah (Frances) Greenberg and maternal grandfather of Simcha Yosef Greenberg (Charts 2 & 3 — explicitly marked 'HaKohen / Kohen'!). Married Mollie Faiga Topel (Erlich). Siblings: Hershel (Israel), Beryl (Israel), Eliezer (Haifa), Moshe (Bronx), and Chaya Lustigman. Children with Mollie Faiga: Goldie/Sonia (Kovel), Zalman (Kovel, Poland), Chaya Henya Friedman (Biala Podlaska), Fraidel Leah (Frances) Greenberg, Freida Lieblich, and one daughter who died.",
+        "Father of Fraidel Leah (Frances) Greenberg and maternal grandfather of Simcha Yosef Greenberg (Charts 2 & 3 — explicitly marked 'HaKohen / Kohen'!). Married Mollie Faiga Topel (Erlich). Siblings: Hershel (Israel), Beryl (Israel), Eliezer (Haifa), Moshe (Bronx), and Chaya Lustigman. Children with Mollie Faiga: Goldie/Sonia (Kovel), Zalman (Kovel, Poland), Chaya Henya Friedman (Biala Podlaska), Fraidel Leah (Frances) Greenberg, Freida Lieblich, and one daughter who died."
+      ]
+    },
+    {
+      "id": "mollietopel",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-mollietopel",
+      "name_he": "מולי פייגה לוסטיגמן (לבית טופל)",
+      "name_en": "Mollie Faiga Topel (Erlich) Lustigman",
+      "subtitle_he": "אם פריידל לאה גרינברג · בת משה אליהו הכהן טופל וגולדי ארליך",
+      "subtitle_en": "Mother of Fraidel Leah Greenberg · Daughter of Moshe Eliyahu HaCohen Topel & Goldie Erlich",
+      "aliases": "Mollie Faiga Topel Erlich Lustigman Poland",
+      "story_he": "בתם של משה אליהו הכהן טופל וגולדי לבית ארליך (נכדת לייבל אסטיין!), ורעייתו של יצחק לוסטיגמן הכהן (תרשימים 2 ו־3). אמם של פריידל לאה (פרנסיס) גרינברג, זלמן (קובל), חיה הניה (ביאלה פודלסקה), גולדי (קובל) ופריידה ליבליך. על שמה נקראה נכדתה ד״ר מילדרד (מולי פייגה) איידלמן. לפי תרשים 3, בן דודה היה לייבל ארליך מדרוהוביץ׳, פולין, ובן דודה הראשון היה הרשל (הארי) טופל שנישא לאידה גרינברג!",
+      "branch": "גרינברג",
+      "source_summary": "תרשימי משפחה 2 ו־3 בכתב יד (דצמבר 2026)",
+      "open_question": "בדיקת רישומי טופל/ארליך בדרוהוביץ׳ ובקובל (JRI-Poland / Gesher Galicia).",
+      "raw_lookup_fields": [
+        "מולי פייגה לוסטיגמן (לבית טופל)",
+        "אם פריידל לאה גרינברג · בת משה אליהו הכהן טופל וגולדי ארליך",
+        "Mollie Faiga Topel Erlich Lustigman Poland",
+        "בתם של משה אליהו הכהן טופל וגולדי לבית ארליך (נכדת לייבל אסטיין!), ורעייתו של יצחק לוסטיגמן הכהן (תרשימים 2 ו־3). אמם של פריידל לאה (פרנסיס) גרינברג, זלמן (קובל), חיה הניה (ביאלה פודלסקה), גולדי (קובל) ופריידה ליבליך. על שמה נקראה נכדתה ד״ר מילדרד (מולי פייגה) איידלמן. לפי תרשים 3, בן דודה היה לייבל ארליך מדרוהוביץ׳, פולין, ובן דודה הראשון היה הרשל (הארי) טופל שנישא לאידה גרינברג!",
+        "גרינברג",
+        "תרשימי משפחה 2 ו־3 בכתב יד (דצמבר 2026)",
+        "בדיקת רישומי טופל/ארליך בדרוהוביץ׳ ובקובל (JRI-Poland / Gesher Galicia).",
+        "מולי פייגה לוסטיגמן (לבית טופל) Mollie Faiga Topel (Erlich) Lustigman",
+        "מולי פייגה לוסטיגמן (לבית טופל)",
+        "Daughter of Moshe Eliyahu HaCohen Topel and Goldie Erlich (granddaughter of Leibel Estain!), and wife of Yitzchok Lustigman HaKohen (Charts 2 & 3). Mother of Fraidel Leah (Frances) Greenberg, Zalman (Kovel), Chaya Henya (Biala Podlaska), Goldie (Kovel), and Freida Lieblich. Namesake of granddaughter Dr. Mildred (Mollie Faiga) Eidelman. Chart 3 notes her cousins Leibel Erlich in Drohobych, Poland and Hershel (Harry) Topel (who married Ida Greenberg).",
+        "Daughter of Moshe Eliyahu HaCohen Topel and Goldie Erlich (granddaughter of Leibel Estain!), and wife of Yitzchok Lustigman HaKohen (Charts 2 & 3). Mother of Fraidel Leah (Frances) Greenberg, Zalman (Kovel), Chaya Henya (Biala Podlaska), Goldie (Kovel), and Freida Lieblich. Namesake of granddaughter Dr. Mildred (Mollie Faiga) Eidelman. Chart 3 notes her cousins Leibel Erlich in Drohobych, Poland and Hershel (Harry) Topel (who married Ida Greenberg)."
+      ]
+    },
+    {
+      "id": "lust0",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-lust0",
+      "name_he": "אב משפחת לוסטיגמן (פולין)",
+      "name_en": "Lustigman Patriarch (Poland)",
+      "subtitle_he": "אבי יצחק, משה (ברונקס), אליעזר (חיפה), בריל, הרשל וחיה לוסטיגמן",
+      "subtitle_en": "Father of Yitzchok, Moshe (Bronx), Eliezer (Haifa), Beryl, Hershel & Chaya Lustigman",
+      "aliases": "Lustigman Poland Kovel Haifa Bronx",
+      "story_he": "האב המייסד בראש תרשים 2 ('Fraidel Leah's Father's Side — Lustigman', דור 6 מעל שניאור). משישה מילדיו התפצלה המשפחה מפולין לישראל (חיפה), לניו יורק (ברונקס) ולקולורדו: יצחק הכהן, הרשל, בריל, אליעזר, משה וחיה לוסטיגמן.",
+      "branch": "גרינברג",
+      "source_summary": "תרשים משפחת לוסטיגמן בכתב יד (תרשים 2, דצמבר 2026)",
+      "open_question": "זיהוי שמו הפרטי של אב משפחת לוסטיגמן באמצעות רישומי ברונקס של בנו משה לוסטיגמן.",
+      "raw_lookup_fields": [
+        "אב משפחת לוסטיגמן (פולין)",
+        "אבי יצחק, משה (ברונקס), אליעזר (חיפה), בריל, הרשל וחיה לוסטיגמן",
+        "Lustigman Poland Kovel Haifa Bronx",
+        "האב המייסד בראש תרשים 2 ('Fraidel Leah's Father's Side — Lustigman', דור 6 מעל שניאור). משישה מילדיו התפצלה המשפחה מפולין לישראל (חיפה), לניו יורק (ברונקס) ולקולורדו: יצחק הכהן, הרשל, בריל, אליעזר, משה וחיה לוסטיגמן.",
+        "גרינברג",
+        "תרשים משפחת לוסטיגמן בכתב יד (תרשים 2, דצמבר 2026)",
+        "זיהוי שמו הפרטי של אב משפחת לוסטיגמן באמצעות רישומי ברונקס של בנו משה לוסטיגמן.",
+        "אב משפחת לוסטיגמן (פולין) Lustigman Patriarch (Poland)",
+        "אב משפחת לוסטיגמן (פולין)",
+        "Patriarch at the top of Chart 2 ('Fraidel Leah's Father's Side — Lustigman', Gen -6 from Shneur). His six children spread from Poland to Israel (Haifa), New York (Bronx), and Colorado: Yitzchok HaKohen, Hershel, Beryl, Eliezer, Moshe, and Chaya Lustigman.",
+        "Patriarch at the top of Chart 2 ('Fraidel Leah's Father's Side — Lustigman', Gen -6 from Shneur). His six children spread from Poland to Israel (Haifa), New York (Bronx), and Colorado: Yitzchok HaKohen, Hershel, Beryl, Eliezer, Moshe, and Chaya Lustigman."
+      ]
+    },
+    {
+      "id": "zalmanlust",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-zalmanlust",
+      "name_he": "זלמן לוסטיגמן (קובל, פולין)",
+      "name_en": "Zalman Lustigman (Kovel, Poland)",
+      "subtitle_he": "בן יצחק ומולי פייגה לוסטיגמן · אחי פריידל לאה · קובל",
+      "subtitle_en": "Son of Yitzchok & Mollie Faiga Lustigman · Brother of Fraidel Leah · Kovel",
+      "aliases": "Zalman Lustigman Koval Kovel Poland",
+      "story_he": "בנם של יצחק לוסטיגמן הכהן ומולי פייגה טופל, ואחיה של פריידל לאה גרינברג. לפי תרשים 2 התגורר בקובל, פולין (Koval/Kovel, כיום באוקראינה) והיו לו בן ובת.",
+      "branch": "גרינברג",
+      "source_summary": "תרשים משפחת לוסטיגמן בכתב יד (תרשים 2, דצמבר 2026)",
+      "open_question": "חיפוש זלמן לוסטיגמן בספר יזכור קובל ובמאגר יד ושם.",
+      "raw_lookup_fields": [
+        "זלמן לוסטיגמן (קובל, פולין)",
+        "בן יצחק ומולי פייגה לוסטיגמן · אחי פריידל לאה · קובל",
+        "Zalman Lustigman Koval Kovel Poland",
+        "בנם של יצחק לוסטיגמן הכהן ומולי פייגה טופל, ואחיה של פריידל לאה גרינברג. לפי תרשים 2 התגורר בקובל, פולין (Koval/Kovel, כיום באוקראינה) והיו לו בן ובת.",
+        "גרינברג",
+        "תרשים משפחת לוסטיגמן בכתב יד (תרשים 2, דצמבר 2026)",
+        "חיפוש זלמן לוסטיגמן בספר יזכור קובל ובמאגר יד ושם.",
+        "זלמן לוסטיגמן (קובל, פולין) Zalman Lustigman (Kovel, Poland)",
+        "זלמן לוסטיגמן (קובל, פולין)",
+        "Son of Yitzchok Lustigman HaKohen and Mollie Faiga Topel, brother of Fraidel Leah Greenberg. Chart 2 places him in Kovel, Poland (now Ukraine) with a son and daughter.",
+        "Son of Yitzchok Lustigman HaKohen and Mollie Faiga Topel, brother of Fraidel Leah Greenberg. Chart 2 places him in Kovel, Poland (now Ukraine) with a son and daughter."
+      ]
+    },
+    {
+      "id": "chayahenya",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-chayahenya",
+      "name_he": "חיה הניה פרידמן (לבית לוסטיגמן)",
+      "name_en": "Chaya Henya Lustigman Friedman",
+      "subtitle_he": "בת יצחק ומולי פייגה · רעיית רפאל פרידמן · ביאלה פודלסקה, פולין",
+      "subtitle_en": "Daughter of Yitzchok & Mollie Faiga · Wife of Rafael Friedman · Biala Podlaska, Poland",
+      "aliases": "Chaya Henya Lustigman Rafael Friedman Biala Podlaska Poland",
+      "story_he": "בתם של יצחק לוסטיגמן הכהן ומולי פייגה טופל ואחותה של פריידל לאה גרינברג. לפי תרשים 2 נישאה לרפאל פרידמן (Rafael Friedman) והתגוררו בביאלה פודלסקה, פולין (Biala Podlaska).",
+      "branch": "גרינברג",
+      "source_summary": "תרשים משפחת לוסטיגמן בכתב יד (תרשים 2, דצמבר 2026)",
+      "open_question": "בדיקת רישומי ביאלה פודלסקה ב־JRI-Poland ויד ושם.",
+      "raw_lookup_fields": [
+        "חיה הניה פרידמן (לבית לוסטיגמן)",
+        "בת יצחק ומולי פייגה · רעיית רפאל פרידמן · ביאלה פודלסקה, פולין",
+        "Chaya Henya Lustigman Rafael Friedman Biala Podlaska Poland",
+        "בתם של יצחק לוסטיגמן הכהן ומולי פייגה טופל ואחותה של פריידל לאה גרינברג. לפי תרשים 2 נישאה לרפאל פרידמן (Rafael Friedman) והתגוררו בביאלה פודלסקה, פולין (Biala Podlaska).",
+        "גרינברג",
+        "תרשים משפחת לוסטיגמן בכתב יד (תרשים 2, דצמבר 2026)",
+        "בדיקת רישומי ביאלה פודלסקה ב־JRI-Poland ויד ושם.",
+        "חיה הניה פרידמן (לבית לוסטיגמן) Chaya Henya Lustigman Friedman",
+        "חיה הניה פרידמן (לבית לוסטיגמן)",
+        "Daughter of Yitzchok Lustigman HaKohen and Mollie Faiga Topel, sister of Fraidel Leah Greenberg. Per Chart 2, married Rafael Friedman and lived in Biała Podlaska, Poland.",
+        "Daughter of Yitzchok Lustigman HaKohen and Mollie Faiga Topel, sister of Fraidel Leah Greenberg. Per Chart 2, married Rafael Friedman and lived in Biała Podlaska, Poland."
+      ]
+    },
+    {
+      "id": "goldielust",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-goldielust",
+      "name_he": "גולדי (סוניה) לוסטיגמן",
+      "name_en": "Goldie (Sonia?) Lustigman",
+      "subtitle_he": "בת יצחק ומולי פייגה · קובל · אם סוניה (Juilliard School of Music)",
+      "subtitle_en": "Daughter of Yitzchok & Mollie Faiga · Kovel · Mother of Sonia (Juilliard School of Music)",
+      "aliases": "Goldie Lustigman Sonia Juilliard Kovel Goval Russia",
+      "story_he": "בתם של יצחק לוסטיגמן הכהן ומולי פייגה טופל ואחותה של פריידל לאה גרינברג. לפי תרשים 2 התגוררה בקובל ('Goval/Kovel, Russia'), נישאה לפאלי/פלד(?), ובתה סוניה למדה בבית הספר הגבוה למוזיקה ג׳וליארד (Juilliard School of Music) בניו יורק.",
+      "branch": "גרינברג",
+      "source_summary": "תרשים משפחת לוסטיגמן בכתב יד (תרשים 2, דצמבר 2026)",
+      "open_question": "איתור רישום בוגרי ג׳וליארד עבור סוניה.",
+      "raw_lookup_fields": [
+        "גולדי (סוניה) לוסטיגמן",
+        "בת יצחק ומולי פייגה · קובל · אם סוניה (Juilliard School of Music)",
+        "Goldie Lustigman Sonia Juilliard Kovel Goval Russia",
+        "בתם של יצחק לוסטיגמן הכהן ומולי פייגה טופל ואחותה של פריידל לאה גרינברג. לפי תרשים 2 התגוררה בקובל ('Goval/Kovel, Russia'), נישאה לפאלי/פלד(?), ובתה סוניה למדה בבית הספר הגבוה למוזיקה ג׳וליארד (Juilliard School of Music) בניו יורק.",
+        "גרינברג",
+        "תרשים משפחת לוסטיגמן בכתב יד (תרשים 2, דצמבר 2026)",
+        "איתור רישום בוגרי ג׳וליארד עבור סוניה.",
+        "גולדי (סוניה) לוסטיגמן Goldie (Sonia?) Lustigman",
+        "גולדי (סוניה) לוסטיגמן",
+        "Daughter of Yitzchok Lustigman HaKohen and Mollie Faiga Topel, sister of Fraidel Leah Greenberg. Chart 2 connects her to Kovel ('Goval, Russia') and notes her daughter Sonia attended the Juilliard School of Music in New York.",
+        "Daughter of Yitzchok Lustigman HaKohen and Mollie Faiga Topel, sister of Fraidel Leah Greenberg. Chart 2 connects her to Kovel ('Goval, Russia') and notes her daughter Sonia attended the Juilliard School of Music in New York."
+      ]
+    },
+    {
+      "id": "freidalieb",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-freidalieb",
+      "name_he": "פריידה ליבליך (לבית לוסטיגמן)",
+      "name_en": "Freida Lustigman Lieblich",
+      "subtitle_he": "בת יצחק ומולי פייגה לוסטיגמן · אחות פריידל לאה",
+      "subtitle_en": "Daughter of Yitzchok & Mollie Faiga Lustigman · Sister of Fraidel Leah",
+      "aliases": "Freida Lustigman Lieblich",
+      "story_he": "בתם של יצחק לוסטיגמן הכהן ומולי פייגה טופל ואחותה של פריידל לאה גרינברג. נישאה למשפחת ליבליך (Lieblich) לפי תרשים 2.",
+      "branch": "גרינברג",
+      "source_summary": "תרשים משפחת לוסטיגמן בכתב יד (תרשים 2, דצמבר 2026)",
+      "open_question": "בדיקת הקשר למשפחת ליבליך שאליה נישאה שרה (שבע) גרינברג.",
+      "raw_lookup_fields": [
+        "פריידה ליבליך (לבית לוסטיגמן)",
+        "בת יצחק ומולי פייגה לוסטיגמן · אחות פריידל לאה",
+        "Freida Lustigman Lieblich",
+        "בתם של יצחק לוסטיגמן הכהן ומולי פייגה טופל ואחותה של פריידל לאה גרינברג. נישאה למשפחת ליבליך (Lieblich) לפי תרשים 2.",
+        "גרינברג",
+        "תרשים משפחת לוסטיגמן בכתב יד (תרשים 2, דצמבר 2026)",
+        "בדיקת הקשר למשפחת ליבליך שאליה נישאה שרה (שבע) גרינברג.",
+        "פריידה ליבליך (לבית לוסטיגמן) Freida Lustigman Lieblich",
+        "פריידה ליבליך (לבית לוסטיגמן)",
+        "Daughter of Yitzchok Lustigman HaKohen and Mollie Faiga Topel, sister of Fraidel Leah Greenberg. Married into the Lieblich family per Chart 2.",
+        "Daughter of Yitzchok Lustigman HaKohen and Mollie Faiga Topel, sister of Fraidel Leah Greenberg. Married into the Lieblich family per Chart 2."
+      ]
+    },
+    {
+      "id": "moshelust",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-moshelust",
+      "name_he": "משה לוסטיגמן (ברונקס)",
+      "name_en": "Moshe Lustigman (Bronx)",
+      "subtitle_he": "אחיו של יצחק לוסטיגמן הכהן · היגר לברונקס, ניו יורק",
+      "subtitle_en": "Brother of Yitzchok Lustigman HaKohen · Settled in the Bronx, NY",
+      "aliases": "Moshe Morris Lustigman Bronx New York",
+      "story_he": "אחיו של יצחק לוסטיגמן הכהן (דודה של פריידל לאה גרינברג). לפי תרשים 2 התגורר בברונקס, ניו יורק — כיוון מפתח לאיתור שם אבי משפחת לוסטיגמן דרך תעודת פטירה או התאזרחות בברונקס!",
+      "branch": "גרינברג",
+      "source_summary": "תרשים משפחת לוסטיגמן בכתב יד (תרשים 2, דצמבר 2026)",
+      "open_question": "איתור משה/מוריס לוסטיגמן במפקדי הברונקס 1930–1950.",
+      "raw_lookup_fields": [
+        "משה לוסטיגמן (ברונקס)",
+        "אחיו של יצחק לוסטיגמן הכהן · היגר לברונקס, ניו יורק",
+        "Moshe Morris Lustigman Bronx New York",
+        "אחיו של יצחק לוסטיגמן הכהן (דודה של פריידל לאה גרינברג). לפי תרשים 2 התגורר בברונקס, ניו יורק — כיוון מפתח לאיתור שם אבי משפחת לוסטיגמן דרך תעודת פטירה או התאזרחות בברונקס!",
+        "גרינברג",
+        "תרשים משפחת לוסטיגמן בכתב יד (תרשים 2, דצמבר 2026)",
+        "איתור משה/מוריס לוסטיגמן במפקדי הברונקס 1930–1950.",
+        "משה לוסטיגמן (ברונקס) Moshe Lustigman (Bronx)",
+        "משה לוסטיגמן (ברונקס)",
+        "Brother of Yitzchok Lustigman HaKohen (uncle of Fraidel Leah Greenberg). Chart 2 places him in the Bronx, New York — a prime archival lead to recover the Lustigman patriarch's given name via Bronx vital/naturalization records.",
+        "Brother of Yitzchok Lustigman HaKohen (uncle of Fraidel Leah Greenberg). Chart 2 places him in the Bronx, New York — a prime archival lead to recover the Lustigman patriarch's given name via Bronx vital/naturalization records."
+      ]
+    },
+    {
+      "id": "eliezerlust",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-eliezerlust",
+      "name_he": "אליעזר לוסטיגמן (חיפה)",
+      "name_en": "Eliezer Lustigman (Haifa)",
+      "subtitle_he": "אחיו של יצחק לוסטיגמן הכהן · עלה לחיפה, ישראל",
+      "subtitle_en": "Brother of Yitzchok Lustigman HaKohen · Settled in Haifa, Israel",
+      "aliases": "Eliezer Lustigman Haifa Israel Esther Leigh",
+      "story_he": "אחיו של יצחק לוסטיגמן הכהן (דודה של פריידל לאה גרינברג). לפי תרשים 2 עלה לארץ ישראל והתגורר בחיפה; בנותיו: אסתר ליי(?) ושתי בנות נשואות.",
+      "branch": "גרינברג",
+      "source_summary": "תרשים משפחת לוסטיגמן בכתב יד (תרשים 2, דצמבר 2026)",
+      "open_question": "בדיקת רישומי חיפה וקרובי ענף לוסטיגמן בישראל.",
+      "raw_lookup_fields": [
+        "אליעזר לוסטיגמן (חיפה)",
+        "אחיו של יצחק לוסטיגמן הכהן · עלה לחיפה, ישראל",
+        "Eliezer Lustigman Haifa Israel Esther Leigh",
+        "אחיו של יצחק לוסטיגמן הכהן (דודה של פריידל לאה גרינברג). לפי תרשים 2 עלה לארץ ישראל והתגורר בחיפה; בנותיו: אסתר ליי(?) ושתי בנות נשואות.",
+        "גרינברג",
+        "תרשים משפחת לוסטיגמן בכתב יד (תרשים 2, דצמבר 2026)",
+        "בדיקת רישומי חיפה וקרובי ענף לוסטיגמן בישראל.",
+        "אליעזר לוסטיגמן (חיפה) Eliezer Lustigman (Haifa)",
+        "אליעזר לוסטיגמן (חיפה)",
+        "Brother of Yitzchok Lustigman HaKohen (uncle of Fraidel Leah Greenberg). Per Chart 2, settled in Haifa, Israel; daughters included Esther Leigh(?) and two married daughters.",
+        "Brother of Yitzchok Lustigman HaKohen (uncle of Fraidel Leah Greenberg). Per Chart 2, settled in Haifa, Israel; daughters included Esther Leigh(?) and two married daughters."
+      ]
+    },
+    {
+      "id": "beryllust",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-beryllust",
+      "name_he": "בריל לוסטיגמן (ישראל)",
+      "name_en": "Beryl Lustigman (Israel)",
+      "subtitle_he": "אחיו של יצחק לוסטיגמן הכהן · ישראל · אבי שלמה (קולורדו) וציפורה",
+      "subtitle_en": "Brother of Yitzchok Lustigman HaKohen · Israel · Father of Shlomo (Colorado) & Tzippora",
+      "aliases": "Beryl Lustigman Israel Shlomo Colorado Tzippora Hershel",
+      "story_he": "אחיו של יצחק לוסטיגמן הכהן (לצד אחיהם הרשל בישראל ואליעזר בחיפה). לפי תרשים 2 התגורר בישראל וילדיו היו שלמה לוסטיגמן (קולורדו), ילד נוסף וציפורה לוסטיגמן.",
+      "branch": "גרינברג",
+      "source_summary": "תרשים משפחת לוסטיגמן בכתב יד (תרשים 2, דצמבר 2026)",
+      "open_question": "פרטי ענף שלמה לוסטיגמן מקולורדו ואחיו הרשל מישראל.",
+      "raw_lookup_fields": [
+        "בריל לוסטיגמן (ישראל)",
+        "אחיו של יצחק לוסטיגמן הכהן · ישראל · אבי שלמה (קולורדו) וציפורה",
+        "Beryl Lustigman Israel Shlomo Colorado Tzippora Hershel",
+        "אחיו של יצחק לוסטיגמן הכהן (לצד אחיהם הרשל בישראל ואליעזר בחיפה). לפי תרשים 2 התגורר בישראל וילדיו היו שלמה לוסטיגמן (קולורדו), ילד נוסף וציפורה לוסטיגמן.",
+        "גרינברג",
+        "תרשים משפחת לוסטיגמן בכתב יד (תרשים 2, דצמבר 2026)",
+        "פרטי ענף שלמה לוסטיגמן מקולורדו ואחיו הרשל מישראל.",
+        "בריל לוסטיגמן (ישראל) Beryl Lustigman (Israel)",
+        "בריל לוסטיגמן (ישראל)",
+        "Brother of Yitzchok Lustigman HaKohen (alongside brothers Hershel in Israel and Eliezer in Haifa). Per Chart 2, lived in Israel; children Shlomo Lustigman (Colorado), one sibling, and Tzippora Lustigman.",
+        "Brother of Yitzchok Lustigman HaKohen (alongside brothers Hershel in Israel and Eliezer in Haifa). Per Chart 2, lived in Israel; children Shlomo Lustigman (Colorado), one sibling, and Tzippora Lustigman."
+      ]
+    },
+    {
+      "id": "metopel",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-metopel",
+      "name_he": "משה אליהו הכהן טופל",
+      "name_en": "Moshe Eliyahu HaCohen Topel",
+      "subtitle_he": "אבי מולי פייגה לוסטיגמן · כהן · 1901 · בעל גולדי ארליך",
+      "subtitle_en": "Father of Mollie Faiga Lustigman · Kohen · 1901 · Husband of Goldie Erlich",
+      "aliases": "Moshe Eliyahu HaCohen Topel Kohanim 1901 Poland",
+      "story_he": "בעלה של גולדי לבית ארליך ואביה של מולי פייגה טופל לוסטיגמן (סבא־רבא של שמחה יוסף גרינברג — דור 6 מעל שניאור!). בתרשים 3 מצוין שמו המלא 'Moshe Eliyahu HaCohen Topel · Kohanim · 1901'. ילדיו: בת שנישאה לפרידמן (אם ינאי פרידמן בישראל), מולי פייגה (נישאה ליצחק לוסטיגמן הכהן), בן לבית טופל (צאצאים: Buchwald, May Serota), ובת שנישאה לחזקאל לוי שוחט.",
+      "branch": "גרינברג",
+      "source_summary": "תרשים משפחת טופל–ארליך בכתב יד (תרשים 3, דצמבר 2026)",
+      "open_question": "אימות משמעות השנה 1901 (פטירה או עלייה/הגירה?) ויישוב המוצא בפולין.",
+      "raw_lookup_fields": [
+        "משה אליהו הכהן טופל",
+        "אבי מולי פייגה לוסטיגמן · כהן · 1901 · בעל גולדי ארליך",
+        "Moshe Eliyahu HaCohen Topel Kohanim 1901 Poland",
+        "בעלה של גולדי לבית ארליך ואביה של מולי פייגה טופל לוסטיגמן (סבא־רבא של שמחה יוסף גרינברג — דור 6 מעל שניאור!). בתרשים 3 מצוין שמו המלא 'Moshe Eliyahu HaCohen Topel · Kohanim · 1901'. ילדיו: בת שנישאה לפרידמן (אם ינאי פרידמן בישראל), מולי פייגה (נישאה ליצחק לוסטיגמן הכהן), בן לבית טופל (צאצאים: Buchwald, May Serota), ובת שנישאה לחזקאל לוי שוחט.",
+        "גרינברג",
+        "תרשים משפחת טופל–ארליך בכתב יד (תרשים 3, דצמבר 2026)",
+        "אימות משמעות השנה 1901 (פטירה או עלייה/הגירה?) ויישוב המוצא בפולין.",
+        "משה אליהו הכהן טופל Moshe Eliyahu HaCohen Topel",
+        "משה אליהו הכהן טופל",
+        "Husband of Goldie Erlich and father of Mollie Faiga Topel Lustigman (great-grandfather of Simcha Yosef Greenberg — Gen -6 from Shneur!). Chart 3 records 'Moshe Eliyahu HaCohen Topel · Kohanim · 1901'. Children: daughter m. Friedman (mother of Yannai Friedman in Israel), Mollie Faiga m. Yitzchok Lustigman Kohen, son Topel (descendants Buchwald, May Serota), and daughter m. Haskiel Levy Schochet.",
+        "Husband of Goldie Erlich and father of Mollie Faiga Topel Lustigman (great-grandfather of Simcha Yosef Greenberg — Gen -6 from Shneur!). Chart 3 records 'Moshe Eliyahu HaCohen Topel · Kohanim · 1901'. Children: daughter m. Friedman (mother of Yannai Friedman in Israel), Mollie Faiga m. Yitzchok Lustigman Kohen, son Topel (descendants Buchwald, May Serota), and daughter m. Haskiel Levy Schochet."
+      ]
+    },
+    {
+      "id": "goldieerl",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-goldieerl",
+      "name_he": "גולדי טופל (לבית ארליך)",
+      "name_en": "Goldie Erlich Topel",
+      "subtitle_he": "בת לייבל אסטיין · רעיית משה אליהו הכהן טופל · אם מולי פייגה",
+      "subtitle_en": "Daughter of Leibel Estain · Wife of Moshe Eliyahu HaCohen Topel · Mother of Mollie Faiga",
+      "aliases": "Goldie Erlich Topel Leibel Estain Drohobych Poland",
+      "story_he": "בתו של לייבל אסטיין ורעייתו של משה אליהו הכהן טופל (דור 6 מעל שניאור!). אמה של מולי פייגה טופל לוסטיגמן. אחיה היה אביו של הרשל (הארי) טופל שנישא לאידה גרינברג. הערות השוליים בתרשים 3 קושרות את ענף ארליך לעיר דרוהוביץ׳, פולין (כיום אוקראינה) — 'cousin to Mollie Faiga -> Leibel Erlich in Drohobich Poland' וכן שמות קשורים Yakov Erlich, Klieger, Mottel Friedman.",
+      "branch": "גרינברג",
+      "source_summary": "תרשים משפחת טופל–ארליך בכתב יד (תרשים 3, דצמבר 2026)",
+      "open_question": "בדיקת פנקסי דרוהוביץ׳ (Gesher Galicia / JRI-Poland) למשפחות ארליך ואסטיין.",
+      "raw_lookup_fields": [
+        "גולדי טופל (לבית ארליך)",
+        "בת לייבל אסטיין · רעיית משה אליהו הכהן טופל · אם מולי פייגה",
+        "Goldie Erlich Topel Leibel Estain Drohobych Poland",
+        "בתו של לייבל אסטיין ורעייתו של משה אליהו הכהן טופל (דור 6 מעל שניאור!). אמה של מולי פייגה טופל לוסטיגמן. אחיה היה אביו של הרשל (הארי) טופל שנישא לאידה גרינברג. הערות השוליים בתרשים 3 קושרות את ענף ארליך לעיר דרוהוביץ׳, פולין (כיום אוקראינה) — 'cousin to Mollie Faiga -> Leibel Erlich in Drohobich Poland' וכן שמות קשורים Yakov Erlich, Klieger, Mottel Friedman.",
+        "גרינברג",
+        "תרשים משפחת טופל–ארליך בכתב יד (תרשים 3, דצמבר 2026)",
+        "בדיקת פנקסי דרוהוביץ׳ (Gesher Galicia / JRI-Poland) למשפחות ארליך ואסטיין.",
+        "גולדי טופל (לבית ארליך) Goldie Erlich Topel",
+        "גולדי טופל (לבית ארליך)",
+        "Daughter of Leibel Estain and wife of Moshe Eliyahu HaCohen Topel (Gen -6 from Shneur!). Mother of Mollie Faiga Topel Lustigman. Her brother was father of Hershel (Harry) Topel (who married Ida Greenberg). Chart 3 margin notes link the Erlich family to Drohobych, Poland (now Ukraine): 'cousin to Mollie Faiga -> Leibel Erlich in Drohobich Poland', plus Yakov Erlich, Klieger, and Mottel Friedman.",
+        "Daughter of Leibel Estain and wife of Moshe Eliyahu HaCohen Topel (Gen -6 from Shneur!). Mother of Mollie Faiga Topel Lustigman. Her brother was father of Hershel (Harry) Topel (who married Ida Greenberg). Chart 3 margin notes link the Erlich family to Drohobych, Poland (now Ukraine): 'cousin to Mollie Faiga -> Leibel Erlich in Drohobich Poland', plus Yakov Erlich, Klieger, and Mottel Friedman."
+      ]
+    },
+    {
+      "id": "leibelest",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-leibelest",
+      "name_he": "לייבל אסטיין (פולין · דור 7)",
+      "name_en": "Leibel Estain (Poland · Gen -7)",
+      "subtitle_he": "האב הקדמון הקדום ביותר בענף גרינברג · אבי גולדי ארליך טופל",
+      "subtitle_en": "Earliest recorded ancestor on Greenberg side · Father of Goldie Erlich Topel",
+      "aliases": "Leibel Estain Erlich Topel Poland Drohobych",
+      "story_he": "האב הקדמון הקדום ביותר המתועד בצד סבא שמחה יוסף גרינברג — שבעה דורות מעל שניאור! בראש תרשים 3 ('Fraidel Leah's Mother's Side') מופיע לייבל אסטיין (Leibel Estain) כאביה של גולדי ארליך (שנישאה למשה אליהו הכהן טופל) וכאבי אחיה (אביו של הרשל/הארי טופל). קשר הדורות המלא: שניאור ← אפריים יהושע ← משה יצחק ← שמחה יוסף ← פריידל לאה לוסטיגמן ← מולי פייגה טופל ← גולדי ארליך ← לייבל אסטיין.",
+      "branch": "גרינברג",
+      "source_summary": "תרשים משפחת טופל–ארליך בכתב יד (תרשים 3, דצמבר 2026)",
+      "open_question": "בדיקת מוצא השם Estain / Epstein / Erlich בארכיוני גליציה ופולין.",
+      "raw_lookup_fields": [
+        "לייבל אסטיין (פולין · דור 7)",
+        "האב הקדמון הקדום ביותר בענף גרינברג · אבי גולדי ארליך טופל",
+        "Leibel Estain Erlich Topel Poland Drohobych",
+        "האב הקדמון הקדום ביותר המתועד בצד סבא שמחה יוסף גרינברג — שבעה דורות מעל שניאור! בראש תרשים 3 ('Fraidel Leah's Mother's Side') מופיע לייבל אסטיין (Leibel Estain) כאביה של גולדי ארליך (שנישאה למשה אליהו הכהן טופל) וכאבי אחיה (אביו של הרשל/הארי טופל). קשר הדורות המלא: שניאור ← אפריים יהושע ← משה יצחק ← שמחה יוסף ← פריידל לאה לוסטיגמן ← מולי פייגה טופל ← גולדי ארליך ← לייבל אסטיין.",
+        "גרינברג",
+        "תרשים משפחת טופל–ארליך בכתב יד (תרשים 3, דצמבר 2026)",
+        "בדיקת מוצא השם Estain / Epstein / Erlich בארכיוני גליציה ופולין.",
+        "לייבל אסטיין (פולין · דור 7) Leibel Estain (Poland · Gen -7)",
+        "לייבל אסטיין (פולין · דור 7)",
+        "The earliest recorded ancestor on Grandfather Simcha Yosef Greenberg's side — seven generations above Shneur! At the top of Chart 3 ('Fraidel Leah's Mother's Side'), Leibel Estain is documented as father of Goldie Erlich (wife of Moshe Eliyahu HaCohen Topel) and of her brother (father of Hershel/Harry Topel). Full 7-gen chain: Shneur → Ephraim Yehoshua → Moshe Yitzchak → Simcha Yosef → Fraidel Leah Lustigman → Mollie Faiga Topel → Goldie Erlich → Leibel Estain.",
+        "The earliest recorded ancestor on Grandfather Simcha Yosef Greenberg's side — seven generations above Shneur! At the top of Chart 3 ('Fraidel Leah's Mother's Side'), Leibel Estain is documented as father of Goldie Erlich (wife of Moshe Eliyahu HaCohen Topel) and of her brother (father of Hershel/Harry Topel). Full 7-gen chain: Shneur → Ephraim Yehoshua → Moshe Yitzchak → Simcha Yosef → Fraidel Leah Lustigman → Mollie Faiga Topel → Goldie Erlich → Leibel Estain."
+      ]
     }
   ],
   "parents": {
@@ -4767,7 +5560,8 @@
       "ju"
     ],
     "mo": [
-      "sim"
+      "sim",
+      "dorisg"
     ],
     "is": [
       "ch",
@@ -5217,6 +6011,92 @@
     "richdalven": [
       "joe",
       "ruthnewton"
+    ],
+    "saraliblich": [
+      "sim",
+      "dorisg"
+    ],
+    "chayazim": [
+      "sim",
+      "dorisg"
+    ],
+    "sim": [
+      "ef",
+      "fraidellust"
+    ],
+    "mildeidel": [
+      "ef",
+      "fraidellust"
+    ],
+    "ef": [
+      "myg1",
+      "chayarochg"
+    ],
+    "chayatopel": [
+      "myg1"
+    ],
+    "yosefgarg": [
+      "myg1",
+      "chayarochg"
+    ],
+    "chanafogel": [
+      "myg1",
+      "chayarochg"
+    ],
+    "fradelelbaum": [
+      "myg1",
+      "chayarochg"
+    ],
+    "myg1": [
+      "efg0"
+    ],
+    "sarablum": [
+      "efg0"
+    ],
+    "mosheblum": [
+      "sarablum"
+    ],
+    "chayaetblum": [
+      "sarablum"
+    ],
+    "fraidellust": [
+      "yitzlust",
+      "mollietopel"
+    ],
+    "zalmanlust": [
+      "yitzlust",
+      "mollietopel"
+    ],
+    "chayahenya": [
+      "yitzlust",
+      "mollietopel"
+    ],
+    "goldielust": [
+      "yitzlust",
+      "mollietopel"
+    ],
+    "freidalieb": [
+      "yitzlust",
+      "mollietopel"
+    ],
+    "yitzlust": [
+      "lust0"
+    ],
+    "moshelust": [
+      "lust0"
+    ],
+    "eliezerlust": [
+      "lust0"
+    ],
+    "beryllust": [
+      "lust0"
+    ],
+    "mollietopel": [
+      "metopel",
+      "goldieerl"
+    ],
+    "goldieerl": [
+      "leibelest"
     ]
   },
   "possible_ties": [
@@ -6835,6 +7715,72 @@
         "https://www.jccparamus.org/"
       ],
       "previews": []
+    },
+    {
+      "id": "greenberg-yakov-rochel-blima-note",
+      "branch": "greenberg",
+      "profiles": [
+        "efg0",
+        "myg1",
+        "sarablum"
+      ],
+      "he": "הערת השוליים בראש תרשים 1 מעל משבצת '?' מעל אפרים גרינברג הקדום: 'Yakov & Rochel Blima or Roda Blima'. נשמרת כהשערת דור 7 קדומה ללא מיזוג עד לאימות ברישומי פולין.",
+      "en": "Top margin note on Chart 1 next to the '?' box above Ephraim Greenberg Sr.: 'Yakov & Rochel Blima or Roda Blima'. Preserved strictly as an unmerged Gen -7 lead pending Polish records.",
+      "confidence": "הערת שוליים בתרשים המשפחה · דור 7 אפשרי (ללא מיזוג)",
+      "left": [
+        "אפרים גרינברג הקדום",
+        "Ephraim Greenberg Sr.",
+        "efg0"
+      ],
+      "right": [
+        [
+          "יעקב ורחל בלימה / רודה בלימה?",
+          "Yakov & Rochel Blima / Roda Blima?",
+          null
+        ]
+      ],
+      "relationship": [
+        "דור קדום אפשרי מעל אפרים גרינברג",
+        "Possible earlier generation above Ephraim Sr."
+      ],
+      "sources": [],
+      "previews": [
+        "greenberg_chart1"
+      ]
+    },
+    {
+      "id": "erlich-drohobych-beziatusk-leads",
+      "branch": "greenberg",
+      "profiles": [
+        "leibelest",
+        "goldieerl",
+        "metopel",
+        "mollietopel",
+        "harrytopel"
+      ],
+      "he": "שולי תרשים 3 מציינים קרובים ויישובים נוספים בענף ארליך–טופל: בן הדוד Leibel Erlich בדרוהוביץ׳ (פולין), Yakov Erlich, Klieger, Mottel Friedman, ובת לבית טופל שנישאה לחזקאל לוי שוחט מ־Beziatusk (ביאליסטוק?) שבתם אסתר לוי נישאה לג׳ורג׳ קליינברג.",
+      "en": "Chart 3 notes collateral Erlich–Topel relatives & Polish towns: cousin Leibel Erlich in Drohobych (Poland), Yakov Erlich, Klieger, Mottel Friedman, and a Topel daughter married to Haskiel Levy Schochet from 'Beziatusk' (Białystok?) whose daughter Esther Levi married George Kleinberg.",
+      "confidence": "כיווני ארכיון בפולין (דרוהוביץ׳ · ביאליסטוק?)",
+      "left": [
+        "גולדי ארליך ומולי פייגה טופל",
+        "Goldie Erlich & Mollie Faiga Topel",
+        "goldieerl"
+      ],
+      "right": [
+        [
+          "לייבל ארליך (דרוהוביץ׳) · חזקאל לוי שוחט (Beziatusk)",
+          "Leibel Erlich (Drohobych) · Haskiel Levy Schochet (Beziatusk)",
+          null
+        ]
+      ],
+      "relationship": [
+        "קרובי ענף ארליך–טופל בפולין",
+        "Collateral Erlich–Topel relatives in Poland"
+      ],
+      "sources": [],
+      "previews": [
+        "topel_erlich_chart3"
+      ]
     }
   ],
   "historical_candidates": {
@@ -11280,6 +12226,129 @@
         "תיעוד קהילתי (JCC Paramus) + מועמדי Mount Hebron (לא ממוזגים)",
         "Community record (JCC Paramus) + Mount Hebron candidates (unmerged)"
       ]
+    },
+    {
+      "num": 48,
+      "profiles": [
+        "sim",
+        "dorisg",
+        "mo",
+        "ju",
+        "ef",
+        "fraidellust",
+        "mildeidel",
+        "marteidel",
+        "myg1",
+        "efg0",
+        "sarablum",
+        "mosheblum"
+      ],
+      "stop": 70,
+      "type": "עדות משפחתית + הצלבה",
+      "title": "פריצת דרך בענף גרינברג: 3 תרשימי משפחה מקוריים + הצלבה עצמאית עם מודעת הפטירה של ד״ר מילדרד איידלמן (2018) וספר יזכור Beth Tfiloh",
+      "englishTitle": "Greenberg Breakthrough: 3 Original Family Charts + Independent Corroboration via Dr. Mildred Eidelman Obituary (2018) & Beth Tfiloh Yizkor",
+      "he": "שלושה תרשימי שורשים מקוריים בכתב יד שנמסרו למשפחה (דצמבר 2026) פותחים לראשונה 5 דורות מלאים בצד סבא שמחה יוסף (סמואל) גרינברג ומאמתים את מוצאם מפולין (לצד הצלבה עצמאית ממקורות פומביים): (1) מודעת הפטירה של אחותו של שמחה יוסף, ד״ר מילדרד ג׳ איידלמן M.D. (24.12.1932 – 13.12.2018, סילבר ספרינג, מרילנד, Legacy.com), מאשרת במדויק את בעלה ד״ר מרטין איידלמן, ארבעת ילדיהם (Mark, Gary, Elissa, Faith) ו־10 נכדים — התאמה של 100% לתרשים 1! (2) ספר היזכור של קהילת Beth Tfiloh (issuu.com) מזכיר במשותף את Ephraim Greenberg, Frances Greenberg, Samuel Greenberg, Martin Eidelman ו־Mildred Eidelman. (3) התרשימים משלימים את שם נעוריה של סבתא דבורה (דוריס) רוזנטל (Rosenthal), את שם נעוריה של סבתא יהודית לבית כהן (Cohen, 7 ילדים עם משה יצחק גרינברג), ואת ענפי משה יצחק גרינברג (פולין), אפרים גרינברג הקדום, שרה בלומנקרנץ, חיה (אידה) טופל, יוסף גרינברג (ארגנטינה), ונספי השואה חנה פוגל ופראדל אלבוים ובנה חיים לייב אלבוים.",
+      "en": "Three original hand-drawn family charts shared by the Greenberg family (Dec 2026) unlock five full generations on Grandfather Simcha Yosef (Samuel) Greenberg's paternal & maternal lines from Poland, independently corroborated by public records: (1) The obituary of Samuel's sister, Dr. Mildred G. Eidelman, M.D. (24 Dec 1932 – 13 Dec 2018, Silver Spring, MD, Legacy.com), confirms late husband Dr. Martin Eidelman, children Mark, Gary, Elissa, and Faith, and 10 grandchildren — a 100% exact match to Chart 1. (2) Beth Tfiloh Congregation's Book of Remembrance (issuu.com) memorializes Ephraim Greenberg, Frances Greenberg, Samuel Greenberg, Martin Eidelman, and Mildred Eidelman together. (3) The charts supply Grandmother Doris (Dvora) Rosenthal's maiden name, Grandmother Yehudit Cohen's maiden name (7 children with Moshe Yitzchak), and map the Polish Greenberg–Blumenkrantz–Fogel–Elbaum branches.",
+      "sources": [],
+      "previews": [
+        "greenberg_chart1"
+      ],
+      "record": [
+        [
+          "Dr. Mildred G. Eidelman",
+          "24 Dec 1932 – 13 Dec 2018",
+          "Legacy.com · Silver Spring, MD · widow of Dr. Martin Eidelman; 4 children, 10 grandchildren"
+        ],
+        [
+          "Beth Tfiloh Yizkor",
+          "Book of Remembrance",
+          "Lists Ephraim & Frances Greenberg, Samuel Greenberg, Martin & Mildred Eidelman together"
+        ]
+      ],
+      "confidence31": [
+        "עדות משפחתית מפורטת + הצלבה עצמאית בפרסומים · חזק מאוד",
+        "Detailed family chart + independent obituary & Yizkor corroboration · strong"
+      ]
+    },
+    {
+      "num": 48,
+      "profiles": [
+        "fraidellust",
+        "yitzlust",
+        "mollietopel",
+        "lust0",
+        "zalmanlust",
+        "chayahenya",
+        "goldielust",
+        "freidalieb",
+        "moshelust",
+        "eliezerlust",
+        "beryllust"
+      ],
+      "stop": 67,
+      "type": "עדות משפחתית",
+      "title": "ענף לוסטיגמן הכהן (תרשים 2) — קובל, ביאלה פודלסקה, חיפה, קולורדו והברונקס",
+      "englishTitle": "Lustigman HaKohen Branch (Chart 2) — Kovel, Biala Podlaska, Haifa, Colorado & The Bronx",
+      "he": "תרשים 2 מתעד את צד אביה של פריידל לאה (פרנסיס) גרינברג: אביה יצחק לוסטיגמן הכהן (Yitzchok Lustigman HaKohen) ואמה מולי פייגה טופל (ארליך). אחיה של פריידל לאה חיו בקובל, פולין (זלמן לוסטיגמן; גולדי שבתה סוניה למדה ב־Juilliard School of Music) ובביאלה פודלסקה (חיה הניה ורפאל פרידמן), לצד פריידה ליבליך. חמשת אחיו של יצחק לוסטיגמן: הרשל (ישראל), בריל (ישראל — אבי שלמה מקולורדו וציפורה), אליעזר (חיפה), משה (ברונקס — יעד חיפוש מעולה למפקדי ארה״ב!) וחיה לוסטיגמן.",
+      "en": "Chart 2 documents Fraidel Leah (Frances) Greenberg's paternal family: Yitzchok Lustigman HaKohen and Mollie Faiga Topel (Erlich). Fraidel Leah's siblings lived in Kovel, Poland (Zalman Lustigman; Goldie whose daughter Sonia attended the Juilliard School of Music) and Biała Podlaska (Chaya Henya & Rafael Friedman), plus Freida Lieblich. Yitzchok's siblings spread to Israel (Hershel, Beryl — father of Shlomo in Colorado & Tzippora, Eliezer in Haifa) and the Bronx, NY (Moshe Lustigman — prime US census/vital lead).",
+      "sources": [],
+      "previews": [
+        "lustigman_chart2"
+      ],
+      "record": [
+        [
+          "Kovel & Biala Podlaska",
+          "Poland (historical)",
+          "Yitzchok Lustigman HaKohen, Zalman (Kovel), Chaya Henya Friedman (Biala Podlaska)"
+        ],
+        [
+          "Israel & Bronx NY",
+          "Migration",
+          "Eliezer (Haifa), Beryl & Hershel (Israel), Moshe Lustigman (Bronx)"
+        ]
+      ],
+      "confidence31": [
+        "תרשים משפחתי מקורי · בסיס לחיפוש JRI-Poland ומפקדי ארה״ב",
+        "Original family chart · roadmap for JRI-Poland & US census verification"
+      ]
+    },
+    {
+      "num": 48,
+      "profiles": [
+        "leibelest",
+        "goldieerl",
+        "metopel",
+        "mollietopel",
+        "fraidellust",
+        "harrytopel",
+        "chayatopel"
+      ],
+      "stop": 69,
+      "type": "עדות משפחתית",
+      "title": "7 דורות לאחור (תרשים 3) — לייבל אסטיין, גולדי ארליך (דרוהוביץ׳) ומשה אליהו הכהן טופל (1901)",
+      "englishTitle": "7 Generations Back (Chart 3) — Leibel Estain, Goldie Erlich (Drohobych) & Moshe Eliyahu HaCohen Topel (1901)",
+      "he": "תרשים 3 פותח את הקו העתיק ביותר בענף גרינברג (דור 7 מעל שניאור!): לייבל אסטיין (Leibel Estain) → בתו גולדי ארליך שנישאה למשה אליהו הכהן טופל (Moshe Eliyahu HaCohen Topel · Kohanim · 1901) → בתם מולי פייגה טופל שנישאה ליצחק לוסטיגמן הכהן → בתם פריידל לאה (פרנסיס) שנישאה לאפרים גרינברג. בנוסף חושף התרשים קשר משפחתי כפול: אחיה של גולדי ארליך היה אביו של הרשל (הארי) טופל — שנישא לאידה (חיה) גרינברג, אחותו של אפרים! בשולי התרשים נרשמו קרוב המשפחה לייבל ארליך מדרוהוביץ׳ (פולין/אוקראינה), השמות Yakov Erlich, Klieger, Mottel Friedman, ובת לבית טופל שנישאה לחזקאל לוי שוחט מ־Beziatusk (ביאליסטוק?).",
+      "en": "Chart 3 extends the Greenberg maternal lineage to Generation -7 above Shneur: Leibel Estain → Goldie Erlich m. Moshe Eliyahu HaCohen Topel (Kohanim, 1901) → Mollie Faiga Topel m. Yitzchok Lustigman HaKohen → Fraidel Leah m. Ephraim Greenberg. Also reveals a double kinship link: Goldie Erlich's brother was father of Hershel (Harry) Topel, who married Ephraim Greenberg's sister Ida (Chaya) Greenberg! Margin notes record cousin Leibel Erlich in Drohobych, Poland, plus Yakov Erlich, Klieger, Mottel Friedman, and a Topel daughter who married Haskiel Levy Schochet from 'Beziatusk' (Białystok?).",
+      "sources": [],
+      "previews": [
+        "topel_erlich_chart3"
+      ],
+      "record": [
+        [
+          "7-Gen Chain",
+          "Estain → Erlich → Topel",
+          "Leibel Estain → Goldie Erlich & Moshe Eliyahu HaCohen Topel (1901) → Mollie Faiga"
+        ],
+        [
+          "Polish Towns",
+          "Drohobych · Beziatusk",
+          "Cousin Leibel Erlich in Drohobych; Haskiel Levy Schochet from Beziatusk"
+        ]
+      ],
+      "confidence31": [
+        "תרשים משפחתי מקורי · ממתין להצלבה ב־Gesher Galicia / JRI-Poland",
+        "Original family chart · queued for Gesher Galicia / JRI-Poland corroboration"
+      ]
     }
   ],
   "locations": [
@@ -12477,6 +13546,123 @@
       "extra_fields": [
         0
       ]
+    },
+    {
+      "index": 67,
+      "longitude": 24.7144,
+      "latitude": 51.2157,
+      "name_he": "קובל, פולין ההיסטורית (אוקראינה) · משפחת לוסטיגמן הכהן",
+      "name_en": "Kovel, Historical Poland (Ukraine) · Lustigman HaKohen Family",
+      "date_label": "1905",
+      "people": [
+        "yitzlust",
+        "mollietopel",
+        "fraidellust",
+        "zalmanlust",
+        "goldielust",
+        "lust0"
+      ],
+      "note_he": "קובל (Koval/Kovel): עיירת מגוריהם של ענף לוסטיגמן — זלמן לוסטיגמן, גולדי (אם סוניה מ־Juilliard), ובני משפחת יצחק לוסטיגמן הכהן ומולי פייגה טופל (תרשים 2).",
+      "note_en": "Kovel (Koval, interwar Poland / today Ukraine): hometown of Zalman Lustigman, Goldie (mother of Juilliard alumna Sonia), and the family of Yitzchok Lustigman HaKohen & Mollie Faiga Topel (Chart 2).",
+      "extra_fields": [
+        1
+      ]
+    },
+    {
+      "index": 68,
+      "longitude": 23.1165,
+      "latitude": 52.0324,
+      "name_he": "ביאלה פודלסקה, פולין · חיה הניה לוסטיגמן ורפאל פרידמן",
+      "name_en": "Biała Podlaska, Poland · Chaya Henya Lustigman & Rafael Friedman",
+      "date_label": "1910",
+      "people": [
+        "chayahenya",
+        "yitzlust",
+        "fraidellust"
+      ],
+      "note_he": "ביאלה פודלסקה (Biala Podlaska, מזרח פולין): עיר מגוריהם של חיה הניה לבית לוסטיגמן (אחות פריידל לאה גרינברג) ובעלה רפאל פרידמן (תרשים 2).",
+      "note_en": "Biała Podlaska, eastern Poland: home of Chaya Henya née Lustigman (sister of Fraidel Leah Greenberg) and husband Rafael Friedman (Chart 2).",
+      "extra_fields": [
+        1
+      ]
+    },
+    {
+      "index": 69,
+      "longitude": 23.5056,
+      "latitude": 49.35,
+      "name_he": "דרוהוביץ׳, פולין ההיסטורית · ענף ארליך–אסטיין (7 דורות!)",
+      "name_en": "Drohobych, Historical Poland · Erlich–Estain Family (7 Gens!)",
+      "date_label": "1901",
+      "people": [
+        "leibelest",
+        "goldieerl",
+        "metopel",
+        "mollietopel"
+      ],
+      "note_he": "דרוהוביץ׳ (Drohobich, גליציה/פולין ההיסטורית): מתועדת בתרשים 3 כעיר של בן הדוד לייבל ארליך בענף אסטיין–ארליך–טופל הכהן (7 דורות מעל שניאור!).",
+      "note_en": "Drohobych (historical Galicia/Poland, now Ukraine): cited on Chart 3 as home of cousin Leibel Erlich on the Estain–Erlich–Topel HaCohen maternal line (7 generations above Shneur!).",
+      "extra_fields": [
+        1
+      ]
+    },
+    {
+      "index": 70,
+      "longitude": -77.0261,
+      "latitude": 38.9907,
+      "name_he": "סילבר ספרינג, מרילנד · ד״ר מילדרד וד״ר מרטין איידלמן (1932–2018)",
+      "name_en": "Silver Spring, Maryland · Dr. Mildred & Dr. Martin Eidelman (1932–2018)",
+      "date_label": "1932",
+      "people": [
+        "mildeidel",
+        "marteidel",
+        "sim",
+        "ef",
+        "fraidellust"
+      ],
+      "note_he": "סילבר ספרינג, מרילנד: ביתה של ד״ר מילדרד (מולי פייגה) גרינברג איידלמן (24.12.1932 – 13.12.2018, רופאה ואחותו של שמחה יוסף גרינברג) ובעלה ד״ר מרטין איידלמן (מודעת פטירה Legacy.com 2018 וספר יזכור Beth Tfiloh).",
+      "note_en": "Silver Spring, Maryland: home of Dr. Mildred (Mollie Faiga) Greenberg Eidelman, M.D. (24 Dec 1932 – 13 Dec 2018, sister of Simcha Yosef Greenberg) and husband Dr. Martin Eidelman (2018 obituary & Beth Tfiloh Yizkor).",
+      "extra_fields": [
+        0
+      ]
+    },
+    {
+      "index": 71,
+      "longitude": -58.3816,
+      "latitude": -34.6037,
+      "name_he": "בואנוס איירס, ארגנטינה · יוסף גרינברג (אחי אפרים)",
+      "name_en": "Buenos Aires, Argentina · Yosef Greenberg (Brother of Ephraim)",
+      "date_label": "1925",
+      "people": [
+        "yosefgarg",
+        "ef",
+        "myg1",
+        "efg0"
+      ],
+      "note_he": "ארגנטינה: יעד ההגירה של יוסף גרינברג (בנו של משה יצחק גרינברג מפולין ואחיו של אפרים גרינברג), אבי שני ילדים שאחד מהם רב (תרשים 1).",
+      "note_en": "Argentina: destination of Yosef Greenberg (son of Moshe Yitzchak Greenberg of Poland and brother of Ephraim Greenberg), father of two including a Rabbi (Chart 1).",
+      "extra_fields": [
+        1
+      ]
+    },
+    {
+      "index": 72,
+      "longitude": 34.9896,
+      "latitude": 32.794,
+      "name_he": "חיפה וירושלים (מאה שערים) · ענפי לוסטיגמן ובלומנקרנץ",
+      "name_en": "Haifa & Jerusalem (Meah Shearim) · Lustigman & Blumenkrantz Branches",
+      "date_label": "1935",
+      "people": [
+        "eliezerlust",
+        "beryllust",
+        "mosheblum",
+        "sarablum",
+        "yitzlust"
+      ],
+      "note_he": "ישראל: אליעזר לוסטיגמן עלה לחיפה (לצד אחיו בריל והרשל בישראל), ובני ענף שרה ומשה בלומנקרנץ (אשר ורבקה בלומנקרנץ במאה שערים, וחיים ולוול בבני ברק) התיישבו בירושלים ובבני ברק.",
+      "note_en": "Israel: Eliezer Lustigman settled in Haifa (alongside brothers Beryl and Hershel in Israel), while descendants of Sara & Moshe Blumenkrantz settled in Meah Shearim, Jerusalem (Usher & Rivka) and Bnei Brak (Chaim Velvel).",
+      "extra_fields": [
+        1
+      ]
     }
   ],
   "timeline": [
@@ -12509,6 +13695,16 @@
       "description_en": "לזוג נולדו ארבעה בנים ושבע בנות."
     },
     {
+      "profile_or_view": "p-efg0",
+      "date_he": "1870?",
+      "date_en": "1870?",
+      "title_he": "שורשי ענף גרינברג–אסטיין בפולין (7 דורות לאחור)",
+      "title_en": "Polish Roots of Greenberg–Estain–Lustigman (7 Generations Back)",
+      "description_he": "שלושת תרשימי המשפחה מתעדים את הדורות הקדומים בפולין: אפרים גרינברג הקדום, לייבל אסטיין (דור 7!), ואב משפחת לוסטיגמן מקובל וביאלה פודלסקה.",
+      "description_en": "Three hand-drawn family charts trace the earliest Polish generations: Ephraim Greenberg Sr., Leibel Estain (Gen -7!), and the Lustigman patriarch of Kovel & Biala Podlaska.",
+      "original_insert_before": "1876"
+    },
+    {
       "profile_or_view": "p-bsenter",
       "date_he": "1885",
       "date_en": "1885",
@@ -12537,6 +13733,16 @@
       "description_he": "תאריך לפי בקשת ההתאזרחות המקורית: 15 באוקטובר 1891.",
       "description_en": "Original naturalization petition: 15 October 1891.",
       "original_insert_before": "1903"
+    },
+    {
+      "profile_or_view": "p-metopel",
+      "date_he": "1901",
+      "date_en": "1901",
+      "title_he": "משה אליהו הכהן טופל וגולדי ארליך (כהנים · 1901)",
+      "title_en": "Moshe Eliyahu HaCohen Topel & Goldie Erlich (Kohanim · 1901)",
+      "description_he": "תרשים 3 מתעד את משה אליהו הכהן טופל וגולדי לבית ארליך (בת לייבל אסטיין, ענף דרוהוביץ׳), הוריה של מולי פייגה לוסטיגמן.",
+      "description_en": "Chart 3 documents Moshe Eliyahu HaCohen Topel & Goldie Erlich (daughter of Leibel Estain, Drohobych branch), parents of Mollie Faiga Lustigman.",
+      "original_insert_before": "1902"
     },
     {
       "profile_or_view": "p-frein",
@@ -12766,6 +13972,16 @@
       "original_insert_before": "1933"
     },
     {
+      "profile_or_view": "p-mildeidel",
+      "date_he": "1932",
+      "date_en": "1932",
+      "title_he": "לידת ד״ר מילדרד (מולי פייגה) גרינברג איידלמן",
+      "title_en": "Birth of Dr. Mildred (Mollie Faiga) Greenberg Eidelman",
+      "description_he": "ב־24 בדצמבר 1932 נולדה ד״ר מילדרד גרינברג איידלמן (אחותו של שמחה יוסף גרינברג ובתם של אפרים ופריידל לאה לוסטיגמן), לימים רופאה בסילבר ספרינג, מרילנד (נפטרה 13.12.2018).",
+      "description_en": "On 24 Dec 1932 Dr. Mildred Greenberg Eidelman (sister of Simcha Yosef Greenberg, daughter of Ephraim & Fraidel Leah Lustigman) was born; physician in Silver Spring, MD (d. 13 Dec 2018).",
+      "original_insert_before": "1933"
+    },
+    {
       "profile_or_view": "p-c3",
       "date_he": "1933",
       "date_en": "1933",
@@ -12824,6 +14040,16 @@
       "description_he": "ברנרד, פלורה ואוולין רשומים יחד בסיגייט, ברוקלין; המפקד מאמת את הקשר המשפחתי.",
       "description_en": "Bernard, Flora and Evelyn recorded together in Sea Gate, Brooklyn; the census confirms parentage.",
       "original_insert_before": "25.03.1944"
+    },
+    {
+      "profile_or_view": "p-chanafogel",
+      "date_he": "1941",
+      "date_en": "1941",
+      "title_he": "לזכר נספי ענף גרינברג בשואה בפולין",
+      "title_en": "In Memory of Greenberg Branch Holocaust Victims in Poland",
+      "description_he": "לפי תרשים 1 נספו בשואה אחיותיו של אפרים גרינברג: חנה פוגל, פראדל אלבוים (פרידמן) ובנה חיים לייב אלבוים. יהי זכרם ברוך.",
+      "description_en": "Per Chart 1, Ephraim Greenberg's sisters Chana Fogel and Fradel Elbaum (Friedman) and her son Chaim Leib Elbaum perished in the Holocaust in Poland.",
+      "original_insert_before": "1943"
     },
     {
       "profile_or_view": "p-et",
@@ -13944,6 +15170,84 @@
         "https://1950census.archives.gov/search/?county=Kings&ed=24-3329&name=Rein&page=1&state=NY"
       ],
       "preview_path": "research/document-previews/max_rein1950.webp"
+    },
+    {
+      "id": "greenberg_chart1",
+      "w": 1600,
+      "h": 600,
+      "profiles": [
+        "sim",
+        "dorisg",
+        "mo",
+        "ju",
+        "ef",
+        "fraidellust",
+        "mildeidel",
+        "myg1",
+        "chayarochg",
+        "efg0",
+        "sarablum",
+        "mosheblum",
+        "chayatopel",
+        "yosefgarg",
+        "chanafogel",
+        "fradelelbaum"
+      ],
+      "he": "תרשים משפחה מקורי בכתב יד (1/3) — ענפי גרינברג ובלומנקרנץ מפולין",
+      "en": "Original Hand-Drawn Family Chart (1/3) — Greenberg & Blumenkrantz Branches from Poland",
+      "metahe": "נמסר למשפחה בדצמבר 2026: אפרים גרינברג הקדום → משה יצחק ושרה בלומנקרנץ → אפרים (דוד) ופריידל לאה לוסטיגמן → שמחה יוסף (דבורה רוזנטל) ומילדרד (מרטין איידלמן) → משה יצחק ויהודית כהן (7 ילדים).",
+      "metaen": "Family chart shared Dec 2026: Ephraim Greenberg Sr. → Moshe Yitzchak & Sara Blumenkrantz → Ephraim (David) & Fraidel Leah Lustigman → Simcha Yosef (Doris Rosenthal) & Mildred (Martin Eidelman) → Moshe Yitzchak & Yehudit Cohen (7 children).",
+      "url": "",
+      "matches": [],
+      "preview_path": "research/document-previews/greenberg_chart1.webp"
+    },
+    {
+      "id": "lustigman_chart2",
+      "w": 1400,
+      "h": 1200,
+      "profiles": [
+        "fraidellust",
+        "yitzlust",
+        "mollietopel",
+        "lust0",
+        "zalmanlust",
+        "chayahenya",
+        "goldielust",
+        "freidalieb",
+        "moshelust",
+        "eliezerlust",
+        "beryllust",
+        "sim",
+        "mildeidel"
+      ],
+      "he": "תרשים משפחה מקורי בכתב יד (2/3) — ענף לוסטיגמן (קובל, ביאלה פודלסקה, חיפה והברונקס)",
+      "en": "Original Hand-Drawn Family Chart (2/3) — Lustigman Branch (Kovel, Biala Podlaska, Haifa & Bronx)",
+      "metahe": "צד אביה של פריידל לאה: אב משפחת לוסטיגמן → יצחק לוסטיגמן הכהן ומולי פייגה טופל + אחיו הרשל, בריל, אליעזר (חיפה), משה (ברונקס) וחיה → פריידל לאה (פרנסיס), זלמן (קובל), חיה הניה פרידמן (ביאלה פודלסקה), גולדי ופריידה ליבליך.",
+      "metaen": "Fraidel Leah's father's side: Lustigman patriarch → Yitzchok Lustigman HaKohen & Mollie Faiga Topel + siblings Hershel, Beryl, Eliezer (Haifa), Moshe (Bronx) & Chaya → Fraidel Leah, Zalman (Kovel), Chaya Henya Friedman (Biala Podlaska), Goldie & Freida Lieblich.",
+      "url": "",
+      "matches": [],
+      "preview_path": "research/document-previews/lustigman_chart2.webp"
+    },
+    {
+      "id": "topel_erlich_chart3",
+      "w": 1400,
+      "h": 1146,
+      "profiles": [
+        "leibelest",
+        "goldieerl",
+        "metopel",
+        "mollietopel",
+        "fraidellust",
+        "harrytopel",
+        "chayatopel"
+      ],
+      "he": "תרשים משפחה מקורי בכתב יד (3/3) — ענפי אסטיין, ארליך וטופל הכהן (דרוהוביץ׳, פולין · 7 דורות!)",
+      "en": "Original Hand-Drawn Family Chart (3/3) — Estain, Erlich & Topel HaCohen (Drohobych, Poland · 7 Gens!)",
+      "metahe": "צד אמה של פריידל לאה: לייבל אסטיין (דור 7!) → גולדי ארליך ומשה אליהו הכהן טופל (1901, כהנים) + אחיה (אבי הרשל/הארי טופל שנישא לאידה גרינברג) → מולי פייגה טופל לוסטיגמן; וכן אזכור לייבל ארליך מדרוהוביץ׳.",
+      "metaen": "Fraidel Leah's mother's side: Leibel Estain (Gen -7!) → Goldie Erlich & Moshe Eliyahu HaCohen Topel (1901, Kohanim) + brother (father of Hershel/Harry Topel who married Ida Greenberg) → Mollie Faiga Topel Lustigman; plus Leibel Erlich in Drohobych, Poland.",
+      "url": "",
+      "matches": [],
+      "preview_path": "research/document-previews/topel_erlich_chart3.webp"
     }
   ],
   "portrait_references": {
@@ -14236,6 +15540,86 @@
         "mendi": true,
         "sourceLabelHe": "עבודת השורשים של מענדי, עמ׳ 41",
         "sourceLabelEn": "Mendi’s family roots project, p. 41"
+      }
+    ],
+    "b9": [
+      {
+        "image": "gp36b9",
+        "he": "חסי · תמונה מאלבום המשפחה בגוגל תמונות",
+        "en": "חסי · photo from the family Google Photos album",
+        "source": "./assets/img/6663a312466d.webp",
+        "sourceLabelHe": "תמונה משפחתית",
+        "sourceLabelEn": "Family photo"
+      }
+    ],
+    "n9x0": [
+      {
+        "image": "gp36n9x0",
+        "he": "אלי · תמונה מאלבום המשפחה בגוגל תמונות",
+        "en": "אלי · photo from the family Google Photos album",
+        "source": "./assets/img/84a672091954.webp",
+        "sourceLabelHe": "תמונה משפחתית",
+        "sourceLabelEn": "Family photo"
+      }
+    ],
+    "n0x2": [
+      {
+        "image": "gp36n0x2",
+        "he": "שמולי · תמונה מאלבום המשפחה בגוגל תמונות",
+        "en": "שמולי · photo from the family Google Photos album",
+        "source": "./assets/img/4eec8f59c232.webp",
+        "sourceLabelHe": "תמונה משפחתית",
+        "sourceLabelEn": "Family photo"
+      }
+    ],
+    "n0x3": [
+      {
+        "image": "gp36n0x3",
+        "he": "עטי · תמונה מאלבום המשפחה בגוגל תמונות",
+        "en": "עטי · photo from the family Google Photos album",
+        "source": "./assets/img/b929d60b9822.webp",
+        "sourceLabelHe": "תמונה משפחתית",
+        "sourceLabelEn": "Family photo"
+      }
+    ],
+    "n0x4": [
+      {
+        "image": "gp36n0x4",
+        "he": "מוישי · תמונה מאלבום המשפחה בגוגל תמונות",
+        "en": "מוישי · photo from the family Google Photos album",
+        "source": "./assets/img/28341bd070f8.webp",
+        "sourceLabelHe": "תמונה משפחתית",
+        "sourceLabelEn": "Family photo"
+      }
+    ],
+    "n0x7": [
+      {
+        "image": "gp36n0x7",
+        "he": "שירה · תמונה מאלבום המשפחה בגוגל תמונות",
+        "en": "שירה · photo from the family Google Photos album",
+        "source": "./assets/img/b4016196a8a2.webp",
+        "sourceLabelHe": "תמונה משפחתית",
+        "sourceLabelEn": "Family photo"
+      }
+    ],
+    "n3x5": [
+      {
+        "image": "gp36n3x5",
+        "he": "שניאור קעניג · תמונה מאלבום המשפחה בגוגל תמונות",
+        "en": "שניאור קעניג · photo from the family Google Photos album",
+        "source": "./assets/img/bfbf60e00a76.webp",
+        "sourceLabelHe": "תמונה משפחתית",
+        "sourceLabelEn": "Family photo"
+      }
+    ],
+    "n5x0": [
+      {
+        "image": "gp36n5x0",
+        "he": "גאיה · תמונה מאלבום המשפחה בגוגל תמונות",
+        "en": "גאיה · photo from the family Google Photos album",
+        "source": "./assets/img/235e1e54d744.webp",
+        "sourceLabelHe": "תמונה משפחתית",
+        "sourceLabelEn": "Family photo"
       }
     ]
   },

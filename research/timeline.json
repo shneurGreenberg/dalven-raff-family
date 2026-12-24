@@ -28,6 +28,16 @@
     "description_en": "לזוג נולדו ארבעה בנים ושבע בנות."
   },
   {
+    "profile_or_view": "p-efg0",
+    "date_he": "1870?",
+    "date_en": "1870?",
+    "title_he": "שורשי ענף גרינברג–אסטיין בפולין (7 דורות לאחור)",
+    "title_en": "Polish Roots of Greenberg–Estain–Lustigman (7 Generations Back)",
+    "description_he": "שלושת תרשימי המשפחה מתעדים את הדורות הקדומים בפולין: אפרים גרינברג הקדום, לייבל אסטיין (דור 7!), ואב משפחת לוסטיגמן מקובל וביאלה פודלסקה.",
+    "description_en": "Three hand-drawn family charts trace the earliest Polish generations: Ephraim Greenberg Sr., Leibel Estain (Gen -7!), and the Lustigman patriarch of Kovel & Biala Podlaska.",
+    "original_insert_before": "1876"
+  },
+  {
     "profile_or_view": "p-bsenter",
     "date_he": "1885",
     "date_en": "1885",
@@ -56,6 +66,16 @@
     "description_he": "תאריך לפי בקשת ההתאזרחות המקורית: 15 באוקטובר 1891.",
     "description_en": "Original naturalization petition: 15 October 1891.",
     "original_insert_before": "1903"
+  },
+  {
+    "profile_or_view": "p-metopel",
+    "date_he": "1901",
+    "date_en": "1901",
+    "title_he": "משה אליהו הכהן טופל וגולדי ארליך (כהנים · 1901)",
+    "title_en": "Moshe Eliyahu HaCohen Topel & Goldie Erlich (Kohanim · 1901)",
+    "description_he": "תרשים 3 מתעד את משה אליהו הכהן טופל וגולדי לבית ארליך (בת לייבל אסטיין, ענף דרוהוביץ׳), הוריה של מולי פייגה לוסטיגמן.",
+    "description_en": "Chart 3 documents Moshe Eliyahu HaCohen Topel & Goldie Erlich (daughter of Leibel Estain, Drohobych branch), parents of Mollie Faiga Lustigman.",
+    "original_insert_before": "1902"
   },
   {
     "profile_or_view": "p-frein",
@@ -285,6 +305,16 @@
     "original_insert_before": "1933"
   },
   {
+    "profile_or_view": "p-mildeidel",
+    "date_he": "1932",
+    "date_en": "1932",
+    "title_he": "לידת ד״ר מילדרד (מולי פייגה) גרינברג איידלמן",
+    "title_en": "Birth of Dr. Mildred (Mollie Faiga) Greenberg Eidelman",
+    "description_he": "ב־24 בדצמבר 1932 נולדה ד״ר מילדרד גרינברג איידלמן (אחותו של שמחה יוסף גרינברג ובתם של אפרים ופריידל לאה לוסטיגמן), לימים רופאה בסילבר ספרינג, מרילנד (נפטרה 13.12.2018).",
+    "description_en": "On 24 Dec 1932 Dr. Mildred Greenberg Eidelman (sister of Simcha Yosef Greenberg, daughter of Ephraim & Fraidel Leah Lustigman) was born; physician in Silver Spring, MD (d. 13 Dec 2018).",
+    "original_insert_before": "1933"
+  },
+  {
     "profile_or_view": "p-c3",
     "date_he": "1933",
     "date_en": "1933",
@@ -343,6 +373,16 @@
     "description_he": "ברנרד, פלורה ואוולין רשומים יחד בסיגייט, ברוקלין; המפקד מאמת את הקשר המשפחתי.",
     "description_en": "Bernard, Flora and Evelyn recorded together in Sea Gate, Brooklyn; the census confirms parentage.",
     "original_insert_before": "25.03.1944"
+  },
+  {
+    "profile_or_view": "p-chanafogel",
+    "date_he": "1941",
+    "date_en": "1941",
+    "title_he": "לזכר נספי ענף גרינברג בשואה בפולין",
+    "title_en": "In Memory of Greenberg Branch Holocaust Victims in Poland",
+    "description_he": "לפי תרשים 1 נספו בשואה אחיותיו של אפרים גרינברג: חנה פוגל, פראדל אלבוים (פרידמן) ובנה חיים לייב אלבוים. יהי זכרם ברוך.",
+    "description_en": "Per Chart 1, Ephraim Greenberg's sisters Chana Fogel and Fradel Elbaum (Friedman) and her son Chaim Leib Elbaum perished in the Holocaust in Poland.",
+    "original_insert_before": "1943"
   },
   {
     "profile_or_view": "p-et",

@@ -289,5 +289,85 @@
       "sourceLabelHe": "עבודת השורשים של מענדי, עמ׳ 41",
       "sourceLabelEn": "Mendi’s family roots project, p. 41"
     }
+  ],
+  "b9": [
+    {
+      "image": "gp36b9",
+      "he": "חסי · תמונה מאלבום המשפחה בגוגל תמונות",
+      "en": "חסי · photo from the family Google Photos album",
+      "source": "./assets/img/6663a312466d.webp",
+      "sourceLabelHe": "תמונה משפחתית",
+      "sourceLabelEn": "Family photo"
+    }
+  ],
+  "n9x0": [
+    {
+      "image": "gp36n9x0",
+      "he": "אלי · תמונה מאלבום המשפחה בגוגל תמונות",
+      "en": "אלי · photo from the family Google Photos album",
+      "source": "./assets/img/84a672091954.webp",
+      "sourceLabelHe": "תמונה משפחתית",
+      "sourceLabelEn": "Family photo"
+    }
+  ],
+  "n0x2": [
+    {
+      "image": "gp36n0x2",
+      "he": "שמולי · תמונה מאלבום המשפחה בגוגל תמונות",
+      "en": "שמולי · photo from the family Google Photos album",
+      "source": "./assets/img/4eec8f59c232.webp",
+      "sourceLabelHe": "תמונה משפחתית",
+      "sourceLabelEn": "Family photo"
+    }
+  ],
+  "n0x3": [
+    {
+      "image": "gp36n0x3",
+      "he": "עטי · תמונה מאלבום המשפחה בגוגל תמונות",
+      "en": "עטי · photo from the family Google Photos album",
+      "source": "./assets/img/b929d60b9822.webp",
+      "sourceLabelHe": "תמונה משפחתית",
+      "sourceLabelEn": "Family photo"
+    }
+  ],
+  "n0x4": [
+    {
+      "image": "gp36n0x4",
+      "he": "מוישי · תמונה מאלבום המשפחה בגוגל תמונות",
+      "en": "מוישי · photo from the family Google Photos album",
+      "source": "./assets/img/28341bd070f8.webp",
+      "sourceLabelHe": "תמונה משפחתית",
+      "sourceLabelEn": "Family photo"
+    }
+  ],
+  "n0x7": [
+    {
+      "image": "gp36n0x7",
+      "he": "שירה · תמונה מאלבום המשפחה בגוגל תמונות",
+      "en": "שירה · photo from the family Google Photos album",
+      "source": "./assets/img/b4016196a8a2.webp",
+      "sourceLabelHe": "תמונה משפחתית",
+      "sourceLabelEn": "Family photo"
+    }
+  ],
+  "n3x5": [
+    {
+      "image": "gp36n3x5",
+      "he": "שניאור קעניג · תמונה מאלבום המשפחה בגוגל תמונות",
+      "en": "שניאור קעניג · photo from the family Google Photos album",
+      "source": "./assets/img/bfbf60e00a76.webp",
+      "sourceLabelHe": "תמונה משפחתית",
+      "sourceLabelEn": "Family photo"
+    }
+  ],
+  "n5x0": [
+    {
+      "image": "gp36n5x0",
+      "he": "גאיה · תמונה מאלבום המשפחה בגוגל תמונות",
+      "en": "גאיה · photo from the family Google Photos album",
+      "source": "./assets/img/235e1e54d744.webp",
+      "sourceLabelHe": "תמונה משפחתית",
+      "sourceLabelEn": "Family photo"
+    }
   ]
 }

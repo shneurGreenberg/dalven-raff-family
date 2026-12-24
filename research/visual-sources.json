@@ -833,5 +833,83 @@
       "https://1950census.archives.gov/search/?county=Kings&ed=24-3329&name=Rein&page=1&state=NY"
     ],
     "preview_path": "research/document-previews/max_rein1950.webp"
+  },
+  {
+    "id": "greenberg_chart1",
+    "w": 1600,
+    "h": 600,
+    "profiles": [
+      "sim",
+      "dorisg",
+      "mo",
+      "ju",
+      "ef",
+      "fraidellust",
+      "mildeidel",
+      "myg1",
+      "chayarochg",
+      "efg0",
+      "sarablum",
+      "mosheblum",
+      "chayatopel",
+      "yosefgarg",
+      "chanafogel",
+      "fradelelbaum"
+    ],
+    "he": "תרשים משפחה מקורי בכתב יד (1/3) — ענפי גרינברג ובלומנקרנץ מפולין",
+    "en": "Original Hand-Drawn Family Chart (1/3) — Greenberg & Blumenkrantz Branches from Poland",
+    "metahe": "נמסר למשפחה בדצמבר 2026: אפרים גרינברג הקדום → משה יצחק ושרה בלומנקרנץ → אפרים (דוד) ופריידל לאה לוסטיגמן → שמחה יוסף (דבורה רוזנטל) ומילדרד (מרטין איידלמן) → משה יצחק ויהודית כהן (7 ילדים).",
+    "metaen": "Family chart shared Dec 2026: Ephraim Greenberg Sr. → Moshe Yitzchak & Sara Blumenkrantz → Ephraim (David) & Fraidel Leah Lustigman → Simcha Yosef (Doris Rosenthal) & Mildred (Martin Eidelman) → Moshe Yitzchak & Yehudit Cohen (7 children).",
+    "url": "",
+    "matches": [],
+    "preview_path": "research/document-previews/greenberg_chart1.webp"
+  },
+  {
+    "id": "lustigman_chart2",
+    "w": 1400,
+    "h": 1200,
+    "profiles": [
+      "fraidellust",
+      "yitzlust",
+      "mollietopel",
+      "lust0",
+      "zalmanlust",
+      "chayahenya",
+      "goldielust",
+      "freidalieb",
+      "moshelust",
+      "eliezerlust",
+      "beryllust",
+      "sim",
+      "mildeidel"
+    ],
+    "he": "תרשים משפחה מקורי בכתב יד (2/3) — ענף לוסטיגמן (קובל, ביאלה פודלסקה, חיפה והברונקס)",
+    "en": "Original Hand-Drawn Family Chart (2/3) — Lustigman Branch (Kovel, Biala Podlaska, Haifa & Bronx)",
+    "metahe": "צד אביה של פריידל לאה: אב משפחת לוסטיגמן → יצחק לוסטיגמן הכהן ומולי פייגה טופל + אחיו הרשל, בריל, אליעזר (חיפה), משה (ברונקס) וחיה → פריידל לאה (פרנסיס), זלמן (קובל), חיה הניה פרידמן (ביאלה פודלסקה), גולדי ופריידה ליבליך.",
+    "metaen": "Fraidel Leah's father's side: Lustigman patriarch → Yitzchok Lustigman HaKohen & Mollie Faiga Topel + siblings Hershel, Beryl, Eliezer (Haifa), Moshe (Bronx) & Chaya → Fraidel Leah, Zalman (Kovel), Chaya Henya Friedman (Biala Podlaska), Goldie & Freida Lieblich.",
+    "url": "",
+    "matches": [],
+    "preview_path": "research/document-previews/lustigman_chart2.webp"
+  },
+  {
+    "id": "topel_erlich_chart3",
+    "w": 1400,
+    "h": 1146,
+    "profiles": [
+      "leibelest",
+      "goldieerl",
+      "metopel",
+      "mollietopel",
+      "fraidellust",
+      "harrytopel",
+      "chayatopel"
+    ],
+    "he": "תרשים משפחה מקורי בכתב יד (3/3) — ענפי אסטיין, ארליך וטופל הכהן (דרוהוביץ׳, פולין · 7 דורות!)",
+    "en": "Original Hand-Drawn Family Chart (3/3) — Estain, Erlich & Topel HaCohen (Drohobych, Poland · 7 Gens!)",
+    "metahe": "צד אמה של פריידל לאה: לייבל אסטיין (דור 7!) → גולדי ארליך ומשה אליהו הכהן טופל (1901, כהנים) + אחיה (אבי הרשל/הארי טופל שנישא לאידה גרינברג) → מולי פייגה טופל לוסטיגמן; וכן אזכור לייבל ארליך מדרוהוביץ׳.",
+    "metaen": "Fraidel Leah's mother's side: Leibel Estain (Gen -7!) → Goldie Erlich & Moshe Eliyahu HaCohen Topel (1901, Kohanim) + brother (father of Hershel/Harry Topel who married Ida Greenberg) → Mollie Faiga Topel Lustigman; plus Leibel Erlich in Drohobych, Poland.",
+    "url": "",
+    "matches": [],
+    "preview_path": "research/document-previews/topel_erlich_chart3.webp"
   }
 ]

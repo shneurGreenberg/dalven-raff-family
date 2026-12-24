@@ -1,3 +1,12 @@
+## v39 (2026-12-24) — 5 New Generations on Simcha Yosef (Samuel) Greenberg's Side (3 Original Hand-Drawn Charts + Independent Obituary/Yizkor Corroboration, Gen −7!) + Full Merge of v38 Google Photos Portraits
+- **Date / agent / base SHA:** 2026-12-24 · Antigravity · merged cleanly onto `origin/main` `ac91e59` (preserving all 14 Google Photos portraits in both `index.html` and `site-source/worker/index.js`).
+- **3 Original Hand-Drawn Family Charts Transcribed & Embedded (`visualAssets32` 42 → 45):**
+  - `greenberg_chart1.webp` (`1600×600`): Greenberg & Blumenkrantz from Poland (`Ephraim Greenberg Sr. → Moshe Yitzchak & Sara Blumenkrantz → Ephraim (David) & Fraidel Leah Lustigman → Simcha Yosef/Samuel m. Doris/Dvora Rosenthal & Mildred m. Martin Eidelman → Moshe Yitzchak m. Yehudit Cohen (7), Sara/Sheva Liblich (2), Chaya Rochel Zimmerman (6)`).
+  - `lustigman_chart2.webp` (`1400×1200`): Lustigman HaKohen (Kovel, Biała Podlaska, Haifa, Israel, Colorado, The Bronx).
+  - `topel_erlich_chart3.webp` (`1400×1146`): Estain → Erlich → Topel HaCohen (`1901`, Kohanim; Drohobych, Poland — reaching **Generation −7 `Leibel Estain`** and revealing the double kinship via `Hershel/Harry Topel m. Ida/Chaya Greenberg`).
+- **Independent Corroboration:** Dr. Mildred G. Eidelman, M.D. obituary (`Dec 24, 1932 – Dec 13, 2018`, Silver Spring, MD, *Legacy.com*) & Beth Tfiloh Congregation Book of Remembrance (`Ephraim & Frances Greenberg`, `Samuel Greenberg`, `Martin & Mildred Eidelman`).
+- **Counts:** **221 profiles (+30)** | **145 parent links (+24, reaching Gen −7!)** | **144 journal records (+3)** | **69 timeline events (+4)** | **73 map stops (+6; 62 core stops)** | **45 document previews (+3)** | **47 research ties (+2)** | **53 profile portraits (incl. all 14 from v38)**.
+
 ## v38 (2026-12-24) — 14 family portraits from Google Photos (39 → 53 of 191 profiles)
 - **Date / agent / base SHA:** 2026-12-24 · Grok Bot · base SHA `ee534b1` (v37), at Shneur's request.
 - **Added portraits:** `s` שניאור, `b9` חסי, `n9x0` אלי, `f` אפריים, `a` פריידל, `n0x2` שמולי, `n0x3` עטי, `n0x4` מוישי, `n0x7` שירה, `tzvi` צבי, `kal` קלמן, `haya` חיהלה, `n3x5` שניאור קעניג, `n5x0` גאיה. Square head-and-shoulders crops, WebP (208–400 px, 7–35 KB each) in `assets/img/`.

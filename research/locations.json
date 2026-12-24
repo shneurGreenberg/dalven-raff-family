@@ -1193,5 +1193,122 @@
     "extra_fields": [
       0
     ]
+  },
+  {
+    "index": 67,
+    "longitude": 24.7144,
+    "latitude": 51.2157,
+    "name_he": "קובל, פולין ההיסטורית (אוקראינה) · משפחת לוסטיגמן הכהן",
+    "name_en": "Kovel, Historical Poland (Ukraine) · Lustigman HaKohen Family",
+    "date_label": "1905",
+    "people": [
+      "yitzlust",
+      "mollietopel",
+      "fraidellust",
+      "zalmanlust",
+      "goldielust",
+      "lust0"
+    ],
+    "note_he": "קובל (Koval/Kovel): עיירת מגוריהם של ענף לוסטיגמן — זלמן לוסטיגמן, גולדי (אם סוניה מ־Juilliard), ובני משפחת יצחק לוסטיגמן הכהן ומולי פייגה טופל (תרשים 2).",
+    "note_en": "Kovel (Koval, interwar Poland / today Ukraine): hometown of Zalman Lustigman, Goldie (mother of Juilliard alumna Sonia), and the family of Yitzchok Lustigman HaKohen & Mollie Faiga Topel (Chart 2).",
+    "extra_fields": [
+      1
+    ]
+  },
+  {
+    "index": 68,
+    "longitude": 23.1165,
+    "latitude": 52.0324,
+    "name_he": "ביאלה פודלסקה, פולין · חיה הניה לוסטיגמן ורפאל פרידמן",
+    "name_en": "Biała Podlaska, Poland · Chaya Henya Lustigman & Rafael Friedman",
+    "date_label": "1910",
+    "people": [
+      "chayahenya",
+      "yitzlust",
+      "fraidellust"
+    ],
+    "note_he": "ביאלה פודלסקה (Biala Podlaska, מזרח פולין): עיר מגוריהם של חיה הניה לבית לוסטיגמן (אחות פריידל לאה גרינברג) ובעלה רפאל פרידמן (תרשים 2).",
+    "note_en": "Biała Podlaska, eastern Poland: home of Chaya Henya née Lustigman (sister of Fraidel Leah Greenberg) and husband Rafael Friedman (Chart 2).",
+    "extra_fields": [
+      1
+    ]
+  },
+  {
+    "index": 69,
+    "longitude": 23.5056,
+    "latitude": 49.35,
+    "name_he": "דרוהוביץ׳, פולין ההיסטורית · ענף ארליך–אסטיין (7 דורות!)",
+    "name_en": "Drohobych, Historical Poland · Erlich–Estain Family (7 Gens!)",
+    "date_label": "1901",
+    "people": [
+      "leibelest",
+      "goldieerl",
+      "metopel",
+      "mollietopel"
+    ],
+    "note_he": "דרוהוביץ׳ (Drohobich, גליציה/פולין ההיסטורית): מתועדת בתרשים 3 כעיר של בן הדוד לייבל ארליך בענף אסטיין–ארליך–טופל הכהן (7 דורות מעל שניאור!).",
+    "note_en": "Drohobych (historical Galicia/Poland, now Ukraine): cited on Chart 3 as home of cousin Leibel Erlich on the Estain–Erlich–Topel HaCohen maternal line (7 generations above Shneur!).",
+    "extra_fields": [
+      1
+    ]
+  },
+  {
+    "index": 70,
+    "longitude": -77.0261,
+    "latitude": 38.9907,
+    "name_he": "סילבר ספרינג, מרילנד · ד״ר מילדרד וד״ר מרטין איידלמן (1932–2018)",
+    "name_en": "Silver Spring, Maryland · Dr. Mildred & Dr. Martin Eidelman (1932–2018)",
+    "date_label": "1932",
+    "people": [
+      "mildeidel",
+      "marteidel",
+      "sim",
+      "ef",
+      "fraidellust"
+    ],
+    "note_he": "סילבר ספרינג, מרילנד: ביתה של ד״ר מילדרד (מולי פייגה) גרינברג איידלמן (24.12.1932 – 13.12.2018, רופאה ואחותו של שמחה יוסף גרינברג) ובעלה ד״ר מרטין איידלמן (מודעת פטירה Legacy.com 2018 וספר יזכור Beth Tfiloh).",
+    "note_en": "Silver Spring, Maryland: home of Dr. Mildred (Mollie Faiga) Greenberg Eidelman, M.D. (24 Dec 1932 – 13 Dec 2018, sister of Simcha Yosef Greenberg) and husband Dr. Martin Eidelman (2018 obituary & Beth Tfiloh Yizkor).",
+    "extra_fields": [
+      0
+    ]
+  },
+  {
+    "index": 71,
+    "longitude": -58.3816,
+    "latitude": -34.6037,
+    "name_he": "בואנוס איירס, ארגנטינה · יוסף גרינברג (אחי אפרים)",
+    "name_en": "Buenos Aires, Argentina · Yosef Greenberg (Brother of Ephraim)",
+    "date_label": "1925",
+    "people": [
+      "yosefgarg",
+      "ef",
+      "myg1",
+      "efg0"
+    ],
+    "note_he": "ארגנטינה: יעד ההגירה של יוסף גרינברג (בנו של משה יצחק גרינברג מפולין ואחיו של אפרים גרינברג), אבי שני ילדים שאחד מהם רב (תרשים 1).",
+    "note_en": "Argentina: destination of Yosef Greenberg (son of Moshe Yitzchak Greenberg of Poland and brother of Ephraim Greenberg), father of two including a Rabbi (Chart 1).",
+    "extra_fields": [
+      1
+    ]
+  },
+  {
+    "index": 72,
+    "longitude": 34.9896,
+    "latitude": 32.794,
+    "name_he": "חיפה וירושלים (מאה שערים) · ענפי לוסטיגמן ובלומנקרנץ",
+    "name_en": "Haifa & Jerusalem (Meah Shearim) · Lustigman & Blumenkrantz Branches",
+    "date_label": "1935",
+    "people": [
+      "eliezerlust",
+      "beryllust",
+      "mosheblum",
+      "sarablum",
+      "yitzlust"
+    ],
+    "note_he": "ישראל: אליעזר לוסטיגמן עלה לחיפה (לצד אחיו בריל והרשל בישראל), ובני ענף שרה ומשה בלומנקרנץ (אשר ורבקה בלומנקרנץ במאה שערים, וחיים ולוול בבני ברק) התיישבו בירושלים ובבני ברק.",
+    "note_en": "Israel: Eliezer Lustigman settled in Haifa (alongside brothers Beryl and Hershel in Israel), while descendants of Sara & Moshe Blumenkrantz settled in Meah Shearim, Jerusalem (Usher & Rivka) and Bnei Brak (Chaim Velvel).",
+    "extra_fields": [
+      1
+    ]
   }
 ]
