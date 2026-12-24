@@ -3,7 +3,7 @@
     "project_id": "appgprj_6b2bea2b2d648191824524ceb9bf4801",
     "live_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site",
     "audience": "public (unchanged; existing owner authorization)",
-    "version": 40,
+    "version": 41,
     "version_id": "appgprj_6b2bea2b2d648191824524ceb9bf4801~appgver_c0e49957d3f88191b98fa0fffe5ad3bc",
     "commit_sha": "423cf45f2091ca429a1ee93b21ca34b13fd2d6ba",
     "deployment_id": "appgdep_6b2cfca712208191a8102ed8fb2123b6",
@@ -67,15 +67,19 @@
       "v39_live_qa": "passed 5/5 (0 console errors; #kin 7 gens / 41 documented ancestors & 41-slice Fan Chart; #p-sim parents/spouse/sister/children + Chart 1 modal; #atlas 62/62 core stops; 360x800 mobile 0 overflow)",
       "v40_build": "passed (221 profiles, 54 portraits incl. Moshe Yitzchak Greenberg from Poland + 14 Google Photos portraits, 145 verified/chart parent links, 150 journal entries, 50 visual previews, 52 ties, 75 map stops / 64 core stops, 73 timeline events; static index.html ~2.13 MB raw / ~670 KB gzipped + 164 lazy media files + live Supabase sync)",
       "v40_worker_validation": "passed",
-      "v40_inline_js_syntax": "passed (all 5 embedded <script> blocks in worker & static)"
+      "v40_inline_js_syntax": "passed (all 5 embedded <script> blocks in worker & static)",
+      "v40_live_qa": "passed 5/5 (0 console errors, 0 broken images; #p-myg1 mast portrait + Yiddish postcard callout + both obverse/reverse modals verified; #p-sim NARA SS-5 Biala Podlaska 12 Jun 1911 callout + 4 tabs verified; #kin 7 gens / 41 ancestors with myg1 portrait in tree & 41-slice Fan Chart; #atlas 64/64 core stops incl. Biala Podlaska, Piszczac, Slawatycze, Kovel with 0 Koenig; mobile 360x800 bottom nav crisp & 0 horizontal overflow)",
+      "v41_build": "passed (221 profiles, 54 portraits, 145 parent links reaching Gen -7, 156 journal entries, 52 visual previews incl. 1950 Staten Island Census & 1904 S.S. St. Paul List M, 56 ties, 77 map stops / 66 core stops, 77 timeline events, 166 lazy media assets + Supabase sync)",
+      "v41_worker_validation": "passed",
+      "v41_inline_js_syntax": "passed (all 5 embedded <script> blocks in worker & static)"
     },
     "counts": {
       "people": 221,
-      "journal_records": 150,
-      "timeline_events": 73,
-      "map_stops": 75,
-      "document_previews": 50,
-      "possible_ties": 52,
+      "journal_records": 156,
+      "timeline_events": 77,
+      "map_stops": 77,
+      "document_previews": 52,
+      "possible_ties": 56,
       "album_images": 30
     },
     "priority": [
@@ -90,19 +94,19 @@
         "id": "GREENBERG-BIALA-01",
         "status": "open",
         "priority": "highest",
-        "next": "v40 BREAKTHROUGH: NARA NUMIDENT SS-5 (dt=3428 rid=6758823 & 6758824) verified Simcha Yosef (Samuel) Greenberg born 12 Jun 1911 in Biała Podlaska, Poland to Frank (Ephraim) Greenberg & Frances Lustigman! Next: (1) Check NARA Death File dt=3402 for Samuel Greenberg (1911, 7 hits) for exact DOD & ZIP; (2) Search 1920/1930/1940/1950 U.S. Census for 'Frank Greenberg' + 'Frances' + 'Samuel' + 'Mildred' (b. Dec 1932) in Bronx/Kings/NY/Queens & Baltimore; (3) Search JRI-Poland Biała Podlaska, Piszczac (Chana b. 1915, father Szmul M Greenberg × mother Pesa M Lustigman), Sławatycze (1846 Blumenkrantz), Kovel (David Topel b. 1890), and Drohobych (Erlich/Estain)."
+        "next": "v41 BREAKTHROUGHS: (1) Verified Samuel Greenberg death 6 Sep 2002 (NARA dt=3402 rid=5003064, ZIP 10310 Staten Island) & full 1950 Census at 90 St. Marks Pl. (ED 43-3 Sh.19 L.14-18: Samuel 34 Poland, Doris 32 NY, Sheila 5, Murray I. 3 [Sample Line 17!], Claire R. 1); (2) Yad Vashem PoT #791364 submitted by Samuel Greenberg for uncle Zalman Lustigman reveals ancestral town Łomazy (b. 1890, parents Yitzkhak & Malie Feige)! Next: (a) Check 1930 & 1940 U.S. Census for Frank/Ephraim & Frances Greenberg (NYC/Staten Island/Brooklyn/Bronx/Baltimore) + Samuel Greenberg naturalization (EDNY/SDNY/Richmond County, naturalized by 1950!); (b) Check JRI-Poland & Szukaj w Archiwach (Archiwum Państwowe w Lublinie) for Łomazy, Biała Podlaska, Piszczac & Sławatycze Jewish vital records (since Geneteka lacks mojż. indexes for those towns); (c) Retry Gesher Galicia (search.geshergalicia.org timed out 3x) for Drohobych Erlich/Topel/Estain!"
       },
       {
         "id": "LUSTIGMAN-FOIA-01",
         "status": "open",
         "priority": "highest",
-        "next": "Submit FOIA request to NARA Kansas City for Alien Case File NAID 608741207 (Moshe Lustigman, b. 3 May 1905 Poland, arr. NY 1 Sep 1954, nat. 28 Dec 1959 NY) + pull SDNY Petition #31600 Vol 127 (Hersh Lustigman, NAID 60592183) & Declarations #607237–38 (Chaim & Chana Lustigman) to recover the Lustigman patriarch's (lust0) given name. Also inspect 1950 Census sheet images for Bronx ED 3-790 p.2 (Max & Rose Lustigman + Jopel/Topel) and Baltimore ED 4-759 p.24 (Harry & Eve Jopel/Topel; Herman & Goldie)."
+        "next": "Submit FOIA request to NARA Kansas City for Alien Case File NAID 608741207 (Moshe Lustigman, b. 3 May 1905 Poland, arr. NY 1 Sep 1954, nat. 28 Dec 1959 NY) + pull SDNY Petition #31600 Vol 127 (Hersh Lustigman, NAID 60592183; visually verified in 1950 Bronx ED 3-961 Sh.12 L.29 at 2725 Barker Ave., age 54 Wd Russia!) & Declarations #607237-38 (Chaim & Chana Lustigman) to recover the Lustigman patriarch's (lust0) given name. Also inspect Yad Vashem PoT submitter details for the 116 Biała Podlaska & 39 Piszczac Lustigman entries (looking for Yitzchok/Mollie Faiga/Topel)."
       },
       {
         "id": "GREENBERG-HOLOCAUST-01",
         "status": "open",
         "priority": "high",
-        "next": "Search Yad Vashem Central Database of Shoah Victims' Names & USHMM for Pages of Testimony for Chana (Greenberg) Fogel, Fradel (Greenberg) Friedman/Elbaum & son Chaim Leib Elbaum, Zalman Lustigman (Kovel), Chaya Henya (Lustigman) & Rafael Friedman (Biała Podlaska), and CEMLA Buenos Aires arrival records for Yosef Greenberg (Argentina). Also add Grandmother Doris (Dvora) Rosenthal's family branch once shared."
+        "next": "v41 found Yad Vashem PoT #791364 (Zalman Lustigman, Łomazy -> Kovel, submitted by Samuel Greenberg!), Biała Podlaska card file #10888604 (Rafał Frydman b. 15 Jun 1897 Janowska 29, spouse Chaja, deported 26 Sep 1942), Elbaum leads (#1529252 Łomazy & #10973166/78 Grabanowska 5), and Łomazy Blumenkrantz (#8504240/36). Next: check scanned PoT images on Yad Vashem for #791364 (Samuel's 1950s/1990s address & signature!), verify Chaja's maiden name on #10888604, check CEMLA Buenos Aires for Yosef Greenberg, and integrate Grandmother Doris (Dvora) Rosenthal's family branch once shared."
       },
       {
         "id": "RAFF-PUMP-01",
@@ -157,8 +161,8 @@
     "base_version": 30,
     "base_commit_sha": "423cf45f2091ca429a1ee93b21ca34b13fd2d6ba",
     "deployment_status": "succeeded",
-    "updated_at_utc": "2026-12-24T17:40:00Z",
-    "imported_handoff_revision": 40,
+    "updated_at_utc": "2026-12-24T18:08:00Z",
+    "imported_handoff_revision": 41,
     "supabase": {
       "project_id": "obrcddgzttvzcjcyvadc",
       "name": "dalven-raff-family",
@@ -252,7 +256,7 @@
       "name_en": "Moshe Yitzchak Greenberg",
       "subtitle_he": "שיכון חב״ד בלוד · נפטר ב־2003",
       "subtitle_en": "Chabad neighbourhood, Lod · died 2003",
-      "aliases": "",
+      "aliases": "Murray I Greenberg 1950 Staten Island 90 St Marks Pl",
       "story_he": "משה יצחק התגורר בשיכון חב״ד בלוד עם משפחתו. לפי עדות שניאור, אביו היה שמחה יוסף. הוא ויהודית היו הורים לשבעה ילדים המוזכרים בשמם בהודעת הפטירה.//ביום שישי י״ט במרחשוון תשס״ד, 14 בנובמבר 2003, נפטר בגיל 57. מכאן ששנת לידתו המשוערת היא 1945 או 1946. הלווייתו יצאה מביתו בלוד לעבר הר המנוחות בירושלים.//עדכון v38: לפי תרשים 1 נקרא על שם סבא־רבא משה יצחק גרינברג מפולין; בנם של שמחה יוסף (סמואל) ודבורה (דוריס) רוזנטל, אחיהם של שרה (שבע) ליבליך וחיה רחל צימרמן, ונשוי ליהודית לבית כהן (7 ילדים).",
       "branch": "גרינברג",
       "source_summary": "עדות שניאור גרינברג משיחות המחקר, דצמבר 2026 COL · הודעת הפטירה של משה יצחק ושמות המשפחה, 2003",
@@ -260,7 +264,7 @@
       "raw_lookup_fields": [
         "משה יצחק גרינברג",
         "שיכון חב״ד בלוד · נפטר ב־2003",
-        "",
+        "Murray I Greenberg 1950 Staten Island 90 St Marks Pl",
         "משה יצחק התגורר בשיכון חב״ד בלוד עם משפחתו. לפי עדות שניאור, אביו היה שמחה יוסף. הוא ויהודית היו הורים לשבעה ילדים המוזכרים בשמם בהודעת הפטירה.//ביום שישי י״ט במרחשוון תשס״ד, 14 בנובמבר 2003, נפטר בגיל 57. מכאן ששנת לידתו המשוערת היא 1945 או 1946. הלווייתו יצאה מביתו בלוד לעבר הר המנוחות בירושלים.//עדכון v38: לפי תרשים 1 נקרא על שם סבא־רבא משה יצחק גרינברג מפולין; בנם של שמחה יוסף (סמואל) ודבורה (דוריס) רוזנטל, אחיהם של שרה (שבע) ליבליך וחיה רחל צימרמן, ונשוי ליהודית לבית כהן (7 ילדים).",
         "גרינברג",
         "עדות שניאור גרינברג משיחות המחקר, דצמבר 2026 COL · הודעת הפטירה של משה יצחק ושמות המשפחה, 2003",
@@ -302,21 +306,21 @@
       "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-sim",
       "name_he": "שמחה יוסף (סמואל) גרינברג",
       "name_en": "שמחה יוסף (סמואל) גרינברג",
-      "subtitle_he": "נולד 12.6.1911 בביאלה פודלסקה, פולין · בן אפרים (פרנק) ופריידל לאה לוסטיגמן",
-      "subtitle_en": "נולד 12.6.1911 בביאלה פודלסקה, פולין · בן אפרים (פרנק) ופריידל לאה לוסטיגמן",
-      "aliases": "Simcha Yosef Samuel Greenberg Biala Podlaska 1911 Frank Frances Lustigman Doris Dvora Rosenthal Mildred Eidelman",
-      "story_he": "אביו של משה יצחק גרינברג (לוד), שרה ליבליך וחיה רחל צימרמן, ובעלה של דבורה (דוריס) לבית רוזנטל. פריצת דרך בגרסה 40: שתי רשומות NARA NUMIDENT SS-5 ראשוניות (dt=3428 rid=6758823 ממרץ 1952 ו־rid=6758824 מנובמבר 1999) מאמתות לראשונה את תאריך הולדתו המדויק — 12 ביוני 1911 (תוקן מ־12.6.1912), את עיר הולדתו בפולין — ביאלה פודלסקה (BIALA PODLAS, Poland), ואת שמות הוריו: Frank Greenberg (אפרים/פרוים) ו־Frances Lustigman (פריידל לאה)! מונצח לצדם בספר היזכור של קהילת Beth Tfiloh בבולטימור.",
+      "subtitle_he": "12.6.1911 (ביאלה פודלסקה) – 6.9.2002 (סטטן איילנד) · בן אפרים (פרנק) ופריידל לאה",
+      "subtitle_en": "12.6.1911 (ביאלה פודלסקה) – 6.9.2002 (סטטן איילנד) · בן אפרים (פרנק) ופריידל לאה",
+      "aliases": "Simcha Yosef Samuel Greenberg Biala Podlaska 1911 2002 Staten Island 90 St Marks Pl 10310 Frank Frances Lustigman Doris Dvora Rosenthal Mildred Eidelman",
+      "story_he": "אביו של משה יצחק (Murray I.) גרינברג מלוד, שילה/שרה ליבליך וקלייר/חיה רחל צימרמן, ובעלה של דבורה (דוריס) לבית רוזנטל. אימות מלא ממקורות פדרליים ויד ושם (גרסאות 40–41): (1) NARA SS-5 (rid=6758823/24) מאמת לידה ב־12.6.1911 בביאלה פודלסקה, פולין, להוריו Frank (אפרים) Greenberg ו־Frances Lustigman; (2) NARA Death File (dt=3402 rid=5003064) מאמת פטירה ב־6.9.2002 בסטטן איילנד (ZIP 10310); (3) מפקד 1950 (Richmond County ED 43-3 גיליון 19, 90 St. Marks Pl.) מתעד את כל 5 בני המשפחה (Samuel, Doris, Sheila 5, Murray I. 3, Claire R. 1); (4) דף עד ביד ושם (#791364) שמסר בעצמו לזכר דודו זלמן לוסטיגמן (יליד 1890 בלומאז׳).",
       "branch": "גרינברג",
-      "source_summary": "NARA NUMIDENT SS-5 (dt=3428 rid=6758823, 6758824) · תרשימי משפחה 1–2 · ספר יזכור Beth Tfiloh",
-      "open_question": "איתור תאריך פטירתו של שמחה יוסף ב־NARA Death File (dt=3402) ומפקד 1940/1950 של משק הבית.",
+      "source_summary": "NARA NUMIDENT (rid=6758823, 6758824, 5003064) · מפקד 1950 (ED 43-3 גיליון 19) · יד ושם #791364 · ספר יזכור Beth Tfiloh",
+      "open_question": "איתור מפקד 1930/1940 של הוריו Frank & Frances Greenberg ומקום קבורתו של שמחה יוסף.",
       "raw_lookup_fields": [
         "שמחה יוסף (סמואל) גרינברג",
-        "נולד 12.6.1911 בביאלה פודלסקה, פולין · בן אפרים (פרנק) ופריידל לאה לוסטיגמן",
-        "Simcha Yosef Samuel Greenberg Biala Podlaska 1911 Frank Frances Lustigman Doris Dvora Rosenthal Mildred Eidelman",
-        "אביו של משה יצחק גרינברג (לוד), שרה ליבליך וחיה רחל צימרמן, ובעלה של דבורה (דוריס) לבית רוזנטל. פריצת דרך בגרסה 40: שתי רשומות NARA NUMIDENT SS-5 ראשוניות (dt=3428 rid=6758823 ממרץ 1952 ו־rid=6758824 מנובמבר 1999) מאמתות לראשונה את תאריך הולדתו המדויק — 12 ביוני 1911 (תוקן מ־12.6.1912), את עיר הולדתו בפולין — ביאלה פודלסקה (BIALA PODLAS, Poland), ואת שמות הוריו: Frank Greenberg (אפרים/פרוים) ו־Frances Lustigman (פריידל לאה)! מונצח לצדם בספר היזכור של קהילת Beth Tfiloh בבולטימור.",
+        "12.6.1911 (ביאלה פודלסקה) – 6.9.2002 (סטטן איילנד) · בן אפרים (פרנק) ופריידל לאה",
+        "Simcha Yosef Samuel Greenberg Biala Podlaska 1911 2002 Staten Island 90 St Marks Pl 10310 Frank Frances Lustigman Doris Dvora Rosenthal Mildred Eidelman",
+        "אביו של משה יצחק (Murray I.) גרינברג מלוד, שילה/שרה ליבליך וקלייר/חיה רחל צימרמן, ובעלה של דבורה (דוריס) לבית רוזנטל. אימות מלא ממקורות פדרליים ויד ושם (גרסאות 40–41): (1) NARA SS-5 (rid=6758823/24) מאמת לידה ב־12.6.1911 בביאלה פודלסקה, פולין, להוריו Frank (אפרים) Greenberg ו־Frances Lustigman; (2) NARA Death File (dt=3402 rid=5003064) מאמת פטירה ב־6.9.2002 בסטטן איילנד (ZIP 10310); (3) מפקד 1950 (Richmond County ED 43-3 גיליון 19, 90 St. Marks Pl.) מתעד את כל 5 בני המשפחה (Samuel, Doris, Sheila 5, Murray I. 3, Claire R. 1); (4) דף עד ביד ושם (#791364) שמסר בעצמו לזכר דודו זלמן לוסטיגמן (יליד 1890 בלומאז׳).",
         "גרינברג",
-        "NARA NUMIDENT SS-5 (dt=3428 rid=6758823, 6758824) · תרשימי משפחה 1–2 · ספר יזכור Beth Tfiloh",
-        "איתור תאריך פטירתו של שמחה יוסף ב־NARA Death File (dt=3402) ומפקד 1940/1950 של משק הבית.",
+        "NARA NUMIDENT (rid=6758823, 6758824, 5003064) · מפקד 1950 (ED 43-3 גיליון 19) · יד ושם #791364 · ספר יזכור Beth Tfiloh",
+        "איתור מפקד 1930/1940 של הוריו Frank & Frances Greenberg ומקום קבורתו של שמחה יוסף.",
         "His great-grandson identified him as the father of משה יצחק and recalled that he was outside Chabad. The Polish connection remains unconfirmed.",
         "Everyone Family tree → שי Greenberg branch  Father of משה יצחק Path from שניאור       Here Shneur identified him as Moshe Yitzchak’s father and said Simcha Yosef was not a Chabad Hasid. The family may have come from Poland, but the town is unknown. No documentation currently connects him with the family of emissaries bearing the same name. Evidence and sources Family interviews with שניאור גרינברג · December 2026 Research questions What was his wife’s name and where were their children born? Add a memory or correction Family of שמחה Parents  Children "
       ]
@@ -4775,20 +4779,20 @@
       "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-dorisg",
       "name_he": "דבורה (דוריס) גרינברג",
       "name_en": "Doris (Dvora) Rosenthal Greenberg",
-      "subtitle_he": "לבית רוזנטל · רעייתו של שמחה יוסף גרינברג · אמו של משה יצחק",
-      "subtitle_en": "née Rosenthal · Wife of Simcha Yosef Greenberg · Mother of Moshe Yitzchak",
-      "aliases": "Doris Rosenthal Dvora Greenberg Samuel Simcha Yosef",
+      "subtitle_he": "לבית רוזנטל · ילידת ~1917–1918 ניו יורק · רעיית שמחה יוסף גרינברג (סטטן איילנד)",
+      "subtitle_en": "לבית רוזנטל · ילידת ~1917–1918 ניו יורק · רעיית שמחה יוסף גרינברג (סטטן איילנד)",
+      "aliases": "Doris Rosenthal Dvora Greenberg Staten Island 90 St Marks Pl 1950 Census Samuel Simcha Yosef",
       "story_he": "רעייתו של שמחה יוסף (סמואל) גרינברג ואמם של משה יצחק גרינברג (לוד), שרה/שבע (ליבליך) וחיה רחל (צימרמן). לפי תרשימי המשפחה בכתב יד (תרשים 1 ותרשים 2, דצמבר 2026), שמה העברי היה דבורה ושם נעוריה רוזנטל (Rosenthal). פרטי משפחת מוצאה של סבתא דבורה ממתינים להעברה בסבב הבא.",
       "branch": "גרינברג",
-      "source_summary": "תרשימי משפחת גרינברג–לוסטיגמן בכתב יד (דצמבר 2026)",
+      "source_summary": "מפקד 1950 (Richmond County ED 43-3 גיליון 19, 90 St. Marks Pl.) · תרשימי משפחה 1–2",
       "open_question": "הוספת ענף ההורים של סבתא דבורה (דוריס) רוזנטל.",
       "raw_lookup_fields": [
         "דבורה (דוריס) גרינברג",
-        "לבית רוזנטל · רעייתו של שמחה יוסף גרינברג · אמו של משה יצחק",
-        "Doris Rosenthal Dvora Greenberg Samuel Simcha Yosef",
+        "לבית רוזנטל · ילידת ~1917–1918 ניו יורק · רעיית שמחה יוסף גרינברג (סטטן איילנד)",
+        "Doris Rosenthal Dvora Greenberg Staten Island 90 St Marks Pl 1950 Census Samuel Simcha Yosef",
         "רעייתו של שמחה יוסף (סמואל) גרינברג ואמם של משה יצחק גרינברג (לוד), שרה/שבע (ליבליך) וחיה רחל (צימרמן). לפי תרשימי המשפחה בכתב יד (תרשים 1 ותרשים 2, דצמבר 2026), שמה העברי היה דבורה ושם נעוריה רוזנטל (Rosenthal). פרטי משפחת מוצאה של סבתא דבורה ממתינים להעברה בסבב הבא.",
         "גרינברג",
-        "תרשימי משפחת גרינברג–לוסטיגמן בכתב יד (דצמבר 2026)",
+        "מפקד 1950 (Richmond County ED 43-3 גיליון 19, 90 St. Marks Pl.) · תרשימי משפחה 1–2",
         "הוספת ענף ההורים של סבתא דבורה (דוריס) רוזנטל.",
         "דבורה (דוריס) גרינברג Doris (Dvora) Rosenthal Greenberg",
         "דבורה (דוריס) גרינברג",
@@ -4801,17 +4805,17 @@
       "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-saraliblich",
       "name_he": "שרה (שבע) ליבליך",
       "name_en": "Sara (Sheva) Greenberg Liblich",
-      "subtitle_he": "בת שמחה יוסף ודבורה גרינברג · אחות משה יצחק",
-      "subtitle_en": "Daughter of Simcha Yosef & Doris Greenberg · Sister of Moshe Yitzchak",
-      "aliases": "Sara Sheva Greenberg Liblich",
+      "subtitle_he": "שילה (Sheila) · ילידת ~1944–45 ניו יורק · בת שמחה יוסף ודבורה גרינברג",
+      "subtitle_en": "שילה (Sheila) · ילידת ~1944–45 ניו יורק · בת שמחה יוסף ודבורה גרינברג",
+      "aliases": "Sara Sheva Sheila Greenberg Liblich Staten Island 1950",
       "story_he": "בתם של שמחה יוסף (סמואל) ודבורה (דוריס) גרינברג, ואחותם של משה יצחק גרינברג וחיה רחל צימרמן. נישאה למשפחת ליבליך (Liblich) ולהם שני ילדים לפי תרשים המשפחה (תרשים 1).",
       "branch": "גרינברג",
       "source_summary": "תרשים משפחת גרינברג בכתב יד (תרשים 1, דצמבר 2026)",
       "open_question": "פרטים היסטוריים נוספים אם תרצה המשפחה להוסיף.",
       "raw_lookup_fields": [
         "שרה (שבע) ליבליך",
-        "בת שמחה יוסף ודבורה גרינברג · אחות משה יצחק",
-        "Sara Sheva Greenberg Liblich",
+        "שילה (Sheila) · ילידת ~1944–45 ניו יורק · בת שמחה יוסף ודבורה גרינברג",
+        "Sara Sheva Sheila Greenberg Liblich Staten Island 1950",
         "בתם של שמחה יוסף (סמואל) ודבורה (דוריס) גרינברג, ואחותם של משה יצחק גרינברג וחיה רחל צימרמן. נישאה למשפחת ליבליך (Liblich) ולהם שני ילדים לפי תרשים המשפחה (תרשים 1).",
         "גרינברג",
         "תרשים משפחת גרינברג בכתב יד (תרשים 1, דצמבר 2026)",
@@ -4827,17 +4831,17 @@
       "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-chayazim",
       "name_he": "חיה רחל צימרמן",
       "name_en": "Chaya Rochel Greenberg Zimmerman",
-      "subtitle_he": "בת שמחה יוסף ודבורה גרינברג · אחות משה יצחק",
-      "subtitle_en": "Daughter of Simcha Yosef & Doris Greenberg · Sister of Moshe Yitzchak",
-      "aliases": "Chaya Rochel Greenberg Zimmerman",
+      "subtitle_he": "קלייר ר. (Claire R.) · ילידת ~1948–49 ניו יורק · בת שמחה יוסף ודבורה גרינברג",
+      "subtitle_en": "קלייר ר. (Claire R.) · ילידת ~1948–49 ניו יורק · בת שמחה יוסף ודבורה גרינברג",
+      "aliases": "Chaya Rochel Claire R Greenberg Zimmerman Staten Island 1950",
       "story_he": "בתם של שמחה יוסף (סמואל) ודבורה (דוריס) גרינברג, ואחותם של משה יצחק גרינברג ושרה (שבע) ליבליך. נישאה למשפחת צימרמן (Zimmerman) ולהם שישה ילדים לפי תרשים המשפחה (תרשים 1).",
       "branch": "גרינברג",
       "source_summary": "תרשים משפחת גרינברג בכתב יד (תרשים 1, דצמבר 2026)",
       "open_question": "פרטים היסטוריים נוספים לפי רצון המשפחה.",
       "raw_lookup_fields": [
         "חיה רחל צימרמן",
-        "בת שמחה יוסף ודבורה גרינברג · אחות משה יצחק",
-        "Chaya Rochel Greenberg Zimmerman",
+        "קלייר ר. (Claire R.) · ילידת ~1948–49 ניו יורק · בת שמחה יוסף ודבורה גרינברג",
+        "Chaya Rochel Claire R Greenberg Zimmerman Staten Island 1950",
         "בתם של שמחה יוסף (סמואל) ודבורה (דוריס) גרינברג, ואחותם של משה יצחק גרינברג ושרה (שבע) ליבליך. נישאה למשפחת צימרמן (Zimmerman) ולהם שישה ילדים לפי תרשים המשפחה (תרשים 1).",
         "גרינברג",
         "תרשים משפחת גרינברג בכתב יד (תרשים 1, דצמבר 2026)",
@@ -5219,18 +5223,18 @@
       "name_en": "Yitzchok Lustigman HaKohen",
       "subtitle_he": "אבי פריידל לאה (פרנסיס) גרינברג · סבו של שמחה יוסף · קובל, פולין",
       "subtitle_en": "Father of Fraidel Leah (Frances) Greenberg · Grandfather of Simcha Yosef · Kovel, Poland",
-      "aliases": "Yitzchok Lustigman HaKohen Kohen Kovel Poland",
+      "aliases": "Yitzchok Lustigman HaKohen Kohen Lomazy Łomazy Biala Podlaska Kovel Poland",
       "story_he": "אביה של פריידל לאה (פרנסיס) גרינברג וסבו מצד האם של שמחה יוסף גרינברג (תרשים 2 ותרשים 3 — מסומן במפורש 'HaKohen / Kohen'!). נשא את מולי פייגה לבית טופל (ארליך). אחיו: הרשל (ישראל), בריל (ישראל), אליעזר (חיפה), משה (ברונקס) וחיה לוסטיגמן. ילדיו של יצחק ומולי פייגה: גולדי/סוניה (קובל), זלמן (קובל, פולין), חיה הניה פרידמן (ביאלה פודלסקה), פריידל לאה (פרנסיס) גרינברג, פריידה ליבליך ובת נוספת שנפטרה.",
       "branch": "גרינברג",
-      "source_summary": "תרשימי משפחה 2 ו־3 בכתב יד (דצמבר 2026)",
+      "source_summary": "יד ושם דף עד #791364 (אביו של זלמן, לומאז׳ 1890) · תרשימי משפחה 2–3",
       "open_question": "חיפוש רישומי לידה/נישואין של יצחק לוסטיגמן בארכיוני קובל וביאלה פודלסקה (JRI-Poland).",
       "raw_lookup_fields": [
         "יצחק לוסטיגמן הכהן",
         "אבי פריידל לאה (פרנסיס) גרינברג · סבו של שמחה יוסף · קובל, פולין",
-        "Yitzchok Lustigman HaKohen Kohen Kovel Poland",
+        "Yitzchok Lustigman HaKohen Kohen Lomazy Łomazy Biala Podlaska Kovel Poland",
         "אביה של פריידל לאה (פרנסיס) גרינברג וסבו מצד האם של שמחה יוסף גרינברג (תרשים 2 ותרשים 3 — מסומן במפורש 'HaKohen / Kohen'!). נשא את מולי פייגה לבית טופל (ארליך). אחיו: הרשל (ישראל), בריל (ישראל), אליעזר (חיפה), משה (ברונקס) וחיה לוסטיגמן. ילדיו של יצחק ומולי פייגה: גולדי/סוניה (קובל), זלמן (קובל, פולין), חיה הניה פרידמן (ביאלה פודלסקה), פריידל לאה (פרנסיס) גרינברג, פריידה ליבליך ובת נוספת שנפטרה.",
         "גרינברג",
-        "תרשימי משפחה 2 ו־3 בכתב יד (דצמבר 2026)",
+        "יד ושם דף עד #791364 (אביו של זלמן, לומאז׳ 1890) · תרשימי משפחה 2–3",
         "חיפוש רישומי לידה/נישואין של יצחק לוסטיגמן בארכיוני קובל וביאלה פודלסקה (JRI-Poland).",
         "יצחק לוסטיגמן הכהן Yitzchok Lustigman HaKohen",
         "יצחק לוסטיגמן הכהן",
@@ -5245,18 +5249,18 @@
       "name_en": "Mollie Faiga Topel (Erlich) Lustigman",
       "subtitle_he": "אם פריידל לאה גרינברג · בת משה אליהו הכהן טופל וגולדי ארליך",
       "subtitle_en": "Mother of Fraidel Leah Greenberg · Daughter of Moshe Eliyahu HaCohen Topel & Goldie Erlich",
-      "aliases": "Mollie Faiga Topel Erlich Lustigman Poland",
+      "aliases": "Mollie Faiga Malie Feige Topel Erlich Lustigman Lomazy Łomazy Poland",
       "story_he": "בתם של משה אליהו הכהן טופל וגולדי לבית ארליך (נכדת לייבל אסטיין!), ורעייתו של יצחק לוסטיגמן הכהן (תרשימים 2 ו־3). אמם של פריידל לאה (פרנסיס) גרינברג, זלמן (קובל), חיה הניה (ביאלה פודלסקה), גולדי (קובל) ופריידה ליבליך. על שמה נקראה נכדתה ד״ר מילדרד (מולי פייגה) איידלמן. לפי תרשים 3, בן דודה היה לייבל ארליך מדרוהוביץ׳, פולין, ובן דודה הראשון היה הרשל (הארי) טופל שנישא לאידה גרינברג!",
       "branch": "גרינברג",
-      "source_summary": "תרשימי משפחה 2 ו־3 בכתב יד (דצמבר 2026)",
+      "source_summary": "יד ושם דף עד #791364 (אמו של זלמן, לומאז׳ 1890) · תרשימי משפחה 2–3",
       "open_question": "בדיקת רישומי טופל/ארליך בדרוהוביץ׳ ובקובל (JRI-Poland / Gesher Galicia).",
       "raw_lookup_fields": [
         "מולי פייגה לוסטיגמן (לבית טופל)",
         "אם פריידל לאה גרינברג · בת משה אליהו הכהן טופל וגולדי ארליך",
-        "Mollie Faiga Topel Erlich Lustigman Poland",
+        "Mollie Faiga Malie Feige Topel Erlich Lustigman Lomazy Łomazy Poland",
         "בתם של משה אליהו הכהן טופל וגולדי לבית ארליך (נכדת לייבל אסטיין!), ורעייתו של יצחק לוסטיגמן הכהן (תרשימים 2 ו־3). אמם של פריידל לאה (פרנסיס) גרינברג, זלמן (קובל), חיה הניה (ביאלה פודלסקה), גולדי (קובל) ופריידה ליבליך. על שמה נקראה נכדתה ד״ר מילדרד (מולי פייגה) איידלמן. לפי תרשים 3, בן דודה היה לייבל ארליך מדרוהוביץ׳, פולין, ובן דודה הראשון היה הרשל (הארי) טופל שנישא לאידה גרינברג!",
         "גרינברג",
-        "תרשימי משפחה 2 ו־3 בכתב יד (דצמבר 2026)",
+        "יד ושם דף עד #791364 (אמו של זלמן, לומאז׳ 1890) · תרשימי משפחה 2–3",
         "בדיקת רישומי טופל/ארליך בדרוהוביץ׳ ובקובל (JRI-Poland / Gesher Galicia).",
         "מולי פייגה לוסטיגמן (לבית טופל) Mollie Faiga Topel (Erlich) Lustigman",
         "מולי פייגה לוסטיגמן (לבית טופל)",
@@ -5295,20 +5299,20 @@
       "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-zalmanlust",
       "name_he": "זלמן לוסטיגמן (קובל, פולין)",
       "name_en": "Zalman Lustigman (Kovel, Poland)",
-      "subtitle_he": "בן יצחק ומולי פייגה לוסטיגמן · אחי פריידל לאה · קובל",
-      "subtitle_en": "Son of Yitzchok & Mollie Faiga Lustigman · Brother of Fraidel Leah · Kovel",
-      "aliases": "Zalman Lustigman Koval Kovel Poland",
-      "story_he": "בנם של יצחק לוסטיגמן הכהן ומולי פייגה טופל, ואחיה של פריידל לאה גרינברג. לפי תרשים 2 התגורר בקובל, פולין (Koval/Kovel, כיום באוקראינה) והיו לו בן ובת.",
+      "subtitle_he": "נולד 1890 בלומאז׳ (מחוז ביאלה פודלסקה) · נספה בקובל · דף עד יד ושם #791364",
+      "subtitle_en": "נולד 1890 בלומאז׳ (מחוז ביאלה פודלסקה) · נספה בקובל · דף עד יד ושם #791364",
+      "aliases": "Zalman Lustigman Lomazy Łomazy Biala Podlaska Kovel Kowel 1890 Yad Vashem 791364",
+      "story_he": "בנם של יצחק לוסטיגמן הכהן ומולי פייגה טופל ואחיה של פריידל לאה גרינברג. דף עד ראשוני ביד ושם (Item #791364) שמסר אחיינו Samuel (שמחה יוסף) גרינברג מאמת כי זלמן נולד בשנת 1890 בעיירה לומאז׳ (Łomazy, מחוז ביאלה פודלסקה), היה אלמן והתגורר בקובל (Kowel, ווהלין), שם נרצח בשואה. הי״ד.",
       "branch": "גרינברג",
-      "source_summary": "תרשים משפחת לוסטיגמן בכתב יד (תרשים 2, דצמבר 2026)",
+      "source_summary": "יד ושם דף עד #791364 (מוסר: אחיינו Samuel Greenberg) · תרשים משפחה 2",
       "open_question": "חיפוש זלמן לוסטיגמן בספר יזכור קובל ובמאגר יד ושם.",
       "raw_lookup_fields": [
         "זלמן לוסטיגמן (קובל, פולין)",
-        "בן יצחק ומולי פייגה לוסטיגמן · אחי פריידל לאה · קובל",
-        "Zalman Lustigman Koval Kovel Poland",
-        "בנם של יצחק לוסטיגמן הכהן ומולי פייגה טופל, ואחיה של פריידל לאה גרינברג. לפי תרשים 2 התגורר בקובל, פולין (Koval/Kovel, כיום באוקראינה) והיו לו בן ובת.",
+        "נולד 1890 בלומאז׳ (מחוז ביאלה פודלסקה) · נספה בקובל · דף עד יד ושם #791364",
+        "Zalman Lustigman Lomazy Łomazy Biala Podlaska Kovel Kowel 1890 Yad Vashem 791364",
+        "בנם של יצחק לוסטיגמן הכהן ומולי פייגה טופל ואחיה של פריידל לאה גרינברג. דף עד ראשוני ביד ושם (Item #791364) שמסר אחיינו Samuel (שמחה יוסף) גרינברג מאמת כי זלמן נולד בשנת 1890 בעיירה לומאז׳ (Łomazy, מחוז ביאלה פודלסקה), היה אלמן והתגורר בקובל (Kowel, ווהלין), שם נרצח בשואה. הי״ד.",
         "גרינברג",
-        "תרשים משפחת לוסטיגמן בכתב יד (תרשים 2, דצמבר 2026)",
+        "יד ושם דף עד #791364 (מוסר: אחיינו Samuel Greenberg) · תרשים משפחה 2",
         "חיפוש זלמן לוסטיגמן בספר יזכור קובל ובמאגר יד ושם.",
         "זלמן לוסטיגמן (קובל, פולין) Zalman Lustigman (Kovel, Poland)",
         "זלמן לוסטיגמן (קובל, פולין)",
@@ -7811,8 +7815,8 @@
         "yitzlust",
         "lust0"
       ],
-      "he": "מועמד מוביל למשה לוסטיגמן מהברונקס (אחי יצחק לוסטיגמן הכהן): תיק הגירה NARA A-File NAID 608741207 — Moshe Lustigman, יליד 3.5.1905 בפולין, נכנס לניו יורק 1.9.1954, התאזרח בניו יורק 28.12.1959; וכן מפקד 1950 ברונקס ED 3-790 עמ׳ 2 (Max & Rose Lustigman). בקשת FOIA ל־NARA Kansas City צפויה לחשוף את שמות הוריו ועיירת הולדתו!",
-      "en": "Prime candidate for Moshe Lustigman of the Bronx (brother of Yitzchok Lustigman HaKohen): NARA Alien Case File NAID 608741207 — Moshe Lustigman, b. 3 May 1905 Poland, arrived NY 1 Sep 1954, naturalized NY 28 Dec 1959; plus 1950 Census Bronx ED 3-790 p.2 (Max & Rose Lustigman). FOIA to NARA Kansas City will reveal parents & shtetl.",
+      "he": "מועמד מוביל למשה לוסטיגמן מהברונקס (אחי יצחק לוסטיגמן הכהן): תיק הגירה NARA A-File NAID 608741207 — Moshe Lustigman, יליד 3.5.1905 בפולין, נכנס לניו יורק 1.9.1954, התאזרח בניו יורק 28.12.1959; וכן מפקד 1950 ברונקס ED 3-961 גיליון 12 (אומת חזותית: Hersh Lustigman, 54, אלמן, רוסיה, 2725 Barker Ave.; ED 3-790 הוחרג כ־Kurtzman!). בקשת FOIA ל־NARA Kansas City צפויה לחשוף את שמות הוריו ועיירת הולדתו!",
+      "en": "Prime candidate for Moshe Lustigman of the Bronx (brother of Yitzchok Lustigman HaKohen): NARA Alien Case File NAID 608741207 — Moshe Lustigman, b. 3 May 1905 Poland, arrived NY 1 Sep 1954, naturalized NY 28 Dec 1959; plus 1950 Census Bronx ED 3-961 Sheet 12 (visually verified: Hersh Lustigman, 54, widowed, Russia, 2725 Barker Ave.; ED 3-790 excluded as Kurtzman!). FOIA to NARA Kansas City will reveal parents & shtetl.",
       "confidence": "תיק NARA ראשוני · מועמד מוביל ל־FOIA (ללא מיזוג)",
       "left": [
         "משה לוסטיגמן (ברונקס)",
@@ -8006,6 +8010,171 @@
         "hersh_lustigman_sdny_31600",
         "chaim_chana_lustigman_sdny"
       ]
+    },
+    {
+      "id": "bernard-stpaul-1904-behr-canter",
+      "branch": "senter",
+      "profiles": [
+        "bsenter",
+        "hymsenter",
+        "et"
+      ],
+      "he": "מניפסט האונייה S.S. St. Paul (הפליגה סאות׳המפטון 28.5.1904, הגיעה ניו יורק 5.6.1904, NARA T715 Roll 465, List M עמ׳ 202 שורה 16): הנוסע היחיד בן 19 בשם Behr על האונייה — Behr Canter (19, רווק, רוסי יהודי, שען), נוסע אל Brother Hyman Canter, 174 Monroe St. NY (שני רחובות בלבד מ־71 Monroe St., אגודת Chevrah B'nai Jacob Anshei Shatzk!). נשמר ללא מיזוג בשל פער Canter/Senter ו־Brother מול Father.",
+      "en": "S.S. St. Paul Manifest (sailed Southampton 28 May 1904, arrived NY 5 Jun 1904, NARA T715 Roll 465, List M p.202 Line 16): sole 19-year-old Behr on the voyage — Behr Canter (19, single, Russian Hebrew, watchmaker), joining Brother Hyman Canter, 174 Monroe St., NY (2 blocks from 71 Monroe St., Chevrah B'nai Jacob Anshei Shatzk!). Kept unmerged due to Canter/Senter & Brother/Father variances.",
+      "confidence": "מניפסט ראשוני (1904) · התאמת אונייה/גיל/רחוב מונרו + 3 סתירות (ללא מיזוג)",
+      "left": [
+        "ברנרד סנטר (יליד 22.1.1885, שאצק)",
+        "Bernard Senter (b. 22 Jan 1885, Shatzk)",
+        "bsenter"
+      ],
+      "right": [
+        [
+          "Behr Canter (בן 19, S.S. St. Paul 5.6.1904 → Hyman, 174 Monroe St.)",
+          "Behr Canter (age 19, S.S. St. Paul 5 Jun 1904 → Hyman, 174 Monroe St.)",
+          null
+        ]
+      ],
+      "relationship": [
+        "שורת הגעה אפשרית לארה״ב (1904)",
+        "Candidate 1904 U.S. arrival line"
+      ],
+      "sources": [
+        "https://archive.org/details/passengercrewlis0465unit"
+      ],
+      "sourceNames": [
+        [
+          "Archive.org NARA T715 Roll 465 — S.S. St. Paul List M p.202",
+          "Archive.org NARA T715 Roll 465 — S.S. St. Paul List M p.202"
+        ]
+      ],
+      "previews": [
+        "bernard_stpaul1904_listm"
+      ]
+    },
+    {
+      "id": "chayahenya-rafal-frydman-10888604",
+      "branch": "greenberg",
+      "profiles": [
+        "chayahenya",
+        "yitzlust",
+        "fraidellust"
+      ],
+      "he": "כרטסת תושבי ביאלה פודלסקה 1930–1942 ביד ושם (#10888604): Rafał Frydman (יליד 15.6.1897, ביאלה פודלסקה, רח׳ Janowska 29, סנדלר, רעיה: Chaja, גורש 26.9.1942 לגטו מיינדז׳יז׳ץ פודלסקי) — מועמד חזק מאוד לבעלה של חיה הניה לוסטיגמן (תרשים 2: Rafael Friedman, Biala Podlaska). נשמר ללא מיזוג עד לאימות שם נעוריה של Chaja.",
+      "en": "Yad Vashem Biała Podlaska Jewish Resident Card File 1930–1942 (#10888604): Rafał Frydman (b. 15 Jun 1897, Biała Podlaska, Janowska 29, shoemaker, spouse Chaja, deported 26 Sep 1942 to Międzyrzec Podlaski Ghetto) — prime candidate for Chaya Henya Lustigman's husband Rafael Friedman (Chart 2). Unmerged pending Chaja's maiden name.",
+      "confidence": "כרטסת יהודי ביאלה פודלסקה (יד ושם #10888604) · התאמה חזקה (ללא מיזוג)",
+      "left": [
+        "חיה הניה ורפאל פרידמן (ביאלה פודלסקה)",
+        "Chaya Henya & Rafael Friedman (Biała Podlaska)",
+        "chayahenya"
+      ],
+      "right": [
+        [
+          "Rafał & Chaja Frydman (יליד 1897, Janowska 29, גורש 26.9.1942)",
+          "Rafał & Chaja Frydman (b. 1897, Janowska 29, deported 26 Sep 1942)",
+          null
+        ]
+      ],
+      "relationship": [
+        "זיהוי שואה אפשרי בביאלה פודלסקה",
+        "Possible Holocaust record in Biała Podlaska"
+      ],
+      "sources": [
+        "https://collections.yadvashem.org/en/names/10888604"
+      ],
+      "sourceNames": [
+        [
+          "יד ושם #10888604 — Rafał Frydman",
+          "Yad Vashem #10888604 — Rafał Frydman"
+        ]
+      ],
+      "previews": []
+    },
+    {
+      "id": "elbaum-lomazy-biala-yadvashem",
+      "branch": "greenberg",
+      "profiles": [
+        "fradelelbaum",
+        "myg1",
+        "ef"
+      ],
+      "he": "שני קצות חוט מאזור ביאלה פודלסקה–לומאז׳ ביד ושם עבור פראדל אלבוים ובנה חיים לייב אלבוים (תרשים 1): (1) #1529252 Freidl Elbaum (ילידת 1911 לומאז׳, בעל Khaim, הורים Moshe & Shifra, נרצחה 1941); (2) #10973166 & #10973178 Frejda Cyrla Elbaum (לבית Kliger, ילידת 1898 לומאז׳) ובנה Chaim Lejb Elbaum (יליד 1.7.1926, רח׳ Grabanowska 5 ביאלה פודלסקה, גורשו 26.9.1942). נשמרים ללא מיזוג עד לבדיקת פנקסי לומאז׳.",
+      "en": "Two Yad Vashem leads in Łomazy / Biała Podlaska for Fradel Elbaum & son Chaim Leib Elbaum (Chart 1): (1) #1529252 Freidl Elbaum (b. 1911 Łomazy, spouse Khaim, parents Moshe & Shifra, murdered 1941); (2) #10973166 & #10973178 Frejda Cyrla Elbaum (née Kliger, b. 1898 Łomazy) & son Chaim Lejb Elbaum (b. 1 Jul 1926, Grabanowska 5 Biała Podlaska, deported 26 Sep 1942). Unmerged pending Łomazy records.",
+      "confidence": "רשומות יד ושם בלומאז׳ וביאלה פודלסקה · קצות חוט לא מוזגים",
+      "left": [
+        "פראדל וחיים לייב אלבוים (תרשים 1)",
+        "Fradel & Chaim Leib Elbaum (Chart 1)",
+        "fradelelbaum"
+      ],
+      "right": [
+        [
+          "Freidl (#1529252, לומאז׳) & Frejda Cyrla + Chaim Lejb Elbaum (#10973178)",
+          "Freidl (#1529252, Łomazy) & Frejda Cyrla + Chaim Lejb Elbaum (#10973178)",
+          null
+        ]
+      ],
+      "relationship": [
+        "קצות חוט שואה באזור לומאז׳/ביאלה",
+        "Holocaust archive leads in Łomazy/Biała"
+      ],
+      "sources": [
+        "https://collections.yadvashem.org/en/names/1529252",
+        "https://collections.yadvashem.org/en/names/10973178"
+      ],
+      "sourceNames": [
+        [
+          "יד ושם #1529252 — Freidl Elbaum (לומאז׳)",
+          "Yad Vashem #1529252 — Freidl Elbaum (Łomazy)"
+        ],
+        [
+          "יד ושם #10973178 — Chaim Lejb Elbaum (ביאלה פודלסקה)",
+          "Yad Vashem #10973178 — Chaim Lejb Elbaum (Biała Podlaska)"
+        ]
+      ],
+      "previews": []
+    },
+    {
+      "id": "lublin-1939-erlich-topel-blumenkranc-1823",
+      "branch": "greenberg",
+      "profiles": [
+        "metopel",
+        "goldieerl",
+        "sarablum",
+        "mosheblum"
+      ],
+      "he": "שני ממצאים מקבילים בארכיון Geneteka (מחוז לובלין): (1) אקט נישואין #136 בלובלין (1939) — Jechyel Erlich × Syma Topel (בת Ela ו־Zelda Wajzer), שילוב משפחות Erlich × Topel זהה לתרשים 3; (2) אקט לידה #25 בביאלה פודלסקה (1823) — Ruchla Blumenkranc (בת Zyl ו־Pesla Gdalowicz), וכן Moshe & Chaia Sara Blumenkrantz בספר היזכור של לומאז׳ (יד ושם #8504240/36). נשמרים כהקשר משפחתי אזורי (ללא מיזוג).",
+      "en": "Two parallel Polish archival finds in Geneteka (Lublin Voivodeship): (1) 1939 Lublin Marriage #136 — Jechyel Erlich × Syma Topel (parents Ela & Zelda Wajzer), mirroring the Chart 3 Erlich × Topel link; (2) 1823 Biała Podlaska Birth #25 — Ruchla Blumenkranc (Zyl & Pesla Gdalowicz), plus Moshe & Chaia Sara Blumenkrantz in the Łomazy Memorial Book (Yad Vashem #8504240/36). Regional collateral context (unmerged).",
+      "confidence": "Geneteka Lubelskie + יד ושם לומאז׳ · ענפים אזוריים (ללא מיזוג)",
+      "left": [
+        "ענפי טופל–ארליך ובלומנקרנץ (פולין)",
+        "Topel–Erlich & Blumenkrantz Branches (Poland)",
+        "metopel"
+      ],
+      "right": [
+        [
+          "1939 לובלין Erlich×Topel (#136) · 1823 ביאלה Blumenkranc (#25)",
+          "1939 Lublin Erlich×Topel (#136) · 1823 Biała Blumenkranc (#25)",
+          null
+        ]
+      ],
+      "relationship": [
+        "אשכול אזורי במחוז לובלין",
+        "Regional collateral cluster in Lublin Voivodeship"
+      ],
+      "sources": [
+        "https://geneteka.genealodzy.pl/index.php?op=gt&lang=eng&bdm=S&w=03lb&rid=S&search_lastname=Topel",
+        "https://geneteka.genealodzy.pl/index.php?op=gt&lang=eng&bdm=B&w=03lb&rid=B&search_lastname=Blumenkrantz"
+      ],
+      "sourceNames": [
+        [
+          "Geneteka — 1939 Lublin #136 Erlich × Topel",
+          "Geneteka — 1939 Lublin #136 Erlich × Topel"
+        ],
+        [
+          "Geneteka — 1823 Biała Podlaska #25 Ruchla Blumenkranc",
+          "Geneteka — 1823 Biała Podlaska #25 Ruchla Blumenkranc"
+        ]
+      ],
+      "previews": []
     }
   ],
   "historical_candidates": {
@@ -12919,6 +13088,338 @@
         "החרגות GPS מאומתות · חיסכון בזמן למחקר עתידי",
         "Verified GPS exclusions · prevents duplicate dead-ends"
       ]
+    },
+    {
+      "num": 50,
+      "profiles": [
+        "sim",
+        "dorisg",
+        "mo",
+        "saraliblich",
+        "chayazim",
+        "ef",
+        "fraidellust"
+      ],
+      "stop": 76,
+      "type": "מקור ראשוני פדרלי (NARA)",
+      "title": "פריצת דרך כפולה: מפקד 1950 המקורי בסטטן איילנד (90 St. Marks Pl.) + תאריך פטירתו המאומת של שמחה יוסף גרינברג (6.9.2002)",
+      "englishTitle": "Double Breakthrough — Original 1950 Staten Island Census (90 St. Marks Pl.) + Verified Death of Samuel Greenberg (6 Sep 2002)",
+      "he": "שני מקורות פדרליים ראשוניים סוגרים סופית את תעלומת שמחה יוסף (Samuel) גרינברג בסטטן איילנד (שהושארה פתוחה מאז v27!): (1) קובץ הפטירות NARA NUMIDENT (dt=3402, rid=5003064) מתעד את Samuel Greenberg, תאריך לידה 12 ביוני 1911 (זהה ל־SS-5 rid=6758824 מביאלה פודלסקה!), תאריך פטירה מאומת: 6 בספטמבר 2002, ומיקוד מגורים: 10310 (סטטן איילנד, ניו יורק)! (2) בסריקה חזותית ישירה של גיליון מפקד 1950 המקורי (New York, Richmond County, ED 43-3, Sheet 19 [תמונה 21], שורות 14–18, 8 באפריל 1950, כתובת 90 St. Marks Pl., St. George — מיקוד 10310) מתגלה כל משק הבית המלא (שהבינה המלאכותית של המפקד החמיצה!): Samuel Greenberg (ראש משפחה, 34 [פער גיל מקובל מול 1911], יליד פולין, מתאזרח, סוכן מכירות חמאה וביצים), אשתו Doris (בת 32, ילידת NY — דבורה לבית רוזנטל!), בתם Sheila (בת 5, NY — שרה/שבע ליבליך!), בנם Murray I. (בן 3, NY — סבא משה יצחק גרינברג מלוד!), ובתם Claire R. (בת שנה, NY — חיה רחל צימרמן!). שורת המדגם 17 בתחתית הדף (על שמו של Murray I.) מאשרת בנוסף: מגורים באותו בית כבר באפריל 1949, אב יליד Poland ואם ילידת N.Y.!",
+      "en": "Two primary federal records permanently resolve the Staten Island Greenberg mystery (open since v27!): (1) NARA NUMIDENT Death File (dt=3402, rid=5003064) records Samuel Greenberg, DOB June 12, 1911 (exact match to Biała Podlaska SS-5 rid=6758824!), Verified DOD: September 6, 2002, residence ZIP 10310 (Staten Island, NY). (2) Direct visual inspection of the 1950 U.S. Census schedule (Richmond County, NY, ED 43-3, Sheet 19 [image 21], Lines 14–18, April 8, 1950, 90 St. Marks Pl., St. George — ZIP 10310) reveals the complete 5-person household (missed by census AI OCR!): Samuel Greenberg (Head, 34 [typical census age variance vs. 1911], Poland, naturalized, Salesman — Retail Butter & Eggs), Doris (Wife, 32, NY — Dvora née Rosenthal!), Sheila (Daughter, 5, NY — Sara/Sheva Liblich!), Murray I. (Son, 3, NY — Grandfather Moshe Yitzchak Greenberg of Lod!), and Claire R. (Daughter, 1, NY — Chaya Rochel Zimmerman!). Sample Line 17 at the bottom of the sheet (for 3-year-old Murray I.) further confirms same house in April 1949, Father born Poland, Mother born N.Y.",
+      "sources": [
+        "https://aad.archives.gov/aad/record-detail.jsp?dt=3402&rid=5003064",
+        "https://1950census.archives.gov/search/?ed=43-3&name=Greenberg&page=1&state=NY"
+      ],
+      "sourceNames": [
+        [
+          "NARA NUMIDENT פטירה — Samuel Greenberg (6.9.2002 · rid=5003064)",
+          "NARA NUMIDENT Death — Samuel Greenberg (6 Sep 2002 · rid=5003064)"
+        ],
+        [
+          "מפקד 1950 סטטן איילנד ED 43-3 גיליון 19 (90 St. Marks Pl.)",
+          "1950 Census Staten Island ED 43-3 Sheet 19 (90 St. Marks Pl.)"
+        ]
+      ],
+      "previews": [
+        "samuel_doris_1950_staten_island"
+      ],
+      "record": [
+        [
+          "NARA Death File",
+          "dt=3402 rid=5003064",
+          "Samuel Greenberg · DOB 12 Jun 1911 · DOD 6 Sep 2002 (Verified) · ZIP 10310 (Staten Island NY)"
+        ],
+        [
+          "1950 Census Staten Island",
+          "ED 43-3 Sh.19 L.14–18",
+          "90 St Marks Pl · Samuel (34, Poland), Doris (32, NY), Sheila (5), Murray I. (3), Claire R. (1)"
+        ],
+        [
+          "Sample Line 17 (Murray I.)",
+          "Same house Apr 1949",
+          "Father birthplace: Poland · Mother birthplace: N.Y."
+        ]
+      ],
+      "confidence31": [
+        "שני מקורות ראשוניים פדרליים · אימות מלא 100%",
+        "Two primary federal records · 100% verified match"
+      ]
+    },
+    {
+      "num": 50,
+      "profiles": [
+        "zalmanlust",
+        "yitzlust",
+        "mollietopel",
+        "sim",
+        "fraidellust"
+      ],
+      "stop": 75,
+      "type": "דף עד ראשוני (יד ושם)",
+      "title": "תגלית מרגשת ביד ושם (#791364): דף עד שמסר סבא שמחה יוסף (Samuel) גרינברג לזכר דודו זלמן לוסטיגמן — חושף את העיירה לומאז׳ (Łomazy, 1890)!",
+      "englishTitle": "Yad Vashem Breakthrough (#791364): Page of Testimony Submitted by Samuel Greenberg for Uncle Zalman Lustigman — Reveals Ancestral Town Łomazy (1890)!",
+      "he": "במאגר המרכזי של שמות קרבנות השואה ביד ושם אותר דף עד ראשוני יוצא דופן (Item ID #791364): הקרבן — זלמן לוסטיגמן (Zalman Lustigman), יליד שנת 1890 בעיירה לומאז׳ (Łomazy, מחוז ביאלה פודלסקה, פלך לובלין — 17 ק״מ מדרום לביאלה פודלסקה!), בן יצחק (Yitzkhak) ומולי פייגה (Malie Feige), אלמן, התגורר בקובל (Kowel, ווהלין) ונספה בשואה. מוסר דף העד: אחיינו Samuel Greenberg (= סבא שמחה יוסף גרינברג!). ממצא זה מאשר בהצלבה עצמאית ודאית את תרשים 2 (הורי פריידל לאה וזלמן: יצחק ומולי פייגה; מקום מגוריו של זלמן בקובל) וחושף לראשונה את העיירה המדויקת שבה חיו יצחק ומולי פייגה בשנת 1890 — לומאז׳ (Łomazy) — אותה עיירה שבה מופיעים בספרי הזיכרון גם Moshe Blumenkrantz (#8504240), Chaia Sara Blumenkrantz (#8504236), ומועמדי ענף אלבוים!",
+      "en": "Searching Yad Vashem's Central Database of Shoah Victims' Names uncovered an extraordinary primary Page of Testimony (Item ID #791364): Victim Zalman Lustigman, born 1890 in Łomazy (Biała Podlaska County, Lublin Voivodeship — 17 km south of Biała Podlaska!), son of Yitzkhak and Malie Feige, widower, resided in Kovel (Kowel, Wołyń), murdered in the Holocaust. Submitter: Nephew Samuel Greenberg (= Grandfather Simcha Yosef Greenberg!). This independently corroborates Chart 2 (parents Yitzchok & Mollie Faiga, Zalman's residence in Kovel) and reveals the exact shtetl where Yitzchok & Mollie Faiga lived in 1890 — Łomazy — the exact same town where Yad Vashem records Moshe & Chaia Sara Blumenkrantz (#8504240/36) and Elbaum leads!",
+      "sources": [
+        "https://collections.yadvashem.org/en/names/791364"
+      ],
+      "sourceNames": [
+        [
+          "יד ושם דף עד #791364 — זלמן לוסטיגמן (מוסר: שמואל גרינברג)",
+          "Yad Vashem Page of Testimony #791364 — Zalman Lustigman (Submitter: Samuel Greenberg)"
+        ]
+      ],
+      "previews": [
+        "lustigman_chart2"
+      ],
+      "record": [
+        [
+          "Zalman Lustigman",
+          "Yad Vashem #791364",
+          "DOB 1890 · Birthplace: Łomazy, Biała Podlaska · Res: Kovel · Widower · Murdered"
+        ],
+        [
+          "Parents & Submitter",
+          "Primary Family Proof",
+          "Father: Yitzkhak · Mother: Malie Feige · Submitter: Samuel Greenberg (Nephew)"
+        ]
+      ],
+      "confidence31": [
+        "דף עד ראשוני שמסר סבא שמחה יוסף עצמו · אימות ודאי",
+        "Primary Page of Testimony submitted by Grandfather Samuel himself · verified"
+      ]
+    },
+    {
+      "num": 50,
+      "profiles": [
+        "chayahenya",
+        "fradelelbaum",
+        "chanafogel",
+        "sarablum",
+        "mosheblum",
+        "yitzlust"
+      ],
+      "stop": 75,
+      "type": "ארכיון השואה (יד ושם)",
+      "title": "סריקת יד ושם לפולין (ביאלה פודלסקה, לומאז׳, פישצ׳ץ וולודאווה): רפאל וחיה פרידמן (#10888604), פראדל וחיים לייב אלבוים, ובלומנקרנץ בלומאז׳",
+      "englishTitle": "Yad Vashem Eastern Poland Sweep (Biała Podlaska, Łomazy, Piszczac, Włodawa): Rafał & Chaja Frydman (#10888604), Elbaum Leads & Łomazy Blumenkrantz",
+      "he": "סריקה רחבה של מאגר יד ושם באזור ביאלה פודלסקה–לומאז׳–פישצ׳ץ–וולודאווה הניבה קצות חוט ארכיוניים כבדי־משקל (נשמרים כלא מוזגים לפי GPS עד להצלבת שמות הורים): (1) כרטסת תושבי ביאלה פודלסקה 1930–1942 (#10888604): Rafał Frydman (יליד 15.6.1897, ביאלה פודלסקה, רח׳ Janowska 29, סנדלר, רעיה: Chaja, גורש 26.9.1942 לגטו מיינדז׳יז׳ץ פודלסקי) — מועמד חזק מאוד לחיה הניה לוסטיגמן ורפאל פרידמן! (2) ענף אלבוים בלומאז׳ וביאלה פודלסקה: Freidl Elbaum (#1529252, ילידת 1911 לומאז׳, בעל Khaim, הורים Moshe & Shifra, נרצחה 1941), וכן Frejda Cyrla Elbaum לבית Kliger (#10973166, ילידת 4.12.1898 לומאז׳, רח׳ Grabanowska 5 ביאלה פודלסקה) ובנה Chaim Lejb Elbaum (#10973178, יליד 1.7.1926, שניהם גורשו 26.9.1942 — שימו לב לשם Kliger המופיע בשולי תרשים 3!). (3) ענף בלומנקרנץ בלומאז׳: 59 קרבנות ביאלה פודלסקה/לומאז׳ כולל Moshe Blumenkrantz (#8504240) ו־Chaia Sara Blumenkrantz (#8504236) בספר היזכור של לומאז׳. (4) היקף אשכול לוסטיגמן ביד ושם: 116 קרבנות בביאלה פודלסקה (כולל Iser Lustigman #11039474/#11038310), 39 בפישצ׳ץ (כולל Zalman #480455 בן Leizer & Sheindl ו־Yitzkhak #3652893) ו־21 בוולודאווה. (5) חיפושים שליליים (0 תוצאות): Chana Fogel לבית Greenberg, Chaya Ettel Blumenkrantz בביאלה פודלסקה, ו־Blumenkrantz בסלאוואטיטש.",
+      "en": "A broad Yad Vashem sweep across Biała Podlaska, Łomazy, Piszczac, and Włodawa surfaced compelling unmerged Holocaust leads (strict GPS): (1) Biała Podlaska Jewish Resident Card File 1930–1942 (#10888604): Rafał Frydman (b. 15 Jun 1897 Biała Podlaska, Janowska 29, shoemaker, spouse Chaja, deported 26 Sep 1942 to Międzyrzec Podlaski Ghetto) — strong candidate for Chaya Henya Lustigman & Rafael Friedman! (2) Elbaum leads in Łomazy & Biała Podlaska: Freidl Elbaum (#1529252, b. 1911 Łomazy, spouse Khaim, parents Moshe & Shifra, murdered 1941), plus Frejda Cyrla Elbaum née Kliger (#10973166, b. 4 Dec 1898 Łomazy, Grabanowska 5 Biała Podlaska) and son Chaim Lejb Elbaum (#10973178, b. 1 Jul 1926, deported 26 Sep 1942 — note surname Kliger matches Chart 3 margin note!). (3) Łomazy Blumenkrantz cluster: 59 victims in Biała Podlaska/Łomazy including Moshe (#8504240) and Chaia Sara Blumenkrantz (#8504236). (4) Regional Lustigman scope: 116 victims in Biała Podlaska (incl. Iser #11039474/#11038310), 39 in Piszczac (incl. Zalman #480455 & Yitzkhak #3652893), 21 in Włodawa. (5) Exact negatives (0 hits): Chana Fogel née Greenberg, Chaya Ettel Blumenkrantz in Biała Podlaska, and Blumenkrantz in Sławatycze.",
+      "sources": [
+        "https://collections.yadvashem.org/en/names/10888604",
+        "https://collections.yadvashem.org/en/names/1529252",
+        "https://collections.yadvashem.org/en/names/10973166",
+        "https://collections.yadvashem.org/en/names/10973178",
+        "https://collections.yadvashem.org/en/names/480455"
+      ],
+      "sourceNames": [
+        [
+          "יד ושם #10888604 — Rafał Frydman (רעיה Chaja · ביאלה פודלסקה)",
+          "Yad Vashem #10888604 — Rafał Frydman (spouse Chaja · Biała Podlaska)"
+        ],
+        [
+          "יד ושם #1529252 — Freidl Elbaum (לומאז׳ · בעל Khaim)",
+          "Yad Vashem #1529252 — Freidl Elbaum (Łomazy · spouse Khaim)"
+        ],
+        [
+          "יד ושם #10973166 — Frejda Cyrla Elbaum (לומאז׳/ביאלה פודלסקה)",
+          "Yad Vashem #10973166 — Frejda Cyrla Elbaum (Łomazy/Biała Podlaska)"
+        ],
+        [
+          "יד ושם #10973178 — Chaim Lejb Elbaum (יליד 1926, ביאלה פודלסקה)",
+          "Yad Vashem #10973178 — Chaim Lejb Elbaum (b. 1926, Biała Podlaska)"
+        ],
+        [
+          "יד ושם #480455 — Zalman Lustigman (פישצ׳ץ, בן Leizer)",
+          "Yad Vashem #480455 — Zalman Lustigman (Piszczac, s/o Leizer)"
+        ]
+      ],
+      "previews": [],
+      "record": [
+        [
+          "Rafał & Chaja Frydman",
+          "Yad Vashem #10888604",
+          "b. 15 Jun 1897, Janowska 29, Biała Podlaska · deported 26 Sep 1942"
+        ],
+        [
+          "Elbaum Cluster",
+          "#1529252 · #10973166/78",
+          "Freidl (Łomazy, 1911) & Frejda Cyrla (née Kliger) + son Chaim Lejb (b. 1926)"
+        ],
+        [
+          "Łomazy Blumenkrantz",
+          "#8504240 · #8504236",
+          "Moshe & Chaia Sara Blumenkrantz in Łomazy Memorial Book"
+        ]
+      ],
+      "confidence31": [
+        "רשומות יד ושם ראשוניות · מועמדים לא מוזגים (GPS)",
+        "Primary Yad Vashem records · unmerged candidates per GPS"
+      ]
+    },
+    {
+      "num": 50,
+      "profiles": [
+        "bsenter",
+        "hymsenter",
+        "et"
+      ],
+      "stop": 36,
+      "type": "מניפסט אונייה (NARA T715)",
+      "title": "סריקה מלאה של האונייה S.S. St. Paul (5.6.1904 · NARA T715 Roll 465) + אגודת אנשי שאצק (71 Monroe St.) — מועמד חזק לברנרד סנטר",
+      "englishTitle": "Full Audit of S.S. St. Paul Manifest (5 Jun 1904 · NARA T715 Roll 465) + Chevrah B'nai Jacob Anshei Shatzk (71 Monroe St.) — Strong Bernard Senter Candidate",
+      "he": "נסרקו באופן יסודי כל גיליונות הנוסעים של האונייה S.S. St. Paul (הפליגה מסאות׳המפטון 28.5.1904, הגיעה לניו יורק 5.6.1904 — הפלגת יוני 1904 היחידה של St. Paul, בגליל NARA T715 Roll 465 / Archive.org passengercrewlis0465unit, עמ׳ 176–230). על פני כל רשימות האונייה אותר נוסע אחד בלבד התואם לשם הפרטי ולגיל 19 (ברנרד נולד 22.1.1885): List M, עמ׳ 202, שורה 16 — Behr Canter, בן 19, זכר, רווק, רוסי יהודי (Russian Hebrew), מקצוע Watchmaker, $9 בכיסו, ויעדו בניו יורק: Brother Hyman Canter, 174 Monroe St., New York! בהצלבה מקבילה במדריך הקהילות היהודיות של ניו יורק 1917–1918 (Jewish Communal Register) נמצא כי אגודת יוצאי שאצק — Chevrah B'nai Jacob Anshei Shatzk (מייסדת חלקת SHATZKER בהר ציון!) — שכנה בשנת 1905 ברחוב 71 Monroe St., שני רחובות בלבד מ־174 Monroe St.! אף על פי שההתאמה מרתקת (אונייה, נמל, תאריך, גיל 19, Behr, Hyman ברחוב מונרו), נשמר הממצא כקשר משוער בלבד (GPS) בשל האיות Canter (במקום Senter), מקצוע Watchmaker וציון Brother מול Father Hyman בתעודת הנישואין 1914.",
+      "en": "Every passenger sheet of the S.S. St. Paul (sailed Southampton 28 May 1904, arrived New York 5 June 1904 — the sole June 1904 St. Paul voyage, NARA T715 Roll 465 / Archive.org passengercrewlis0465unit, pp. 176–230) was inspected visually. Only one 19-year-old Behr/Bernard appears across all lists: List M, p. 202, Line 16 — Behr Canter, age 19, Male, Single, Russian Hebrew, Watchmaker, $9, going to Brother Hyman Canter, 174 Monroe St., New York! Independently, the 1917–1918 Jewish Communal Register of NYC documents Chevrah B'nai Jacob Anshei Shatzk (founded 1905, the society behind Mount Zion's SHATZKER plot!) at 71 Monroe St. — just two blocks from 174 Monroe St.! Despite the striking 6-point convergence (ship, port, date, age 19, Behr, Hyman on Monroe St.), preserved strictly in ties32 per GPS due to surname spelling Canter vs. Senter, Watchmaker, and Brother vs. Father Hyman on Bernard's 1914 marriage cert.",
+      "sources": [
+        "https://archive.org/details/passengercrewlis0465unit"
+      ],
+      "sourceNames": [
+        [
+          "Archive.org NARA T715 Roll 465 — S.S. St. Paul (5.6.1904, List M p.202)",
+          "Archive.org NARA T715 Roll 465 — S.S. St. Paul (5 Jun 1904, List M p.202)"
+        ]
+      ],
+      "previews": [
+        "bernard_stpaul1904_listm"
+      ],
+      "record": [
+        [
+          "S.S. St. Paul List M L.16",
+          "T715 Roll 465 p.202",
+          "Behr Canter, age 19, M, S, Russian Hebrew, Watchmaker · to Brother Hyman Canter, 174 Monroe St. NY"
+        ],
+        [
+          "Anshei Shatzk Society",
+          "NYC 1917–18 Register",
+          "Chevrah B'nai Jacob Anshei Shatzk, est. 1905, 71 Monroe St. (2 blocks from 174 Monroe St.)"
+        ]
+      ],
+      "confidence31": [
+        "מקור ראשוני סרוק · מועמד חזק עם 3 סתירות מתועדות (ללא מיזוג)",
+        "Primary scanned manifest · strong candidate with 3 documented variances (unmerged)"
+      ]
+    },
+    {
+      "num": 50,
+      "profiles": [
+        "metopel",
+        "goldieerl",
+        "sarablum",
+        "mosheblum",
+        "yitzlust",
+        "frein"
+      ],
+      "stop": 68,
+      "type": "ארכיוני פולין (Geneteka)",
+      "title": "סריקת Geneteka (לובלין ופודלסיה): בלומנקרנץ בביאלה פודלסקה כבר ב־1823 (#25), נישואי ארליך × טופל בלובלין (1939 #136) ומיפוי פערי אינדקס",
+      "englishTitle": "Geneteka Poland Audit (Lubelskie & Podlaskie): 1823 Biała Podlaska Blumenkranc (#25), 1939 Lublin Erlich × Topel Marriage (#136) & Coverage Map",
+      "he": "סריקה מלאה של מאגר Geneteka (האגודה הגנאלוגית הפולנית, מחוזות Lubelskie ו־Podlaskie) חשפה ממצאים נדירים ומיפתה בדיוק אילו קהילות יהודיות טרם אונדקסו: (1) ביאלה פודלסקה 1823 (אקט לידה #25, Biała Podlaska św. Anna USC): Ruchla Blumenkranc, בת Zyl ו־Pesla Gdalowicz — מוכיח נוכחות של משפחת בלומנקרנץ בביאלה פודלסקה עצמה כבר ב־1823! (2) לובלין 1939 (אקט נישואין #136, Lublin mojż.): Jechyel Erlich (בן Abram Icek ו־Rojza Sztajnwurc) נשא את Syma Topel (בת Ela ו־Zelda Wajzer) — שילוב נישואין מקביל של Erlich × Topel במחוז לובלין בדיוק כמו גולדי ארליך ומשה אליהו טופל בתרשים 3! (3) וולודאווה (Włodawa mojż., מפתח נישואין 1924–1939): Blumenkranc (1932 #27, 1939 #13) ו־Grynberg (1933 #3, 1935 #19 — Perla Ita Grynberg); וכן Lustigman ב־Piaski (1939 #20) ובלובלין (1940 #34). (4) פער כיסוי קריטי שתועד (ללא הטעיה): ב־Geneteka אין עדיין אינדקס לקהילות היהודיות (mojż.) של ביאלה פודלסקה, פישצ׳ץ, סלאוואטיטש, אוגוסטוב או סובאלק (שבהן אונדקסו רק קהילות קתוליות/יווניות־קתוליות) — לכן יש לחפשן ישירות ב־JRI-Poland ובסריקות Szukaj w Archiwach (Archiwum Państwowe w Lublinie). הערה טכנית: פורטל search.geshergalicia.org החזיר timeout (3 ניסיונות) ונדחה לסבב הבא.",
+      "en": "A comprehensive Geneteka audit across Lubelskie (w=03lb) and Podlaskie (w=10pl) surfaced key hits and exact coverage boundaries: (1) Biała Podlaska 1823 (Birth Act #25, św. Anna USC civil registry): Ruchla Blumenkranc (father Zyl, mother Pesla Gdalowicz) — proves Blumenkrantz lived directly in Biała Podlaska as early as 1823! (2) Lublin 1939 (Marriage Act #136, Lublin mojż.): Jechyel Erlich (Abram Icek & Rojza Sztajnwurc) m. Syma Topel (Ela & Zelda Wajzer) — a striking parallel Erlich × Topel marriage in Lublin Voivodeship matching Chart 3! (3) Włodawa (mojż., M 1924–1939): Blumenkranc (1932 #27, 1939 #13) & Grynberg (1933 #3, 1935 #19 — Perla Ita Grynberg), plus Lustigman in Piaski (1939 #20) & Lublin (1940 #34). (4) Critical coverage note: Geneteka currently has NO indexed Jewish (mojż.) registers for Biała Podlaska, Piszczac, Sławatycze, Augustów, or Suwałki — direct lookups must target JRI-Poland and Szukaj w Archiwach (Lublin State Archive). Note: search.geshergalicia.org timed out (3× OP_TIMEOUT) and is queued for retry.",
+      "sources": [
+        "https://geneteka.genealodzy.pl/index.php?op=gt&lang=eng&bdm=B&w=03lb&rid=B&search_lastname=Blumenkrantz",
+        "https://geneteka.genealodzy.pl/index.php?op=gt&lang=eng&bdm=S&w=03lb&rid=S&search_lastname=Topel",
+        "https://geneteka.genealodzy.pl/index.php?op=gt&lang=eng&bdm=S&w=03lb&rid=S&search_lastname=Lustigman"
+      ],
+      "sourceNames": [
+        [
+          "Geneteka Lubelskie — Blumenkranc (1823 Biała #25 & Włodawa)",
+          "Geneteka Lubelskie — Blumenkranc (1823 Biała #25 & Włodawa)"
+        ],
+        [
+          "Geneteka Lubelskie — 1939 Lublin #136 Jechyel Erlich × Syma Topel",
+          "Geneteka Lubelskie — 1939 Lublin #136 Jechyel Erlich × Syma Topel"
+        ],
+        [
+          "Geneteka Lubelskie — Lustigman (Piaski 1939 & Lublin 1940)",
+          "Geneteka Lubelskie — Lustigman (Piaski 1939 & Lublin 1940)"
+        ]
+      ],
+      "previews": [],
+      "record": [
+        [
+          "Biała Podlaska 1823 #25",
+          "Geneteka Lubelskie",
+          "Ruchla Blumenkranc (parents Zyl & Pesla Gdalowicz) — early Blumenkrantz presence in Biała!"
+        ],
+        [
+          "Lublin 1939 #136",
+          "Geneteka Lubelskie",
+          "Jechyel Erlich × Syma Topel (parents Ela & Zelda Wajzer) — parallel Erlich–Topel tie"
+        ],
+        [
+          "Coverage Gap",
+          "Podlaskie & Lubelskie",
+          "No Jewish (mojż.) Geneteka index for Biała/Piszczac/Sławatycze/Augustów/Suwałki -> use JRI-Poland/Szukaj"
+        ]
+      ],
+      "confidence31": [
+        "אינדקס ארכיוני פולני רשמי · ללא מיזוג הורות (GPS)",
+        "Official Polish genealogical index · unmerged per GPS"
+      ]
+    },
+    {
+      "num": 50,
+      "profiles": [
+        "smr",
+        "hne",
+        "mey",
+        "c9",
+        "c7",
+        "moshelust",
+        "harrytopel"
+      ],
+      "stop": 42,
+      "type": "יד ושם + תיקוני מפקד 1950",
+      "title": "יד ושם בפומפנאי (טובה קרמר וכטריאל רפאלוביץ׳) וביואנינה (משפחת מתתיה) + תיקוני GPS מקריאה ישירה של דפי מפקד 1950",
+      "englishTitle": "Yad Vashem Pumpėnai (Toba Kremer & Katriel Rafalowicz) & Ioannina (Matathia) + Direct-Image 1950 Census GPS Corrections",
+      "he": "שני ענפי הליבה (ראף ודלווין) לצד אימות דפי מפקד 1950 מקוריים: (1) פומפנאי, ליטא (יד ושם #800756, #8894998, #8894999): 3 דפי עד שמסרה קרובת המשפחה Sara Iudelman לזכר Toba (Tova) Rafalowicz לבית Kremer (ילידת 1908 פומפנאי, בת Khanan ו־Frida, אשת Katriel — אותה משפחה שמתועדת בפנקס הפטירות LVIA 1937 שורה 231 על בנם התינוק Smerelis!) ושתי בנותיהן Frida (10) ו־Dreza (8) שנרצחו בשואה. (2) יואנינה, יוון (יד ושם #5343376–#5343387): 12 קרבנות ממשפחת Michail Matathia ביואנינה (כולל Gesoulas [ישועה/יסולה] יליד 1907 ו־Ilias יליד 1941 — משקף את שמות הענף הרומניוטי מתתיה/קולחמירה; 0 תוצאות עולמיות ל־Dalian/Dalven/Colchamiro). (3) תיקוני GPS חשובים מקריאה חזותית של תצלומי מפקד 1950 המקוריים: (א) ברונקס ED 3-790 גיליון 2 (796 E. 175 St.): התצלום מוכיח שהשם הוא Max & Rose Kurtzman — לא Lustigman! (טעות OCR הוסרה!); (ב) ברונקס ED 3-961 גיליון 12 שורה 29 (2725 Barker Ave., Apt T52): אומת Hersh Lustigman (בן 54, אלמן, רוסיה, מתאזרח, גר לבדו; שורה 30 היא שכנה נפרדת Pauline Chappersmith); (ג) ברונקס ED 3-790 גיליון 7 (806 E. 175 St.): Zelda Topel (68, אלמנה, רוסיה) ובניה Sol (34, עו״ד) ו־Phil (32); (ד) בולטימור ED 4-759 גיליון 24 (3449 Cottage Ave.): Harry Topel (27, מרילנד, אישה Eve) הוחרג כבן Samuel & Yetta Klavansky; (ה) NUMIDENT dt=3434 (rid=8787278/8863499): Jean Topel/Tomash (ילידת 5.12.1911 אוקראינה, אב Harry Topel, אם Ida) נשמרה כקצה חוט משוער.",
+      "en": "Core Raff & Dalven Holocaust records paired with direct-image 1950 Census GPS corrections: (1) Pumpėnai, Lithuania (Yad Vashem #800756, #8894998, #8894999): 3 Pages of Testimony submitted by relative Sara Iudelman for Toba (Tova) Rafalowicz née Kremer (b. 1908 Pumpėnai, parents Khanan & Frida, spouse Katriel — matching LVIA 1937 death Row 231 for infant Smerelis!) and daughters Frida (10) & Dreza (8), murdered in the Holocaust. (2) Ioannina, Greece (Yad Vashem #5343376–#5343387): 12 victims of the Michail Matathia family in Ioannina (incl. Gesoulas b. 1907 & Ilias b. 1941; 0 global hits for Dalian/Dalven/Colchamiro). (3) Critical GPS corrections from reading original 1950 Census images: (a) Bronx ED 3-790 Sheet 2 (796 E. 175 St.) is Max & Rose Kurtzman — NOT Lustigman (AI OCR error excluded!); (b) Bronx ED 3-961 Sheet 12 Line 29 (2725 Barker Ave., Apt T52) verified Hersh Lustigman (54, widowed, Russia, naturalized, living alone; Line 30 is separate neighbor Pauline Chappersmith); (c) Bronx ED 3-790 Sheet 7 (806 E. 175 St.) verified Zelda Topel (68, Russia) & sons Sol (34, Corp. Lawyer) & Phil (32); (d) Baltimore ED 4-759 Sheet 24 (3449 Cottage Ave.) Harry Topel (27, MD, wife Eve) excluded as son of Samuel & Yetta Klavansky; (e) NUMIDENT dt=3434 (rid=8787278/8863499) logged Jean Topel/Tomash (b. 5 Dec 1911 Ukraine, father Harry Topel, mother Ida) as an unmerged lead.",
+      "sources": [
+        "https://collections.yadvashem.org/en/names/800756",
+        "https://collections.yadvashem.org/en/names/8894998",
+        "https://collections.yadvashem.org/en/names/5343383",
+        "https://1950census.archives.gov/search/?ed=3-961&name=Lustigman&page=1&state=NY"
+      ],
+      "sourceNames": [
+        [
+          "יד ושם #800756 — Toba Kremer Rafalowicz (פומפנאי, אשת Katriel)",
+          "Yad Vashem #800756 — Toba Kremer Rafalowicz (Pumpėnai, wife of Katriel)"
+        ],
+        [
+          "יד ושם #8894998 — Frida Rafalowicz (פומפנאי)",
+          "Yad Vashem #8894998 — Frida Rafalowicz (Pumpėnai)"
+        ],
+        [
+          "יד ושם #5343383 — Gesoulas Matathia (יואנינה, יוון)",
+          "Yad Vashem #5343383 — Gesoulas Matathia (Ioannina, Greece)"
+        ],
+        [
+          "מפקד 1950 ברונקס ED 3-961 גיליון 12 — Hersh Lustigman (2725 Barker Ave.)",
+          "1950 Census Bronx ED 3-961 Sheet 12 — Hersh Lustigman (2725 Barker Ave.)"
+        ]
+      ],
+      "previews": [],
+      "record": [
+        [
+          "Pumpėnai Yad Vashem",
+          "#800756 · #8894998/99",
+          "Toba Kremer Rafalowicz (1908–1943, wife of Katriel) & daughters Frida (10), Dreza (8); sub. Sara Iudelman"
+        ],
+        [
+          "Bronx 1950 Corrections",
+          "ED 3-790 & ED 3-961",
+          "ED 3-790 p.2 = Kurtzman (EXCLUDED!); ED 3-961 p.12 = Hersh Lustigman (54, Wd, Russia, 2725 Barker Ave.)"
+        ],
+        [
+          "Baltimore 1950 Exclusion",
+          "ED 4-759 Sh.24",
+          "Harry Topel (27, MD, 3449 Cottage Ave) = s/o Samuel & Yetta Klavansky (EXCLUDED!)"
+        ]
+      ],
+      "confidence31": [
+        "קריאה חזותית של מקורות ראשוניים + תיקוני GPS מדויקים",
+        "Direct visual verification of primary records + exact GPS corrections"
+      ]
     }
   ],
   "locations": [
@@ -14275,9 +14776,61 @@
       "extra_fields": [
         1
       ]
+    },
+    {
+      "index": 75,
+      "longitude": 23.1683,
+      "latitude": 51.9036,
+      "name_he": "לומאז׳ (Łomazy), פולין · עיר לידת זלמן לוסטיגמן (1890 · יד ושם #791364)",
+      "name_en": "Łomazy, Poland · Birthplace of Zalman Lustigman (1890 · Yad Vashem #791364)",
+      "date_label": "1890",
+      "people": [
+        "zalmanlust",
+        "yitzlust",
+        "mollietopel",
+        "fraidellust",
+        "sim",
+        "fradelelbaum",
+        "mosheblum"
+      ],
+      "note_he": "לומאז׳ (17 ק״מ מדרום לביאלה פודלסקה): דף העד ביד ושם (#791364) שמסר סבא שמחה יוסף גרינברג מאמת כי דודו זלמן לוסטיגמן (בן יצחק ומולי פייגה) נולד כאן בשנת 1890! באותה עיירה מתועדים ביד ושם גם משה וחיה שרה בלומנקרנץ (#8504240/36) וענף אלבוים (#1529252).",
+      "note_en": "Łomazy (17 km south of Biała Podlaska): Yad Vashem Page of Testimony #791364 submitted by Grandfather Samuel Greenberg verifies his uncle Zalman Lustigman (son of Yitzchok & Mollie Faiga) was born here in 1890! Also home to Łomazy Blumenkrantz (#8504240/36) and Elbaum (#1529252) Holocaust records.",
+      "extra_fields": [
+        1
+      ]
+    },
+    {
+      "index": 76,
+      "longitude": -74.0785,
+      "latitude": 40.6426,
+      "name_he": "סטטן איילנד, ניו יורק (90 St. Marks Pl.) · בית שמחה יוסף ודבורה גרינברג (1950–2002)",
+      "name_en": "Staten Island, NY (90 St. Marks Pl.) · Home of Samuel & Doris Greenberg (1950–2002)",
+      "date_label": "1950",
+      "people": [
+        "sim",
+        "dorisg",
+        "mo",
+        "saraliblich",
+        "chayazim"
+      ],
+      "note_he": "90 St. Marks Place, St. George, Staten Island (ZIP 10310): מפקד ארה״ב 1950 המקורי (ED 43-3 גיליון 19, 8.4.1950) מתעד כאן את שמחה יוסף (Samuel), דבורה (Doris), שילה (5), משה יצחק (Murray I., בן 3!) וקלייר (1); וקובץ הפטירות NARA (rid=5003064) מאמת את פטירת שמחה יוסף ב־6.9.2002 במיקוד 10310.",
+      "note_en": "90 St. Marks Place, St. George, Staten Island (ZIP 10310): original 1950 U.S. Census (ED 43-3 Sheet 19, 8 Apr 1950) records Samuel, Doris, Sheila (5), Murray I. [Moshe Yitzchak] (3) & Claire R. (1) Greenberg; NARA Death File (rid=5003064) confirms Samuel's death on 6 Sep 2002 in ZIP 10310.",
+      "extra_fields": [
+        0
+      ]
     }
   ],
   "timeline": [
+    {
+      "profile_or_view": "p-sarablum",
+      "date_he": "1823",
+      "date_en": "1823",
+      "title_he": "לידת רוחלה בלומנקרנץ בביאלה פודלסקה (אקט #25 · Geneteka)",
+      "title_en": "Birth of Ruchla Blumenkranc in Biała Podlaska (Act #25 · Geneteka)",
+      "description_he": "רישום אזרחי משנת 1823 (Biała Podlaska św. Anna USC #25) מתעד את Ruchla Blumenkranc (בת Zyl ו־Pesla Gdalowicz) — העדות המוקדמת ביותר שנמצאה למשפחת בלומנקרנץ בביאלה פודלסקה!",
+      "description_en": "1823 civil birth act #25 in Biała Podlaska (Geneteka Lubelskie) documents Ruchla Blumenkranc (Zyl & Pesla Gdalowicz) — earliest archival proof of Blumenkrantz in Biała Podlaska!",
+      "original_insert_before": "1840"
+    },
     {
       "profile_or_view": "p-efkoen",
       "date_he": "1834?",
@@ -14345,6 +14898,16 @@
       "description_he": "עדות צאצאים; ספר הנישואים המקורי עדיין בבדיקה.",
       "description_en": "Descendant history; marriage banns remain to be inspected.",
       "original_insert_before": "1903"
+    },
+    {
+      "profile_or_view": "p-zalmanlust",
+      "date_he": "1890",
+      "date_en": "1890",
+      "title_he": "לידת זלמן לוסטיגמן בלומאז׳ (Łomazy), מחוז ביאלה פודלסקה",
+      "title_en": "Birth of Zalman Lustigman in Łomazy, Biała Podlaska County",
+      "description_he": "דף העד ביד ושם (#791364) שמסר סבא שמחה יוסף (Samuel) גרינברג מאמת כי דודו זלמן לוסטיגמן (בן יצחק ומולי פייגה) נולד בלומאז׳ ב־1890, חי בקובל ונספה בשואה.",
+      "description_en": "Yad Vashem Page of Testimony #791364 submitted by Grandfather Samuel Greenberg verifies uncle Zalman Lustigman (s/o Yitzchok & Mollie Faiga) was born in Łomazy in 1890, lived in Kovel, and perished in the Shoah.",
+      "original_insert_before": "1891"
     },
     {
       "profile_or_view": "p-frein",
@@ -14751,6 +15314,16 @@
       "description_en": "ריי מבקשת לפרסם שנים עשר שירים."
     },
     {
+      "profile_or_view": "p-sim",
+      "date_he": "1950",
+      "date_en": "1950",
+      "title_he": "מפקד 1950 בסטטן איילנד (90 St. Marks Pl.): שמחה יוסף, דבורה ומשה יצחק בן ה־3!",
+      "title_en": "1950 Census in Staten Island (90 St. Marks Pl.): Samuel, Doris & 3-Year-Old Murray I. (Moshe Yitzchak)!",
+      "description_he": "ב־8 באפריל 1950 מתעד מפקד ארה״ב (Richmond County ED 43-3 גיליון 19) את שמחה יוסף (Samuel, יליד פולין), דבורה (Doris, NY) ושלושת ילדיהם: Sheila (5), Murray I. (3 — סבא משה יצחק מלוד!) ו־Claire R. (1).",
+      "description_en": "On 8 Apr 1950 the U.S. Census (Richmond County ED 43-3 Sheet 19) enumerates Samuel (Poland), Doris (NY), Sheila (5), Murray I. [Moshe Yitzchak] (3, Sample Line 17!) and Claire R. (1) at 90 St. Marks Pl.",
+      "original_insert_before": "1950"
+    },
+    {
       "profile_or_view": "p-ch",
       "date_he": "4.4.1950",
       "date_en": "4.4.1950",
@@ -14912,6 +15485,16 @@
       "title_en": "Kfar Chabad to Moscow",
       "description_he": "דבורה לאה ויוסף יצחק נישאים ויוצאים לשליחות.",
       "description_en": "דבורה לאה ויוסף יצחק נישאים ויוצאים לשליחות."
+    },
+    {
+      "profile_or_view": "p-sim",
+      "date_he": "2002",
+      "date_en": "2002",
+      "title_he": "פטירת שמחה יוסף (סמואל) גרינברג בסטטן איילנד (6.9.2002)",
+      "title_en": "Passing of Simcha Yosef (Samuel) Greenberg in Staten Island (6 Sep 2002)",
+      "description_he": "קובץ הפטירות הפדרלי NARA NUMIDENT (dt=3402 rid=5003064) מאמת את פטירתו של שמחה יוסף (Samuel) גרינברג (יליד 12.6.1911 ביאלה פודלסקה) ב־6 בספטמבר 2002 בסטטן איילנד (ZIP 10310).",
+      "description_en": "NARA NUMIDENT Death File (dt=3402 rid=5003064) confirms the passing of Samuel (Simcha Yosef) Greenberg (b. 12 Jun 1911 Biała Podlaska) on 6 September 2002 in Staten Island, NY (ZIP 10310).",
+      "original_insert_before": "2003"
     },
     {
       "profile_or_view": "p-mo",
@@ -15993,6 +16576,44 @@
       "url": "https://catalog.archives.gov/id/63183651",
       "matches": [],
       "preview_path": "research/document-previews/chaim_chana_lustigman_sdny.webp"
+    },
+    {
+      "id": "samuel_doris_1950_staten_island",
+      "w": 1800,
+      "h": 878,
+      "profiles": [
+        "sim",
+        "dorisg",
+        "mo",
+        "saraliblich",
+        "chayazim",
+        "ef",
+        "fraidellust"
+      ],
+      "he": "מפקד ארה״ב 1950 המקורי (8.4.1950, סטטן איילנד ED 43-3 גיליון 19) — שמחה יוסף (Samuel), דוריס וילדיהם שילה, משה יצחק (Murray I., בן 3) וקלייר!",
+      "en": "Original 1950 U.S. Census (8 Apr 1950, Staten Island ED 43-3 Sheet 19) — Samuel, Doris, Sheila (5), Murray I. [Moshe Yitzchak] (3) & Claire R. (1) Greenberg!",
+      "metahe": "מקור ראשוני פדרלי (NARA 1950 Census, Richmond County NY, ED 43-3, Sheet 19 [img 21], Lines 14–18, Household 259, כתובת 90 St. Marks Pl.): Samuel Greenberg (בן 34, יליד פולין, מתאזרח, סוכן מכירות חמאה וביצים), Doris (32, NY), Sheila (5, NY), Murray I. (3, NY — שורת מדגם 17 מאשרת אב יליד פולין, אם ילידת NY ומגורים באותו בית באפריל 1949!), ו־Claire R. (1, NY).",
+      "metaen": "Primary federal source (NARA 1950 Census, Richmond County NY, ED 43-3, Sheet 19 [img 21], Lines 14–18, HH 259, 90 St. Marks Pl., St. George, Staten Island): Samuel Greenberg (34, Poland, naturalized, Retail Butter & Eggs Salesman), Doris (32, NY), Sheila (5, NY), Murray I. (3, NY — Sample Line 17 confirms Father born Poland, Mother born NY, same house in Apr 1949!), and Claire R. (1, NY).",
+      "url": "https://1950census.archives.gov/search/?ed=43-3&name=Greenberg&page=1&state=NY",
+      "matches": [],
+      "preview_path": "research/document-previews/samuel_doris_1950_staten_island.webp"
+    },
+    {
+      "id": "bernard_stpaul1904_listm",
+      "w": 1800,
+      "h": 628,
+      "profiles": [
+        "bsenter",
+        "hymsenter",
+        "et"
+      ],
+      "he": "מניפסט האונייה S.S. St. Paul (הגעה לניו יורק 5.6.1904 · NARA T715 Roll 465, List M עמ׳ 202 שורה 16) — מועמד חזק לברנרד סנטר: Behr Canter (בן 19) בדרכו ל־Brother Hyman, 174 Monroe St.",
+      "en": "S.S. St. Paul Ship Manifest (Arrived NY 5 Jun 1904 · NARA T715 Roll 465, List M p. 202 Line 16) — Strong Candidate for Bernard Senter: Behr Canter (19) joining Brother Hyman, 174 Monroe St.",
+      "metahe": "מקור ראשוני (Archive.org passengercrewlis0465unit, הפליגה מסאות׳המפטון 28.5.1904, הגיעה לניו יורק 5.6.1904): הנוסע היחיד בן 19 בשם Behr על פני כל רשימות האונייה — Behr Canter (19, רווק, רוסי יהודי, שען, 9$), נוסע אל Brother Hyman Canter, 174 Monroe St., NY (שני רחובות מ־71 Monroe St., אגודת Chevrah B'nai Jacob Anshei Shatzk!). נשמר כמועמד לא מוזג (GPS) בשל פער Canter/Senter ו־Brother מול Father.",
+      "metaen": "Primary source (Archive.org passengercrewlis0465unit, sailed Southampton 28 May 1904, arrived NY 5 Jun 1904): sole 19-year-old Behr on the entire voyage — Behr Canter (19, single, Russian Hebrew, watchmaker, $9), joining Brother Hyman Canter, 174 Monroe St., NY (2 blocks from 71 Monroe St., Chevrah B'nai Jacob Anshei Shatzk!). Kept strictly unmerged per GPS due to Canter/Senter & Brother/Father variances.",
+      "url": "https://archive.org/details/passengercrewlis0465unit",
+      "matches": [],
+      "preview_path": "research/document-previews/bernard_stpaul1904_listm.webp"
     }
   ],
   "portrait_references": {

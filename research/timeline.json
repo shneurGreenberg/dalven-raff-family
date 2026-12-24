@@ -1,5 +1,15 @@
 [
   {
+    "profile_or_view": "p-sarablum",
+    "date_he": "1823",
+    "date_en": "1823",
+    "title_he": "לידת רוחלה בלומנקרנץ בביאלה פודלסקה (אקט #25 · Geneteka)",
+    "title_en": "Birth of Ruchla Blumenkranc in Biała Podlaska (Act #25 · Geneteka)",
+    "description_he": "רישום אזרחי משנת 1823 (Biała Podlaska św. Anna USC #25) מתעד את Ruchla Blumenkranc (בת Zyl ו־Pesla Gdalowicz) — העדות המוקדמת ביותר שנמצאה למשפחת בלומנקרנץ בביאלה פודלסקה!",
+    "description_en": "1823 civil birth act #25 in Biała Podlaska (Geneteka Lubelskie) documents Ruchla Blumenkranc (Zyl & Pesla Gdalowicz) — earliest archival proof of Blumenkrantz in Biała Podlaska!",
+    "original_insert_before": "1840"
+  },
+  {
     "profile_or_view": "p-efkoen",
     "date_he": "1834?",
     "date_en": "1834?",
@@ -66,6 +76,16 @@
     "description_he": "עדות צאצאים; ספר הנישואים המקורי עדיין בבדיקה.",
     "description_en": "Descendant history; marriage banns remain to be inspected.",
     "original_insert_before": "1903"
+  },
+  {
+    "profile_or_view": "p-zalmanlust",
+    "date_he": "1890",
+    "date_en": "1890",
+    "title_he": "לידת זלמן לוסטיגמן בלומאז׳ (Łomazy), מחוז ביאלה פודלסקה",
+    "title_en": "Birth of Zalman Lustigman in Łomazy, Biała Podlaska County",
+    "description_he": "דף העד ביד ושם (#791364) שמסר סבא שמחה יוסף (Samuel) גרינברג מאמת כי דודו זלמן לוסטיגמן (בן יצחק ומולי פייגה) נולד בלומאז׳ ב־1890, חי בקובל ונספה בשואה.",
+    "description_en": "Yad Vashem Page of Testimony #791364 submitted by Grandfather Samuel Greenberg verifies uncle Zalman Lustigman (s/o Yitzchok & Mollie Faiga) was born in Łomazy in 1890, lived in Kovel, and perished in the Shoah.",
+    "original_insert_before": "1891"
   },
   {
     "profile_or_view": "p-frein",
@@ -472,6 +492,16 @@
     "description_en": "ריי מבקשת לפרסם שנים עשר שירים."
   },
   {
+    "profile_or_view": "p-sim",
+    "date_he": "1950",
+    "date_en": "1950",
+    "title_he": "מפקד 1950 בסטטן איילנד (90 St. Marks Pl.): שמחה יוסף, דבורה ומשה יצחק בן ה־3!",
+    "title_en": "1950 Census in Staten Island (90 St. Marks Pl.): Samuel, Doris & 3-Year-Old Murray I. (Moshe Yitzchak)!",
+    "description_he": "ב־8 באפריל 1950 מתעד מפקד ארה״ב (Richmond County ED 43-3 גיליון 19) את שמחה יוסף (Samuel, יליד פולין), דבורה (Doris, NY) ושלושת ילדיהם: Sheila (5), Murray I. (3 — סבא משה יצחק מלוד!) ו־Claire R. (1).",
+    "description_en": "On 8 Apr 1950 the U.S. Census (Richmond County ED 43-3 Sheet 19) enumerates Samuel (Poland), Doris (NY), Sheila (5), Murray I. [Moshe Yitzchak] (3, Sample Line 17!) and Claire R. (1) at 90 St. Marks Pl.",
+    "original_insert_before": "1950"
+  },
+  {
     "profile_or_view": "p-ch",
     "date_he": "4.4.1950",
     "date_en": "4.4.1950",
@@ -633,6 +663,16 @@
     "title_en": "Kfar Chabad to Moscow",
     "description_he": "דבורה לאה ויוסף יצחק נישאים ויוצאים לשליחות.",
     "description_en": "דבורה לאה ויוסף יצחק נישאים ויוצאים לשליחות."
+  },
+  {
+    "profile_or_view": "p-sim",
+    "date_he": "2002",
+    "date_en": "2002",
+    "title_he": "פטירת שמחה יוסף (סמואל) גרינברג בסטטן איילנד (6.9.2002)",
+    "title_en": "Passing of Simcha Yosef (Samuel) Greenberg in Staten Island (6 Sep 2002)",
+    "description_he": "קובץ הפטירות הפדרלי NARA NUMIDENT (dt=3402 rid=5003064) מאמת את פטירתו של שמחה יוסף (Samuel) גרינברג (יליד 12.6.1911 ביאלה פודלסקה) ב־6 בספטמבר 2002 בסטטן איילנד (ZIP 10310).",
+    "description_en": "NARA NUMIDENT Death File (dt=3402 rid=5003064) confirms the passing of Samuel (Simcha Yosef) Greenberg (b. 12 Jun 1911 Biała Podlaska) on 6 September 2002 in Staten Island, NY (ZIP 10310).",
+    "original_insert_before": "2003"
   },
   {
     "profile_or_view": "p-mo",

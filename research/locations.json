@@ -1352,5 +1352,47 @@
     "extra_fields": [
       1
     ]
+  },
+  {
+    "index": 75,
+    "longitude": 23.1683,
+    "latitude": 51.9036,
+    "name_he": "לומאז׳ (Łomazy), פולין · עיר לידת זלמן לוסטיגמן (1890 · יד ושם #791364)",
+    "name_en": "Łomazy, Poland · Birthplace of Zalman Lustigman (1890 · Yad Vashem #791364)",
+    "date_label": "1890",
+    "people": [
+      "zalmanlust",
+      "yitzlust",
+      "mollietopel",
+      "fraidellust",
+      "sim",
+      "fradelelbaum",
+      "mosheblum"
+    ],
+    "note_he": "לומאז׳ (17 ק״מ מדרום לביאלה פודלסקה): דף העד ביד ושם (#791364) שמסר סבא שמחה יוסף גרינברג מאמת כי דודו זלמן לוסטיגמן (בן יצחק ומולי פייגה) נולד כאן בשנת 1890! באותה עיירה מתועדים ביד ושם גם משה וחיה שרה בלומנקרנץ (#8504240/36) וענף אלבוים (#1529252).",
+    "note_en": "Łomazy (17 km south of Biała Podlaska): Yad Vashem Page of Testimony #791364 submitted by Grandfather Samuel Greenberg verifies his uncle Zalman Lustigman (son of Yitzchok & Mollie Faiga) was born here in 1890! Also home to Łomazy Blumenkrantz (#8504240/36) and Elbaum (#1529252) Holocaust records.",
+    "extra_fields": [
+      1
+    ]
+  },
+  {
+    "index": 76,
+    "longitude": -74.0785,
+    "latitude": 40.6426,
+    "name_he": "סטטן איילנד, ניו יורק (90 St. Marks Pl.) · בית שמחה יוסף ודבורה גרינברג (1950–2002)",
+    "name_en": "Staten Island, NY (90 St. Marks Pl.) · Home of Samuel & Doris Greenberg (1950–2002)",
+    "date_label": "1950",
+    "people": [
+      "sim",
+      "dorisg",
+      "mo",
+      "saraliblich",
+      "chayazim"
+    ],
+    "note_he": "90 St. Marks Place, St. George, Staten Island (ZIP 10310): מפקד ארה״ב 1950 המקורי (ED 43-3 גיליון 19, 8.4.1950) מתעד כאן את שמחה יוסף (Samuel), דבורה (Doris), שילה (5), משה יצחק (Murray I., בן 3!) וקלייר (1); וקובץ הפטירות NARA (rid=5003064) מאמת את פטירת שמחה יוסף ב־6.9.2002 במיקוד 10310.",
+    "note_en": "90 St. Marks Place, St. George, Staten Island (ZIP 10310): original 1950 U.S. Census (ED 43-3 Sheet 19, 8 Apr 1950) records Samuel, Doris, Sheila (5), Murray I. [Moshe Yitzchak] (3) & Claire R. (1) Greenberg; NARA Death File (rid=5003064) confirms Samuel's death on 6 Sep 2002 in ZIP 10310.",
+    "extra_fields": [
+      0
+    ]
   }
 ]

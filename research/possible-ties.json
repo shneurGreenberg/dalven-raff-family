@@ -1689,8 +1689,8 @@
       "yitzlust",
       "lust0"
     ],
-    "he": "מועמד מוביל למשה לוסטיגמן מהברונקס (אחי יצחק לוסטיגמן הכהן): תיק הגירה NARA A-File NAID 608741207 — Moshe Lustigman, יליד 3.5.1905 בפולין, נכנס לניו יורק 1.9.1954, התאזרח בניו יורק 28.12.1959; וכן מפקד 1950 ברונקס ED 3-790 עמ׳ 2 (Max & Rose Lustigman). בקשת FOIA ל־NARA Kansas City צפויה לחשוף את שמות הוריו ועיירת הולדתו!",
-    "en": "Prime candidate for Moshe Lustigman of the Bronx (brother of Yitzchok Lustigman HaKohen): NARA Alien Case File NAID 608741207 — Moshe Lustigman, b. 3 May 1905 Poland, arrived NY 1 Sep 1954, naturalized NY 28 Dec 1959; plus 1950 Census Bronx ED 3-790 p.2 (Max & Rose Lustigman). FOIA to NARA Kansas City will reveal parents & shtetl.",
+    "he": "מועמד מוביל למשה לוסטיגמן מהברונקס (אחי יצחק לוסטיגמן הכהן): תיק הגירה NARA A-File NAID 608741207 — Moshe Lustigman, יליד 3.5.1905 בפולין, נכנס לניו יורק 1.9.1954, התאזרח בניו יורק 28.12.1959; וכן מפקד 1950 ברונקס ED 3-961 גיליון 12 (אומת חזותית: Hersh Lustigman, 54, אלמן, רוסיה, 2725 Barker Ave.; ED 3-790 הוחרג כ־Kurtzman!). בקשת FOIA ל־NARA Kansas City צפויה לחשוף את שמות הוריו ועיירת הולדתו!",
+    "en": "Prime candidate for Moshe Lustigman of the Bronx (brother of Yitzchok Lustigman HaKohen): NARA Alien Case File NAID 608741207 — Moshe Lustigman, b. 3 May 1905 Poland, arrived NY 1 Sep 1954, naturalized NY 28 Dec 1959; plus 1950 Census Bronx ED 3-961 Sheet 12 (visually verified: Hersh Lustigman, 54, widowed, Russia, 2725 Barker Ave.; ED 3-790 excluded as Kurtzman!). FOIA to NARA Kansas City will reveal parents & shtetl.",
     "confidence": "תיק NARA ראשוני · מועמד מוביל ל־FOIA (ללא מיזוג)",
     "left": [
       "משה לוסטיגמן (ברונקס)",
@@ -1884,5 +1884,170 @@
       "hersh_lustigman_sdny_31600",
       "chaim_chana_lustigman_sdny"
     ]
+  },
+  {
+    "id": "bernard-stpaul-1904-behr-canter",
+    "branch": "senter",
+    "profiles": [
+      "bsenter",
+      "hymsenter",
+      "et"
+    ],
+    "he": "מניפסט האונייה S.S. St. Paul (הפליגה סאות׳המפטון 28.5.1904, הגיעה ניו יורק 5.6.1904, NARA T715 Roll 465, List M עמ׳ 202 שורה 16): הנוסע היחיד בן 19 בשם Behr על האונייה — Behr Canter (19, רווק, רוסי יהודי, שען), נוסע אל Brother Hyman Canter, 174 Monroe St. NY (שני רחובות בלבד מ־71 Monroe St., אגודת Chevrah B'nai Jacob Anshei Shatzk!). נשמר ללא מיזוג בשל פער Canter/Senter ו־Brother מול Father.",
+    "en": "S.S. St. Paul Manifest (sailed Southampton 28 May 1904, arrived NY 5 Jun 1904, NARA T715 Roll 465, List M p.202 Line 16): sole 19-year-old Behr on the voyage — Behr Canter (19, single, Russian Hebrew, watchmaker), joining Brother Hyman Canter, 174 Monroe St., NY (2 blocks from 71 Monroe St., Chevrah B'nai Jacob Anshei Shatzk!). Kept unmerged due to Canter/Senter & Brother/Father variances.",
+    "confidence": "מניפסט ראשוני (1904) · התאמת אונייה/גיל/רחוב מונרו + 3 סתירות (ללא מיזוג)",
+    "left": [
+      "ברנרד סנטר (יליד 22.1.1885, שאצק)",
+      "Bernard Senter (b. 22 Jan 1885, Shatzk)",
+      "bsenter"
+    ],
+    "right": [
+      [
+        "Behr Canter (בן 19, S.S. St. Paul 5.6.1904 → Hyman, 174 Monroe St.)",
+        "Behr Canter (age 19, S.S. St. Paul 5 Jun 1904 → Hyman, 174 Monroe St.)",
+        null
+      ]
+    ],
+    "relationship": [
+      "שורת הגעה אפשרית לארה״ב (1904)",
+      "Candidate 1904 U.S. arrival line"
+    ],
+    "sources": [
+      "https://archive.org/details/passengercrewlis0465unit"
+    ],
+    "sourceNames": [
+      [
+        "Archive.org NARA T715 Roll 465 — S.S. St. Paul List M p.202",
+        "Archive.org NARA T715 Roll 465 — S.S. St. Paul List M p.202"
+      ]
+    ],
+    "previews": [
+      "bernard_stpaul1904_listm"
+    ]
+  },
+  {
+    "id": "chayahenya-rafal-frydman-10888604",
+    "branch": "greenberg",
+    "profiles": [
+      "chayahenya",
+      "yitzlust",
+      "fraidellust"
+    ],
+    "he": "כרטסת תושבי ביאלה פודלסקה 1930–1942 ביד ושם (#10888604): Rafał Frydman (יליד 15.6.1897, ביאלה פודלסקה, רח׳ Janowska 29, סנדלר, רעיה: Chaja, גורש 26.9.1942 לגטו מיינדז׳יז׳ץ פודלסקי) — מועמד חזק מאוד לבעלה של חיה הניה לוסטיגמן (תרשים 2: Rafael Friedman, Biala Podlaska). נשמר ללא מיזוג עד לאימות שם נעוריה של Chaja.",
+    "en": "Yad Vashem Biała Podlaska Jewish Resident Card File 1930–1942 (#10888604): Rafał Frydman (b. 15 Jun 1897, Biała Podlaska, Janowska 29, shoemaker, spouse Chaja, deported 26 Sep 1942 to Międzyrzec Podlaski Ghetto) — prime candidate for Chaya Henya Lustigman's husband Rafael Friedman (Chart 2). Unmerged pending Chaja's maiden name.",
+    "confidence": "כרטסת יהודי ביאלה פודלסקה (יד ושם #10888604) · התאמה חזקה (ללא מיזוג)",
+    "left": [
+      "חיה הניה ורפאל פרידמן (ביאלה פודלסקה)",
+      "Chaya Henya & Rafael Friedman (Biała Podlaska)",
+      "chayahenya"
+    ],
+    "right": [
+      [
+        "Rafał & Chaja Frydman (יליד 1897, Janowska 29, גורש 26.9.1942)",
+        "Rafał & Chaja Frydman (b. 1897, Janowska 29, deported 26 Sep 1942)",
+        null
+      ]
+    ],
+    "relationship": [
+      "זיהוי שואה אפשרי בביאלה פודלסקה",
+      "Possible Holocaust record in Biała Podlaska"
+    ],
+    "sources": [
+      "https://collections.yadvashem.org/en/names/10888604"
+    ],
+    "sourceNames": [
+      [
+        "יד ושם #10888604 — Rafał Frydman",
+        "Yad Vashem #10888604 — Rafał Frydman"
+      ]
+    ],
+    "previews": []
+  },
+  {
+    "id": "elbaum-lomazy-biala-yadvashem",
+    "branch": "greenberg",
+    "profiles": [
+      "fradelelbaum",
+      "myg1",
+      "ef"
+    ],
+    "he": "שני קצות חוט מאזור ביאלה פודלסקה–לומאז׳ ביד ושם עבור פראדל אלבוים ובנה חיים לייב אלבוים (תרשים 1): (1) #1529252 Freidl Elbaum (ילידת 1911 לומאז׳, בעל Khaim, הורים Moshe & Shifra, נרצחה 1941); (2) #10973166 & #10973178 Frejda Cyrla Elbaum (לבית Kliger, ילידת 1898 לומאז׳) ובנה Chaim Lejb Elbaum (יליד 1.7.1926, רח׳ Grabanowska 5 ביאלה פודלסקה, גורשו 26.9.1942). נשמרים ללא מיזוג עד לבדיקת פנקסי לומאז׳.",
+    "en": "Two Yad Vashem leads in Łomazy / Biała Podlaska for Fradel Elbaum & son Chaim Leib Elbaum (Chart 1): (1) #1529252 Freidl Elbaum (b. 1911 Łomazy, spouse Khaim, parents Moshe & Shifra, murdered 1941); (2) #10973166 & #10973178 Frejda Cyrla Elbaum (née Kliger, b. 1898 Łomazy) & son Chaim Lejb Elbaum (b. 1 Jul 1926, Grabanowska 5 Biała Podlaska, deported 26 Sep 1942). Unmerged pending Łomazy records.",
+    "confidence": "רשומות יד ושם בלומאז׳ וביאלה פודלסקה · קצות חוט לא מוזגים",
+    "left": [
+      "פראדל וחיים לייב אלבוים (תרשים 1)",
+      "Fradel & Chaim Leib Elbaum (Chart 1)",
+      "fradelelbaum"
+    ],
+    "right": [
+      [
+        "Freidl (#1529252, לומאז׳) & Frejda Cyrla + Chaim Lejb Elbaum (#10973178)",
+        "Freidl (#1529252, Łomazy) & Frejda Cyrla + Chaim Lejb Elbaum (#10973178)",
+        null
+      ]
+    ],
+    "relationship": [
+      "קצות חוט שואה באזור לומאז׳/ביאלה",
+      "Holocaust archive leads in Łomazy/Biała"
+    ],
+    "sources": [
+      "https://collections.yadvashem.org/en/names/1529252",
+      "https://collections.yadvashem.org/en/names/10973178"
+    ],
+    "sourceNames": [
+      [
+        "יד ושם #1529252 — Freidl Elbaum (לומאז׳)",
+        "Yad Vashem #1529252 — Freidl Elbaum (Łomazy)"
+      ],
+      [
+        "יד ושם #10973178 — Chaim Lejb Elbaum (ביאלה פודלסקה)",
+        "Yad Vashem #10973178 — Chaim Lejb Elbaum (Biała Podlaska)"
+      ]
+    ],
+    "previews": []
+  },
+  {
+    "id": "lublin-1939-erlich-topel-blumenkranc-1823",
+    "branch": "greenberg",
+    "profiles": [
+      "metopel",
+      "goldieerl",
+      "sarablum",
+      "mosheblum"
+    ],
+    "he": "שני ממצאים מקבילים בארכיון Geneteka (מחוז לובלין): (1) אקט נישואין #136 בלובלין (1939) — Jechyel Erlich × Syma Topel (בת Ela ו־Zelda Wajzer), שילוב משפחות Erlich × Topel זהה לתרשים 3; (2) אקט לידה #25 בביאלה פודלסקה (1823) — Ruchla Blumenkranc (בת Zyl ו־Pesla Gdalowicz), וכן Moshe & Chaia Sara Blumenkrantz בספר היזכור של לומאז׳ (יד ושם #8504240/36). נשמרים כהקשר משפחתי אזורי (ללא מיזוג).",
+    "en": "Two parallel Polish archival finds in Geneteka (Lublin Voivodeship): (1) 1939 Lublin Marriage #136 — Jechyel Erlich × Syma Topel (parents Ela & Zelda Wajzer), mirroring the Chart 3 Erlich × Topel link; (2) 1823 Biała Podlaska Birth #25 — Ruchla Blumenkranc (Zyl & Pesla Gdalowicz), plus Moshe & Chaia Sara Blumenkrantz in the Łomazy Memorial Book (Yad Vashem #8504240/36). Regional collateral context (unmerged).",
+    "confidence": "Geneteka Lubelskie + יד ושם לומאז׳ · ענפים אזוריים (ללא מיזוג)",
+    "left": [
+      "ענפי טופל–ארליך ובלומנקרנץ (פולין)",
+      "Topel–Erlich & Blumenkrantz Branches (Poland)",
+      "metopel"
+    ],
+    "right": [
+      [
+        "1939 לובלין Erlich×Topel (#136) · 1823 ביאלה Blumenkranc (#25)",
+        "1939 Lublin Erlich×Topel (#136) · 1823 Biała Blumenkranc (#25)",
+        null
+      ]
+    ],
+    "relationship": [
+      "אשכול אזורי במחוז לובלין",
+      "Regional collateral cluster in Lublin Voivodeship"
+    ],
+    "sources": [
+      "https://geneteka.genealodzy.pl/index.php?op=gt&lang=eng&bdm=S&w=03lb&rid=S&search_lastname=Topel",
+      "https://geneteka.genealodzy.pl/index.php?op=gt&lang=eng&bdm=B&w=03lb&rid=B&search_lastname=Blumenkrantz"
+    ],
+    "sourceNames": [
+      [
+        "Geneteka — 1939 Lublin #136 Erlich × Topel",
+        "Geneteka — 1939 Lublin #136 Erlich × Topel"
+      ],
+      [
+        "Geneteka — 1823 Biała Podlaska #25 Ruchla Blumenkranc",
+        "Geneteka — 1823 Biała Podlaska #25 Ruchla Blumenkranc"
+      ]
+    ],
+    "previews": []
   }
 ]

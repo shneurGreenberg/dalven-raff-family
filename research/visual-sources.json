@@ -1004,5 +1004,43 @@
     "url": "https://catalog.archives.gov/id/63183651",
     "matches": [],
     "preview_path": "research/document-previews/chaim_chana_lustigman_sdny.webp"
+  },
+  {
+    "id": "samuel_doris_1950_staten_island",
+    "w": 1800,
+    "h": 878,
+    "profiles": [
+      "sim",
+      "dorisg",
+      "mo",
+      "saraliblich",
+      "chayazim",
+      "ef",
+      "fraidellust"
+    ],
+    "he": "מפקד ארה״ב 1950 המקורי (8.4.1950, סטטן איילנד ED 43-3 גיליון 19) — שמחה יוסף (Samuel), דוריס וילדיהם שילה, משה יצחק (Murray I., בן 3) וקלייר!",
+    "en": "Original 1950 U.S. Census (8 Apr 1950, Staten Island ED 43-3 Sheet 19) — Samuel, Doris, Sheila (5), Murray I. [Moshe Yitzchak] (3) & Claire R. (1) Greenberg!",
+    "metahe": "מקור ראשוני פדרלי (NARA 1950 Census, Richmond County NY, ED 43-3, Sheet 19 [img 21], Lines 14–18, Household 259, כתובת 90 St. Marks Pl.): Samuel Greenberg (בן 34, יליד פולין, מתאזרח, סוכן מכירות חמאה וביצים), Doris (32, NY), Sheila (5, NY), Murray I. (3, NY — שורת מדגם 17 מאשרת אב יליד פולין, אם ילידת NY ומגורים באותו בית באפריל 1949!), ו־Claire R. (1, NY).",
+    "metaen": "Primary federal source (NARA 1950 Census, Richmond County NY, ED 43-3, Sheet 19 [img 21], Lines 14–18, HH 259, 90 St. Marks Pl., St. George, Staten Island): Samuel Greenberg (34, Poland, naturalized, Retail Butter & Eggs Salesman), Doris (32, NY), Sheila (5, NY), Murray I. (3, NY — Sample Line 17 confirms Father born Poland, Mother born NY, same house in Apr 1949!), and Claire R. (1, NY).",
+    "url": "https://1950census.archives.gov/search/?ed=43-3&name=Greenberg&page=1&state=NY",
+    "matches": [],
+    "preview_path": "research/document-previews/samuel_doris_1950_staten_island.webp"
+  },
+  {
+    "id": "bernard_stpaul1904_listm",
+    "w": 1800,
+    "h": 628,
+    "profiles": [
+      "bsenter",
+      "hymsenter",
+      "et"
+    ],
+    "he": "מניפסט האונייה S.S. St. Paul (הגעה לניו יורק 5.6.1904 · NARA T715 Roll 465, List M עמ׳ 202 שורה 16) — מועמד חזק לברנרד סנטר: Behr Canter (בן 19) בדרכו ל־Brother Hyman, 174 Monroe St.",
+    "en": "S.S. St. Paul Ship Manifest (Arrived NY 5 Jun 1904 · NARA T715 Roll 465, List M p. 202 Line 16) — Strong Candidate for Bernard Senter: Behr Canter (19) joining Brother Hyman, 174 Monroe St.",
+    "metahe": "מקור ראשוני (Archive.org passengercrewlis0465unit, הפליגה מסאות׳המפטון 28.5.1904, הגיעה לניו יורק 5.6.1904): הנוסע היחיד בן 19 בשם Behr על פני כל רשימות האונייה — Behr Canter (19, רווק, רוסי יהודי, שען, 9$), נוסע אל Brother Hyman Canter, 174 Monroe St., NY (שני רחובות מ־71 Monroe St., אגודת Chevrah B'nai Jacob Anshei Shatzk!). נשמר כמועמד לא מוזג (GPS) בשל פער Canter/Senter ו־Brother מול Father.",
+    "metaen": "Primary source (Archive.org passengercrewlis0465unit, sailed Southampton 28 May 1904, arrived NY 5 Jun 1904): sole 19-year-old Behr on the entire voyage — Behr Canter (19, single, Russian Hebrew, watchmaker, $9), joining Brother Hyman Canter, 174 Monroe St., NY (2 blocks from 71 Monroe St., Chevrah B'nai Jacob Anshei Shatzk!). Kept strictly unmerged per GPS due to Canter/Senter & Brother/Father variances.",
+    "url": "https://archive.org/details/passengercrewlis0465unit",
+    "matches": [],
+    "preview_path": "research/document-previews/bernard_stpaul1904_listm.webp"
   }
 ]
