@@ -3060,8 +3060,8 @@ section.view[id^="p-"] .v36-tab-btn {
 </style>
 
 <style id="v53-clean-kin-style">
-/* 1. Completely hide "מה הקשר ביניהם?" (.rel17/.find17) AND legacy stacked list (#family11/#modes11) */
-.rel17, .find17, .choices17, #family11, #modes11, #kin > .xtier, #kin > .xcenter {
+/* 1. Completely hide "מה הקשר ביניהם?" (.rel17/.find17) AND legacy stacked list boxes (.xtier/.xcenter) — NEVER hide #family11 itself because the modern Fan/Tree mounts inside it! */
+.rel17, .find17, .choices17, #modes11, #family11 > .xtier, #family11 > .xcenter {
   display: none !important;
 }
 
@@ -7353,7 +7353,7 @@ const conflict39={frein:["תאריכי לידה סותרים: בבקשת פלו�
 
 <script id="v54-polish-js">
 (function(){
-  const VERSION_LABEL = 'v54';
+  const VERSION_LABEL = 'v55';
   function applyV54() {
     // 1. Add visible version pill to header (and remove any stale version text)
     const header = document.querySelector('header');
