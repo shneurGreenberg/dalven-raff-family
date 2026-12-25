@@ -1,3 +1,12 @@
+# Latest v46 Update — 25 Dec 2026 (THE GREAT SIMPLIFICATION — Restored #people Search Bar, True Fan-Default & 2-Mode Tree, Clean Wikipedia-Style Profiles, Crisp Contrast & Zero Clutter on Desktop + Mobile!)
+Built cleanly on top of `v45` (`739e7e9`). All genealogical counts preserved intact (**225 profiles**, **149 verified parent links**, **176 journal entries**, **70 ties**, **84 map stops**, **93 timeline events**, **58 previews**, **730 sources**, **172 lazy media assets**, live Supabase Cloud Sync intact).
+- **Fixed `#people` Search Bar Bug:** Restored `#people .filters` (`#query` 42.4px tall, sticky on mobile, 16px font-size) while keeping `#group` branch dropdown & redundant reset buttons hidden; synced mobile bottom nav to `["בית","העץ","מפה","חיפוש","אלבום"]`.
+- **Radical Screen-by-Screen Simplification (verified 5/5 PASS on Desktop `1280×800` & Mobile `390×844`, `0` errors, `0` broken images, `0` overflow):**
+  - **`#home`:** Crisp white-on-emerald Hero CTA contrast, unclipped `"חיפוש אדם במשפחה..."` placeholder, calm 2×2 mobile live infographic, zero duplicate banners.
+  - **`#kin`:** Opens directly on **Fan Chart (`מניפת אבות`)** with ONLY 2 mode buttons (`מניפת אבות` & `עץ משפחתי מלא`), hiding legacy 4-line paragraph, `#choose11`, `#modes11`, `.v44-view-intro`, `צאצאים`, and `עוד ▾` clutter.
+  - **`#p-*` (Wikipedia-Style Profiles):** Single clean centered column, crisp dark text (`#18342c`) on light Infobox, ONLY 1 `📷 הוסף תמונה` + `🌳 הצג בעץ`, hiding `.personTop`, `.path`, `.strip30`, `.v35-ext-strip`, `.v36-profile-actions`, `.bridge15` pill wall, `.jot`, and redundant `🌳 עץ ופלחים` tab.
+  - **`#atlas`:** Clean horizontal region pills (`#zones`, hidden scrollbar) + Map + Stop card, hiding `#v34AtlasBar` & duplicate intro paragraphs.
+
 # Latest v45 Update — 25 Dec 2026 (Fan-Default & Full-Family Tree Overhaul + Wikipedia-Style Profiles + Instant Default Portrait on Upload + Archival Image Fallbacks + Universal Search + Katie Raff Brauer Correction & Queens 1915 #3341 Lead + Biała Podlaska 1912 & Parczew Lustigman Clue!)
 Built cleanly on top of `v44` (`87ebb2a`). Updated counts: **225 profiles**, **149 verified parent links**, **54 personal portraits + smart archival document fallbacks**, **176 journal entries (+2)**, **70 research ties (+2)**, **84 map stops (+1 Parczew, Poland)**, **93 timeline events**, **58 document previews**, **172 lazy media assets**, live Supabase Cloud Sync intact.
 - **Major v45 UX & Navigation Overhaul (per `V45-PLAN.md`):**
