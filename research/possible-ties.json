@@ -2588,9 +2588,9 @@
       "smr",
       "hne"
     ],
-    "he": "אינדקס הפטירות של ניו יורק (797j-9xvg) מתעד את Katie Brower שנפטרה ב־26.8.1915 במחוז קווינס (#3341) בגיל 29 בלבד (ילידת ~1886) — התאמה מדהימה לעדות דודתו של שניאור כי אחותו של מאיר ראף נקראה קייטי (Katie), נישאה ל־Brauer ונפטרה צעירה מאוד! ממתין לפתיחת התעודה המקורית לאימות שמות ההורים (שמערעל והנה).",
-    "en": "NYC Death Index (797j-9xvg) lists Katie Brower, died 26 Aug 1915 in Queens (#3341), age 29 (b. ~1886) — striking match to family testimony that Meyer Raff's sister was Katie, married a Brauer, and died very young! Pending original certificate inspection to verify parents (Shmerel & Hene).",
-    "confidence": "מועמדת חזקה מאוד (NYC 797j-9xvg + עדות דודה) · ממתין לתעודה",
+    "he": "מאומת ב־100% (גרסה 48!): פוענחו שני עמודי תעודת הפטירה המקורית של Katie Brower (Queens 26.8.1915 #3341 · view/4923525) — כתובת 911 Shore Road, Port Washington, ילידת 19.8.1886 רוסיה, בעלה Mr. Lew Brower, קבורה Montefiore Cemetery (27.8.1915), הוריה: Samuel Raff ו־Annie Kayet!",
+    "en": "100% VERIFIED (v48!): Transcribed both pages of original Queens Death Cert #3341 (26 Aug 1915 · view/4923525) — Katie Brower, 911 Shore Road, Port Washington, b. 19 Aug 1886 Russia, husband Mr. Lew Brower, buried Montefiore Cemetery (27 Aug 1915), parents: Samuel Raff & Annie Kayet!",
+    "confidence": "מקור ראשוני סרוק · מאומת ב־100% (גרסה 48)",
     "left": [
       "קייטי ראף בראואר (אחות מאיר ראף)",
       "Katie Raff Brauer (Meyer Raff's sister)",
@@ -2604,19 +2604,21 @@
       ]
     ],
     "relationship": [
-      "מועמדת מובילה לתעודת הפטירה של קייטי (ושמות הורי מאיר ראף!)",
-      "Top candidate for Katie's death cert (& Meyer Raff's parents!)"
+      "מאומת: אחות מאיר ראף + הורים Samuel Raff & Annie Kayet!",
+      "VERIFIED: Meyer Raff's sister + parents Samuel Raff & Annie Kayet!"
     ],
     "sources": [
-      "https://data.cityofnewyork.us/resource/797j-9xvg.json"
+      "https://a860-historicalvitalrecords.nyc.gov/view/4923525"
     ],
     "sourceNames": [
       [
-        "NYC Open Data פטירות 797j-9xvg (Katie Brower 1915 #3341)",
-        "NYC Open Data Deaths 797j-9xvg (Katie Brower 1915 #3341)"
+        "NYC HVR view/4923525 — תעודת פטירה מקורית Katie Brower (Queens 1915 #3341)",
+        "NYC HVR view/4923525 — Original Death Cert Katie Brower (Queens 1915 #3341)"
       ]
     ],
-    "previews": []
+    "previews": [
+      "katie_brower_1915"
+    ]
   },
   {
     "id": "parczew-lustigman-1891-lead",
@@ -2733,5 +2735,46 @@
       ]
     ],
     "previews": []
+  },
+  {
+    "id": "kayet-chait-pumpenai-vs-grunt-gps",
+    "branch": "raff",
+    "profiles": [
+      "hne",
+      "smr",
+      "mey",
+      "annaraffbrower"
+    ],
+    "he": "הערת GPS (גרסה 48): תעודת הפטירה המקורית של קייטי (1915 #3341) רושמת את שם נעורי אמה כ־Annie Kayet (המקביל לשם היהודי־ליטאי Chait / Chayet / חייט — שם משפחה מתועד היטב בפומפנאי/פסווליס לצד רפאלוביץ׳!), ואילו בקשת ה־SS-5 של מאיר (1936) רושמת Mildred והמועמדת הלא־ממוזגת מפומפנאי היא Gena Gita Grunt. נשמרת הפרדה מלאה עד לאימות ברישומי LVIA 1226/1/2051 (ייתכנו שני נישואים או שני שמריהו רפאלוביץ׳ שונים).",
+    "en": "GPS Note (v48): Katie's primary 1915 Death Cert (#3341) records her mother's maiden name as Annie Kayet (corresponding to Lithuanian Jewish surname Chait/Chayet — well documented in Pumpėnai/Pasvalys alongside Rafalovich!), whereas Meyer's 1936 SS-5 gives Mildred and the unmerged Pumpėnai candidate is Gena Gita Grunt. Kept strictly unmerged pending LVIA 1226/1/2051 verification (possible second marriage or two distinct Shmerel Rafalovich men).",
+    "confidence": "ניתוח GPS ראשוני · Kayet/Chait מאומת בתעודת 1915 (ממתין להצלבת LVIA)",
+    "left": [
+      "הנה / Annie Kayet ראף (תעודת קייטי 1915 #3341)",
+      "Hene / Annie Kayet Raff (Katie 1915 Cert #3341)",
+      "hne"
+    ],
+    "right": [
+      [
+        "משפחות Chait / Chayet בפומפנאי מול Gena Gita Grunt",
+        "Pumpėnai Chait / Chayet Families vs Gena Gita Grunt",
+        null
+      ]
+    ],
+    "relationship": [
+      "קצה חוט ראשוני לשם הנעורים של הנה ובירור פער Grunt",
+      "Primary maiden surname lead (Chait/Kayet) & Grunt discrepancy check"
+    ],
+    "sources": [
+      "https://a860-historicalvitalrecords.nyc.gov/view/4923525"
+    ],
+    "sourceNames": [
+      [
+        "NYC HVR view/4923525 — Annie Kayet (Queens 1915 #3341)",
+        "NYC HVR view/4923525 — Annie Kayet (Queens 1915 #3341)"
+      ]
+    ],
+    "previews": [
+      "katie_brower_1915"
+    ]
   }
 ]

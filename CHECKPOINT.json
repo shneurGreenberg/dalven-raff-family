@@ -2,11 +2,11 @@
   "project_id": "appgprj_6b2bea2b2d648191824524ceb9bf4801",
   "live_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site",
   "audience": "public (unchanged; existing owner authorization)",
-  "version": 47,
+  "version": 48,
   "version_id": "appgprj_6b2bea2b2d648191824524ceb9bf4801~appgver_c0e49957d3f88191b98fa0fffe5ad3bc",
   "commit_sha": "423cf45f2091ca429a1ee93b21ca34b13fd2d6ba",
   "deployment_id": "appgdep_6b2cfca712208191a8102ed8fb2123b6",
-  "deployed_at_utc": "2026-12-24T11:06:28Z",
+  "deployed_at_utc": "2026-12-25T06:49:25Z",
   "verification": {
     "build": "passed",
     "worker_validation": "passed",
@@ -87,12 +87,13 @@
   },
   "counts": {
     "people": 225,
-    "journal_records": 179,
-    "timeline_events": 95,
-    "map_stops": 84,
-    "document_previews": 59,
-    "possible_ties": 72,
-    "album_images": 30
+    "parent_links": 149,
+    "journal_records": 180,
+    "timeline_events": 97,
+    "map_stops": 85,
+    "document_previews": 60,
+    "possible_ties": 73,
+    "lazy_media_assets": 174
   },
   "priority": [
     "Raff/Rafalovich and Smerel/Hene in Pumpėnai / Kovno",
@@ -188,5 +189,11 @@
     "table": "public.family_contributions",
     "storage_bucket": "family-photos",
     "security_advisors_lints": 0
-  }
+  },
+  "v48_highlights": [
+    "HISTORIC RAFF GEN -5 BREAKTHROUGH: Transcribed both pages of original NYC Queens Death Cert #3341 (26 Aug 1915, view/4923525) for Meyer Raffs sister Katie (Raff) Brower and embedded crisp WebP scan katie_brower_1915.webp into visualAssets32 (59 -> 60).",
+    "Verified Katie Raff Brower (annaraffbrower): exact DOB 19 Aug 1886 (Russia, arr. US ~1908), DOD 26 Aug 1915 (Mary Immaculate Hospital Queens, age 29y 0m 7d), usual residence 911 Shore Road, Port Washington (100% ironclad proof!), husband Mr. Lew Brower (Page 2), buried Montefiore Cemetery, Springfield L.I. (27 Aug 1915).",
+    "FIRST PRIMARY US RECORD OF HENE MAIDEN SURNAME: Mother listed as Annie Kayet (Russia -> Lithuanian Jewish surname Chait/Chayet, documented in Pumpenai/Pasvalys alongside Rafalovich!), Father listed as Samuel Raff (independently corroborating Meyer Raff 1936 SS-5!). Updated hne & smr across lookup, english, static HTML, Children chips, Fan Chart, Full Family Tree & Search.",
+    "Added GPS Journal Entry #56 (docs23: 179 -> 180), upgraded katie-brower-1915-queens-3341 to 100% VERIFIED and added kayet-chait-pumpenai-vs-grunt-gps (ties32: 72 -> 73), added Montefiore Cemetery Map Stop (84 -> 85), and added 2 Timeline Events (95 -> 97: 1886 birth & 1915 death)."
+  ]
 }

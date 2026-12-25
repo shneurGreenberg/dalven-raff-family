@@ -1716,5 +1716,24 @@
     "extra_fields": [
       1
     ]
+  },
+  {
+    "index": 84,
+    "longitude": -73.7586,
+    "latitude": 40.6695,
+    "name_he": "בית העלמין מונטיפיורי (Montefiore Cemetery), קווינס · קבורת קייטי ראף בראואר (27.8.1915)",
+    "name_en": "Montefiore Cemetery, Springfield Gardens, Queens · Burial of Katie Raff Brower (27 Aug 1915)",
+    "date_label": "1915",
+    "people": [
+      "annaraffbrower",
+      "mey",
+      "smr",
+      "hne"
+    ],
+    "note_he": "בית העלמין מונטיפיורי בספרינגפילד גארדנס, קווינס (Springfield, L.I.): כאן נטמנה ב־27 באוגוסט 1915 קייטי (ראף) בראואר (אחותו של מאיר ראף, ילידת 19.8.1886, בת שמואל ראף ואנני קאייט, רעיית Lew Brower), לפי תעודת הפטירה המקורית Queens 1915 #3341.",
+    "note_en": "Montefiore Cemetery in Springfield Gardens, Queens (Springfield, L.I.): verified burial place of Katie (Raff) Brower (sister of Meyer Raff, b. 19 Aug 1886, d/o Samuel Raff & Annie Kayet, wife of Lew Brower) on 27 Aug 1915, per original Queens Death Cert #3341.",
+    "extra_fields": [
+      1
+    ]
   }
 ]

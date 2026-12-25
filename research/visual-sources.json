@@ -1173,5 +1173,23 @@
     "url": "https://catalog.archives.gov/id/122866255?objectPage=716",
     "matches": [],
     "preview_path": "research/document-previews/bernard_senter_pet1927.webp"
+  },
+  {
+    "id": "katie_brower_1915",
+    "w": 1400,
+    "h": 1152,
+    "profiles": [
+      "annaraffbrower",
+      "mey",
+      "smr",
+      "hne"
+    ],
+    "he": "תעודת הפטירה המקורית של קייטי (ראף) בראואר (26.8.1915 · קווינס #3341) — חושפת לראשונה את שם הנעורים של הנה ראף: Annie Kayet (קאייט/חייט) ואביה Samuel Raff!",
+    "en": "Original Death Certificate of Katie (Raff) Brower (26 Aug 1915 · Queens #3341) — First Primary US Record Revealing Hene's Maiden Surname: Annie Kayet & Father Samuel Raff!",
+    "metahe": "מקור ראשוני רשמי (NYC Municipal Archives · Queens Death 1915 #3341 · view/4923525): Katie Brower, מגורים 911 Shore Road Port Washington, נולדה 19.8.1886 (רוסיה, 7 שנים בארה״ב ~1908), נפטרה 26.8.1915 ב־Mary Immaculate Hospital קווינס (גיל 29 שנים ו־7 ימים, תסחיף מוחי/מחלת לב). אביה: Samuel Raff (רוסיה). אמה: Annie Kayet (רוסיה). בעלה (עמ׳ 2): Mr. Lew Brower. קבורה: Montefiore Cemetery, Springfield L.I., 27.8.1915.",
+    "metaen": "Official primary record (NYC Municipal Archives · Queens Death 1915 #3341 · view/4923525): Katie Brower, usual residence 911 Shore Road, Port Washington, b. 19 Aug 1886 (Russia, 7 yrs in US ~1908), d. 26 Aug 1915 Mary Immaculate Hospital Queens (age 29 yrs 0 mos 7 ds, Cerebral Embolism / Valvular Heart Disease). Father: Samuel Raff (Russia). Mother: Annie Kayet (Russia). Husband (p.2): Mr. Lew Brower. Burial: Montefiore Cemetery, Springfield L.I., 27 Aug 1915.",
+    "url": "https://a860-historicalvitalrecords.nyc.gov/view/4923525",
+    "matches": [],
+    "preview_path": "research/document-previews/katie_brower_1915.webp"
   }
 ]

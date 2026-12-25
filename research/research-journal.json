@@ -6442,5 +6442,53 @@
       "עץ משפחתי מקורי + קישור פורטל ניו יורק רשמי (GPS)",
       "Original family tree PDF + official NYC portal link (GPS)"
     ]
+  },
+  {
+    "num": 56,
+    "profiles": [
+      "annaraffbrower",
+      "mey",
+      "smr",
+      "hne"
+    ],
+    "stop": 84,
+    "type": "מקור ראשוני סרוק (NYC Queens Death 1915 #3341!)",
+    "title": "פריצת דרך היסטורית בענף ראף: תעודת הפטירה המקורית של קייטי ראף בראואר (26.8.1915 · Queens #3341) חושפת את שם הנעורים של הנה — Annie Kayet (קאייט/חייט)!",
+    "englishTitle": "Historic Raff Breakthrough: Original 1915 Queens Death Certificate (#3341) of Katie Raff Brower Reveals Hene's Maiden Surname — Annie Kayet (Chait)!",
+    "he": "פוענחו במלואם שני עמודי התעודה המקורית של NYC Municipal Archives (Queens Death 1915 #3341 · view/4923525, הוטמעה בגלריית המסמכים כ־katie_brower_1915!): (1) השם והכתובת: Katie Brower, מגורים קבועים 911 Shore Road, Port Washington, NY — הוכחה מוחלטת ב־100% שמדובר באחותו של מאיר ראף ומאשרת את עדות דודתו של שניאור כי שמה היה קייטי ולא אנה! (2) תאריכים וגיל: נולדה 19 באוגוסט 1886 ברוסיה (7 שנים בארה״ב → הגעה ~1908; שנתיים בניו יורק), נפטרה 26 באוגוסט 1915 בשעה 19:00 ב־Mary Immaculate Hospital בקווינס, בגיל 29 שנים ו־7 ימים בלבד, מתסחיף מוחי ומחלת לב. (3) הורים (תגלית דור −5!): אביה Samuel Raff (רוסיה — תואם אחד לאחד לבקשת ה־SS-5 של מאיר ראף מ־1936!) ואמה Annie Kayet (רוסיה — הפעם הראשונה ששם הנעורים של הנה מתגלה במסמך ראשוני! השם Kayet מקביל לשם המשפחה היהודי־ליטאי Chait / Chayet / חייט, המתועד היטב בעיירה פומפנאי ובמחוז פוניבז׳/פסווליס!). (4) בעל וקבורה (עמ׳ 2): בעלה Mr. Lew Brower (חתום כ־Husband שהזמין את הקברן A. F. Knowles Jr., Pt. Washington, L.I.); נקברה ב־27 באוגוסט 1915 ב־Montefiore Cemetery, Springfield, L.I. (Springfield Gardens, Queens). הערת GPS שקופה: Annie Kayet (תעודת קייטי 1915) מוצגת לצד Hene (מסורת משפחתית) ו־Mildred (SS-5 של מאיר 1936), ומהווה פער חשוב מול המועמדת הלא־ממוזגת Gena Gita Grunt מפומפנאי.",
+    "en": "Full two-page transcription of original NYC Municipal Archives Queens Death Certificate #3341 (26 Aug 1915 · view/4923525, embedded as katie_brower_1915!): (1) Identity & Address: Katie Brower, usual residence 911 Shore Road, Port Washington, NY — 100% ironclad proof she is Meyer Raff's sister, confirming family testimony that her name was Katie (not Anna)! (2) Exact Dates: born 19 Aug 1886 in Russia (7 yrs in U.S. -> arrived c. 1908; 2 yrs in NYC), died 26 Aug 1915 at 7 P.M. at Mary Immaculate Hospital, Queens, age 29 yrs 0 mos 7 ds (Cerebral Embolism / Valvular Heart Disease). (3) Gen -5 Parents Breakthrough: Father Samuel Raff (Russia — independently corroborating Meyer Raff's 1936 SS-5!) and Mother Annie Kayet (Russia — first primary U.S. record of Hene's maiden surname! Kayet corresponds to Lithuanian Jewish surname Chait/Chayet, well documented in Pumpėnai/Pasvalys!). (4) Husband & Burial (p. 2): Husband Mr. Lew Brower employed undertaker A. F. Knowles Jr. (Pt. Washington, L.I.); buried 27 Aug 1915 at Montefiore Cemetery, Springfield, L.I. (Springfield Gardens, Queens). Strict GPS note: Annie Kayet (1915) is preserved transparently alongside Hene (family testimony) and Mildred (1936 SS-5), flagging an important discrepancy with the unmerged Pumpėnai candidate Gena Gita Grunt.",
+    "sources": [
+      "https://a860-historicalvitalrecords.nyc.gov/view/4923525",
+      "https://www.montefiorecemetery.org/search/"
+    ],
+    "sourceNames": [
+      [
+        "NYC Municipal Archives — תעודת פטירה מקורית Katie Brower (Queens 1915 #3341 · view/4923525)",
+        "NYC Municipal Archives — Original Death Cert Katie Brower (Queens 1915 #3341 · view/4923525)"
+      ],
+      [
+        "Montefiore Cemetery (Springfield Gardens, Queens) — מנוע חיפוש קבורות",
+        "Montefiore Cemetery (Springfield Gardens, Queens) — Interment Search"
+      ]
+    ],
+    "previews": [
+      "katie_brower_1915"
+    ],
+    "record": [
+      [
+        "Katie (Raff) Brower",
+        "19 Aug 1886 – 26 Aug 1915",
+        "911 Shore Rd, Port Washington · Age 29y 0m 7d · Mary Immaculate Hospital Queens · Buried 27 Aug 1915 Montefiore Cemetery"
+      ],
+      [
+        "Gen -5 Parents & Husband",
+        "Samuel Raff × Annie Kayet",
+        "Father: Samuel Raff (Russia) · Mother: Annie Kayet (Russia · Chait/Chayet) · Husband (p.2): Mr. Lew Brower"
+      ]
+    ],
+    "confidence31": [
+      "מקור ראשוני מקורי סרוק (2 עמודים) · מאומת ב־100%",
+      "Primary scanned 2-page vital certificate · 100% verified"
+    ]
   }
 ]

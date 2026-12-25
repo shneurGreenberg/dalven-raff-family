@@ -1,3 +1,15 @@
+## v48 Checkpoint (2026-12-25T06:49:25Z)
+- **Live GitHub Pages:** https://shneurgreenberg.github.io/dalven-raff-family/
+- **Counts:** 225 people · 149 verified parent links · 180 journal records · 73 ties · 85 map stops · 97 timeline events · 60 document previews · 174 lazy media assets.
+- **Breakthrough Completed:** Full 2-page transcription & WebP embed of **Katie (Raff) Brower 1915 Queens Death Cert #3341** (`view/4923525`) — verified `911 Shore Road, Port Washington`, DOB `19 Aug 1886`, DOD `26 Aug 1915`, husband `Mr. Lew Brower`, burial `Montefiore Cemetery` (`27 Aug 1915`), and Gen −5 parents **`Samuel Raff` & `Annie Kayet` (`Chait/Chayet`)**!
+- **Next Round (v49) Priority Queue:**
+  1. **Pumpėnai / Kovno Raff × Chait/Kayet (`LVIA 1226/1/2051` · `KRA I-215/1/3–4`):** Search for `Shmerel/Samuel Rafalovich` × `Hene/Annie Chait (Kayet)` marriage/births (1884 Meyer, 1886 Katie) & resolve discrepancy with unmerged `Gena Gita Grunt`.
+  2. **Montefiore Cemetery (`montefiorecemetery.org/search/`):** Retrieve Katie Brower exact Society/Block/Row (27 Aug 1915) and check whether Meyer Raff, Annie Raff, or Lew Brower are buried in the same society/plot!
+  3. **Piszczac Polish State Archives (`Szukaj 35/1766/0`, needs Chrome open):** Check 1879–1895 Piszczac Jewish births for `Icko Lustigman` (s/o `Iosel & Genia Czukowicz`) & `Malia Fejga Erlich` to confirm whether Fradel Leah / Zalman / Goldie appear there!
+  4. **1950 U.S. Census (Brooklyn / Port Washington) & Israel Dalven 1929 Death Cert (`Manhattan #10438`):** Retrieve original 1929 Manhattan #10438 for Israel Dalven parents & Preveza birthplace.
+
+---
+
 # Latest v47 Update — 25 Dec 2026 (DEEP GEN −6 BREAKTHROUGH: 1878 Łomazy Marriage Act #8 `Icko Lustigman [Piszczac, s/o Iosel & Genia Czukowicz] × Malia Fejga Erlich [d/o Motko Aba & Dwoira Grynszpan]`! + Bernard Senter Full 1927 Petition Scan `NAID 122866255` + All 11 Colchamiro Lifespans + Mobile-First Map Order!)
 Built cleanly on top of `v46` (`b800617`). Updated counts: **225 profiles**, **149 verified parent links**, **179 journal entries (+3)**, **72 ties (+2)**, **84 map stops**, **95 timeline events (+2)**, **59 document previews (+1 `bernard_senter_pet1927.webp`)**, **173 lazy media assets**, live Supabase Cloud Sync intact.
 - **BREAKTHROUGH #1 — 1878 Łomazy Marriage Act #8 (`Szukaj #2189699`, Scans 227–228/453):**

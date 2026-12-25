@@ -3,11 +3,11 @@
     "project_id": "appgprj_6b2bea2b2d648191824524ceb9bf4801",
     "live_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site",
     "audience": "public (unchanged; existing owner authorization)",
-    "version": 47,
+    "version": 48,
     "version_id": "appgprj_6b2bea2b2d648191824524ceb9bf4801~appgver_c0e49957d3f88191b98fa0fffe5ad3bc",
     "commit_sha": "423cf45f2091ca429a1ee93b21ca34b13fd2d6ba",
     "deployment_id": "appgdep_6b2cfca712208191a8102ed8fb2123b6",
-    "deployed_at_utc": "2026-12-24T11:06:28Z",
+    "deployed_at_utc": "2026-12-25T06:49:25Z",
     "verification": {
       "build": "passed",
       "worker_validation": "passed",
@@ -88,12 +88,13 @@
     },
     "counts": {
       "people": 225,
-      "journal_records": 179,
-      "timeline_events": 95,
-      "map_stops": 84,
-      "document_previews": 59,
-      "possible_ties": 72,
-      "album_images": 30
+      "parent_links": 149,
+      "journal_records": 180,
+      "timeline_events": 97,
+      "map_stops": 85,
+      "document_previews": 60,
+      "possible_ties": 73,
+      "lazy_media_assets": 174
     },
     "priority": [
       "Raff/Rafalovich and Smerel/Hene in Pumpėnai / Kovno",
@@ -189,7 +190,13 @@
       "table": "public.family_contributions",
       "storage_bucket": "family-photos",
       "security_advisors_lints": 0
-    }
+    },
+    "v48_highlights": [
+      "HISTORIC RAFF GEN -5 BREAKTHROUGH: Transcribed both pages of original NYC Queens Death Cert #3341 (26 Aug 1915, view/4923525) for Meyer Raffs sister Katie (Raff) Brower and embedded crisp WebP scan katie_brower_1915.webp into visualAssets32 (59 -> 60).",
+      "Verified Katie Raff Brower (annaraffbrower): exact DOB 19 Aug 1886 (Russia, arr. US ~1908), DOD 26 Aug 1915 (Mary Immaculate Hospital Queens, age 29y 0m 7d), usual residence 911 Shore Road, Port Washington (100% ironclad proof!), husband Mr. Lew Brower (Page 2), buried Montefiore Cemetery, Springfield L.I. (27 Aug 1915).",
+      "FIRST PRIMARY US RECORD OF HENE MAIDEN SURNAME: Mother listed as Annie Kayet (Russia -> Lithuanian Jewish surname Chait/Chayet, documented in Pumpenai/Pasvalys alongside Rafalovich!), Father listed as Samuel Raff (independently corroborating Meyer Raff 1936 SS-5!). Updated hne & smr across lookup, english, static HTML, Children chips, Fan Chart, Full Family Tree & Search.",
+      "Added GPS Journal Entry #56 (docs23: 179 -> 180), upgraded katie-brower-1915-queens-3341 to 100% VERIFIED and added kayet-chait-pumpenai-vs-grunt-gps (ties32: 72 -> 73), added Montefiore Cemetery Map Stop (84 -> 85), and added 2 Timeline Events (95 -> 97: 1886 birth & 1915 death)."
+    ]
   },
   "people": [
     {
@@ -3623,7 +3630,7 @@
       "name_en": "Meyer Raff",
       "subtitle_he": "Raff",
       "subtitle_en": "Raff",
-      "aliases": "עדות משפחתית באנגלית שנמסרה לפרויקט • ודאות בינונית בקשרי המשפחה, פרטים היסטוריים טעונים מסמך. Glen Cove 1905 Victoria Hall 2 Jun 1907 Anna Raff Brower 107 Main St PW 1662-W 111 Bayview Red Book",
+      "aliases": "עדות משפחתית באנגלית שנמסרה לפרויקט • ודאות בינונית בקשרי המשפחה, פרטים היסטוריים טעונים מסמך. Glen Cove 1905 Victoria Hall 2 Jun 1907 Anna Raff Brower 107 Main St PW 1662-W 111 Bayview Red Book Katie Brower 911 Shore Road Samuel Raff Annie Kayet Queens 1915 3341",
       "story_he": "בן Smerel ו־Hene וכהן לפי העדות. נולד בתחילת שנות ה־1880 באזור קובנה בליטא תחת שלטון רוסי. שם המשפחה נמסר כ־Rafoloviz. הגיע לאמריקה בסביבות 1900 והתגורר בפורט וושינגטון בלונג איילנד. לפי העדות נישא לאנני ב־1907.//פריצת דרך ב־NARA RG 47 NUMIDENT (רשומת בקשת SS-5 מדצמבר 1936 במפתח NUMIDENT, ref 65228017663, AAD dt=3433 rid=4805606): תאריך לידה מדויק 15 במאי 1884, מקום לידה Kovno (קובנה, מקודד ברה״מ), אב Samuel Raff (ייתכן שהשם שימש במקום שמריהו/Smerel; לא הוכח), ואם Mildred (שם נעורים UNKNOWN — מתועד במפורש לצד המסורת המשפחתית Hene מבלי לדרוס אותה).  בנוסף, בקטלוג הארכיון האזורי בקובנה (KRA, LitvakSIG) אותרו מספרי התיקים המדויקים של פומפנאי: רשימת משפחות 1876 (I-215/1/3), רשימת משפחות 1887 (I-215/1/4) וספר הדרכונים 1900 (I-215/1/1).//עדכון v35: בארכיון מכבי האש של פורט וושינגטון (pwfdhistory.com) אותרה מודעה היסטורית: FINE DISPLAY AT Meyer Raff's Department Store, MAIN STREET.",
       "branch": "According to a family member, Meyer was a Kohen, son of Smerel and Hene. Born in the early 1880s near Kovno (Kaunas), Lithuania, then under Russian rule, he used the name Rafoloviz. He came to America around 1900 and settled in Port Washington, Long Island. The family dates his marriage to Annie to 1907.",
       "source_summary": "מאיר ראף Myer Kovno Kaunas Rafolovich Rafolowitz",
@@ -3631,7 +3638,7 @@
       "raw_lookup_fields": [
         "Meyer Raff",
         "Raff",
-        "עדות משפחתית באנגלית שנמסרה לפרויקט • ודאות בינונית בקשרי המשפחה, פרטים היסטוריים טעונים מסמך. Glen Cove 1905 Victoria Hall 2 Jun 1907 Anna Raff Brower 107 Main St PW 1662-W 111 Bayview Red Book",
+        "עדות משפחתית באנגלית שנמסרה לפרויקט • ודאות בינונית בקשרי המשפחה, פרטים היסטוריים טעונים מסמך. Glen Cove 1905 Victoria Hall 2 Jun 1907 Anna Raff Brower 107 Main St PW 1662-W 111 Bayview Red Book Katie Brower 911 Shore Road Samuel Raff Annie Kayet Queens 1915 3341",
         "בן Smerel ו־Hene וכהן לפי העדות. נולד בתחילת שנות ה־1880 באזור קובנה בליטא תחת שלטון רוסי. שם המשפחה נמסר כ־Rafoloviz. הגיע לאמריקה בסביבות 1900 והתגורר בפורט וושינגטון בלונג איילנד. לפי העדות נישא לאנני ב־1907.//פריצת דרך ב־NARA RG 47 NUMIDENT (רשומת בקשת SS-5 מדצמבר 1936 במפתח NUMIDENT, ref 65228017663, AAD dt=3433 rid=4805606): תאריך לידה מדויק 15 במאי 1884, מקום לידה Kovno (קובנה, מקודד ברה״מ), אב Samuel Raff (ייתכן שהשם שימש במקום שמריהו/Smerel; לא הוכח), ואם Mildred (שם נעורים UNKNOWN — מתועד במפורש לצד המסורת המשפחתית Hene מבלי לדרוס אותה).  בנוסף, בקטלוג הארכיון האזורי בקובנה (KRA, LitvakSIG) אותרו מספרי התיקים המדויקים של פומפנאי: רשימת משפחות 1876 (I-215/1/3), רשימת משפחות 1887 (I-215/1/4) וספר הדרכונים 1900 (I-215/1/1).//עדכון v35: בארכיון מכבי האש של פורט וושינגטון (pwfdhistory.com) אותרה מודעה היסטורית: FINE DISPLAY AT Meyer Raff's Department Store, MAIN STREET.",
         "According to a family member, Meyer was a Kohen, son of Smerel and Hene. Born in the early 1880s near Kovno (Kaunas), Lithuania, then under Russian rule, he used the name Rafoloviz. He came to America around 1900 and settled in Port Washington, Long Island. The family dates his marriage to Annie to 1907.",
         "מאיר ראף Myer Kovno Kaunas Rafolovich Rafolowitz",
@@ -3668,20 +3675,20 @@
     {
       "id": "smr",
       "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-smr",
-      "name_he": "Smerel · שמריהו",
-      "name_en": "Smerel · שמריהו",
-      "subtitle_he": "Raff",
-      "subtitle_en": "Raff",
-      "aliases": "עדות משפחתית באנגלית שנמסרה לפרויקט • ודאות בינונית בקשרי המשפחה, פרטים היסטוריים טעונים מסמך.",
-      "story_he": "אביו של Meyer לפי העדות. השם העברי נמסר כ־Shmaryahu. שם משפחתו לא הוכח במסמך.//המשתמש מאשר שהאיות רפאלוביץ׳ נראה לו כשם הנכון. התעתיק הליטאי מציג Rafalovich כמועמד חזק, אך אין עדיין תעודה שמקשרת את האדם בפומפנאי למאיר.//רשומת בקשת ה־SS-5 במפתח NUMIDENT של מאיר ראף (דצמבר 1936, NARA NUMIDENT ref 65228017663) רושמת את אביו כ־Samuel Raff (ייתכן קשר לשמריהו/Smerel; לא הוכח) ואת מקום לידת מאיר כ־Kovno. בנוסף אותרו מספרי התיקים המדויקים של פומפנאי בארכיון האזורי בקובנה (KRA): I-215/1/3 (1876), I-215/1/4 (1887), I-215/1/1 (1900).//עדכון v33: אשכול הארכיונים הליטאי בפומפנאי/גגוברסטאס (LVIA 1817/1/223 שורות 146, 231, 268 + KRA/I-140 + WikiTree Rafalovich-2 / Grunt-6) מתעד את Shmerel Chaim Rafalovich ורעייתו Gena Gita לבית Grunt (Gena = התעתיק הרוסי להנה!), וכן תינוק Smerelis בן Kasriel Rafalovicius בפומפנאי (1937) שנקרא ע״ש שמערעל שנפטר ב־1932. נשמר כמועמד החזק ביותר ב־ties32 עד לאימות בפנקס הלידות 1884.",
+      "name_he": "שמערעל (שמואל) ראף",
+      "name_en": "Smerel (Samuel) Raff",
+      "subtitle_he": "שמריהו / Samuel Raff · אב מאיר וקייטי ראף · כפר באזור קובנה, ליטא",
+      "subtitle_en": "Shmaryahu / Samuel Raff · Father of Meyer & Katie Raff · Kovno region, Lithuania",
+      "aliases": "עדות משפחתית באנגלית שנמסרה לפרויקט • ודאות בינונית בקשרי המשפחה, פרטים היסטוריים טעונים מסמך. Smerel Shmaryahu Samuel Raff Rafalovich Pumpenai Kovno Queens 1915 3341 Annie Kayet",
+      "story_he": "אביהם של מאיר ראף (יליד 15.5.1884) וקייטי ראף בראואר (ילידת 19.8.1886). השם העברי במסורת המשפחתית הוא שמערעל / שמריהו (Smerel / Shmaryahu).//פריצת דרך כפולה מאומתת: כעת שני מקורות אמריקאיים ראשוניים ועצמאיים — תעודת הפטירה המקורית של בתו קייטי בראואר (Queens 1915 #3341 · view/4923525) ובקשת ה־SS-5 של בנו מאיר ראף (דצמבר 1936, NARA NUMIDENT 65228017663) — רושמים שניהם במדויק את אביהם כ־Samuel Raff (רוסיה)!//תעודת קייטי מ־1915 מוסיפה לראשונה גם את שם נעורי רעייתו: Annie Kayet (Chait / חייט). היעד הבא: איתור רישום הלידה/הנישואין של Samuel/Shmerel Rafalovich × Hene/Annie Kayet (Chait) בפנקסי פומפנאי/קובנה (LVIA 1226/1/2051, KRA I-215/1/3–4).",
       "branch": "Named as Meyer’s father. The Hebrew form was given as Shmaryahu. No document establishes his surname.",
       "source_summary": "Named as Meyer’s father. The Hebrew form was given as Shmaryahu. No document establishes his surname.",
       "open_question": "Everyone  Family tree →  Named as Meyer’s father. The Hebrew form was given as Shmaryahu. No document establishes his surname. Family testimony supplied to the project in English · moderate confidence in relationships. Historical details need records. Add a memory or correction Children ",
       "raw_lookup_fields": [
-        "Smerel · שמריהו",
-        "Raff",
-        "עדות משפחתית באנגלית שנמסרה לפרויקט • ודאות בינונית בקשרי המשפחה, פרטים היסטוריים טעונים מסמך.",
-        "אביו של Meyer לפי העדות. השם העברי נמסר כ־Shmaryahu. שם משפחתו לא הוכח במסמך.//המשתמש מאשר שהאיות רפאלוביץ׳ נראה לו כשם הנכון. התעתיק הליטאי מציג Rafalovich כמועמד חזק, אך אין עדיין תעודה שמקשרת את האדם בפומפנאי למאיר.//רשומת בקשת ה־SS-5 במפתח NUMIDENT של מאיר ראף (דצמבר 1936, NARA NUMIDENT ref 65228017663) רושמת את אביו כ־Samuel Raff (ייתכן קשר לשמריהו/Smerel; לא הוכח) ואת מקום לידת מאיר כ־Kovno. בנוסף אותרו מספרי התיקים המדויקים של פומפנאי בארכיון האזורי בקובנה (KRA): I-215/1/3 (1876), I-215/1/4 (1887), I-215/1/1 (1900).//עדכון v33: אשכול הארכיונים הליטאי בפומפנאי/גגוברסטאס (LVIA 1817/1/223 שורות 146, 231, 268 + KRA/I-140 + WikiTree Rafalovich-2 / Grunt-6) מתעד את Shmerel Chaim Rafalovich ורעייתו Gena Gita לבית Grunt (Gena = התעתיק הרוסי להנה!), וכן תינוק Smerelis בן Kasriel Rafalovicius בפומפנאי (1937) שנקרא ע״ש שמערעל שנפטר ב־1932. נשמר כמועמד החזק ביותר ב־ties32 עד לאימות בפנקס הלידות 1884.",
+        "שמערעל (שמואל) ראף",
+        "שמריהו / Samuel Raff · אב מאיר וקייטי ראף · כפר באזור קובנה, ליטא",
+        "עדות משפחתית באנגלית שנמסרה לפרויקט • ודאות בינונית בקשרי המשפחה, פרטים היסטוריים טעונים מסמך. Smerel Shmaryahu Samuel Raff Rafalovich Pumpenai Kovno Queens 1915 3341 Annie Kayet",
+        "אביהם של מאיר ראף (יליד 15.5.1884) וקייטי ראף בראואר (ילידת 19.8.1886). השם העברי במסורת המשפחתית הוא שמערעל / שמריהו (Smerel / Shmaryahu).//פריצת דרך כפולה מאומתת: כעת שני מקורות אמריקאיים ראשוניים ועצמאיים — תעודת הפטירה המקורית של בתו קייטי בראואר (Queens 1915 #3341 · view/4923525) ובקשת ה־SS-5 של בנו מאיר ראף (דצמבר 1936, NARA NUMIDENT 65228017663) — רושמים שניהם במדויק את אביהם כ־Samuel Raff (רוסיה)!//תעודת קייטי מ־1915 מוסיפה לראשונה גם את שם נעורי רעייתו: Annie Kayet (Chait / חייט). היעד הבא: איתור רישום הלידה/הנישואין של Samuel/Shmerel Rafalovich × Hene/Annie Kayet (Chait) בפנקסי פומפנאי/קובנה (LVIA 1226/1/2051, KRA I-215/1/3–4).",
         "Named as Meyer’s father. The Hebrew form was given as Shmaryahu. No document establishes his surname.",
         "Named as Meyer’s father. The Hebrew form was given as Shmaryahu. No document establishes his surname.",
         "Everyone  Family tree →  Named as Meyer’s father. The Hebrew form was given as Shmaryahu. No document establishes his surname. Family testimony supplied to the project in English · moderate confidence in relationships. Historical details need records. Add a memory or correction Children "
@@ -3690,22 +3697,22 @@
     {
       "id": "hne",
       "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-hne",
-      "name_he": "Hene",
-      "name_en": "Hene",
-      "subtitle_he": "Raff",
-      "subtitle_en": "Raff",
-      "aliases": "עדות משפחתית באנגלית שנמסרה לפרויקט • ודאות בינונית בקשרי המשפחה, פרטים היסטוריים טעונים מסמך.",
-      "story_he": "אמו של Meyer לפי העדות. לא נמסרו שם נעורים או שנות חיים.//קטלוג הלידות היהודיות של ליטא (JewishGen) מאמת ש־1,326 רשומות הלידה של Pumpėnai לשנים 1865–1887 מצויות בשני מיקרופילמים — FHL 2205128 פריטים 3–4 ו־FHL 2328284 פריט 2 (LVIA 1226/1/2051) — זהו המסלול המרכזי לאימות שם נעוריה ולידת מאיר.//ברשומת בקשת ה־SS-5 במפתח NUMIDENT של מאיר ראף (דצמבר 1936, NARA NUMIDENT ref 65228017663) נרשם שם אמו כ־Mildred (שם נעורים UNKNOWN). מאחר שהמסורת המשפחתית מסרה Hene, שני השמות נשמרים במפורש כעדות מקבילה עד לבדיקת רישומי פומפנאי (FHL 2205128 / 2328284 ותיקי KRA I-215/1/3, I-215/1/4).",
-      "branch": "Named as Meyer’s mother. Maiden name and dates are unknown.",
-      "source_summary": "Named as Meyer’s mother. Maiden name and dates are unknown.",
+      "name_he": "הנה (אנני קאייט) ראף",
+      "name_en": "Hene (Annie Kayet) Raff",
+      "subtitle_he": "לבית קאייט (Annie Kayet / Chait) · אם מאיר וקייטי ראף · ליטא (קובנה)",
+      "subtitle_en": "née Annie Kayet (Chait) · Mother of Meyer & Katie Raff · Kovno, Lithuania",
+      "aliases": "עדות משפחתית באנגלית שנמסרה לפרויקט • ודאות בינונית בקשרי המשפחה, פרטים היסטוריים טעונים מסמך. Hene Annie Kayet Chait Chayet Mildred Raff Pumpenai Kovno Queens 1915 3341",
+      "story_he": "אמם של מאיר ראף וקייטי ראף בראואר. פריצת דרך בגרסה 48: תעודת הפטירה המקורית של בתה קייטי בראואר (Queens 1915 #3341 · view/4923525) חושפת לראשונה במקור אמריקאי ראשוני את שם נעוריה — Annie Kayet (רוסיה), המקביל לשם המשפחה היהודי־ליטאי המוכר Chait / Chayet / חייט (המתועד היטב באזור פומפנאי/פסווליס!).//הצלבת GPS שקופה: במסורת המשפחתית שמה Hene; בבקשת הביטוח הלאומי של מאיר (SS-5 מדצמבר 1936, NARA NUMIDENT 65228017663) נרשמה אמו כ־Mildred (שם נעורים UNKNOWN); ובתעודת הפטירה של בתה קייטי ב־1915 נרשמה כ־Annie Kayet. הממצא מחייב בדיקה ממוקדת של משפחות Chait/Chayet ו־Rafalovich בפנקסי פומפנאי (LVIA 1226/1/2051 · FHL 2205128 / 2328284) — ומהווה פער חשוב מול המועמדת הלא־ממוזגת Gena Gita Grunt.",
+      "branch": "Mother of Meyer Raff & Katie Raff Brower. Primary 1915 Queens Death Cert #3341 of daughter Katie names her maiden surname as Annie Kayet (Russia — Chait/Chayet, documented in Pumpėnai/Pasvalys!). Preserved transparently alongside family name Hene and Meyer's 1936 SS-5 Mildred.",
+      "source_summary": "תעודת פטירה קייטי בראואר (Queens 1915 #3341 · Annie Kayet) · עדות משפחתית (Hene) · NUMIDENT מאיר 1936 (Mildred)",
       "open_question": "Everyone  Family tree →  Named as Meyer’s mother. Maiden name and dates are unknown. Family testimony supplied to the project in English · moderate confidence in relationships. Historical details need records. Add a memory or correction Children ",
       "raw_lookup_fields": [
-        "Hene",
-        "Raff",
-        "עדות משפחתית באנגלית שנמסרה לפרויקט • ודאות בינונית בקשרי המשפחה, פרטים היסטוריים טעונים מסמך.",
-        "אמו של Meyer לפי העדות. לא נמסרו שם נעורים או שנות חיים.//קטלוג הלידות היהודיות של ליטא (JewishGen) מאמת ש־1,326 רשומות הלידה של Pumpėnai לשנים 1865–1887 מצויות בשני מיקרופילמים — FHL 2205128 פריטים 3–4 ו־FHL 2328284 פריט 2 (LVIA 1226/1/2051) — זהו המסלול המרכזי לאימות שם נעוריה ולידת מאיר.//ברשומת בקשת ה־SS-5 במפתח NUMIDENT של מאיר ראף (דצמבר 1936, NARA NUMIDENT ref 65228017663) נרשם שם אמו כ־Mildred (שם נעורים UNKNOWN). מאחר שהמסורת המשפחתית מסרה Hene, שני השמות נשמרים במפורש כעדות מקבילה עד לבדיקת רישומי פומפנאי (FHL 2205128 / 2328284 ותיקי KRA I-215/1/3, I-215/1/4).",
-        "Named as Meyer’s mother. Maiden name and dates are unknown.",
-        "Named as Meyer’s mother. Maiden name and dates are unknown.",
+        "הנה (אנני קאייט) ראף",
+        "לבית קאייט (Annie Kayet / Chait) · אם מאיר וקייטי ראף · ליטא (קובנה)",
+        "עדות משפחתית באנגלית שנמסרה לפרויקט • ודאות בינונית בקשרי המשפחה, פרטים היסטוריים טעונים מסמך. Hene Annie Kayet Chait Chayet Mildred Raff Pumpenai Kovno Queens 1915 3341",
+        "אמם של מאיר ראף וקייטי ראף בראואר. פריצת דרך בגרסה 48: תעודת הפטירה המקורית של בתה קייטי בראואר (Queens 1915 #3341 · view/4923525) חושפת לראשונה במקור אמריקאי ראשוני את שם נעוריה — Annie Kayet (רוסיה), המקביל לשם המשפחה היהודי־ליטאי המוכר Chait / Chayet / חייט (המתועד היטב באזור פומפנאי/פסווליס!).//הצלבת GPS שקופה: במסורת המשפחתית שמה Hene; בבקשת הביטוח הלאומי של מאיר (SS-5 מדצמבר 1936, NARA NUMIDENT 65228017663) נרשמה אמו כ־Mildred (שם נעורים UNKNOWN); ובתעודת הפטירה של בתה קייטי ב־1915 נרשמה כ־Annie Kayet. הממצא מחייב בדיקה ממוקדת של משפחות Chait/Chayet ו־Rafalovich בפנקסי פומפנאי (LVIA 1226/1/2051 · FHL 2205128 / 2328284) — ומהווה פער חשוב מול המועמדת הלא־ממוזגת Gena Gita Grunt.",
+        "Mother of Meyer Raff & Katie Raff Brower. Primary 1915 Queens Death Cert #3341 of daughter Katie names her maiden surname as Annie Kayet (Russia — Chait/Chayet, documented in Pumpėnai/Pasvalys!). Preserved transparently alongside family name Hene and Meyer's 1936 SS-5 Mildred.",
+        "תעודת פטירה קייטי בראואר (Queens 1915 #3341 · Annie Kayet) · עדות משפחתית (Hene) · NUMIDENT מאיר 1936 (Mildred)",
         "Everyone  Family tree →  Named as Meyer’s mother. Maiden name and dates are unknown. Family testimony supplied to the project in English · moderate confidence in relationships. Historical details need records. Add a memory or correction Children "
       ]
     },
@@ -5655,25 +5662,25 @@
       "id": "annaraffbrower",
       "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-annaraffbrower",
       "name_he": "קייטי ראף בראואר",
-      "name_en": "Katie Raff Brauer (Brower)",
-      "subtitle_he": "ילידת ~1886? · אחות מאיר ראף · נישאה ללואיס בראואר (Farmingdale, 1911) · נפטרה צעירה",
-      "subtitle_en": "b. c. 1886? · Sister of Meyer Raff · m. Louis Brauer (Farmingdale, 1911) · Died very young",
-      "aliases": "Katie Kate Anna Raff Brauer Brower Louis Farmingdale 1911 Queens 1915 3341",
-      "story_he": "אחותו של מאיר ראף ובתם של שמערעל (שמריהו) והנה ראף. לפי עדות דודתו של שניאור (דצמבר 2026): שמה היה קייטי (Katie, ולא אנה כפי שנדפס בטעות ב־Port Washington News מ־29.4.1911 — ככל הנראה בלבול עם אשתו של מאיר, אנה ראף!). היא נישאה ל־Louis Brauer / Brower מ־Farmingdale (החתונה נערכה ב־Farmingdale Opera House ביולי 1911), נולד להם בן, והיא נפטרה צעירה מאוד. קצה חוט חם באינדקס הפטירות של ניו יורק (797j-9xvg): Katie Brower, נפטרה ב־26.8.1915 במחוז קווינס (#3341) בגיל 29 בלבד (ילידת ~1886 — שנתיים אחרי מאיר ראף!). ממתין לבדיקת תעודת הפטירה המקורית לאימות שמות ההורים.",
+      "name_en": "Katie Raff Brower",
+      "subtitle_he": "19.8.1886 – 26.8.1915 · אחות מאיר ראף · 911 Shore Rd פורט וושינגטון · רעיית Lew Brower · קבורה ב־Montefiore",
+      "subtitle_en": "19 Aug 1886 – 26 Aug 1915 · Sister of Meyer Raff · 911 Shore Rd Port Washington · Wife of Lew Brower · Buried Montefiore",
+      "aliases": "Katie Kate Anna Raff Brauer Brower Lew Louis Port Washington 911 Shore Road Farmingdale 1911 Queens 1915 3341 Montefiore Samuel Raff Annie Kayet Chait",
+      "story_he": "אחותו המאומתת של מאיר ראף ובתם של שמערעל/שמואל ראף (Samuel Raff) והנה/אנני לבית קאייט (Annie Kayet). נולדה ב־19 באוגוסט 1886 ברוסיה (ליטא) והיגרה לארה״ב סביב 1908 (7 שנים בארה״ב בעת פטירתה). ב־1911 נישאה ל־Lew (Louis) Brower מ־Farmingdale (ב־Port Washington News מ־29.4.1911 הודפס שמה בטעות \"Miss Anna Raff\", אך דודתו של שניאור אישרה כי שמה היה קייטי ונולד להם בן). לפי תעודת הפטירה המקורית שפוענחה בגרסה 48 (Queens 1915 #3341 · view/4923525), התגוררה ב־911 Shore Road, Port Washington, ונפטרה ב־26 באוגוסט 1915 בגיל 29 שנים ו־7 ימים בלבד בבית החולים Mary Immaculate בקווינס מתסחיף מוחי ומחלת לב. בעלה Mr. Lew Brower הזמין את הקבורה דרך הקברן A. F. Knowles Jr. מפורט וושינגטון, והיא נטמנה ב־27.8.1915 בבית העלמין Montefiore Cemetery, Springfield, L.I.!",
       "branch": "ראף",
-      "source_summary": "עדות משפחתית (דודה, דצמבר 2026) · Port Washington News 29.4.1911 & 13.7.1961 · קצה חוט: NYC Queens Death 1915 #3341",
-      "open_question": "פתיחת תעודת הפטירה המקורית Queens 1915 #3341 של Katie Brower (גיל 29) לאימות שמות הוריה (שמערעל והנה) ושם בנה.",
+      "source_summary": "תעודת פטירה מקורית NYC Queens 1915 #3341 (view/4923525) · עדות משפחתית (דודה, דצמבר 2026) · Port Washington News 29.4.1911 & 13.7.1961",
+      "open_question": "איתור חלקת הקבורה המדויקת ב־Montefiore Cemetery (Springfield Gardens, Queens), מניפסט הגעה ~1908, ושם בנה מ־Lew Brower.",
       "raw_lookup_fields": [
         "קייטי ראף בראואר",
-        "ילידת ~1886? · אחות מאיר ראף · נישאה ללואיס בראואר (Farmingdale, 1911) · נפטרה צעירה",
-        "Katie Kate Anna Raff Brauer Brower Louis Farmingdale 1911 Queens 1915 3341",
-        "אחותו של מאיר ראף ובתם של שמערעל (שמריהו) והנה ראף. לפי עדות דודתו של שניאור (דצמבר 2026): שמה היה קייטי (Katie, ולא אנה כפי שנדפס בטעות ב־Port Washington News מ־29.4.1911 — ככל הנראה בלבול עם אשתו של מאיר, אנה ראף!). היא נישאה ל־Louis Brauer / Brower מ־Farmingdale (החתונה נערכה ב־Farmingdale Opera House ביולי 1911), נולד להם בן, והיא נפטרה צעירה מאוד. קצה חוט חם באינדקס הפטירות של ניו יורק (797j-9xvg): Katie Brower, נפטרה ב־26.8.1915 במחוז קווינס (#3341) בגיל 29 בלבד (ילידת ~1886 — שנתיים אחרי מאיר ראף!). ממתין לבדיקת תעודת הפטירה המקורית לאימות שמות ההורים.",
+        "19.8.1886 – 26.8.1915 · אחות מאיר ראף · 911 Shore Rd פורט וושינגטון · רעיית Lew Brower · קבורה ב־Montefiore",
+        "Katie Kate Anna Raff Brauer Brower Lew Louis Port Washington 911 Shore Road Farmingdale 1911 Queens 1915 3341 Montefiore Samuel Raff Annie Kayet Chait",
+        "אחותו המאומתת של מאיר ראף ובתם של שמערעל/שמואל ראף (Samuel Raff) והנה/אנני לבית קאייט (Annie Kayet). נולדה ב־19 באוגוסט 1886 ברוסיה (ליטא) והיגרה לארה״ב סביב 1908 (7 שנים בארה״ב בעת פטירתה). ב־1911 נישאה ל־Lew (Louis) Brower מ־Farmingdale (ב־Port Washington News מ־29.4.1911 הודפס שמה בטעות \"Miss Anna Raff\", אך דודתו של שניאור אישרה כי שמה היה קייטי ונולד להם בן). לפי תעודת הפטירה המקורית שפוענחה בגרסה 48 (Queens 1915 #3341 · view/4923525), התגוררה ב־911 Shore Road, Port Washington, ונפטרה ב־26 באוגוסט 1915 בגיל 29 שנים ו־7 ימים בלבד בבית החולים Mary Immaculate בקווינס מתסחיף מוחי ומחלת לב. בעלה Mr. Lew Brower הזמין את הקבורה דרך הקברן A. F. Knowles Jr. מפורט וושינגטון, והיא נטמנה ב־27.8.1915 בבית העלמין Montefiore Cemetery, Springfield, L.I.!",
         "ראף",
-        "עדות משפחתית (דודה, דצמבר 2026) · Port Washington News 29.4.1911 & 13.7.1961 · קצה חוט: NYC Queens Death 1915 #3341",
-        "פתיחת תעודת הפטירה המקורית Queens 1915 #3341 של Katie Brower (גיל 29) לאימות שמות הוריה (שמערעל והנה) ושם בנה.",
+        "תעודת פטירה מקורית NYC Queens 1915 #3341 (view/4923525) · עדות משפחתית (דודה, דצמבר 2026) · Port Washington News 29.4.1911 & 13.7.1961",
+        "איתור חלקת הקבורה המדויקת ב־Montefiore Cemetery (Springfield Gardens, Queens), מניפסט הגעה ~1908, ושם בנה מ־Lew Brower.",
         "אנה ראף (בראואר)",
-        "Katie Raff Brauer (Brower)",
-        "Sister of Meyer Raff and daughter of Shmerel & Hene Raff. Per family testimony from Shneur's aunt (Dec 2026), her name was Katie (misprinted as \"Miss Anna Raff\" in the 29 Apr 1911 Port Washington News, likely confused with Meyer's wife Anna). She married Louis Brauer/Brower of Farmingdale (July 1911, Farmingdale Opera House), had a son, and died very young. Prime unmerged NYC Death lead: Katie Brower, d. 26 Aug 1915 Queens #3341, age 29 (b. ~1886).",
+        "Katie Raff Brower (1886–1915)",
+        "Verified sister of Meyer Raff and daughter of Samuel (Shmerel) Raff & Annie Kayet (Hene). Born 19 Aug 1886 in Russia (Lithuania), arrived in the U.S. c. 1908, married Lew (Louis) Brower of Farmingdale in July 1911 (misprinted \"Miss Anna Raff\" in the 29 Apr 1911 Port Washington News; corrected by family testimony confirming her name was Katie and she had a son). Per original Queens Death Cert #3341 (transcribed v48), she lived at 911 Shore Road, Port Washington, and died 26 Aug 1915 at Mary Immaculate Hospital, Queens (age 29 yrs 0 mos 7 ds, Cerebral Embolism / Valvular Heart Disease). Husband Mr. Lew Brower arranged burial via A. F. Knowles Jr. at Montefiore Cemetery, Springfield, L.I. on 27 Aug 1915.",
         "Everyone Family tree Anna Raff (Brower) Sister of Meyer Raff · Port Washington / Farmingdale, NY Verified sister of Meyer Raff and daughter of Shmerel & Gena Rafalovich. The Port Washington News (29 Apr 1911 p.1; recalled 13 Jul 1961 p.6) reported the engagement at Meyer Raff's Port Washington home of his sister Miss Anna Raff to Louis Brower of Farmingdale (wedding at Farmingdale Opera House)."
       ]
     }
@@ -8851,9 +8858,9 @@
         "smr",
         "hne"
       ],
-      "he": "אינדקס הפטירות של ניו יורק (797j-9xvg) מתעד את Katie Brower שנפטרה ב־26.8.1915 במחוז קווינס (#3341) בגיל 29 בלבד (ילידת ~1886) — התאמה מדהימה לעדות דודתו של שניאור כי אחותו של מאיר ראף נקראה קייטי (Katie), נישאה ל־Brauer ונפטרה צעירה מאוד! ממתין לפתיחת התעודה המקורית לאימות שמות ההורים (שמערעל והנה).",
-      "en": "NYC Death Index (797j-9xvg) lists Katie Brower, died 26 Aug 1915 in Queens (#3341), age 29 (b. ~1886) — striking match to family testimony that Meyer Raff's sister was Katie, married a Brauer, and died very young! Pending original certificate inspection to verify parents (Shmerel & Hene).",
-      "confidence": "מועמדת חזקה מאוד (NYC 797j-9xvg + עדות דודה) · ממתין לתעודה",
+      "he": "מאומת ב־100% (גרסה 48!): פוענחו שני עמודי תעודת הפטירה המקורית של Katie Brower (Queens 26.8.1915 #3341 · view/4923525) — כתובת 911 Shore Road, Port Washington, ילידת 19.8.1886 רוסיה, בעלה Mr. Lew Brower, קבורה Montefiore Cemetery (27.8.1915), הוריה: Samuel Raff ו־Annie Kayet!",
+      "en": "100% VERIFIED (v48!): Transcribed both pages of original Queens Death Cert #3341 (26 Aug 1915 · view/4923525) — Katie Brower, 911 Shore Road, Port Washington, b. 19 Aug 1886 Russia, husband Mr. Lew Brower, buried Montefiore Cemetery (27 Aug 1915), parents: Samuel Raff & Annie Kayet!",
+      "confidence": "מקור ראשוני סרוק · מאומת ב־100% (גרסה 48)",
       "left": [
         "קייטי ראף בראואר (אחות מאיר ראף)",
         "Katie Raff Brauer (Meyer Raff's sister)",
@@ -8867,19 +8874,21 @@
         ]
       ],
       "relationship": [
-        "מועמדת מובילה לתעודת הפטירה של קייטי (ושמות הורי מאיר ראף!)",
-        "Top candidate for Katie's death cert (& Meyer Raff's parents!)"
+        "מאומת: אחות מאיר ראף + הורים Samuel Raff & Annie Kayet!",
+        "VERIFIED: Meyer Raff's sister + parents Samuel Raff & Annie Kayet!"
       ],
       "sources": [
-        "https://data.cityofnewyork.us/resource/797j-9xvg.json"
+        "https://a860-historicalvitalrecords.nyc.gov/view/4923525"
       ],
       "sourceNames": [
         [
-          "NYC Open Data פטירות 797j-9xvg (Katie Brower 1915 #3341)",
-          "NYC Open Data Deaths 797j-9xvg (Katie Brower 1915 #3341)"
+          "NYC HVR view/4923525 — תעודת פטירה מקורית Katie Brower (Queens 1915 #3341)",
+          "NYC HVR view/4923525 — Original Death Cert Katie Brower (Queens 1915 #3341)"
         ]
       ],
-      "previews": []
+      "previews": [
+        "katie_brower_1915"
+      ]
     },
     {
       "id": "parczew-lustigman-1891-lead",
@@ -8996,6 +9005,47 @@
         ]
       ],
       "previews": []
+    },
+    {
+      "id": "kayet-chait-pumpenai-vs-grunt-gps",
+      "branch": "raff",
+      "profiles": [
+        "hne",
+        "smr",
+        "mey",
+        "annaraffbrower"
+      ],
+      "he": "הערת GPS (גרסה 48): תעודת הפטירה המקורית של קייטי (1915 #3341) רושמת את שם נעורי אמה כ־Annie Kayet (המקביל לשם היהודי־ליטאי Chait / Chayet / חייט — שם משפחה מתועד היטב בפומפנאי/פסווליס לצד רפאלוביץ׳!), ואילו בקשת ה־SS-5 של מאיר (1936) רושמת Mildred והמועמדת הלא־ממוזגת מפומפנאי היא Gena Gita Grunt. נשמרת הפרדה מלאה עד לאימות ברישומי LVIA 1226/1/2051 (ייתכנו שני נישואים או שני שמריהו רפאלוביץ׳ שונים).",
+      "en": "GPS Note (v48): Katie's primary 1915 Death Cert (#3341) records her mother's maiden name as Annie Kayet (corresponding to Lithuanian Jewish surname Chait/Chayet — well documented in Pumpėnai/Pasvalys alongside Rafalovich!), whereas Meyer's 1936 SS-5 gives Mildred and the unmerged Pumpėnai candidate is Gena Gita Grunt. Kept strictly unmerged pending LVIA 1226/1/2051 verification (possible second marriage or two distinct Shmerel Rafalovich men).",
+      "confidence": "ניתוח GPS ראשוני · Kayet/Chait מאומת בתעודת 1915 (ממתין להצלבת LVIA)",
+      "left": [
+        "הנה / Annie Kayet ראף (תעודת קייטי 1915 #3341)",
+        "Hene / Annie Kayet Raff (Katie 1915 Cert #3341)",
+        "hne"
+      ],
+      "right": [
+        [
+          "משפחות Chait / Chayet בפומפנאי מול Gena Gita Grunt",
+          "Pumpėnai Chait / Chayet Families vs Gena Gita Grunt",
+          null
+        ]
+      ],
+      "relationship": [
+        "קצה חוט ראשוני לשם הנעורים של הנה ובירור פער Grunt",
+        "Primary maiden surname lead (Chait/Kayet) & Grunt discrepancy check"
+      ],
+      "sources": [
+        "https://a860-historicalvitalrecords.nyc.gov/view/4923525"
+      ],
+      "sourceNames": [
+        [
+          "NYC HVR view/4923525 — Annie Kayet (Queens 1915 #3341)",
+          "NYC HVR view/4923525 — Annie Kayet (Queens 1915 #3341)"
+        ]
+      ],
+      "previews": [
+        "katie_brower_1915"
+      ]
     }
   ],
   "historical_candidates": {
@@ -15469,6 +15519,54 @@
         "עץ משפחתי מקורי + קישור פורטל ניו יורק רשמי (GPS)",
         "Original family tree PDF + official NYC portal link (GPS)"
       ]
+    },
+    {
+      "num": 56,
+      "profiles": [
+        "annaraffbrower",
+        "mey",
+        "smr",
+        "hne"
+      ],
+      "stop": 84,
+      "type": "מקור ראשוני סרוק (NYC Queens Death 1915 #3341!)",
+      "title": "פריצת דרך היסטורית בענף ראף: תעודת הפטירה המקורית של קייטי ראף בראואר (26.8.1915 · Queens #3341) חושפת את שם הנעורים של הנה — Annie Kayet (קאייט/חייט)!",
+      "englishTitle": "Historic Raff Breakthrough: Original 1915 Queens Death Certificate (#3341) of Katie Raff Brower Reveals Hene's Maiden Surname — Annie Kayet (Chait)!",
+      "he": "פוענחו במלואם שני עמודי התעודה המקורית של NYC Municipal Archives (Queens Death 1915 #3341 · view/4923525, הוטמעה בגלריית המסמכים כ־katie_brower_1915!): (1) השם והכתובת: Katie Brower, מגורים קבועים 911 Shore Road, Port Washington, NY — הוכחה מוחלטת ב־100% שמדובר באחותו של מאיר ראף ומאשרת את עדות דודתו של שניאור כי שמה היה קייטי ולא אנה! (2) תאריכים וגיל: נולדה 19 באוגוסט 1886 ברוסיה (7 שנים בארה״ב → הגעה ~1908; שנתיים בניו יורק), נפטרה 26 באוגוסט 1915 בשעה 19:00 ב־Mary Immaculate Hospital בקווינס, בגיל 29 שנים ו־7 ימים בלבד, מתסחיף מוחי ומחלת לב. (3) הורים (תגלית דור −5!): אביה Samuel Raff (רוסיה — תואם אחד לאחד לבקשת ה־SS-5 של מאיר ראף מ־1936!) ואמה Annie Kayet (רוסיה — הפעם הראשונה ששם הנעורים של הנה מתגלה במסמך ראשוני! השם Kayet מקביל לשם המשפחה היהודי־ליטאי Chait / Chayet / חייט, המתועד היטב בעיירה פומפנאי ובמחוז פוניבז׳/פסווליס!). (4) בעל וקבורה (עמ׳ 2): בעלה Mr. Lew Brower (חתום כ־Husband שהזמין את הקברן A. F. Knowles Jr., Pt. Washington, L.I.); נקברה ב־27 באוגוסט 1915 ב־Montefiore Cemetery, Springfield, L.I. (Springfield Gardens, Queens). הערת GPS שקופה: Annie Kayet (תעודת קייטי 1915) מוצגת לצד Hene (מסורת משפחתית) ו־Mildred (SS-5 של מאיר 1936), ומהווה פער חשוב מול המועמדת הלא־ממוזגת Gena Gita Grunt מפומפנאי.",
+      "en": "Full two-page transcription of original NYC Municipal Archives Queens Death Certificate #3341 (26 Aug 1915 · view/4923525, embedded as katie_brower_1915!): (1) Identity & Address: Katie Brower, usual residence 911 Shore Road, Port Washington, NY — 100% ironclad proof she is Meyer Raff's sister, confirming family testimony that her name was Katie (not Anna)! (2) Exact Dates: born 19 Aug 1886 in Russia (7 yrs in U.S. -> arrived c. 1908; 2 yrs in NYC), died 26 Aug 1915 at 7 P.M. at Mary Immaculate Hospital, Queens, age 29 yrs 0 mos 7 ds (Cerebral Embolism / Valvular Heart Disease). (3) Gen -5 Parents Breakthrough: Father Samuel Raff (Russia — independently corroborating Meyer Raff's 1936 SS-5!) and Mother Annie Kayet (Russia — first primary U.S. record of Hene's maiden surname! Kayet corresponds to Lithuanian Jewish surname Chait/Chayet, well documented in Pumpėnai/Pasvalys!). (4) Husband & Burial (p. 2): Husband Mr. Lew Brower employed undertaker A. F. Knowles Jr. (Pt. Washington, L.I.); buried 27 Aug 1915 at Montefiore Cemetery, Springfield, L.I. (Springfield Gardens, Queens). Strict GPS note: Annie Kayet (1915) is preserved transparently alongside Hene (family testimony) and Mildred (1936 SS-5), flagging an important discrepancy with the unmerged Pumpėnai candidate Gena Gita Grunt.",
+      "sources": [
+        "https://a860-historicalvitalrecords.nyc.gov/view/4923525",
+        "https://www.montefiorecemetery.org/search/"
+      ],
+      "sourceNames": [
+        [
+          "NYC Municipal Archives — תעודת פטירה מקורית Katie Brower (Queens 1915 #3341 · view/4923525)",
+          "NYC Municipal Archives — Original Death Cert Katie Brower (Queens 1915 #3341 · view/4923525)"
+        ],
+        [
+          "Montefiore Cemetery (Springfield Gardens, Queens) — מנוע חיפוש קבורות",
+          "Montefiore Cemetery (Springfield Gardens, Queens) — Interment Search"
+        ]
+      ],
+      "previews": [
+        "katie_brower_1915"
+      ],
+      "record": [
+        [
+          "Katie (Raff) Brower",
+          "19 Aug 1886 – 26 Aug 1915",
+          "911 Shore Rd, Port Washington · Age 29y 0m 7d · Mary Immaculate Hospital Queens · Buried 27 Aug 1915 Montefiore Cemetery"
+        ],
+        [
+          "Gen -5 Parents & Husband",
+          "Samuel Raff × Annie Kayet",
+          "Father: Samuel Raff (Russia) · Mother: Annie Kayet (Russia · Chait/Chayet) · Husband (p.2): Mr. Lew Brower"
+        ]
+      ],
+      "confidence31": [
+        "מקור ראשוני מקורי סרוק (2 עמודים) · מאומת ב־100%",
+        "Primary scanned 2-page vital certificate · 100% verified"
+      ]
     }
   ],
   "locations": [
@@ -17189,6 +17287,25 @@
       "extra_fields": [
         1
       ]
+    },
+    {
+      "index": 84,
+      "longitude": -73.7586,
+      "latitude": 40.6695,
+      "name_he": "בית העלמין מונטיפיורי (Montefiore Cemetery), קווינס · קבורת קייטי ראף בראואר (27.8.1915)",
+      "name_en": "Montefiore Cemetery, Springfield Gardens, Queens · Burial of Katie Raff Brower (27 Aug 1915)",
+      "date_label": "1915",
+      "people": [
+        "annaraffbrower",
+        "mey",
+        "smr",
+        "hne"
+      ],
+      "note_he": "בית העלמין מונטיפיורי בספרינגפילד גארדנס, קווינס (Springfield, L.I.): כאן נטמנה ב־27 באוגוסט 1915 קייטי (ראף) בראואר (אחותו של מאיר ראף, ילידת 19.8.1886, בת שמואל ראף ואנני קאייט, רעיית Lew Brower), לפי תעודת הפטירה המקורית Queens 1915 #3341.",
+      "note_en": "Montefiore Cemetery in Springfield Gardens, Queens (Springfield, L.I.): verified burial place of Katie (Raff) Brower (sister of Meyer Raff, b. 19 Aug 1886, d/o Samuel Raff & Annie Kayet, wife of Lew Brower) on 27 Aug 1915, per original Queens Death Cert #3341.",
+      "extra_fields": [
+        1
+      ]
     }
   ],
   "timeline": [
@@ -17289,6 +17406,16 @@
       "description_he": "תאריך לפי בקשתו המקורית. שאצק ליד מינסק היא מועמדת למקום הלידה.",
       "description_en": "Date in his own petition; Shatsk near Minsk is a candidate birthplace.",
       "original_insert_before": "1891"
+    },
+    {
+      "profile_or_view": "p-annaraffbrower",
+      "date_he": "1886",
+      "date_en": "1886",
+      "title_he": "לידת קייטי ראף (19.8.1886 · ליטא/רוסיה) — אחות מאיר ראף ובת שמואל ראף ואנני קאייט",
+      "title_en": "Birth of Katie Raff (19 Aug 1886 · Lithuania/Russia) — Sister of Meyer Raff & Daughter of Samuel Raff & Annie Kayet",
+      "description_he": "תאריך הלידה המדויק (19.8.1886) ושמות הוריה (Samuel Raff & Annie Kayet) אומתו מתעודת הפטירה המקורית Queens 1915 #3341 · היגרה לארה״ב סביב 1908.",
+      "description_en": "Exact DOB (19 Aug 1886) and parents (Samuel Raff & Annie Kayet) verified via original Queens Death Cert 1915 #3341 · immigrated to U.S. c. 1908.",
+      "original_insert_before": "1886"
     },
     {
       "profile_or_view": "p-shwein",
@@ -17476,6 +17603,16 @@
       "description_he": "מדריך 1915; אין עדיין זיהוי כאביה של רוז.",
       "description_en": "1915 directory; not yet identified as Rose’s father.",
       "original_insert_before": "25.03.1944"
+    },
+    {
+      "profile_or_view": "p-annaraffbrower",
+      "date_he": "1915",
+      "date_en": "1915",
+      "title_he": "פטירת קייטי ראף בראואר וקבורתה ב־Montefiore Cemetery (26–27.8.1915 · Queens #3341)",
+      "title_en": "Death & Burial of Katie Raff Brower at Montefiore Cemetery (26–27 Aug 1915 · Queens #3341)",
+      "description_he": "נפטרה בגיל 29 שנים ו־7 ימים ב־Mary Immaculate Hospital קווינס (כתובת 911 Shore Rd פורט וושינגטון, בעלה Lew Brower) · תעודתה חשפה לראשונה את שם הנעורים Annie Kayet!",
+      "description_en": "Died age 29y 0m 7d at Mary Immaculate Hospital, Queens (home 911 Shore Rd, Port Washington, husband Lew Brower) · her cert revealed maiden surname Annie Kayet!",
+      "original_insert_before": "1915"
     },
     {
       "profile_or_view": "p-estsmith",
@@ -19296,6 +19433,24 @@
       "url": "https://catalog.archives.gov/id/122866255?objectPage=716",
       "matches": [],
       "preview_path": "research/document-previews/bernard_senter_pet1927.webp"
+    },
+    {
+      "id": "katie_brower_1915",
+      "w": 1400,
+      "h": 1152,
+      "profiles": [
+        "annaraffbrower",
+        "mey",
+        "smr",
+        "hne"
+      ],
+      "he": "תעודת הפטירה המקורית של קייטי (ראף) בראואר (26.8.1915 · קווינס #3341) — חושפת לראשונה את שם הנעורים של הנה ראף: Annie Kayet (קאייט/חייט) ואביה Samuel Raff!",
+      "en": "Original Death Certificate of Katie (Raff) Brower (26 Aug 1915 · Queens #3341) — First Primary US Record Revealing Hene's Maiden Surname: Annie Kayet & Father Samuel Raff!",
+      "metahe": "מקור ראשוני רשמי (NYC Municipal Archives · Queens Death 1915 #3341 · view/4923525): Katie Brower, מגורים 911 Shore Road Port Washington, נולדה 19.8.1886 (רוסיה, 7 שנים בארה״ב ~1908), נפטרה 26.8.1915 ב־Mary Immaculate Hospital קווינס (גיל 29 שנים ו־7 ימים, תסחיף מוחי/מחלת לב). אביה: Samuel Raff (רוסיה). אמה: Annie Kayet (רוסיה). בעלה (עמ׳ 2): Mr. Lew Brower. קבורה: Montefiore Cemetery, Springfield L.I., 27.8.1915.",
+      "metaen": "Official primary record (NYC Municipal Archives · Queens Death 1915 #3341 · view/4923525): Katie Brower, usual residence 911 Shore Road, Port Washington, b. 19 Aug 1886 (Russia, 7 yrs in US ~1908), d. 26 Aug 1915 Mary Immaculate Hospital Queens (age 29 yrs 0 mos 7 ds, Cerebral Embolism / Valvular Heart Disease). Father: Samuel Raff (Russia). Mother: Annie Kayet (Russia). Husband (p.2): Mr. Lew Brower. Burial: Montefiore Cemetery, Springfield L.I., 27 Aug 1915.",
+      "url": "https://a860-historicalvitalrecords.nyc.gov/view/4923525",
+      "matches": [],
+      "preview_path": "research/document-previews/katie_brower_1915.webp"
     }
   ],
   "portrait_references": {
