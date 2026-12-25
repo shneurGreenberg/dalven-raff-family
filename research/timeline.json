@@ -68,6 +68,16 @@
     "original_insert_before": "1876"
   },
   {
+    "profile_or_view": "p-ster",
+    "date_he": "1880",
+    "date_en": "1880",
+    "title_he": "לידת אסתר (סטרולה) קולצ׳מירו־דלוון ביואנינה",
+    "title_en": "Birth of Esther (Steroula) Colchamiro Dalven (verified DOB)",
+    "description_he": "כרטיס ההתאזרחות המקורי (NARA NAID 72472308) מאמת את תאריך לידתה המדויק של אסתר דלוון: 15 במרץ 1880.",
+    "description_en": "Original EDNY Naturalization Card (NARA NAID 72472308) verifies Esther Dalven's exact date of birth: March 15, 1880.",
+    "original_insert_before": "1880"
+  },
+  {
     "profile_or_view": "p-bsenter",
     "date_he": "1885",
     "date_en": "1885",
@@ -176,6 +186,16 @@
     "description_en": "המקורות חלוקים בשנה."
   },
   {
+    "profile_or_view": "p-mey",
+    "date_he": "1905",
+    "date_en": "1905",
+    "title_he": "מאיר ראף מגיע מ־Glen Cove ורוכש את חנות הבדים ב־Main Street",
+    "title_en": "Meyer Raff arrives from Glen Cove & buys Main Street dry goods store",
+    "description_he": "עיתון The Port Washington News (25.3.1905, עמ׳ 3) מדווח: \"Mayer Raff, formerly of Glen Cove, has purchased Nathan Jacobs' dry goods business on Main street\".",
+    "description_en": "The Port Washington News (25 Mar 1905, p.3) reports: \"Mayer Raff, formerly of Glen Cove, has purchased Nathan Jacobs' dry goods business on Main street.\"",
+    "original_insert_before": "1905"
+  },
+  {
     "profile_or_view": "p-ann",
     "date_he": "1907",
     "date_en": "1907",
@@ -213,6 +233,16 @@
     "description_he": "פריצת דרך ב־NARA NUMIDENT (SS-5 rid=6758823 & 6758824): מאמתת כי שמחה יוסף (Samuel) גרינברג נולד ב־12 ביוני 1911 בביאלה פודלסקה (BIALA PODLAS), פולין, לאפרים (Frank) גרינברג ולפריידל לאה (Frances) לוסטיגמן!",
     "description_en": "NARA NUMIDENT breakthrough (SS-5 rid=6758823 & 6758824): verifies Samuel (Simcha Yosef) Greenberg was born 12 June 1911 in Biała Podlaska, Poland to Frank (Ephraim) Greenberg and Frances (Fraidel Leah) Lustigman!",
     "original_insert_before": "1912"
+  },
+  {
+    "profile_or_view": "p-mey",
+    "date_he": "1911",
+    "date_en": "1911",
+    "title_he": "אירוסי אנה ראף (אחותו של מאיר) ולואיס בראואר בפורט וושינגטון",
+    "title_en": "Engagement of Meyer Raff's sister Anna Raff to Louis Brower",
+    "description_he": "בבית מאיר ראף בפורט וושינגטון נחגגו אירוסי אחותו Miss Anna Raff אל Louis Brower מ־Farmingdale (The Port Washington News, 29.4.1911 עמ׳ 1).",
+    "description_en": "Engagement celebrated at Meyer Raff's Port Washington home for his sister Miss Anna Raff and Louis Brower of Farmingdale (The Port Washington News, 29 Apr 1911 p.1).",
+    "original_insert_before": "1911"
   },
   {
     "profile_or_view": "p-bsenter",
@@ -265,6 +295,16 @@
     "original_insert_before": "1922"
   },
   {
+    "profile_or_view": "p-isadorsenter",
+    "date_he": "1918",
+    "date_en": "1918",
+    "title_he": "רב״ט איזידור סנטר נופל בקרב במלחמת העולם הראשונה (NAID 109118823)",
+    "title_en": "Cpl. Isadore Senter KIA in WWI — card links Hyman & Bernard Senter",
+    "description_he": "רב״ט איזידור סנטר (פלוגה G, רגימנט 105) נפל ב־31.8.1918; כרטיס החלל ב־NARA מציין את אביו היימן (838 Hewitt Pl.) ואחיו ברנרד (5306 Third Ave.) ומוכיח את קו לייבה ואסתר סנטר (דור −6).",
+    "description_en": "Cpl. Isadore Senter (Co. G, 105th Inf.) killed in action 31 Aug 1918; NARA Graves Registration Card names father Hyman (838 Hewitt Pl.) & brother Bernard (5306 Third Ave.), proving Gen −6 Leiba & Esther Senter.",
+    "original_insert_before": "1918"
+  },
+  {
     "profile_or_view": "p-bsenter",
     "date_he": "1922",
     "date_en": "1922",
@@ -273,6 +313,16 @@
     "description_he": "המסמך מזהה את מינסק כמקום מגוריו האחרון.",
     "description_en": "The document names Minsk as his last foreign residence.",
     "original_insert_before": "1929"
+  },
+  {
+    "profile_or_view": "p-maxrein",
+    "date_he": "1923",
+    "date_en": "1923",
+    "title_he": "נישואי מקס אדוארד ריין וסיליה כהן בברוקלין",
+    "title_en": "Max Edward Rein marries Celia Cohen in Brooklyn",
+    "description_he": "מקס אדוארד ריין (מוטל רינקביץ׳, אחיה של פלורה סנטר) נישא לסיליה כהן בברוקלין (Kings County #2410), שנתיים לפני לידת בנם שלדון.",
+    "description_en": "Max Edward Rein (Mottel Rinkewicz, brother of Flora Senter) marries Celia Cohen in Brooklyn (Kings County Marriage Certificate #2410), two years before the birth of their son Sheldon.",
+    "original_insert_before": "1923"
   },
   {
     "profile_or_view": "p-hymsenter",
@@ -343,6 +393,16 @@
     "description_he": "קטלוג NYPL מתאר שלט של מאיר בפינת Main ו־Irma. שנת 1929 משוערת לפי תאריך זכויות היוצרים.",
     "description_en": "NYPL catalog describes Meyer’s shop sign at Main and Irma; 1929 is an inferred date.",
     "original_insert_before": "25.03.1944"
+  },
+  {
+    "profile_or_view": "p-joe",
+    "date_he": "1929",
+    "date_en": "1929",
+    "title_he": "נישואי ד״ר יוסף דלוון ורות ס׳ ניוטון בברוקלין",
+    "title_en": "Dr. Joseph Dalven marries Ruth S. Newton in Brooklyn",
+    "description_he": "ד״ר יוסף דלוון (בנם של ישראל ואסתר דלוון) נישא לרות ס׳ ניוטון בברוקלין (Kings County #10042).",
+    "description_en": "Dr. Joseph Dalven (son of Israel & Esther Dalven) marries Ruth S. Newton in Brooklyn (Kings County Marriage Certificate #10042).",
+    "original_insert_before": "1929"
   },
   {
     "profile_or_view": "p-old",
@@ -495,6 +555,16 @@
     "original_insert_before": "1945"
   },
   {
+    "profile_or_view": "p-joe",
+    "date_he": "1944",
+    "date_en": "1944",
+    "title_he": "קפטן ד״ר יוסף דלוון — בית החולים הצבאי 306 (WWII)",
+    "title_en": "Captain Dr. Joseph Dalven — 306th Station Hospital (WWII)",
+    "description_he": "ד״ר יוסף דלוון משרת כקפטן בחיל הרפואה של צבא ארה״ב (MC, מס׳ קצין O-524212) וראש המחלקה למחלות מידבקות בבית החולים הצבאי ה־306.",
+    "description_en": "Dr. Joseph Dalven serves as Captain, U.S. Army Medical Corps (Officer #O-524212), Chief of the Communicable Disease Section at the 306th Station Hospital.",
+    "original_insert_before": "1944"
+  },
+  {
     "profile_or_view": "remembrance",
     "date_he": "25.03.1944",
     "date_en": "25.03.1944",
@@ -521,6 +591,16 @@
     "description_he": "מיקרופילם ארכיון האו״ם (Reel 79 עמ׳ 13) מתעד את 1st Lt. Abram Raff, Inf כאחד מששת התובעים הצבאיים במשפט הגנרל הומה במנילה.",
     "description_en": "UN Archives Microfilm (Reel 79 p. 13) names 1st Lt. Abram Raff, Inf on the six-man U.S. Army prosecution staff for the Homma Trial in Manila.",
     "original_insert_before": "1950"
+  },
+  {
+    "profile_or_view": "p-av",
+    "date_he": "1946",
+    "date_en": "1946",
+    "title_he": "כתבה על סגן אברהם ראף במשפט הומה + מעבר מאיר ואני ראף לברוקלין",
+    "title_en": "Port Washington News profiles Lt. Abraham Raff in Manila; Meyer & Annie move to Brooklyn",
+    "description_he": "כתבת \"Former Port Youth Helping Prosecute Homma in Manila\" (18.1.1946 עמ׳ 7) מתעדת את סגן אברהם ראף (PWHS 1926, St. John's Law 1929) ומאשרת שהוריו מאיר ואני ראף עברו להתגורר בברוקלין.",
+    "description_en": "\"Former Port Youth Helping Prosecute Homma in Manila\" (18 Jan 1946 p.7) profiles Lt. Abraham Raff (PWHS 1926, St. John's Law 1929) and confirms parents Meyer & Annie Raff had relocated to Brooklyn.",
+    "original_insert_before": "1946"
   },
   {
     "profile_or_view": "p-c9",
@@ -618,6 +698,16 @@
     "title_en": "Naturalization of Esther (Steroula) Colchamiro Dalven at Age 74 (EDNY · NARA NAID 72472308)",
     "description_he": "אינדקס ההתאזרחות של בית המשפט הפדרלי בברוקלין (NARA NAID 72472308) מאמת: DALVEN, Esther — ילידת 1880, התאזרחה בשנת 1954!",
     "description_en": "EDNY federal naturalization index card (NARA NAID 72472308) verifies: DALVEN, Esther — Born 1880, Naturalized 1954!",
+    "original_insert_before": "1954"
+  },
+  {
+    "profile_or_view": "p-ster",
+    "date_he": "1954",
+    "date_en": "1954",
+    "title_he": "התאזרחות אסתר דלוון בגיל 73 (1677 MacDonald Ave., ברוקלין)",
+    "title_en": "Esther Dalven naturalized in Brooklyn (Cert #7195480)",
+    "description_he": "אסתר דלוון מתאזרחת בבית המשפט הפדרלי EDNY (תעודה #7195480, עצומה #509398, כתובת 1677 MacDonald Ave., ברוקלין).",
+    "description_en": "Esther Dalven naturalized in EDNY Brooklyn (Cert #7195480, Petition #509398, residence 1677 MacDonald Ave., Brooklyn).",
     "original_insert_before": "1954"
   },
   {

@@ -188,7 +188,61 @@
       "is",
       "mi",
       "b9",
-      "n9x0"
+      "n9x0",
+      "n0x1",
+      "n0x2",
+      "n0x3",
+      "n0x4",
+      "n0x5",
+      "n0x6",
+      "n0x7",
+      "n0x8",
+      "n0x9",
+      "b10",
+      "n10x0",
+      "b11",
+      "n11x0",
+      "b1",
+      "n1x0",
+      "n1x1",
+      "n1x2",
+      "n1x3",
+      "n1x4",
+      "b2",
+      "n2x0",
+      "n2x1",
+      "n2x2",
+      "n2x3",
+      "n2x4",
+      "n2x5",
+      "n2x6",
+      "b4",
+      "n4x0",
+      "n4x1",
+      "n4x2",
+      "n4x3",
+      "b5",
+      "n5x0",
+      "n5x1",
+      "n5x2",
+      "b6",
+      "n6x0",
+      "n6x1",
+      "n6x2",
+      "n6x3",
+      "n6x4",
+      "n6x5",
+      "b7",
+      "n7x0",
+      "n7x1",
+      "n7x2",
+      "n7x3",
+      "n7x4",
+      "b8",
+      "n8x0",
+      "n8x1",
+      "n8x2",
+      "n8x3"
     ],
     "note_he": "עיר מגוריו של משה יצחק על פי הודעת הפטירה.",
     "note_en": "Moshe Yitzchak’s home city according to the death notice.",
@@ -329,7 +383,9 @@
       "hymsenter",
       "gershondalven",
       "c3",
-      "w3"
+      "w3",
+      "leibasenter",
+      "esthersenter"
     ],
     "note_he": "שני ענפים מיואנינה התיישבו ברובע אחרי תחנות אחרות בניו יורק.",
     "note_en": "Two branches from Ioannina settled in the borough after living elsewhere in New York.",
@@ -479,7 +535,17 @@
       "is",
       "mi",
       "a",
-      "f"
+      "f",
+      "s",
+      "n0x1",
+      "n0x2",
+      "n0x3",
+      "n0x4",
+      "n0x5",
+      "n0x6",
+      "n0x7",
+      "n0x8",
+      "n0x9"
     ],
     "note_he": "זיכרונות על השנים שאחרי העלייה ועל חיי המשפחה ביישוב.",
     "note_en": "Family memories of community life in the years after immigration.",
@@ -496,7 +562,21 @@
     "date_label": "—",
     "people": [
       "a",
-      "f"
+      "f",
+      "s",
+      "n0x1",
+      "n0x2",
+      "n0x3",
+      "n0x4",
+      "n0x5",
+      "n0x6",
+      "n0x7",
+      "n0x8",
+      "n0x9",
+      "b10",
+      "n10x0",
+      "b11",
+      "n11x0"
     ],
     "note_he": "תחנה בסיפור משפחת גרינברג אחרי עמנואל.",
     "note_en": "A chapter in the Greenberg family story after Immanuel.",
@@ -530,7 +610,8 @@
     "date_label": "—",
     "people": [
       "dev",
-      "yk"
+      "yk",
+      "n3x5"
     ],
     "note_he": "פרק בשליחות המשפחתית המתואר בעבודת השורשים.",
     "note_en": "A chapter of family community service described in the roots project.",
@@ -898,7 +979,9 @@
     "name_en": "Shatsk near Minsk? · Belarus",
     "date_label": "1885?",
     "people": [
-      "bsenter"
+      "bsenter",
+      "leibasenter",
+      "esthersenter"
     ],
     "note_he": "שני מסמכי ברנרד כותבים Shatzk/Schatzk, והצהרתו מזכירה מינסק. מפתח קהילות יהודיות מתאים לשאצק במחוז איגומן. זהו מועמד גאוגרפי חזק, לא רישום לידה מאומת.",
     "note_en": "Both records spell Shatzk/Schatzk and the declaration names Minsk. The town of Shatsk in Igumen district is a strong geographical candidate, not a verified birth register match.",
@@ -1237,7 +1320,8 @@
       "estsmith",
       "sampearlman",
       "gin",
-      "gil"
+      "gil",
+      "annaraffbrower"
     ],
     "note_he": "רחוב מיין בפורט וושינגטון, לונג איילנד: מודעת Firemen's Day של Meyer Raff's Department Store (pwfdhistory.com), Raff's Apparel Shop Inc. (107 Main St), ושנתון תיכון פורט וושינגטון The Portmeek (1927) המתעד את מילדרד ראף.",
     "note_en": "Main Street, Port Washington, Long Island: vintage Firemen's Day ad for Meyer Raff's Department Store (pwfdhistory.com), Raff's Apparel Shop Inc. (107 Main St), and Port Washington High School's 1927 yearbook The Portmeek recording Mildred Raff.",
@@ -1593,6 +1677,23 @@
     ],
     "note_he": "ברזיל וישראל: יהושע אברהם דלוון (הילד החמישי של ישראל ומרים דלוון), קשור למשפחה בישראל ובברזיל.",
     "note_en": "Brazil & Israel: Yehoshua Avraham Dalven (fifth child of Israel & Miriam Dalven), connected across Israel and Brazil.",
+    "extra_fields": [
+      1
+    ]
+  },
+  {
+    "index": 82,
+    "longitude": -73.6337,
+    "latitude": 40.8623,
+    "name_he": "גלן קוב, לונג איילנד (Glen Cove, NY)",
+    "name_en": "Glen Cove, Long Island, NY",
+    "date_label": "1905",
+    "people": [
+      "mey",
+      "annaraffbrower"
+    ],
+    "note_he": "תחנת המגורים של מאיר ראף בלונג איילנד לפני רכישת חנותו בפורט וושינגטון במרץ 1905 (The Port Washington News, 25.3.1905 עמ׳ 3: \"Mayer Raff, formerly of Glen Cove\").",
+    "note_en": "Meyer Raff's documented Long Island residence immediately prior to purchasing his Port Washington Main Street dry goods business in March 1905 (The Port Washington News, 25 Mar 1905 p.3).",
     "extra_fields": [
       1
     ]

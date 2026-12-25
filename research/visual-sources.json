@@ -799,7 +799,9 @@
     "profiles": [
       "frein",
       "benrein",
-      "annamiller"
+      "annamiller",
+      "jankelmlin",
+      "maxrein"
     ],
     "he": "מניפסט האונייה S.S. Pretoria — הפלגת המבורג (10.4.1902) → ניו יורק (24.4.1902, עמ׳ 128)",
     "en": "S.S. Pretoria Manifest — Sailed Hamburg (10 Apr 1902) → New York (24 Apr 1902, p. 128)",
@@ -1080,5 +1082,76 @@
     "url": "https://archive.org/details/passengercrewlis0270unit",
     "matches": [],
     "preview_path": "research/document-previews/freide_pretoria1902_bsi.webp"
+  },
+  {
+    "id": "isadore_senter_wwi_card",
+    "w": 1200,
+    "h": 800,
+    "profiles": [
+      "isadorsenter",
+      "bsenter",
+      "hymsenter",
+      "leibasenter",
+      "esthersenter"
+    ],
+    "he": "כרטיס רישום החלל WWI של רב״ט איזידור סנטר (NARA NAID 109118823)",
+    "en": "Cpl. Isadore Senter WWI Graves Registration Card (NARA NAID 109118823)",
+    "metahe": "כרטיס רישום החלל WWI של רב״ט איזידור סנטר (NARA NAID 109118823)",
+    "metaen": "Cpl. Isadore Senter WWI Graves Registration Card (NARA NAID 109118823)",
+    "url": "https://catalog.archives.gov/id/109118823?objectPage=163",
+    "matches": [],
+    "preview_path": "research/document-previews/isadore_senter_wwi_card.webp"
+  },
+  {
+    "id": "bernard_senter_wwii1942",
+    "w": 1200,
+    "h": 800,
+    "profiles": [
+      "bsenter",
+      "frein",
+      "hymsenter"
+    ],
+    "he": "כרטיס גיוס WWII של ברנרד סנטר (27.4.1942 · NARA NAID 500941521)",
+    "en": "Bernard Senter 1942 WWII Draft Card (27 Apr 1942 · NARA NAID 500941521)",
+    "metahe": "כרטיס גיוס WWII של ברנרד סנטר (27.4.1942 · NARA NAID 500941521)",
+    "metaen": "Bernard Senter 1942 WWII Draft Card (27 Apr 1942 · NARA NAID 500941521)",
+    "url": "https://catalog.archives.gov/id/500941521",
+    "matches": [],
+    "preview_path": "research/document-previews/bernard_senter_wwii1942.webp"
+  },
+  {
+    "id": "esther_dalven_nat1954",
+    "w": 1200,
+    "h": 800,
+    "profiles": [
+      "ster",
+      "is",
+      "joe",
+      "rae"
+    ],
+    "he": "כרטיס התאזרחות אסתר דלוון (23.2.1954 · נולדה 15.3.1880 · NARA NAID 72472308)",
+    "en": "Esther Dalven 1954 EDNY Naturalization Card (b. 15 Mar 1880 · NARA NAID 72472308)",
+    "metahe": "כרטיס התאזרחות אסתר דלוון (23.2.1954 · נולדה 15.3.1880 · NARA NAID 72472308)",
+    "metaen": "Esther Dalven 1954 EDNY Naturalization Card (b. 15 Mar 1880 · NARA NAID 72472308)",
+    "url": "https://catalog.archives.gov/id/72472308",
+    "matches": [],
+    "preview_path": "research/document-previews/esther_dalven_nat1954.webp"
+  },
+  {
+    "id": "rae_dalven_nat1928",
+    "w": 1200,
+    "h": 800,
+    "profiles": [
+      "rae",
+      "ster",
+      "is"
+    ],
+    "he": "כרטיס התאזרחות ד״ר ריי דלוון־נגרין (10.1.1928 · NARA NAID 73377638)",
+    "en": "Dr. Rae Dalven Negrin 1928 EDNY Naturalization Card (10 Jan 1928 · NARA NAID 73377638)",
+    "metahe": "כרטיס התאזרחות ד״ר ריי דלוון־נגרין (10.1.1928 · NARA NAID 73377638)",
+    "metaen": "Dr. Rae Dalven Negrin 1928 EDNY Naturalization Card (10 Jan 1928 · NARA NAID 73377638)",
+    "url": "https://catalog.archives.gov/id/73377638",
+    "matches": [],
+    "preview_path": "research/document-previews/rae_dalven_nat1928.webp"
   }
 ]

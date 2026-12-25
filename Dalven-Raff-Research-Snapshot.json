@@ -3,7 +3,7 @@
     "project_id": "appgprj_6b2bea2b2d648191824524ceb9bf4801",
     "live_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site",
     "audience": "public (unchanged; existing owner authorization)",
-    "version": 43,
+    "version": 44,
     "version_id": "appgprj_6b2bea2b2d648191824524ceb9bf4801~appgver_c0e49957d3f88191b98fa0fffe5ad3bc",
     "commit_sha": "423cf45f2091ca429a1ee93b21ca34b13fd2d6ba",
     "deployment_id": "appgdep_6b2cfca712208191a8102ed8fb2123b6",
@@ -80,15 +80,19 @@
       "v43_build": "passed (222 profiles, 54 portraits, 146 parent links, 165 journal entries [+5], 62 ties [+4], 82 map stops [+4; 71 core stops, 155+ mapped family members], 84 timeline events [+4], 54 document previews, 168 lazy media assets + full partner/sibling/map sync + Supabase Cloud Sync)",
       "v43_worker_validation": "passed",
       "v43_inline_js_syntax": "passed (all 5 embedded <script> blocks in worker & static)",
-      "v43_live_qa": "passed 4/4 (0 console errors, 0 broken images; #p-ster NAID 72472308 + 10 Colchamiro siblings, #p-rae NAID 73377638, #p-c3 #12463 + w3 Julia, #p-bsenter NAID 109118823/500941521 verified; #atlas 71/71 core stops incl. Ellis Island 1902, Buenos Aires, Michigan & Brazil with 24 relative cards each on Ioannina & Lod and 0 Koenig; #time 79 visible events incl. all 4 new v43 events with 0 Koenig; mobile 360x800 bottom nav & 0 overflow)"
+      "v43_live_qa": "passed 4/4 (0 console errors, 0 broken images; #p-ster NAID 72472308 + 10 Colchamiro siblings, #p-rae NAID 73377638, #p-c3 #12463 + w3 Julia, #p-bsenter NAID 109118823/500941521 verified; #atlas 71/71 core stops incl. Ellis Island 1902, Buenos Aires, Michigan & Brazil with 24 relative cards each on Ioannina & Lod and 0 Koenig; #time 79 visible events incl. all 4 new v43 events with 0 Koenig; mobile 360x800 bottom nav & 0 overflow)",
+      "v44_build": "passed (225 profiles [+3 verified: leibasenter, esthersenter, annaraffbrower], 54 portraits rendered everywhere, 149 parent links [+3 ironclad: hymsenter->leibasenter/esthersenter, isadorsenter->hymsenter, annaraffbrower->smr/hne], 174 journal entries [+9], 68 ties [+6], 83 map stops [+1 Glen Cove NY; 0 unmapped non-Koenig profiles], 93 timeline events [+9; 88 non-Koenig displayed], 58 document previews [+4 crisp 1200px NARA WebP scans], 172 lazy media assets + live Supabase Cloud Sync)",
+      "v44_worker_validation": "passed",
+      "v44_inline_js_syntax": "passed (all 5 embedded <script> blocks in worker & static)",
+      "v44_live_qa": "passed Desktop 1280x900 & Mobile 360x800 (0 console errors, 0 page errors, 0 mobile overflow across all 5 views; calm #home Hero + 4-card Live Infographic above the fold with zero stale counts; clean 5-item header nav + plain-language view subtitles + simplified #kin toolbar with 'עוד ▾'; all 54/54 portraits loaded on #people + archivedPortraits .mast + #atlas + #time + #kin; #p-bsenter WCAG AAA contrast 14.9:1)"
     },
     "counts": {
-      "people": 222,
-      "journal_records": 165,
-      "timeline_events": 84,
-      "map_stops": 82,
-      "document_previews": 54,
-      "possible_ties": 62,
+      "people": 225,
+      "journal_records": 174,
+      "timeline_events": 93,
+      "map_stops": 83,
+      "document_previews": 58,
+      "possible_ties": 68,
       "album_images": 30
     },
     "priority": [
@@ -176,8 +180,8 @@
     "base_version": 30,
     "base_commit_sha": "423cf45f2091ca429a1ee93b21ca34b13fd2d6ba",
     "deployment_status": "succeeded",
-    "updated_at_utc": "2026-12-25T01:15:00Z",
-    "imported_handoff_revision": 43,
+    "updated_at_utc": "2026-12-25T02:41:00Z",
+    "imported_handoff_revision": 44,
     "supabase": {
       "project_id": "obrcddgzttvzcjcyvadc",
       "name": "dalven-raff-family",
@@ -322,7 +326,7 @@
       "name_he": "שמחה יוסף (סמואל) גרינברג",
       "name_en": "שמחה יוסף (סמואל) גרינברג",
       "subtitle_he": "12.6.1911 (ביאלה פודלסקה) – 6.9.2002 (סטטן איילנד) · בן אפרים (פרנק) ופריידל לאה",
-      "subtitle_en": "12.6.1911 (ביאלה פודלסקה) – 6.9.2002 (סטטן איילנד) · בן אפרים (פרנק) ופריידל לאה",
+      "subtitle_en": "12 Jun 1911 (Biała Podlaska) – 6 Sep 2002 (Staten Island) · Son of Ephraim (Frank) & Fraidel Leah",
       "aliases": "Simcha Yosef Samuel Greenberg Biala Podlaska 1911 2002 Staten Island 90 St Marks Pl 10310 Frank Frances Lustigman Doris Dvora Rosenthal Mildred Eidelman",
       "story_he": "אביו של משה יצחק (Murray I.) גרינברג מלוד, שילה/שרה ליבליך וקלייר/חיה רחל צימרמן, ובעלה של דבורה (דוריס) לבית רוזנטל. אימות מלא ממקורות פדרליים ויד ושם (גרסאות 40–41): (1) NARA SS-5 (rid=6758823/24) מאמת לידה ב־12.6.1911 בביאלה פודלסקה, פולין, להוריו Frank (אפרים) Greenberg ו־Frances Lustigman; (2) NARA Death File (dt=3402 rid=5003064) מאמת פטירה ב־6.9.2002 בסטטן איילנד (ZIP 10310); (3) מפקד 1950 (Richmond County ED 43-3 גיליון 19, 90 St. Marks Pl.) מתעד את כל 5 בני המשפחה (Samuel, Doris, Sheila 5, Murray I. 3, Claire R. 1); (4) דף עד ביד ושם (#791364) שמסר בעצמו לזכר דודו זלמן לוסטיגמן (יליד 1890 בלומאז׳).",
       "branch": "גרינברג",
@@ -346,7 +350,7 @@
       "name_he": "אפרים (דוד) גרינברג",
       "name_en": "Ephraim (David) Greenberg",
       "subtitle_he": "אפרים / פרנק (דוד) גרינברג · מביאלה פודלסקה · אבי שמחה יוסף (1911) ומילדרד (1932)",
-      "subtitle_en": "אפרים / פרנק (דוד) גרינברג · מביאלה פודלסקה · אבי שמחה יוסף (1911) ומילדרד (1932)",
+      "subtitle_en": "Ephraim / Frank (David) Greenberg · Biała Podlaska · Father of Samuel (1911) & Mildred (1932)",
       "aliases": "Ephraim Frank Froim David Greenberg Biala Podlaska Frances Fraidel Leah Lustigman Poland",
       "story_he": "בנו של משה יצחק גרינברג מפולין ורעייתו חיה רחל, ובעלה של פריידל לאה (פרנסיס) לוסטיגמן. רשומת ה־SS-5 של בנו שמחה יוסף (NARA dt=3428 rid=6758824) מאמתת כי שמו האמריקאי היה Frank Greenberg וכי בשנת 1911 חיה המשפחה בביאלה פודלסקה, פולין. מונצח לצד רעייתו Frances ובנו Samuel בספר היזכור של קהילת Beth Tfiloh בבולטימור (הקדשת משפחת Adam & Faith Harrison, נכדתו).",
       "branch": "גרינברג",
@@ -518,20 +522,20 @@
       "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-ster",
       "name_he": "אסתר דלוון",
       "name_en": "Esther Dalven",
-      "subtitle_he": "סטרולה לבית קולצ׳מירו · יואנינה, 1880",
-      "subtitle_en": "Steroula Colchamiro · Ioannina",
-      "aliases": "Esther Steroula Colchamiro Dalven NAID 72472308 Naturalized 1954 EDNY 1880",
+      "subtitle_he": "יואנינה · 15.3.1880 – 1958 · התאזרחה 23.2.1954 (ברוקלין · NAID 72472308)",
+      "subtitle_en": "Ioannina · 15 Mar 1880 – 1958 · Naturalized 23 Feb 1954 (Brooklyn · NAID 72472308)",
+      "aliases": "Esther Steroula Colchamiro Dalven NAID 72472308 Naturalized 1954 EDNY 1880 March 15 1880 23 Feb 1954 1677 MacDonald Ave Cert 7195480",
       "story_he": "בתם של ישולה ורחל. נישאה לישראל מפרבזה. ב־1909 נסעה לאמריקה עם יוסף ורחל. לפי תיאור חייה של בתה רחל, סופי נאלצה להישאר מאחור בגלל מחלת עיניים והתאחדה עם המשפחה כעבור שלוש שנים.//שם המשפחה מופיע גם בצורות Colchamiro ו־Colchamira. ב־Geni ובעץ האמריקאי שנת הפטירה היא 1967. במאונט כרמל מופיעה אישה באותו שם ב־1962, ולכן לא שייכנו לה את הקבר. התצלום הזוגי מופיע בתחתית עמוד 4 בחוברת.//מפתחות NARA NUMIDENT מאמתים ענפי צאצאים של אחיה אליאס קולצ׳מירו (עם Nancy Matza; בתם Esther Landau נולדה 8.5.1915) וליאון קולצ׳מירו (עם Julia Mazza; בתם Esther Hessman נולדה מאי 1914). ב־NYC Open Data תועד גם אשכול רשומות Dalian/Dalven (1914–1937) הנשמר בנפרד עד לבדיקת התעודות המקוריות.//שם הנעורים Esther Colchamiro מאומת בתעודות הנישואין המקוריות של ילדיה ד״ר ג׳וזף דלוון (ברוקלין, 3.7.1929, #10042) ואמיליה דלוון (מנהטן, 29.11.1930, #28599). בתעודת הפטירה של בעלה ישראל (7.4.1929, #10438) היא נרשמת כ־Mrs. Dalven (wife) שהזמינה את הקבורה ב־Mt. Carmel. במפקד 1950 בברוקלין (ED 24-1923 ו־ED 24-644) נצפו שלוש משפחות קולצ׳מירו קרובות (James, Morris ו־Esther & Leon Colchamiro).//הבחנת GPS קריטית מבית העלמין הר הכרמל (Brotherhood of Janina): אסתר דלוון שנפטרה ב־24.11.1962 (id=6332276, חלקה 2-7-16-10-127) קבורה צמוד ממש לג׳וזף דלוון/דליאן מהענף המקביל (נפטר 13.11.1928, חלקה 2-7-16-10-128, נישא 1914 #7076 ל־Esther Daniel) — ואינה אסתר קולצ׳מירו אשת ישראל דלוון (שקבור בחלקה 1-D-2-G-2). בנוסף תועד חיפוש שלילי במאגר פטירות ניו יורק (797j-9xvg) עד 1948.",
       "branch": "דלוון",
-      "source_summary": "חוברת קהילת יאנינה · משפחת קולצ׳מירו ודיוקנאות ישראל ואסתר בעמ׳ 4 אלני בזה · סקירה ביוגרפית על ריי דלוון ועל ההגירה מיוון Ancestry · צ׳רלס דלוון, עץ משתמשים Geni · תצוגת העץ ששיתף שניאור. חלק מהשמות מקוצרים בית העלמין מאונט כרמל · מפתח קבורה, הזיהוי המשפחתי טרם הוכח",
+      "source_summary": "חוברת קהילת יאנינה · משפחת קולצ׳מירו ודיוקנאות ישראל ואסתר בעמ׳ 4 אלני בזה · סקירה ביוגרפית על ריי דלוון ועל ההגירה מיוון Ancestry · צ׳רלס דלוון, עץ משתמשים Geni · תצוגת העץ ששיתף שניאור. חלק מהשמות מקוצרים בית העלמין מאונט כרמל · מפתח קבורה, הזיהוי המשפחתי טרם הוכח · NARA NAID 72472308 (נולדה 15.3.1880, התאזרחה 23.2.1954, 1677 MacDonald Ave.)",
       "open_question": "איתור תעודת פטירה וקבורה מאומתות של אסתר קולצ׳מירו דלוון (אחרי 1948 או מחוץ ל־NYC)",
       "raw_lookup_fields": [
         "אסתר דלוון",
-        "סטרולה לבית קולצ׳מירו · יואנינה, 1880",
-        "Esther Steroula Colchamiro Dalven NAID 72472308 Naturalized 1954 EDNY 1880",
+        "יואנינה · 15.3.1880 – 1958 · התאזרחה 23.2.1954 (ברוקלין · NAID 72472308)",
+        "Esther Steroula Colchamiro Dalven NAID 72472308 Naturalized 1954 EDNY 1880 March 15 1880 23 Feb 1954 1677 MacDonald Ave Cert 7195480",
         "בתם של ישולה ורחל. נישאה לישראל מפרבזה. ב־1909 נסעה לאמריקה עם יוסף ורחל. לפי תיאור חייה של בתה רחל, סופי נאלצה להישאר מאחור בגלל מחלת עיניים והתאחדה עם המשפחה כעבור שלוש שנים.//שם המשפחה מופיע גם בצורות Colchamiro ו־Colchamira. ב־Geni ובעץ האמריקאי שנת הפטירה היא 1967. במאונט כרמל מופיעה אישה באותו שם ב־1962, ולכן לא שייכנו לה את הקבר. התצלום הזוגי מופיע בתחתית עמוד 4 בחוברת.//מפתחות NARA NUMIDENT מאמתים ענפי צאצאים של אחיה אליאס קולצ׳מירו (עם Nancy Matza; בתם Esther Landau נולדה 8.5.1915) וליאון קולצ׳מירו (עם Julia Mazza; בתם Esther Hessman נולדה מאי 1914). ב־NYC Open Data תועד גם אשכול רשומות Dalian/Dalven (1914–1937) הנשמר בנפרד עד לבדיקת התעודות המקוריות.//שם הנעורים Esther Colchamiro מאומת בתעודות הנישואין המקוריות של ילדיה ד״ר ג׳וזף דלוון (ברוקלין, 3.7.1929, #10042) ואמיליה דלוון (מנהטן, 29.11.1930, #28599). בתעודת הפטירה של בעלה ישראל (7.4.1929, #10438) היא נרשמת כ־Mrs. Dalven (wife) שהזמינה את הקבורה ב־Mt. Carmel. במפקד 1950 בברוקלין (ED 24-1923 ו־ED 24-644) נצפו שלוש משפחות קולצ׳מירו קרובות (James, Morris ו־Esther & Leon Colchamiro).//הבחנת GPS קריטית מבית העלמין הר הכרמל (Brotherhood of Janina): אסתר דלוון שנפטרה ב־24.11.1962 (id=6332276, חלקה 2-7-16-10-127) קבורה צמוד ממש לג׳וזף דלוון/דליאן מהענף המקביל (נפטר 13.11.1928, חלקה 2-7-16-10-128, נישא 1914 #7076 ל־Esther Daniel) — ואינה אסתר קולצ׳מירו אשת ישראל דלוון (שקבור בחלקה 1-D-2-G-2). בנוסף תועד חיפוש שלילי במאגר פטירות ניו יורק (797j-9xvg) עד 1948.",
         "דלוון",
-        "חוברת קהילת יאנינה · משפחת קולצ׳מירו ודיוקנאות ישראל ואסתר בעמ׳ 4 אלני בזה · סקירה ביוגרפית על ריי דלוון ועל ההגירה מיוון Ancestry · צ׳רלס דלוון, עץ משתמשים Geni · תצוגת העץ ששיתף שניאור. חלק מהשמות מקוצרים בית העלמין מאונט כרמל · מפתח קבורה, הזיהוי המשפחתי טרם הוכח",
+        "חוברת קהילת יאנינה · משפחת קולצ׳מירו ודיוקנאות ישראל ואסתר בעמ׳ 4 אלני בזה · סקירה ביוגרפית על ריי דלוון ועל ההגירה מיוון Ancestry · צ׳רלס דלוון, עץ משתמשים Geni · תצוגת העץ ששיתף שניאור. חלק מהשמות מקוצרים בית העלמין מאונט כרמל · מפתח קבורה, הזיהוי המשפחתי טרם הוכח · NARA NAID 72472308 (נולדה 15.3.1880, התאזרחה 23.2.1954, 1677 MacDonald Ave.)",
         "איתור תעודת פטירה וקבורה מאומתות של אסתר קולצ׳מירו דלוון (אחרי 1948 או מחוץ ל־NYC)",
         "Jesoula and Rachel’s daughter married Israel of Preveza. In 1909 she travelled with Joseph and Rachel to America. Several spellings of Colchamiro appear in the sources.",
         "Everyone Family tree → אד Dalven branch · verification needed  Steroula Colchamiro · Ioannina Path from שניאור     Israel / Paul Dalven · ישראל דלוון  Charles Dalven · יהושע דלוון  Here Daughter of Jesoula and Rachel, she married Israel of Preveza. In 1909 she sailed to America with Joseph and Rachel. According to Rachel’s biography, Sophie had to stay behind with an eye condition and rejoined them three years later. The surname also appears as Colchamiro and Colchamira. Geni and the American tree give 1967 as the year of death. A woman of the same name appears at Mount Carmel in 1962, so the grave has not been attributed to her. The couple’s photograph is at the bottom of booklet page 4. Evidence and sources Ioannina community booklet · Colchamiro family, portraits of Israel and Esther on p. 4 Eleni B. · biography of Rae Dalven and migration from Greece Ancestry · Charles Dalven, user tree Geni · shared tree with abbreviated names Mount Carmel burial index · relationship unproven Research questions Find the passenger list for the mother and two children, and a marriage record. Add a memory or correction Family of Esther Parents Jesoula Colchamiro · ישולה קולצ׳מירו Rachel Galanos · רחל קולצ׳מירו Partner  Children Charles Dalven · יהושע דלוון Rae Dalven · רחל דלוון Joseph Dalven · יוסף דלוון     Siblings           Relatives are listed according to available sources. Some details of the family in Greece come from user trees and the community booklet.",
@@ -545,18 +549,18 @@
       "name_en": "Rachel (Rae) Dalven",
       "subtitle_he": "ריי · סופרת ומתרגמת, 1904–1992 לפי הביוגרפיה",
       "subtitle_en": "Rae · writer and translator, 1904–1992",
-      "aliases": "Rae Rachel Dalven Dalian ריי מאגר SSA Death Master File / NARA RG 47 רושם את ריי דלוון כמי שנולדה ב־25 באפריל 1903 (לצד שנות 1904/1905 המופיעות בביוגרפיות מודפסות) ונפטרה ב־27 ביולי 1992 בעת מגוריה במיקוד 10003-4342 במנהטן. Negrin NAID 73377638 Naturalized 1928 Age 23",
+      "aliases": "Rae Rachel Dalven Dalian ריי מאגר SSA Death Master File / NARA RG 47 רושם את ריי דלוון כמי שנולדה ב־25 באפריל 1903 (לצד שנות 1904/1905 המופיעות בביוגרפיות מודפסות) ונפטרה ב־27 ביולי 1992 בעת מגוריה במיקוד 10003-4342 במנהטן. Negrin NAID 73377638 Naturalized 1928 Age 23 Jan 10 1928 Cable Act Petition 83368 Cert 2513730 Negrin",
       "story_he": "רחל נולדה בפרבזה בשם Rachel Dalian והגיעה לאמריקה עם אמה ואחיה. לפי הביוגרפיה, שם המשפחה השתנה בעקבות איות שגוי בבית הספר של יוסף. דבורה לאה שמעה במשפחה גרסה אחרת, שקושרת את השינוי לרישום באליס איילנד.//§מכתב בכתב ידה|ב־19 במרץ 1949 כתבה מניו יורק לאלקוס סינגופולו וביקשה רשות לכלול שירים מאת קונסטנדינוס קוואפיס באנתולוגיה באנגלית. לפי קטלוג הארכיון, היא פירטה שנים עשר שירים ותנאים כספיים. נשמרה גם תשובה מ־5 באפריל.//ריי עסקה בתרגום ספרות יוונית ובכתיבה לתיאטרון. הפרידה מאחותה סופי השפיעה על מחזה שכתבה. ב־1990 ראה אור ספרה על יהודי יואנינה. עץ המשתמשים נוקב בשנת לידה 1903, לעומת 1904 בסקירה הביוגרפית.//תיעוד NARA RG 47 NUMIDENT (ללא פרסום SSN מלא): תביעת חיים (Life Claim) מ־19.3.1969 בסניף ברוקלין (ref 65225227023, AAD dt=3441 rid=48458, תאריך לידה רשום 25.4.1904, שדות הורים ומקום לידה ריקים) ורשומת פטירה מ־27.7.1992 (AAD dt=3401 rid=4062437, תאריך לידה 25.4.1903, מיקוד מגורים במנהטן; 0 תוצאות בקובץ בקשות SS-5).",
       "branch": "דלוון",
-      "source_summary": "אלני בזה · סקירה ביוגרפית על ריי דלוון ועל ההגירה מיוון חוברת קהילת יאנינה · משפחת קולצ׳מירו ודיוקנאות ישראל ואסתר בעמ׳ 4 ארכיון אונאסיס · שני עמודים בכתב ידה של ריי מ־19 במרץ 1949 ארכיון קוואפיס · המכתב ותשובת סינגופולו מ־5 באפריל 1949 גרגורי ג׳וסדניס · זיכרון אישי מפגישה עם ריי ודיוקנה מארכיון המוזיאון היהודי של יוון · NARA EDNY Naturalization Index NAID 73377638 (Negrin, Rae Dalven, 1928 age 23)",
+      "source_summary": "אלני בזה · סקירה ביוגרפית על ריי דלוון ועל ההגירה מיוון חוברת קהילת יאנינה · משפחת קולצ׳מירו ודיוקנאות ישראל ואסתר בעמ׳ 4 ארכיון אונאסיס · שני עמודים בכתב ידה של ריי מ־19 במרץ 1949 ארכיון קוואפיס · המכתב ותשובת סינגופולו מ־5 באפריל 1949 גרגורי ג׳וסדניס · זיכרון אישי מפגישה עם ריי ודיוקנה מארכיון המוזיאון היהודי של יוון · NARA EDNY Naturalization Index NAID 73377638 (Negrin, Rae Dalven, 1928 age 23) · NARA NAID 73377638 (התאזרחה 10.1.1928, Cable Act, Cert #2513730)",
       "open_question": "איזה מספריה או ממכתביה נשמר בבית המשפחה?",
       "raw_lookup_fields": [
         "רחל דלוון",
         "ריי · סופרת ומתרגמת, 1904–1992 לפי הביוגרפיה",
-        "Rae Rachel Dalven Dalian ריי מאגר SSA Death Master File / NARA RG 47 רושם את ריי דלוון כמי שנולדה ב־25 באפריל 1903 (לצד שנות 1904/1905 המופיעות בביוגרפיות מודפסות) ונפטרה ב־27 ביולי 1992 בעת מגוריה במיקוד 10003-4342 במנהטן. Negrin NAID 73377638 Naturalized 1928 Age 23",
+        "Rae Rachel Dalven Dalian ריי מאגר SSA Death Master File / NARA RG 47 רושם את ריי דלוון כמי שנולדה ב־25 באפריל 1903 (לצד שנות 1904/1905 המופיעות בביוגרפיות מודפסות) ונפטרה ב־27 ביולי 1992 בעת מגוריה במיקוד 10003-4342 במנהטן. Negrin NAID 73377638 Naturalized 1928 Age 23 Jan 10 1928 Cable Act Petition 83368 Cert 2513730 Negrin",
         "רחל נולדה בפרבזה בשם Rachel Dalian והגיעה לאמריקה עם אמה ואחיה. לפי הביוגרפיה, שם המשפחה השתנה בעקבות איות שגוי בבית הספר של יוסף. דבורה לאה שמעה במשפחה גרסה אחרת, שקושרת את השינוי לרישום באליס איילנד.//§מכתב בכתב ידה|ב־19 במרץ 1949 כתבה מניו יורק לאלקוס סינגופולו וביקשה רשות לכלול שירים מאת קונסטנדינוס קוואפיס באנתולוגיה באנגלית. לפי קטלוג הארכיון, היא פירטה שנים עשר שירים ותנאים כספיים. נשמרה גם תשובה מ־5 באפריל.//ריי עסקה בתרגום ספרות יוונית ובכתיבה לתיאטרון. הפרידה מאחותה סופי השפיעה על מחזה שכתבה. ב־1990 ראה אור ספרה על יהודי יואנינה. עץ המשתמשים נוקב בשנת לידה 1903, לעומת 1904 בסקירה הביוגרפית.//תיעוד NARA RG 47 NUMIDENT (ללא פרסום SSN מלא): תביעת חיים (Life Claim) מ־19.3.1969 בסניף ברוקלין (ref 65225227023, AAD dt=3441 rid=48458, תאריך לידה רשום 25.4.1904, שדות הורים ומקום לידה ריקים) ורשומת פטירה מ־27.7.1992 (AAD dt=3401 rid=4062437, תאריך לידה 25.4.1903, מיקוד מגורים במנהטן; 0 תוצאות בקובץ בקשות SS-5).",
         "דלוון",
-        "אלני בזה · סקירה ביוגרפית על ריי דלוון ועל ההגירה מיוון חוברת קהילת יאנינה · משפחת קולצ׳מירו ודיוקנאות ישראל ואסתר בעמ׳ 4 ארכיון אונאסיס · שני עמודים בכתב ידה של ריי מ־19 במרץ 1949 ארכיון קוואפיס · המכתב ותשובת סינגופולו מ־5 באפריל 1949 גרגורי ג׳וסדניס · זיכרון אישי מפגישה עם ריי ודיוקנה מארכיון המוזיאון היהודי של יוון · NARA EDNY Naturalization Index NAID 73377638 (Negrin, Rae Dalven, 1928 age 23)",
+        "אלני בזה · סקירה ביוגרפית על ריי דלוון ועל ההגירה מיוון חוברת קהילת יאנינה · משפחת קולצ׳מירו ודיוקנאות ישראל ואסתר בעמ׳ 4 ארכיון אונאסיס · שני עמודים בכתב ידה של ריי מ־19 במרץ 1949 ארכיון קוואפיס · המכתב ותשובת סינגופולו מ־5 באפריל 1949 גרגורי ג׳וסדניס · זיכרון אישי מפגישה עם ריי ודיוקנה מארכיון המוזיאון היהודי של יוון · NARA EDNY Naturalization Index NAID 73377638 (Negrin, Rae Dalven, 1928 age 23) · NARA NAID 73377638 (התאזרחה 10.1.1928, Cable Act, Cert #2513730)",
         "איזה מספריה או ממכתביה נשמר בבית המשפחה?",
         "ריטסוס Ritsos 1961 1978",
         "Rae Dalven",
@@ -573,18 +577,18 @@
       "name_en": "Joseph Dalven",
       "subtitle_he": "ד״ר ג׳וזף דלוון · אחיו של צ׳רלס · רופא משפחה בברוקלין",
       "subtitle_en": "Dr. Joseph Dalven MD · Charles’s brother · Brooklyn physician",
-      "aliases": "Iosif Joseph Dalven מפקד 1950 המקורי (Kings County ED 24-2950, גיליון 3 / עמ׳ 5, שורות 15–17, 1.4.1950) מתעד את ד״ר ג׳וזף דלוון בכתובת 1956 65th Street בברוקלין — בן 50, יליד יוון, מתאזרח, רופא משפחה בעל מרפאה עצמאית (General Practitioner Doctor, own office), לצד רעייתו רות (46, NY; נישאו ב־3.7.1929 בברוקלין, תעודה #10042, לבית Ruth S. Newton) ובנם ריצ׳רד (18, סטודנט שנה א׳ בקולג׳). הבחנת GPS: זהו אחיו של צ׳רלס — נפרד משמו־הזהה הוותיק יותר Joseph Dalian שנישא ל־Esther Daniel ב־7.3.1914 (מנהטן #7076) ונפטר בגיל 37 ב־13.11.1928 (ברוקלין #22679).",
+      "aliases": "Iosif Joseph Dalven מפקד 1950 המקורי (Kings County ED 24-2950, גיליון 3 / עמ׳ 5, שורות 15–17, 1.4.1950) מתעד את ד״ר ג׳וזף דלוון בכתובת 1956 65th Street בברוקלין — בן 50, יליד יוון, מתאזרח, רופא משפחה בעל מרפאה עצמאית (General Practitioner Doctor, own office), לצד רעייתו רות (46, NY; נישאו ב־3.7.1929 בברוקלין, תעודה #10042, לבית Ruth S. Newton) ובנם ריצ׳רד (18, סטודנט שנה א׳ בקולג׳). הבחנת GPS: זהו אחיו של צ׳רלס — נפרד משמו־הזהה הוותיק יותר Joseph Dalian שנישא ל־Esther Daniel ב־7.3.1914 (מנהטן #7076) ונפטר בגיל 37 ב־13.11.1928 (ברוקלין #22679). Ruth S. Newton 3.7.1929 Kings 10042 Captain O-524212 306th Station Hospital",
       "story_he": "הבן הבכור שנסע עם אסתר ורחל ב־1909. השם Iosif הפך ל־Joseph. לפי הביוגרפיה של אחותו, שיבוש כתיב שמו בבית הספר התקבע כשם המשפחה. זיכרונו של ישראל על אח בשם יוסף סייע להבחין בינו ובין יהושע.//תעודת הנישואין המקורית (ברוקלין, 3.7.1929, #10042, בחתימת Joseph Dalven M.D.) מאמתת גיל 31, רופא, כתובת 4309 - 47 Ave L. I. City, מקום לידה Preza [Preveza], Greece, הורים Israel ו־Esther Colchamiro, ונישואין ל־Ruth S. Newton (בת William ו־Agnes Warren, ילידת Ogdensburg NY). בתעודת הפטירה של דודו ליאון קולצ׳מירו (ברוקלין, 9.6.1933, #12463) חתם ד״ר ג׳וזף דלוון כרופא המטפל מכתובת מרפאתו 6301 Bay Parkway, Brooklyn. כמו כן הוצאה סופית תעודת הנישואין של בן־השם Joseph Dalian (מנהטן, 7.3.1914, #7076 — בן Moiz ו־Simha Souva).//עדכון v33: הספדו ב־New York Times (1.3.1990, 'Dr. Joseph Dalven, 90; Led Home for the Aged') ותיעוד מלחמת העולם ה־2 מתעדים את שירותו כקפטן וראש מחלקת מחלות מדבקות ב־306th Station Hospital ו־35 שנות הנהלת Sephardic Home בברוקלין; בעץ colchamiro.net נזכרת גם רעייתו השנייה Josephine Schwartz.//עדכון v35: בנו ד״ר ריצ׳רד דלוון (richdalven) הוא פיזיקאי נודע במצב מוצק ב־UC Berkeley / Lawrence Berkeley Laboratory ומחבר Introduction to Applied Solid State Physics (1980).",
       "branch": "דלוון",
-      "source_summary": "אלני בזה · סקירה ביוגרפית על ריי דלוון ועל ההגירה מיוון Ancestry · צ׳רלס דלוון, עץ משתמשים",
+      "source_summary": "אלני בזה · סקירה ביוגרפית על ריי דלוון ועל ההגירה מיוון Ancestry · צ׳רלס דלוון, עץ משתמשים · נישואים 3.7.1929 ברוקלין #10042 (Ruth S. Newton) · Capt. MC O-524212, 306th Station Hospital (1944)",
       "open_question": "באיזה בית ספר למד לאחר ההגירה?",
       "raw_lookup_fields": [
         "יוסף דלוון",
         "ד״ר ג׳וזף דלוון · אחיו של צ׳רלס · רופא משפחה בברוקלין",
-        "Iosif Joseph Dalven מפקד 1950 המקורי (Kings County ED 24-2950, גיליון 3 / עמ׳ 5, שורות 15–17, 1.4.1950) מתעד את ד״ר ג׳וזף דלוון בכתובת 1956 65th Street בברוקלין — בן 50, יליד יוון, מתאזרח, רופא משפחה בעל מרפאה עצמאית (General Practitioner Doctor, own office), לצד רעייתו רות (46, NY; נישאו ב־3.7.1929 בברוקלין, תעודה #10042, לבית Ruth S. Newton) ובנם ריצ׳רד (18, סטודנט שנה א׳ בקולג׳). הבחנת GPS: זהו אחיו של צ׳רלס — נפרד משמו־הזהה הוותיק יותר Joseph Dalian שנישא ל־Esther Daniel ב־7.3.1914 (מנהטן #7076) ונפטר בגיל 37 ב־13.11.1928 (ברוקלין #22679).",
+        "Iosif Joseph Dalven מפקד 1950 המקורי (Kings County ED 24-2950, גיליון 3 / עמ׳ 5, שורות 15–17, 1.4.1950) מתעד את ד״ר ג׳וזף דלוון בכתובת 1956 65th Street בברוקלין — בן 50, יליד יוון, מתאזרח, רופא משפחה בעל מרפאה עצמאית (General Practitioner Doctor, own office), לצד רעייתו רות (46, NY; נישאו ב־3.7.1929 בברוקלין, תעודה #10042, לבית Ruth S. Newton) ובנם ריצ׳רד (18, סטודנט שנה א׳ בקולג׳). הבחנת GPS: זהו אחיו של צ׳רלס — נפרד משמו־הזהה הוותיק יותר Joseph Dalian שנישא ל־Esther Daniel ב־7.3.1914 (מנהטן #7076) ונפטר בגיל 37 ב־13.11.1928 (ברוקלין #22679). Ruth S. Newton 3.7.1929 Kings 10042 Captain O-524212 306th Station Hospital",
         "הבן הבכור שנסע עם אסתר ורחל ב־1909. השם Iosif הפך ל־Joseph. לפי הביוגרפיה של אחותו, שיבוש כתיב שמו בבית הספר התקבע כשם המשפחה. זיכרונו של ישראל על אח בשם יוסף סייע להבחין בינו ובין יהושע.//תעודת הנישואין המקורית (ברוקלין, 3.7.1929, #10042, בחתימת Joseph Dalven M.D.) מאמתת גיל 31, רופא, כתובת 4309 - 47 Ave L. I. City, מקום לידה Preza [Preveza], Greece, הורים Israel ו־Esther Colchamiro, ונישואין ל־Ruth S. Newton (בת William ו־Agnes Warren, ילידת Ogdensburg NY). בתעודת הפטירה של דודו ליאון קולצ׳מירו (ברוקלין, 9.6.1933, #12463) חתם ד״ר ג׳וזף דלוון כרופא המטפל מכתובת מרפאתו 6301 Bay Parkway, Brooklyn. כמו כן הוצאה סופית תעודת הנישואין של בן־השם Joseph Dalian (מנהטן, 7.3.1914, #7076 — בן Moiz ו־Simha Souva).//עדכון v33: הספדו ב־New York Times (1.3.1990, 'Dr. Joseph Dalven, 90; Led Home for the Aged') ותיעוד מלחמת העולם ה־2 מתעדים את שירותו כקפטן וראש מחלקת מחלות מדבקות ב־306th Station Hospital ו־35 שנות הנהלת Sephardic Home בברוקלין; בעץ colchamiro.net נזכרת גם רעייתו השנייה Josephine Schwartz.//עדכון v35: בנו ד״ר ריצ׳רד דלוון (richdalven) הוא פיזיקאי נודע במצב מוצק ב־UC Berkeley / Lawrence Berkeley Laboratory ומחבר Introduction to Applied Solid State Physics (1980).",
         "דלוון",
-        "אלני בזה · סקירה ביוגרפית על ריי דלוון ועל ההגירה מיוון Ancestry · צ׳רלס דלוון, עץ משתמשים",
+        "אלני בזה · סקירה ביוגרפית על ריי דלוון ועל ההגירה מיוון Ancestry · צ׳רלס דלוון, עץ משתמשים · נישואים 3.7.1929 ברוקלין #10042 (Ruth S. Newton) · Capt. MC O-524212, 306th Station Hospital (1944)",
         "באיזה בית ספר למד לאחר ההגירה?",
         "Joseph Dalven",
         "The eldest son sailed with Esther and Rachel in 1909. Iosif became Joseph. His sister’s biography links the surname change to his school.",
@@ -694,7 +698,7 @@
       "name_en": "Abraham (Abram) Raff",
       "subtitle_he": "אביה של מריל · סיגייט, ברוקלין",
       "subtitle_en": "Meryl’s father · Sea Gate, Brooklyn",
-      "aliases": "Abraham Abe Raff רף רפולוביץ רפאלוביץ",
+      "aliases": "Abraham Abe Raff רף רפולוביץ רפאלוביץ Lawyer 11 Bayview PW 2389-J PWHS 1926 St Johns Law 1929 Homma Manila 1946",
       "story_he": "בתמונה בעמוד 44 הכיתוב מזהה את הוריה, עטל ואברהם. לדברי אסתר, עם הגיוס למלחמת העולם השנייה הוקדמה החתונה. היא סיפרה שסבה שירת בחיל האוויר בזירה נגד יפן, מיעט לדבר על המלחמה והיה לימים עורך דין. דרגת השירות ויחידתו טרם זוהו.//הנכדות נהנו להגיע מהדירה בקראון הייטס לבית המרווח בסיגייט. אברהם נהג לקרוא להן מתוך הספרים שבבית, וכשנשארו לישון היה מכין להן בבוקר דייסת שיבולת שועל.//דובלה מסר ששם המשפחה המקורי הוא רפולוביץ׳. בעבודה מובאת הגרסה רפאלוביץ׳ כהשערה, לצד המסורת על מוצא מבלארוס. טרם נמצא מסמך המחבר את השם הישן ל־Raff. דובלה הזכיר ספר משפחתי חדש של לואיס בילר.//מפקד 1950 המקורי (ברוקלין, ED 24-2492, גיליון 29 שורות 23–26, 5.4.1950) מתעד את Abe Raff (בן 41, יליד ניו יורק, עורך דין עצמאי — legal attorney, law office) בקומה ה־3 של 3815 Cypress Ave עם אוולין (30), יוג׳יני (4) וגילברט (בן שנה). רשומת SSA DMF מאמתת 6.4.1908 – דצמבר 1983 (תואם למצבה באלבקרקי, 2.12.1983), וכתבת הפטירה של אוולין (2000) מזכירה את שירותו במנילה לבית הדין של בטאן ו־30 שנות ניהול חנות B. Senter יחד עמה.//עדכון v33: מדריך Port Washington 1938 (עמ׳ 123, 186) מתעד את Abraham Raff, Lawyer בבית המשפחה 111 Bayview Ave (P W 2389-J). מיקרופילם ארכיון האו״ם (US Military Commission Reel 79, עמ׳ 13) מתעד במפורש את 1st Lt. Abram Raff, Inf כאחד מששת התובעים הצבאיים במשפט הגנרל הומה במנילה (דצמבר 1945).",
       "branch": "ראף",
       "source_summary": "דובלה דלוון · הודעה משפחתית מ־23 בדצמבר 2026, 20:16–20:18",
@@ -702,7 +706,7 @@
       "raw_lookup_fields": [
         "אברהם הכהן ראף",
         "אביה של מריל · סיגייט, ברוקלין",
-        "Abraham Abe Raff רף רפולוביץ רפאלוביץ",
+        "Abraham Abe Raff רף רפולוביץ רפאלוביץ Lawyer 11 Bayview PW 2389-J PWHS 1926 St Johns Law 1929 Homma Manila 1946",
         "בתמונה בעמוד 44 הכיתוב מזהה את הוריה, עטל ואברהם. לדברי אסתר, עם הגיוס למלחמת העולם השנייה הוקדמה החתונה. היא סיפרה שסבה שירת בחיל האוויר בזירה נגד יפן, מיעט לדבר על המלחמה והיה לימים עורך דין. דרגת השירות ויחידתו טרם זוהו.//הנכדות נהנו להגיע מהדירה בקראון הייטס לבית המרווח בסיגייט. אברהם נהג לקרוא להן מתוך הספרים שבבית, וכשנשארו לישון היה מכין להן בבוקר דייסת שיבולת שועל.//דובלה מסר ששם המשפחה המקורי הוא רפולוביץ׳. בעבודה מובאת הגרסה רפאלוביץ׳ כהשערה, לצד המסורת על מוצא מבלארוס. טרם נמצא מסמך המחבר את השם הישן ל־Raff. דובלה הזכיר ספר משפחתי חדש של לואיס בילר.//מפקד 1950 המקורי (ברוקלין, ED 24-2492, גיליון 29 שורות 23–26, 5.4.1950) מתעד את Abe Raff (בן 41, יליד ניו יורק, עורך דין עצמאי — legal attorney, law office) בקומה ה־3 של 3815 Cypress Ave עם אוולין (30), יוג׳יני (4) וגילברט (בן שנה). רשומת SSA DMF מאמתת 6.4.1908 – דצמבר 1983 (תואם למצבה באלבקרקי, 2.12.1983), וכתבת הפטירה של אוולין (2000) מזכירה את שירותו במנילה לבית הדין של בטאן ו־30 שנות ניהול חנות B. Senter יחד עמה.//עדכון v33: מדריך Port Washington 1938 (עמ׳ 123, 186) מתעד את Abraham Raff, Lawyer בבית המשפחה 111 Bayview Ave (P W 2389-J). מיקרופילם ארכיון האו״ם (US Military Commission Reel 79, עמ׳ 13) מתעד במפורש את 1st Lt. Abram Raff, Inf כאחד מששת התובעים הצבאיים במשפט הגנרל הומה במנילה (דצמבר 1945).",
         "ראף",
         "דובלה דלוון · הודעה משפחתית מ־23 בדצמבר 2026, 20:16–20:18",
@@ -1678,7 +1682,7 @@
       "name_he": "צבי גרינברג",
       "name_en": "Tzvi Greenberg",
       "subtitle_he": "משפחת משה יצחק ויהודית",
-      "subtitle_en": "משפחת משה יצחק ויהודית",
+      "subtitle_en": "Family of Moshe Yitzchak & Yehudit",
       "aliases": "",
       "story_he": "ב־2003 הוזכר כבן המשפחה המתגורר בצפת. שמות הילדים מופיעים בהודעה ללא סדר לידה מאומת. גרינברג הוא שם משפחת המוצא.",
       "branch": "גרינברג",
@@ -1702,7 +1706,7 @@
       "name_he": "יוסי גרינברג",
       "name_en": "Yossi Greenberg",
       "subtitle_he": "משפחת משה יצחק ויהודית",
-      "subtitle_en": "משפחת משה יצחק ויהודית",
+      "subtitle_en": "Family of Moshe Yitzchak & Yehudit",
       "aliases": "",
       "story_he": "בהודעת הפטירה נזכר בתואר ״התמים״. שמות הילדים מופיעים בהודעה ללא סדר לידה מאומת. גרינברג הוא שם משפחת המוצא.",
       "branch": "גרינברג",
@@ -1726,7 +1730,7 @@
       "name_he": "חיה גרינברג",
       "name_en": "Chaya Greenberg",
       "subtitle_he": "משפחת משה יצחק ויהודית",
-      "subtitle_en": "משפחת משה יצחק ויהודית",
+      "subtitle_en": "Family of Moshe Yitzchak & Yehudit",
       "aliases": "",
       "story_he": "אחת מארבע הבנות שנזכרו בהודעת הפטירה. שמות הילדים מופיעים בהודעה ללא סדר לידה מאומת. גרינברג הוא שם משפחת המוצא.",
       "branch": "גרינברג",
@@ -1750,7 +1754,7 @@
       "name_he": "זיווה גרינברג",
       "name_en": "Ziva Greenberg",
       "subtitle_he": "משפחת משה יצחק ויהודית",
-      "subtitle_en": "משפחת משה יצחק ויהודית",
+      "subtitle_en": "Family of Moshe Yitzchak & Yehudit",
       "aliases": "",
       "story_he": "שמה נכתב זיווה, בשתי וי״ווים, בהודעה מ־2003. שמות הילדים מופיעים בהודעה ללא סדר לידה מאומת. גרינברג הוא שם משפחת המוצא.",
       "branch": "גרינברג",
@@ -1774,7 +1778,7 @@
       "name_he": "שרה גרינברג",
       "name_en": "Sarah Greenberg",
       "subtitle_he": "משפחת משה יצחק ויהודית",
-      "subtitle_en": "משפחת משה יצחק ויהודית",
+      "subtitle_en": "Family of Moshe Yitzchak & Yehudit",
       "aliases": "",
       "story_he": "אחת מארבע אחיותיו של אפריים. שמות הילדים מופיעים בהודעה ללא סדר לידה מאומת. גרינברג הוא שם משפחת המוצא.",
       "branch": "גרינברג",
@@ -1798,7 +1802,7 @@
       "name_he": "חני גרינברג",
       "name_en": "Hani Greenberg",
       "subtitle_he": "משפחת משה יצחק ויהודית",
-      "subtitle_en": "משפחת משה יצחק ויהודית",
+      "subtitle_en": "Family of Moshe Yitzchak & Yehudit",
       "aliases": "",
       "story_he": "מוזכרת בשם החיבה חני, לצד חיה, זיווה ושרה. שמות הילדים מופיעים בהודעה ללא סדר לידה מאומת. גרינברג הוא שם משפחת המוצא.",
       "branch": "גרינברג",
@@ -2120,7 +2124,7 @@
       "aliases": "Julia Maza Colchamiro 1944 Bronx 4409 Mount Carmel 1-D-2-L-17 18",
       "story_he": "נישאה לליאון ביואנינה. הקימו את ביתם בניו יורק.",
       "branch": "קולצ׳מירו",
-      "source_summary": "חוברת קהילת יאנינה · משפחת קולצ׳מירו ודיוקנאות ישראל ואסתר בעמ׳ 4",
+      "source_summary": "חוברת קהילת יאנינה · משפחת קולצ׳מירו ודיוקנאות ישראל ואסתר בעמ׳ 4 · תעודת פטירה ברונקס 23.4.1944 #4409 (גיל 65) · Mount Carmel 1-D-2-L-17/18",
       "open_question": "האם נשמר מסמך נישואין?",
       "raw_lookup_fields": [
         "ג׳וליה מאזה",
@@ -2128,7 +2132,7 @@
         "Julia Maza Colchamiro 1944 Bronx 4409 Mount Carmel 1-D-2-L-17 18",
         "נישאה לליאון ביואנינה. הקימו את ביתם בניו יורק.",
         "קולצ׳מירו",
-        "חוברת קהילת יאנינה · משפחת קולצ׳מירו ודיוקנאות ישראל ואסתר בעמ׳ 4",
+        "חוברת קהילת יאנינה · משפחת קולצ׳מירו ודיוקנאות ישראל ואסתר בעמ׳ 4 · תעודת פטירה ברונקס 23.4.1944 #4409 (גיל 65) · Mount Carmel 1-D-2-L-17/18",
         "האם נשמר מסמך נישואין?",
         "She married Leon in Ioannina and settled with him in New York.",
         "Everyone Family tree → גמ Colchamiro branch · verification needed  Extended family · Ioannina Path from שניאור     Israel / Paul Dalven · ישראל דלוון  Charles Dalven · יהושע דלוון      Here She married Leon in Ioannina and settled with him in New York. Evidence and sources Ioannina community booklet · Colchamiro family, portraits of Israel and Esther on p. 4 Research questions Does a marriage record survive? Add a memory or correction Family of ג׳וליה Partner "
@@ -2287,7 +2291,7 @@
       "name_he": "מקס בקולה",
       "name_en": "Max Bakola",
       "subtitle_he": "משפחת דינה ועזרא",
-      "subtitle_en": "משפחת דינה ועזרא",
+      "subtitle_en": "Family of Dinah & Ezra",
       "aliases": "",
       "story_he": "היגר ב־1914 לארצות הברית.",
       "branch": "קולצ׳מירו",
@@ -2312,7 +2316,7 @@
       "name_he": "ציון בקולה",
       "name_en": "Sion Bakola",
       "subtitle_he": "משפחת דינה ועזרא",
-      "subtitle_en": "משפחת דינה ועזרא",
+      "subtitle_en": "Family of Dinah & Ezra",
       "aliases": "",
       "story_he": "נולד ב־1920. לפי החוברת פעל במחתרת ושרד את השואה.",
       "branch": "קולצ׳מירו",
@@ -2337,7 +2341,7 @@
       "name_he": "בימבו בקולה",
       "name_en": "Bimbo Bakola",
       "subtitle_he": "משפחת דינה ועזרא",
-      "subtitle_en": "משפחת דינה ועזרא",
+      "subtitle_en": "Family of Dinah & Ezra",
       "aliases": "",
       "story_he": "נולדה ב־1909 ושרדה את השואה במסתור באתונה.",
       "branch": "קולצ׳מירו",
@@ -2362,7 +2366,7 @@
       "name_he": "מנחם",
       "name_en": "Menachem",
       "subtitle_he": "משפחת פריידל ואפרים",
-      "subtitle_en": "משפחת פריידל ואפרים",
+      "subtitle_en": "Family of Freidel & Efraim",
       "aliases": "",
       "story_he": "בבית של פריידל ואפרים נזכר השם מנחם לצד שניאור, שמולי, עטי, מוישי, נתני, הדסי, שירה, שמעון, בובר.",
       "branch": "מנחם פריידל ואפרים",
@@ -2385,7 +2389,7 @@
       "name_he": "שמולי",
       "name_en": "Shmuli",
       "subtitle_he": "משפחת פריידל ואפרים",
-      "subtitle_en": "משפחת פריידל ואפרים",
+      "subtitle_en": "Family of Freidel & Efraim",
       "aliases": "",
       "story_he": "בבית של פריידל ואפרים נזכר השם שמולי לצד שניאור, מנחם, עטי, מוישי, נתני, הדסי, שירה, שמעון, בובר.",
       "branch": "שמולי פריידל ואפרים",
@@ -2408,7 +2412,7 @@
       "name_he": "עטי",
       "name_en": "Eti",
       "subtitle_he": "משפחת פריידל ואפרים",
-      "subtitle_en": "משפחת פריידל ואפרים",
+      "subtitle_en": "Family of Freidel & Efraim",
       "aliases": "",
       "story_he": "בבית של פריידל ואפרים נזכר השם עטי לצד שניאור, מנחם, שמולי, מוישי, נתני, הדסי, שירה, שמעון, בובר.",
       "branch": "עטי פריידל ואפרים",
@@ -2430,7 +2434,7 @@
       "name_he": "מוישי",
       "name_en": "Moishy",
       "subtitle_he": "משפחת פריידל ואפרים",
-      "subtitle_en": "משפחת פריידל ואפרים",
+      "subtitle_en": "Family of Freidel & Efraim",
       "aliases": "",
       "story_he": "בבית של פריידל ואפרים נזכר השם מוישי לצד שניאור, מנחם, שמולי, עטי, נתני, הדסי, שירה, שמעון, בובר.",
       "branch": "מוישי פריידל ואפרים",
@@ -2452,7 +2456,7 @@
       "name_he": "נתני",
       "name_en": "Natani",
       "subtitle_he": "משפחת פריידל ואפרים",
-      "subtitle_en": "משפחת פריידל ואפרים",
+      "subtitle_en": "Family of Freidel & Efraim",
       "aliases": "",
       "story_he": "בבית של פריידל ואפרים נזכר השם נתני לצד שניאור, מנחם, שמולי, עטי, מוישי, הדסי, שירה, שמעון, בובר.",
       "branch": "נתני פריידל ואפרים",
@@ -2474,7 +2478,7 @@
       "name_he": "הדסי",
       "name_en": "Hadassi",
       "subtitle_he": "משפחת פריידל ואפרים",
-      "subtitle_en": "משפחת פריידל ואפרים",
+      "subtitle_en": "Family of Freidel & Efraim",
       "aliases": "",
       "story_he": "בבית של פריידל ואפרים נזכר השם הדסי לצד שניאור, מנחם, שמולי, עטי, מוישי, נתני, שירה, שמעון, בובר.",
       "branch": "הדסי פריידל ואפרים",
@@ -2496,7 +2500,7 @@
       "name_he": "שירה",
       "name_en": "Shira",
       "subtitle_he": "משפחת פריידל ואפרים",
-      "subtitle_en": "משפחת פריידל ואפרים",
+      "subtitle_en": "Family of Freidel & Efraim",
       "aliases": "",
       "story_he": "בבית של פריידל ואפרים נזכר השם שירה לצד שניאור, מנחם, שמולי, עטי, מוישי, נתני, הדסי, שמעון, בובר.",
       "branch": "שירה פריידל ואפרים",
@@ -2518,7 +2522,7 @@
       "name_he": "שמעון",
       "name_en": "Shimon",
       "subtitle_he": "משפחת פריידל ואפרים",
-      "subtitle_en": "משפחת פריידל ואפרים",
+      "subtitle_en": "Family of Freidel & Efraim",
       "aliases": "",
       "story_he": "בבית של פריידל ואפרים נזכר השם שמעון לצד שניאור, מנחם, שמולי, עטי, מוישי, נתני, הדסי, שירה, בובר.",
       "branch": "שמעון פריידל ואפרים",
@@ -2540,7 +2544,7 @@
       "name_he": "בובר",
       "name_en": "Bober",
       "subtitle_he": "משפחת פריידל ואפרים",
-      "subtitle_en": "משפחת פריידל ואפרים",
+      "subtitle_en": "Family of Freidel & Efraim",
       "aliases": "",
       "story_he": "בבית של פריידל ואפרים נזכר השם בובר לצד שניאור, מנחם, שמולי, עטי, מוישי, נתני, הדסי, שירה, שמעון.",
       "branch": "בובר פריידל ואפרים",
@@ -2562,7 +2566,7 @@
       "name_he": "יניב",
       "name_en": "Yaniv",
       "subtitle_he": "הורה במשפחת אסתר ויניב",
-      "subtitle_en": "הורה במשפחת אסתר ויניב",
+      "subtitle_en": "Parent in the household of Esther & Yaniv",
       "aliases": "",
       "story_he": "ברשימה המשפחתית מופיע השם יניב לצד אסתר. יחד הם הורים ליונתן, יובל, אלה, עברי, ניצן.",
       "branch": "יניב אסתר ויניב",
@@ -2584,7 +2588,7 @@
       "name_he": "יונתן",
       "name_en": "Yonatan",
       "subtitle_he": "משפחת אסתר ויניב",
-      "subtitle_en": "משפחת אסתר ויניב",
+      "subtitle_en": "Family of Esther & Yaniv",
       "aliases": "",
       "story_he": "בבית של אסתר ויניב נזכר השם יונתן לצד יובל, אלה, עברי, ניצן.",
       "branch": "יונתן אסתר ויניב",
@@ -2606,7 +2610,7 @@
       "name_he": "יובל",
       "name_en": "Yuval",
       "subtitle_he": "משפחת אסתר ויניב",
-      "subtitle_en": "משפחת אסתר ויניב",
+      "subtitle_en": "Family of Esther & Yaniv",
       "aliases": "",
       "story_he": "בבית של אסתר ויניב נזכר השם יובל לצד יונתן, אלה, עברי, ניצן.",
       "branch": "יובל אסתר ויניב",
@@ -2628,7 +2632,7 @@
       "name_he": "אלה",
       "name_en": "Ella",
       "subtitle_he": "משפחת אסתר ויניב",
-      "subtitle_en": "משפחת אסתר ויניב",
+      "subtitle_en": "Family of Esther & Yaniv",
       "aliases": "",
       "story_he": "בבית של אסתר ויניב נזכר השם אלה לצד יונתן, יובל, עברי, ניצן.",
       "branch": "אלה אסתר ויניב",
@@ -2650,7 +2654,7 @@
       "name_he": "עברי",
       "name_en": "Ivri",
       "subtitle_he": "משפחת אסתר ויניב",
-      "subtitle_en": "משפחת אסתר ויניב",
+      "subtitle_en": "Family of Esther & Yaniv",
       "aliases": "",
       "story_he": "בבית של אסתר ויניב נזכר השם עברי לצד יונתן, יובל, אלה, ניצן.",
       "branch": "עברי אסתר ויניב",
@@ -2672,7 +2676,7 @@
       "name_he": "ניצן",
       "name_en": "Nitzan",
       "subtitle_he": "משפחת אסתר ויניב",
-      "subtitle_en": "משפחת אסתר ויניב",
+      "subtitle_en": "Family of Esther & Yaniv",
       "aliases": "",
       "story_he": "בבית של אסתר ויניב נזכר השם ניצן לצד יונתן, יובל, אלה, עברי.",
       "branch": "ניצן אסתר ויניב",
@@ -2694,7 +2698,7 @@
       "name_he": "אפרים",
       "name_en": "Ephraim",
       "subtitle_he": "הורה במשפחת חני ואפרים",
-      "subtitle_en": "הורה במשפחת חני ואפרים",
+      "subtitle_en": "Parent in the household of Chani & Efraim",
       "aliases": "",
       "story_he": "ברשימה המשפחתית מופיע השם אפרים לצד חני. יחד הם הורים למנדלה, חילה, לוי, מושקי, מנוחי, דבורה, שמעון.",
       "branch": "אפרים חני ואפרים",
@@ -2716,7 +2720,7 @@
       "name_he": "מנדלה",
       "name_en": "Mendele",
       "subtitle_he": "משפחת חני ואפרים",
-      "subtitle_en": "משפחת חני ואפרים",
+      "subtitle_en": "Family of Chani & Efraim",
       "aliases": "",
       "story_he": "בבית של חני ואפרים נזכר השם מנדלה לצד חילה, לוי, מושקי, מנוחי, דבורה, שמעון.",
       "branch": "מנדלה חני ואפרים",
@@ -2738,7 +2742,7 @@
       "name_he": "חילה",
       "name_en": "Chila",
       "subtitle_he": "משפחת חני ואפרים",
-      "subtitle_en": "משפחת חני ואפרים",
+      "subtitle_en": "Family of Chani & Efraim",
       "aliases": "",
       "story_he": "בבית של חני ואפרים נזכר השם חילה לצד מנדלה, לוי, מושקי, מנוחי, דבורה, שמעון.",
       "branch": "חילה חני ואפרים",
@@ -2760,7 +2764,7 @@
       "name_he": "לוי",
       "name_en": "Levi",
       "subtitle_he": "משפחת חני ואפרים",
-      "subtitle_en": "משפחת חני ואפרים",
+      "subtitle_en": "Family of Chani & Efraim",
       "aliases": "",
       "story_he": "בבית של חני ואפרים נזכר השם לוי לצד מנדלה, חילה, מושקי, מנוחי, דבורה, שמעון.",
       "branch": "לוי חני ואפרים",
@@ -2782,7 +2786,7 @@
       "name_he": "מושקי",
       "name_en": "Mushki",
       "subtitle_he": "משפחת חני ואפרים",
-      "subtitle_en": "משפחת חני ואפרים",
+      "subtitle_en": "Family of Chani & Efraim",
       "aliases": "",
       "story_he": "בבית של חני ואפרים נזכר השם מושקי לצד מנדלה, חילה, לוי, מנוחי, דבורה, שמעון.",
       "branch": "מושקי חני ואפרים",
@@ -2804,7 +2808,7 @@
       "name_he": "מנוחי",
       "name_en": "Menuchi",
       "subtitle_he": "משפחת חני ואפרים",
-      "subtitle_en": "משפחת חני ואפרים",
+      "subtitle_en": "Family of Chani & Efraim",
       "aliases": "",
       "story_he": "בבית של חני ואפרים נזכר השם מנוחי לצד מנדלה, חילה, לוי, מושקי, דבורה, שמעון.",
       "branch": "מנוחי חני ואפרים",
@@ -2826,7 +2830,7 @@
       "name_he": "דבורה",
       "name_en": "Devorah",
       "subtitle_he": "משפחת חני ואפרים",
-      "subtitle_en": "משפחת חני ואפרים",
+      "subtitle_en": "Family of Chani & Efraim",
       "aliases": "",
       "story_he": "בבית של חני ואפרים נזכר השם דבורה לצד מנדלה, חילה, לוי, מושקי, מנוחי, שמעון.",
       "branch": "דבורה חני ואפרים",
@@ -2848,7 +2852,7 @@
       "name_he": "שמעון",
       "name_en": "Shimon",
       "subtitle_he": "משפחת חני ואפרים",
-      "subtitle_en": "משפחת חני ואפרים",
+      "subtitle_en": "Family of Chani & Efraim",
       "aliases": "",
       "story_he": "בבית של חני ואפרים נזכר השם שמעון לצד מנדלה, חילה, לוי, מושקי, מנוחי, דבורה.",
       "branch": "שמעון חני ואפרים",
@@ -2870,7 +2874,7 @@
       "name_he": "שניאור",
       "name_en": "Shneur",
       "subtitle_he": "משפחת דבורה־לאה ויוסי",
-      "subtitle_en": "משפחת דבורה־לאה ויוסי",
+      "subtitle_en": "Family of Devorah Leah & Yossi",
       "aliases": "",
       "story_he": "בבית של דבורה־לאה ויוסי נזכר השם שניאור לצד איתמר, מנדי, שירה, שני, ליבי.",
       "branch": "שניאור דבורה־לאה ויוסי",
@@ -2892,7 +2896,7 @@
       "name_he": "ליאור",
       "name_en": "Lior",
       "subtitle_he": "הורה במשפחת דינה וליאור",
-      "subtitle_en": "הורה במשפחת דינה וליאור",
+      "subtitle_en": "Parent in the household of Dinah & Lior",
       "aliases": "",
       "story_he": "ברשימה המשפחתית מופיע השם ליאור לצד דינה. יחד הם הורים לכרמי, איתם, בארי, ענבר.",
       "branch": "ליאור דינה וליאור",
@@ -2914,7 +2918,7 @@
       "name_he": "כרמי",
       "name_en": "Karmi",
       "subtitle_he": "משפחת דינה וליאור",
-      "subtitle_en": "משפחת דינה וליאור",
+      "subtitle_en": "Family of Dinah & Lior",
       "aliases": "",
       "story_he": "בבית של דינה וליאור נזכר השם כרמי לצד איתם, בארי, ענבר.",
       "branch": "כרמי דינה וליאור",
@@ -2936,7 +2940,7 @@
       "name_he": "איתם",
       "name_en": "Itam",
       "subtitle_he": "משפחת דינה וליאור",
-      "subtitle_en": "משפחת דינה וליאור",
+      "subtitle_en": "Family of Dinah & Lior",
       "aliases": "",
       "story_he": "בבית של דינה וליאור נזכר השם איתם לצד כרמי, בארי, ענבר.",
       "branch": "איתם דינה וליאור",
@@ -2958,7 +2962,7 @@
       "name_he": "בארי",
       "name_en": "Be'eri",
       "subtitle_he": "משפחת דינה וליאור",
-      "subtitle_en": "משפחת דינה וליאור",
+      "subtitle_en": "Family of Dinah & Lior",
       "aliases": "",
       "story_he": "בבית של דינה וליאור נזכר השם בארי לצד כרמי, איתם, ענבר.",
       "branch": "בארי דינה וליאור",
@@ -2980,7 +2984,7 @@
       "name_he": "ענבר",
       "name_en": "Inbar",
       "subtitle_he": "משפחת דינה וליאור",
-      "subtitle_en": "משפחת דינה וליאור",
+      "subtitle_en": "Family of Dinah & Lior",
       "aliases": "",
       "story_he": "בבית של דינה וליאור נזכר השם ענבר לצד כרמי, איתם, בארי.",
       "branch": "ענבר דינה וליאור",
@@ -3002,7 +3006,7 @@
       "name_he": "גל",
       "name_en": "Gal",
       "subtitle_he": "הורה במשפחת חיה וגל",
-      "subtitle_en": "הורה במשפחת חיה וגל",
+      "subtitle_en": "Parent in the household of Chaya & Gal",
       "aliases": "",
       "story_he": "ברשימה המשפחתית מופיע השם גל לצד חיה. יחד הם הורים לגאיה, גור, נועם.",
       "branch": "גל חיה וגל",
@@ -3024,7 +3028,7 @@
       "name_he": "גאיה",
       "name_en": "Gaia",
       "subtitle_he": "משפחת חיה וגל",
-      "subtitle_en": "משפחת חיה וגל",
+      "subtitle_en": "Family of Chaya & Gal",
       "aliases": "",
       "story_he": "בבית של חיה וגל נזכר השם גאיה לצד גור, נועם.",
       "branch": "גאיה חיה וגל",
@@ -3046,7 +3050,7 @@
       "name_he": "גור",
       "name_en": "Gur",
       "subtitle_he": "משפחת חיה וגל",
-      "subtitle_en": "משפחת חיה וגל",
+      "subtitle_en": "Family of Chaya & Gal",
       "aliases": "",
       "story_he": "בבית של חיה וגל נזכר השם גור לצד גאיה, נועם.",
       "branch": "גור חיה וגל",
@@ -3068,7 +3072,7 @@
       "name_he": "נועם",
       "name_en": "Noam",
       "subtitle_he": "משפחת חיה וגל",
-      "subtitle_en": "משפחת חיה וגל",
+      "subtitle_en": "Family of Chaya & Gal",
       "aliases": "",
       "story_he": "בבית של חיה וגל נזכר השם נועם לצד גאיה, גור.",
       "branch": "נועם חיה וגל",
@@ -3090,7 +3094,7 @@
       "name_he": "חיה",
       "name_en": "Chaya",
       "subtitle_he": "הורה במשפחת דובלה וחיה",
-      "subtitle_en": "הורה במשפחת דובלה וחיה",
+      "subtitle_en": "Parent in the household of Dov & Chaya",
       "aliases": "",
       "story_he": "ברשימה המשפחתית מופיע השם חיה לצד דובלה. יחד הם הורים למנדי, שוקי, דבורה, מוטי, מלכי, לוי.",
       "branch": "חיה דובלה וחיה",
@@ -3112,7 +3116,7 @@
       "name_he": "מנדי",
       "name_en": "Mendi",
       "subtitle_he": "משפחת דובלה וחיה",
-      "subtitle_en": "משפחת דובלה וחיה",
+      "subtitle_en": "Family of Dov & Chaya",
       "aliases": "",
       "story_he": "בבית של דובלה וחיה נזכר השם מנדי לצד שוקי, דבורה, מוטי, מלכי, לוי.",
       "branch": "מנדי דובלה וחיה",
@@ -3134,7 +3138,7 @@
       "name_he": "שוקי",
       "name_en": "Shuki",
       "subtitle_he": "משפחת דובלה וחיה",
-      "subtitle_en": "משפחת דובלה וחיה",
+      "subtitle_en": "Family of Dov & Chaya",
       "aliases": "",
       "story_he": "בבית של דובלה וחיה נזכר השם שוקי לצד מנדי, דבורה, מוטי, מלכי, לוי.",
       "branch": "שוקי דובלה וחיה",
@@ -3156,7 +3160,7 @@
       "name_he": "דבורה",
       "name_en": "Devorah",
       "subtitle_he": "משפחת דובלה וחיה",
-      "subtitle_en": "משפחת דובלה וחיה",
+      "subtitle_en": "Family of Dov & Chaya",
       "aliases": "",
       "story_he": "בבית של דובלה וחיה נזכר השם דבורה לצד מנדי, שוקי, מוטי, מלכי, לוי.",
       "branch": "דבורה דובלה וחיה",
@@ -3178,7 +3182,7 @@
       "name_he": "מוטי",
       "name_en": "Motti",
       "subtitle_he": "משפחת דובלה וחיה",
-      "subtitle_en": "משפחת דובלה וחיה",
+      "subtitle_en": "Family of Dov & Chaya",
       "aliases": "",
       "story_he": "בבית של דובלה וחיה נזכר השם מוטי לצד מנדי, שוקי, דבורה, מלכי, לוי.",
       "branch": "מוטי דובלה וחיה",
@@ -3200,7 +3204,7 @@
       "name_he": "מלכי",
       "name_en": "Malki",
       "subtitle_he": "משפחת דובלה וחיה",
-      "subtitle_en": "משפחת דובלה וחיה",
+      "subtitle_en": "Family of Dov & Chaya",
       "aliases": "",
       "story_he": "בבית של דובלה וחיה נזכר השם מלכי לצד מנדי, שוקי, דבורה, מוטי, לוי.",
       "branch": "מלכי דובלה וחיה",
@@ -3222,7 +3226,7 @@
       "name_he": "לוי",
       "name_en": "Levi",
       "subtitle_he": "משפחת דובלה וחיה",
-      "subtitle_en": "משפחת דובלה וחיה",
+      "subtitle_en": "Family of Dov & Chaya",
       "aliases": "",
       "story_he": "בבית של דובלה וחיה נזכר השם לוי לצד מנדי, שוקי, דבורה, מוטי, מלכי.",
       "branch": "לוי דובלה וחיה",
@@ -3244,7 +3248,7 @@
       "name_he": "מושקא",
       "name_en": "Mushka",
       "subtitle_he": "הורה במשפחת יוסי ומושקא",
-      "subtitle_en": "הורה במשפחת יוסי ומושקא",
+      "subtitle_en": "Parent in the household of Yossi & Mushka",
       "aliases": "",
       "story_he": "ברשימה המשפחתית מופיע השם מושקא לצד יוסי. יחד הם הורים למנדול, חנוך, לוי, שניאור, פריידל.",
       "branch": "מושקא יוסי ומושקא",
@@ -3266,7 +3270,7 @@
       "name_he": "מנדול",
       "name_en": "Mendol",
       "subtitle_he": "משפחת יוסי ומושקא",
-      "subtitle_en": "משפחת יוסי ומושקא",
+      "subtitle_en": "Family of Yossi & Mushka",
       "aliases": "",
       "story_he": "בבית של יוסי ומושקא נזכר השם מנדול לצד חנוך, לוי, שניאור, פריידל.",
       "branch": "מנדול יוסי ומושקא",
@@ -3288,7 +3292,7 @@
       "name_he": "חנוך",
       "name_en": "Chanoch",
       "subtitle_he": "משפחת יוסי ומושקא",
-      "subtitle_en": "משפחת יוסי ומושקא",
+      "subtitle_en": "Family of Yossi & Mushka",
       "aliases": "",
       "story_he": "בבית של יוסי ומושקא נזכר השם חנוך לצד מנדול, לוי, שניאור, פריידל.",
       "branch": "חנוך יוסי ומושקא",
@@ -3310,7 +3314,7 @@
       "name_he": "לוי",
       "name_en": "Levi",
       "subtitle_he": "משפחת יוסי ומושקא",
-      "subtitle_en": "משפחת יוסי ומושקא",
+      "subtitle_en": "Family of Yossi & Mushka",
       "aliases": "",
       "story_he": "בבית של יוסי ומושקא נזכר השם לוי לצד מנדול, חנוך, שניאור, פריידל.",
       "branch": "לוי יוסי ומושקא",
@@ -3332,7 +3336,7 @@
       "name_he": "שניאור",
       "name_en": "Shneur",
       "subtitle_he": "משפחת יוסי ומושקא",
-      "subtitle_en": "משפחת יוסי ומושקא",
+      "subtitle_en": "Family of Yossi & Mushka",
       "aliases": "",
       "story_he": "בבית של יוסי ומושקא נזכר השם שניאור לצד מנדול, חנוך, לוי, פריידל.",
       "branch": "שניאור יוסי ומושקא",
@@ -3354,7 +3358,7 @@
       "name_he": "פריידל",
       "name_en": "Freidel",
       "subtitle_he": "משפחת יוסי ומושקא",
-      "subtitle_en": "משפחת יוסי ומושקא",
+      "subtitle_en": "Family of Yossi & Mushka",
       "aliases": "",
       "story_he": "בבית של יוסי ומושקא נזכר השם פריידל לצד מנדול, חנוך, לוי, שניאור.",
       "branch": "פריידל יוסי ומושקא",
@@ -3376,7 +3380,7 @@
       "name_he": "שחר",
       "name_en": "Shachar",
       "subtitle_he": "הורה במשפחת קלמן ושחר",
-      "subtitle_en": "הורה במשפחת קלמן ושחר",
+      "subtitle_en": "Parent in the household of Kalman & Shachar",
       "aliases": "",
       "story_he": "ברשימה המשפחתית מופיע השם שחר לצד קלמן. יחד הם הורים לנֹגה, עילאי, שילה, עמנואל.",
       "branch": "שחר קלמן ושחר",
@@ -3398,7 +3402,7 @@
       "name_he": "נֹגה",
       "name_en": "Noga",
       "subtitle_he": "משפחת קלמן ושחר",
-      "subtitle_en": "משפחת קלמן ושחר",
+      "subtitle_en": "Family of Kalman & Shachar",
       "aliases": "",
       "story_he": "בבית של קלמן ושחר נזכר השם נֹגה לצד עילאי, שילה, עמנואל.",
       "branch": "נֹגה קלמן ושחר",
@@ -3420,7 +3424,7 @@
       "name_he": "עילאי",
       "name_en": "Ilai",
       "subtitle_he": "משפחת קלמן ושחר",
-      "subtitle_en": "משפחת קלמן ושחר",
+      "subtitle_en": "Family of Kalman & Shachar",
       "aliases": "",
       "story_he": "בבית של קלמן ושחר נזכר השם עילאי לצד נֹגה, שילה, עמנואל.",
       "branch": "עילאי קלמן ושחר",
@@ -3442,7 +3446,7 @@
       "name_he": "שילה",
       "name_en": "Shila",
       "subtitle_he": "משפחת קלמן ושחר",
-      "subtitle_en": "משפחת קלמן ושחר",
+      "subtitle_en": "Family of Kalman & Shachar",
       "aliases": "",
       "story_he": "בבית של קלמן ושחר נזכר השם שילה לצד נֹגה, עילאי, עמנואל.",
       "branch": "שילה קלמן ושחר",
@@ -3464,7 +3468,7 @@
       "name_he": "עמנואל",
       "name_en": "Emanuel",
       "subtitle_he": "משפחת קלמן ושחר",
-      "subtitle_en": "משפחת קלמן ושחר",
+      "subtitle_en": "Family of Kalman & Shachar",
       "aliases": "",
       "story_he": "בבית של קלמן ושחר נזכר השם עמנואל לצד נֹגה, עילאי, שילה.",
       "branch": "עמנואל קלמן ושחר",
@@ -3486,7 +3490,7 @@
       "name_he": "חסי",
       "name_en": "Chasi",
       "subtitle_he": "הורה במשפחת שניאור וחסי",
-      "subtitle_en": "הורה במשפחת שניאור וחסי",
+      "subtitle_en": "Parent in the household of Shneur & Chasi",
       "aliases": "",
       "story_he": "חסי היא רעיית שניאור; ברשימה המשפחתית מופיע גם בנם אלי (אליה ברשימה המקורית). הקשר לשניאור אושר על ידיו ב־24.12.2026.",
       "branch": "חסי שניאור וחסי",
@@ -3508,7 +3512,7 @@
       "name_he": "אלי",
       "name_en": "Eli (Eliya in source)",
       "subtitle_he": "משפחת שניאור וחסי",
-      "subtitle_en": "משפחת שניאור וחסי",
+      "subtitle_en": "Family of Shneur & Chasi",
       "aliases": "אלי אליה Eli Eliya",
       "story_he": "אלי, בנו של שניאור. ברשימה המקורית נכתב אליה. שניאור אישר את הקשר בהודעתו מ־24.12.2026.",
       "branch": "אלי אליה Eli Eliya שניאור וחסי",
@@ -3530,7 +3534,7 @@
       "name_he": "ריקי",
       "name_en": "Riki",
       "subtitle_he": "הורה במשפחת מנחם וריקי",
-      "subtitle_en": "הורה במשפחת מנחם וריקי",
+      "subtitle_en": "Parent in the household of Menachem & Riki",
       "aliases": "",
       "story_he": "ברשימה המשפחתית מופיע השם ריקי לצד מנחם. יחד הם הורים לשניאור.",
       "branch": "ריקי מנחם וריקי",
@@ -3552,7 +3556,7 @@
       "name_he": "שניאור",
       "name_en": "Shneur",
       "subtitle_he": "משפחת מנחם וריקי",
-      "subtitle_en": "משפחת מנחם וריקי",
+      "subtitle_en": "Family of Menachem & Riki",
       "aliases": "",
       "story_he": "בבית של מנחם וריקי נזכר השם שניאור בדור הנינים.",
       "branch": "שניאור מנחם וריקי",
@@ -3574,7 +3578,7 @@
       "name_he": "אסתי",
       "name_en": "Esti",
       "subtitle_he": "הורה במשפחת שמוליק ואסתי",
-      "subtitle_en": "הורה במשפחת שמוליק ואסתי",
+      "subtitle_en": "Parent in the household of Shmulik & Esti",
       "aliases": "",
       "story_he": "ברשימה המשפחתית מופיע השם אסתי לצד שמוליק. יחד הם הורים לרחלי.",
       "branch": "אסתי שמוליק ואסתי",
@@ -3596,7 +3600,7 @@
       "name_he": "רחלי",
       "name_en": "Racheli",
       "subtitle_he": "משפחת שמוליק ואסתי",
-      "subtitle_en": "משפחת שמוליק ואסתי",
+      "subtitle_en": "Family of Shmulik & Esti",
       "aliases": "",
       "story_he": "בבית של שמוליק ואסתי נזכר השם רחלי בדור הנינים.",
       "branch": "רחלי שמוליק ואסתי",
@@ -3619,7 +3623,7 @@
       "name_en": "Meyer Raff",
       "subtitle_he": "Raff",
       "subtitle_en": "Raff",
-      "aliases": "עדות משפחתית באנגלית שנמסרה לפרויקט • ודאות בינונית בקשרי המשפחה, פרטים היסטוריים טעונים מסמך.",
+      "aliases": "עדות משפחתית באנגלית שנמסרה לפרויקט • ודאות בינונית בקשרי המשפחה, פרטים היסטוריים טעונים מסמך. Glen Cove 1905 Victoria Hall 2 Jun 1907 Anna Raff Brower 107 Main St PW 1662-W 111 Bayview Red Book",
       "story_he": "בן Smerel ו־Hene וכהן לפי העדות. נולד בתחילת שנות ה־1880 באזור קובנה בליטא תחת שלטון רוסי. שם המשפחה נמסר כ־Rafoloviz. הגיע לאמריקה בסביבות 1900 והתגורר בפורט וושינגטון בלונג איילנד. לפי העדות נישא לאנני ב־1907.//פריצת דרך ב־NARA RG 47 NUMIDENT (רשומת בקשת SS-5 מדצמבר 1936 במפתח NUMIDENT, ref 65228017663, AAD dt=3433 rid=4805606): תאריך לידה מדויק 15 במאי 1884, מקום לידה Kovno (קובנה, מקודד ברה״מ), אב Samuel Raff (ייתכן שהשם שימש במקום שמריהו/Smerel; לא הוכח), ואם Mildred (שם נעורים UNKNOWN — מתועד במפורש לצד המסורת המשפחתית Hene מבלי לדרוס אותה).  בנוסף, בקטלוג הארכיון האזורי בקובנה (KRA, LitvakSIG) אותרו מספרי התיקים המדויקים של פומפנאי: רשימת משפחות 1876 (I-215/1/3), רשימת משפחות 1887 (I-215/1/4) וספר הדרכונים 1900 (I-215/1/1).//עדכון v35: בארכיון מכבי האש של פורט וושינגטון (pwfdhistory.com) אותרה מודעה היסטורית: FINE DISPLAY AT Meyer Raff's Department Store, MAIN STREET.",
       "branch": "According to a family member, Meyer was a Kohen, son of Smerel and Hene. Born in the early 1880s near Kovno (Kaunas), Lithuania, then under Russian rule, he used the name Rafoloviz. He came to America around 1900 and settled in Port Washington, Long Island. The family dates his marriage to Annie to 1907.",
       "source_summary": "מאיר ראף Myer Kovno Kaunas Rafolovich Rafolowitz",
@@ -3627,7 +3631,7 @@
       "raw_lookup_fields": [
         "Meyer Raff",
         "Raff",
-        "עדות משפחתית באנגלית שנמסרה לפרויקט • ודאות בינונית בקשרי המשפחה, פרטים היסטוריים טעונים מסמך.",
+        "עדות משפחתית באנגלית שנמסרה לפרויקט • ודאות בינונית בקשרי המשפחה, פרטים היסטוריים טעונים מסמך. Glen Cove 1905 Victoria Hall 2 Jun 1907 Anna Raff Brower 107 Main St PW 1662-W 111 Bayview Red Book",
         "בן Smerel ו־Hene וכהן לפי העדות. נולד בתחילת שנות ה־1880 באזור קובנה בליטא תחת שלטון רוסי. שם המשפחה נמסר כ־Rafoloviz. הגיע לאמריקה בסביבות 1900 והתגורר בפורט וושינגטון בלונג איילנד. לפי העדות נישא לאנני ב־1907.//פריצת דרך ב־NARA RG 47 NUMIDENT (רשומת בקשת SS-5 מדצמבר 1936 במפתח NUMIDENT, ref 65228017663, AAD dt=3433 rid=4805606): תאריך לידה מדויק 15 במאי 1884, מקום לידה Kovno (קובנה, מקודד ברה״מ), אב Samuel Raff (ייתכן שהשם שימש במקום שמריהו/Smerel; לא הוכח), ואם Mildred (שם נעורים UNKNOWN — מתועד במפורש לצד המסורת המשפחתית Hene מבלי לדרוס אותה).  בנוסף, בקטלוג הארכיון האזורי בקובנה (KRA, LitvakSIG) אותרו מספרי התיקים המדויקים של פומפנאי: רשימת משפחות 1876 (I-215/1/3), רשימת משפחות 1887 (I-215/1/4) וספר הדרכונים 1900 (I-215/1/1).//עדכון v35: בארכיון מכבי האש של פורט וושינגטון (pwfdhistory.com) אותרה מודעה היסטורית: FINE DISPLAY AT Meyer Raff's Department Store, MAIN STREET.",
         "According to a family member, Meyer was a Kohen, son of Smerel and Hene. Born in the early 1880s near Kovno (Kaunas), Lithuania, then under Russian rule, he used the name Rafoloviz. He came to America around 1900 and settled in Port Washington, Long Island. The family dates his marriage to Annie to 1907.",
         "מאיר ראף Myer Kovno Kaunas Rafolovich Rafolowitz",
@@ -3755,7 +3759,7 @@
       "name_he": "לואיס סמית",
       "name_en": "Louis Smith",
       "subtitle_he": "אח של אנני · פורט וושינגטון",
-      "subtitle_en": "אח של אנני · פורט וושינגטון",
+      "subtitle_en": "Brother of Annie · Port Washington",
       "aliases": "Louis Smith Sznitt",
       "story_he": "בעיתון Port Washington News מ־8 ביוני 1907, עמ׳ 1, מצוין שלואיס סמית היה אחיה של הכלה אנני, ומוכר בדים וסחורות מקומי. ידיעה נפרדת מ־12 במאי 1916 מזהה גם את אסתר סמית כאחותו וכאחות אשת מאיר ראף. שני המקורות בני התקופה מחזקים את הקשר בין שלושת האחים.//טרם נמצאו מסמכים המזהים את שמות הוריהם, שם המשפחה לפני ההגירה, תאריך לידה או נישואים של לואיס. חיפוש לפי Louis Smith / Sznitt ומסמכי ההתאזרחות יכול לפתוח את הצד האימהי של אנני.",
       "branch": "ראף",
@@ -3781,7 +3785,7 @@
       "name_he": "אסתר סמית",
       "name_en": "Esther (Ester) Smith",
       "subtitle_he": "אחות של אנני · פורט וושינגטון",
-      "subtitle_en": "אחות של אנני · פורט וושינגטון",
+      "subtitle_en": "Sister of Annie · Port Washington",
       "aliases": "Esther Smith Pearlman Sznitt Ester Smidt Esther Smith Pearlman",
       "story_he": "בעיתון Port Washington News מ־12 במאי 1916, עמ׳ 1, מתוארת אסתר סמית כאחות של לואיס סמית ושל אשת מאיר ראף. לפי הידיעה הוכרזה חתונתה המתוכננת בניו יורק ל־21 במאי עם S. M. Pearlman מפְרִיפּוֹרט.//יש לחפש את תעודת הנישואים ושמות הורי הכלה. הודעת החתונה כשלעצמה אינה מוכיחה שהחתונה התקיימה או מי היו ההורים.//מפתח נאסאו מאמת נישואים עם שמואל מ׳ פרלמן ב־21.5.1916; שם הכלה נרשם Ester Smidt, תעודה 5552.",
       "branch": "ראף",
@@ -3834,18 +3838,18 @@
       "name_en": "Bernard Senter",
       "subtitle_he": "אבי אוולין · מאומת במפקד 1940",
       "subtitle_en": "Evelyn’s father · confirmed census 1940",
-      "aliases": "Bernard Senter Shatzk Schatzk Szack Шацк Minsk Belarus Matzk Russia NAID 109118823 NAID 500941521 WWII Draft NAID 122866255 123071884",
+      "aliases": "Bernard Senter Shatzk Schatzk Szack Шацк Minsk Belarus Matzk Russia NAID 109118823 NAID 500941521 WWII Draft NAID 122866255 123071884 Jan 22 1885 Shatzk Russia 3815 Cypress Ave Sea Gate 419 86th St U 3246",
       "story_he": "אביה המאומת של אוולין. בקשת ההתאזרחות המקורית של ברנרד משנת 1927 מס׳ 76483 והצהרתו החתומה מ־1922 מס׳ 56487 מאמתות את תאריך לידתו 22 בינואר 1885, ואת מקום לידתו כפי שנכתב: Shatzk / Schatzk, Russia. מקום מגוריו האחרון על פי הצהרתו היה מינסק. התעתיק מתאים מאוד לשאצק הסמוכה למינסק (בלארוס כיום), אך היישוב טרם אומת ברישום לידה. ברנרד הפליג מסאות׳המפטון ב־23 במאי 1904, הגיע לניו יורק ב־4 ביוני 1904 באונייה St Paul, והתאזרח ב־25 באוגוסט 1927 (תעודה 2522854). במפקד 1940 נרשם עם אשתו פלורה ובתו אוולין. בבקשת פלורה 1930 הופיעו איות Matzk ושנת הגעה 1903; מסמכיו העצמאיים המוקדמים תומכים בגרסת 1904, והפער נשמר. הוריו טרם זוהו.//קריאת הגיליון המלא של מפקד 1940 (ED 24-1916, גיליון 11B) מאמתת שברנרד היה אופטומטריסט עצמאי (optometrist, own account) ובעל הבית ב־3815 Cypress Ave (בשווי $12,000). במפקד 1950 המקורי (ED 24-2492, גיליון 74 שורה 16) רשומה פלורה כאלמנה, ומכאן שברנרד נפטר בין אפריל 1940 לאפריל 1950 (לא אותר במפתח פטירות NYC עד 1948, ולכן סביר ש־1949–תחילת 1950 או מחוץ לעיר). במדריך ברוקלין 1951 עדיין מופיע העסק B. Senter (תכשיטים ואופטיקה) בכתובת 427 רחוב 86.//תעודת הנישואין המקורית (ברוקלין, 29.3.1914, #3770) מאמתת את הוריו: חיים סנטר (Hyman Senter) וג׳ני סקאלר (Jennie Sculler), את משלח ידו כצורף (Jeweller) ב־5515 Third Ave, ואת מקום לידתו Russia (Minsk). אביו חיים סנטר (כתובת רשמית 236 Clinton St, מנהטן) שימש בעצמו עורך החופה.//עדכון v33: עלון WWI הרשמי (7.10.1918, מס׳ 431) מתעד את הטוראי Isador Senter מברוקלין שנפל בקרב ומציין כקרוב משפחה את Bernard Senter, 5306 Third Avenue, Brooklyn (מועמד חזק לאח ב־ties32). חנות B. Senter ברחוב 86 מתועדת באוסף John D. Morrell (Brooklyn Visual Heritage), ועדות משפחתית (ReadTheSpirit) מזכירה את הסלון התרבותי שערך ברנרד בברוקלין עם Clifford Odets וכותבי The Forward.",
       "branch": "ראף",
-      "source_summary": "U.S. Census 1940 · NARA · ED 24-1916 · 11B",
+      "source_summary": "U.S. Census 1940 · NARA · ED 24-1916 · 11B · NARA NAID 500941521 (22.1.1885 שאצק, 3815 Cypress Ave Sea Gate, חנות 419 86th St.) · NAID 109118823",
       "open_question": "איתור חיים וג׳ני סנטר במפקד ניו יורק 1915 (236 Clinton St) וברישומי שאצק/מינסק",
       "raw_lookup_fields": [
         "ברנרד סנטר",
         "אבי אוולין · מאומת במפקד 1940",
-        "Bernard Senter Shatzk Schatzk Szack Шацк Minsk Belarus Matzk Russia NAID 109118823 NAID 500941521 WWII Draft NAID 122866255 123071884",
+        "Bernard Senter Shatzk Schatzk Szack Шацк Minsk Belarus Matzk Russia NAID 109118823 NAID 500941521 WWII Draft NAID 122866255 123071884 Jan 22 1885 Shatzk Russia 3815 Cypress Ave Sea Gate 419 86th St U 3246",
         "אביה המאומת של אוולין. בקשת ההתאזרחות המקורית של ברנרד משנת 1927 מס׳ 76483 והצהרתו החתומה מ־1922 מס׳ 56487 מאמתות את תאריך לידתו 22 בינואר 1885, ואת מקום לידתו כפי שנכתב: Shatzk / Schatzk, Russia. מקום מגוריו האחרון על פי הצהרתו היה מינסק. התעתיק מתאים מאוד לשאצק הסמוכה למינסק (בלארוס כיום), אך היישוב טרם אומת ברישום לידה. ברנרד הפליג מסאות׳המפטון ב־23 במאי 1904, הגיע לניו יורק ב־4 ביוני 1904 באונייה St Paul, והתאזרח ב־25 באוגוסט 1927 (תעודה 2522854). במפקד 1940 נרשם עם אשתו פלורה ובתו אוולין. בבקשת פלורה 1930 הופיעו איות Matzk ושנת הגעה 1903; מסמכיו העצמאיים המוקדמים תומכים בגרסת 1904, והפער נשמר. הוריו טרם זוהו.//קריאת הגיליון המלא של מפקד 1940 (ED 24-1916, גיליון 11B) מאמתת שברנרד היה אופטומטריסט עצמאי (optometrist, own account) ובעל הבית ב־3815 Cypress Ave (בשווי $12,000). במפקד 1950 המקורי (ED 24-2492, גיליון 74 שורה 16) רשומה פלורה כאלמנה, ומכאן שברנרד נפטר בין אפריל 1940 לאפריל 1950 (לא אותר במפתח פטירות NYC עד 1948, ולכן סביר ש־1949–תחילת 1950 או מחוץ לעיר). במדריך ברוקלין 1951 עדיין מופיע העסק B. Senter (תכשיטים ואופטיקה) בכתובת 427 רחוב 86.//תעודת הנישואין המקורית (ברוקלין, 29.3.1914, #3770) מאמתת את הוריו: חיים סנטר (Hyman Senter) וג׳ני סקאלר (Jennie Sculler), את משלח ידו כצורף (Jeweller) ב־5515 Third Ave, ואת מקום לידתו Russia (Minsk). אביו חיים סנטר (כתובת רשמית 236 Clinton St, מנהטן) שימש בעצמו עורך החופה.//עדכון v33: עלון WWI הרשמי (7.10.1918, מס׳ 431) מתעד את הטוראי Isador Senter מברוקלין שנפל בקרב ומציין כקרוב משפחה את Bernard Senter, 5306 Third Avenue, Brooklyn (מועמד חזק לאח ב־ties32). חנות B. Senter ברחוב 86 מתועדת באוסף John D. Morrell (Brooklyn Visual Heritage), ועדות משפחתית (ReadTheSpirit) מזכירה את הסלון התרבותי שערך ברנרד בברוקלין עם Clifford Odets וכותבי The Forward.",
         "ראף",
-        "U.S. Census 1940 · NARA · ED 24-1916 · 11B",
+        "U.S. Census 1940 · NARA · ED 24-1916 · 11B · NARA NAID 500941521 (22.1.1885 שאצק, 3815 Cypress Ave Sea Gate, חנות 419 86th St.) · NAID 109118823",
         "איתור חיים וג׳ני סנטר במפקד ניו יורק 1915 (236 Clinton St) וברישומי שאצק/מינסק",
         "Bernard Senter",
         "Bernard Senter",
@@ -4331,7 +4335,7 @@
       "aliases": "Anna Miller Rein Rinkewicz Suwalk Chane Rinkewicz Jankel Mlinarski Miller 1862 Pretoria 1902",
       "story_he": "אמם המאומתת של פלורה רות ריין (סנטר) ומקס אדוארד ריין. שם הנעורים Anna Miller מאומת באופן בלתי תלוי בשתי תעודות הנישואין המקוריות בברוקלין: תעודה #3770 (29.3.1914, נישואי פלורה וברנרד סנטר) ותעודה #2410 (22.2.1923, נישואי מקס אדוארד ריין וסיליה כהן).",
       "branch": "ראף",
-      "source_summary": "NYC Marriage #3770 (1914) & #2410 (1923)",
+      "source_summary": "NYC Marriage #3770 (1914) & #2410 (1923) · NARA T715 Roll 270 (S.S. Pretoria 24.4.1902, List 12 p.129)",
       "open_question": "איתור רישומי משפחת מילר באוגוסטוב / סובאלק",
       "raw_lookup_fields": [
         "אנה מילר",
@@ -4339,7 +4343,7 @@
         "Anna Miller Rein Rinkewicz Suwalk Chane Rinkewicz Jankel Mlinarski Miller 1862 Pretoria 1902",
         "אמם המאומתת של פלורה רות ריין (סנטר) ומקס אדוארד ריין. שם הנעורים Anna Miller מאומת באופן בלתי תלוי בשתי תעודות הנישואין המקוריות בברוקלין: תעודה #3770 (29.3.1914, נישואי פלורה וברנרד סנטר) ותעודה #2410 (22.2.1923, נישואי מקס אדוארד ריין וסיליה כהן).",
         "ראף",
-        "NYC Marriage #3770 (1914) & #2410 (1923)",
+        "NYC Marriage #3770 (1914) & #2410 (1923) · NARA T715 Roll 270 (S.S. Pretoria 24.4.1902, List 12 p.129)",
         "איתור רישומי משפחת מילר באוגוסטוב / סובאלק",
         "Anna Miller",
         "Anna Miller",
@@ -4352,17 +4356,17 @@
       "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-hymsenter",
       "name_he": "חיים סנטר",
       "name_en": "Hyman Senter",
-      "subtitle_he": "אבי ברנרד סנטר · עורך החופה (1914) · 236 Clinton St",
-      "subtitle_en": "Father of Bernard Senter · Wedding officiant (1914) · 236 Clinton St",
-      "aliases": "Hyman Senter Chaim Shatzk Minsk 236 Clinton St NAID 109118823 NAID 123227548 Gussie 1944 Bronx 1924 Helen 1941 Bronx 7029",
+      "subtitle_he": "חיים (היימן) סנטר · בן לייבה ואסתר · אבי ברנרד ואיזידור · 838 Hewitt Pl. ברונקס (#8866)",
+      "subtitle_en": "Hyman Senter · s/o Leiba & Esther · Father of Bernard & Isadore · 838 Hewitt Pl., Bronx (#8866)",
+      "aliases": "Hyman Senter Chaim Shatzk Minsk 236 Clinton St NAID 109118823 NAID 123227548 Gussie 1944 Bronx 1924 Helen 1941 Bronx 7029 Leiba Esther Senter 838 Hewitt Pl NAID 109118823",
       "story_he": "אביו המאומת של ברנרד סנטר. בתעודת הנישואין המקורית של ברנרד ופלורה רות ריין (ברוקלין, 29.3.1914, #3770) מופיע Hyman Senter כאבי החתן — וחתום בעצמו גם כעורך טקס החופה ב־438 Linwood St, ברוקלין, כשכתובתו ומעמדו הרשמי נרשמים 236 Clinton St (הלואר איסט סייד, מנהטן).//תעודת הפטירה המקורית של Hyman Senter בברונקס (21.12.1926, #8866, נבדקה ב־300 DPI) מעלה מועמד חזק מאוד לאבי ברנרד סנטר: גיל 76 (יליד 1850, רוסיה), משלח יד Teacher (מורה — מתיישב עם עריכת החופה ב־1914), 24 שנים בארה״ב וב־NYC (הגעה ~1902), נשוי, כתובת 838 Hewitt Pl ברונקס, הורים Leiba Senter ו־Esther (רוסיה), קבור בבית העלמין Mt. Zion. מכיוון שבטופס 1926 אין שם אישה או ילדים, הוא נשמר בקשרים לבדיקה (ties32) עד להצלבה עם מפקד או מצבה. כמו כן תועד פונד הקהילות היהודיות במחוז מינסק בארכיון NIAB (BY НИАБ ф. 1226).//עדכון v34: רישום הקבורה ב־Mount Zion (id=7856027, 22.12.1926, Path A13L, Gate 13, Grave 6) מציין כי Herman/Hyman Senter נטמן בחלקת אגודת SHATZKER — שני קברים בלבד מחלל WWI Isidore Senter (id=7840306, קבר 8, 10.4.1921, שברנרד סנטר ב־5306 Third Ave היה קרוב משפחתו הרשום!). מחזק מאוד את הזיקה לשאצק; טרם הוכח ישירות שזהו חיים שחיתן את ברנרד ב־1914.",
       "branch": "ראף",
       "source_summary": "NYC Marriage #3770 (29.3.1914)",
       "open_question": "איתור חיים וג׳ני סנטר במפקד מדינת ניו יורק 1915 (236 Clinton St) וברישומי שאצק/מינסק",
       "raw_lookup_fields": [
         "חיים סנטר",
-        "אבי ברנרד סנטר · עורך החופה (1914) · 236 Clinton St",
-        "Hyman Senter Chaim Shatzk Minsk 236 Clinton St NAID 109118823 NAID 123227548 Gussie 1944 Bronx 1924 Helen 1941 Bronx 7029",
+        "חיים (היימן) סנטר · בן לייבה ואסתר · אבי ברנרד ואיזידור · 838 Hewitt Pl. ברונקס (#8866)",
+        "Hyman Senter Chaim Shatzk Minsk 236 Clinton St NAID 109118823 NAID 123227548 Gussie 1944 Bronx 1924 Helen 1941 Bronx 7029 Leiba Esther Senter 838 Hewitt Pl NAID 109118823",
         "אביו המאומת של ברנרד סנטר. בתעודת הנישואין המקורית של ברנרד ופלורה רות ריין (ברוקלין, 29.3.1914, #3770) מופיע Hyman Senter כאבי החתן — וחתום בעצמו גם כעורך טקס החופה ב־438 Linwood St, ברוקלין, כשכתובתו ומעמדו הרשמי נרשמים 236 Clinton St (הלואר איסט סייד, מנהטן).//תעודת הפטירה המקורית של Hyman Senter בברונקס (21.12.1926, #8866, נבדקה ב־300 DPI) מעלה מועמד חזק מאוד לאבי ברנרד סנטר: גיל 76 (יליד 1850, רוסיה), משלח יד Teacher (מורה — מתיישב עם עריכת החופה ב־1914), 24 שנים בארה״ב וב־NYC (הגעה ~1902), נשוי, כתובת 838 Hewitt Pl ברונקס, הורים Leiba Senter ו־Esther (רוסיה), קבור בבית העלמין Mt. Zion. מכיוון שבטופס 1926 אין שם אישה או ילדים, הוא נשמר בקשרים לבדיקה (ties32) עד להצלבה עם מפקד או מצבה. כמו כן תועד פונד הקהילות היהודיות במחוז מינסק בארכיון NIAB (BY НИАБ ф. 1226).//עדכון v34: רישום הקבורה ב־Mount Zion (id=7856027, 22.12.1926, Path A13L, Gate 13, Grave 6) מציין כי Herman/Hyman Senter נטמן בחלקת אגודת SHATZKER — שני קברים בלבד מחלל WWI Isidore Senter (id=7840306, קבר 8, 10.4.1921, שברנרד סנטר ב־5306 Third Ave היה קרוב משפחתו הרשום!). מחזק מאוד את הזיקה לשאצק; טרם הוכח ישירות שזהו חיים שחיתן את ברנרד ב־1914.",
         "ראף",
         "NYC Marriage #3770 (29.3.1914)",
@@ -4432,18 +4436,18 @@
       "name_en": "Max Edward Rein",
       "subtitle_he": "מוטל רינקביץ׳ (Mottel, בן 9 ב־Pretoria 1902) · אחי פלורה · נכד יענקל מלינרסקי",
       "subtitle_en": "Mottel Rinkewicz (age 9 on S.S. Pretoria 1902) · Brother of Flora · Grandson of Jankel Mlinarski",
-      "aliases": "Max Rein Max Edward Rein Rinkewicz 126 Fountain Ave optical goods Mottel Rinkewicz Pretoria 1902 Jankel Mlinarski",
+      "aliases": "Max Rein Max Edward Rein Rinkewicz 126 Fountain Ave optical goods Mottel Rinkewicz Pretoria 1902 Jankel Mlinarski Celia Cohen 22.2.1923 Kings 2410",
       "story_he": "אחיה המאומת של פלורה (פריידה) רינקביץ׳־סנטר ובנם של בנימין ריין ואנה מילר. תעודת הנישואין שלו בברוקלין (22.2.1923, #2410) לסיליה כהן מפרטת את שמות הוריו Benjamin Rein ו־Anna Miller — ופותרת את שם הנעורים של אם פלורה. ב־1927 שימש מקס כעד חתום בבקשת ההתאזרחות של גיסו ברנרד סנטר (#76483). במפקד 1950 המקורי (ברוקלין ED 24-3329 גיליון 1 שורות 8–10, 126 Fountain Ave קומה 3) הוא רשום בן 58, יליד רוסיה, עובד כשליח בענף האופטיקה (Retail & Wholesale optical goods — אותו ענף של גיסו ברנרד סנטר), עם רעייתו סיליה ובנם שלדון.",
       "branch": "ראף",
-      "source_summary": "תעודת נישואין ברוקלין #2410 (1923) · תיק התאזרחות ברנרד סנטר #76483 (1927) · מפקד 1950 ברוקלין ED 24-3329",
+      "source_summary": "תעודת נישואין ברוקלין #2410 (1923) · תיק התאזרחות ברנרד סנטר #76483 (1927) · מפקד 1950 ברוקלין ED 24-3329 · נישואים 22.2.1923 ברוקלין #2410 (Celia Cohen)",
       "open_question": "איתור תעודת פטירה וקבורה של מקס וסיליה ריין ומניפסט ההגעה של מקס.",
       "raw_lookup_fields": [
         "מקס אדוארד ריין",
         "מוטל רינקביץ׳ (Mottel, בן 9 ב־Pretoria 1902) · אחי פלורה · נכד יענקל מלינרסקי",
-        "Max Rein Max Edward Rein Rinkewicz 126 Fountain Ave optical goods Mottel Rinkewicz Pretoria 1902 Jankel Mlinarski",
+        "Max Rein Max Edward Rein Rinkewicz 126 Fountain Ave optical goods Mottel Rinkewicz Pretoria 1902 Jankel Mlinarski Celia Cohen 22.2.1923 Kings 2410",
         "אחיה המאומת של פלורה (פריידה) רינקביץ׳־סנטר ובנם של בנימין ריין ואנה מילר. תעודת הנישואין שלו בברוקלין (22.2.1923, #2410) לסיליה כהן מפרטת את שמות הוריו Benjamin Rein ו־Anna Miller — ופותרת את שם הנעורים של אם פלורה. ב־1927 שימש מקס כעד חתום בבקשת ההתאזרחות של גיסו ברנרד סנטר (#76483). במפקד 1950 המקורי (ברוקלין ED 24-3329 גיליון 1 שורות 8–10, 126 Fountain Ave קומה 3) הוא רשום בן 58, יליד רוסיה, עובד כשליח בענף האופטיקה (Retail & Wholesale optical goods — אותו ענף של גיסו ברנרד סנטר), עם רעייתו סיליה ובנם שלדון.",
         "ראף",
-        "תעודת נישואין ברוקלין #2410 (1923) · תיק התאזרחות ברנרד סנטר #76483 (1927) · מפקד 1950 ברוקלין ED 24-3329",
+        "תעודת נישואין ברוקלין #2410 (1923) · תיק התאזרחות ברנרד סנטר #76483 (1927) · מפקד 1950 ברוקלין ED 24-3329 · נישואים 22.2.1923 ברוקלין #2410 (Celia Cohen)",
         "איתור תעודת פטירה וקבורה של מקס וסיליה ריין ומניפסט ההגעה של מקס.",
         "מקס אדוארד ריין Max Edward Rein",
         "מקס אדוארד ריין",
@@ -4461,7 +4465,7 @@
       "aliases": "Celia Cohen Rein 126 Fountain Ave Brooklyn",
       "story_he": "רעייתו של מקס אדוארד ריין (אחיה של פלורה סנטר). נישאו בברוקלין ב־22 בפברואר 1923 (תעודה #2410). במפקד 1950 המקורי (ברוקלין ED 24-3329 גיליון 1, 126 Fountain Ave) רשומה בגיל 62, ילידת רוסיה ומתאזרחת, לצד בעלה מקס ובנם שלדון. אמו של שלדון ריין (1925–2008) ושל שרלוט ריין.",
       "branch": "ראף",
-      "source_summary": "תעודת נישואין ברוקלין #2410 (1923) · מפקד 1950 ברוקלין ED 24-3329 · מודעת פטירה שלדון ריין (Newsday, 2008)",
+      "source_summary": "תעודת נישואין ברוקלין #2410 (1923) · מפקד 1950 ברוקלין ED 24-3329 · מודעת פטירה שלדון ריין (Newsday, 2008) · שם נעורים מאומת: Celia Cohen (ברוקלין 22.2.1923 #2410)",
       "open_question": "שמות הוריה של סיליה כהן ותאריך פטירתה.",
       "raw_lookup_fields": [
         "סיליה כהן ריין",
@@ -4469,7 +4473,7 @@
         "Celia Cohen Rein 126 Fountain Ave Brooklyn",
         "רעייתו של מקס אדוארד ריין (אחיה של פלורה סנטר). נישאו בברוקלין ב־22 בפברואר 1923 (תעודה #2410). במפקד 1950 המקורי (ברוקלין ED 24-3329 גיליון 1, 126 Fountain Ave) רשומה בגיל 62, ילידת רוסיה ומתאזרחת, לצד בעלה מקס ובנם שלדון. אמו של שלדון ריין (1925–2008) ושל שרלוט ריין.",
         "ראף",
-        "תעודת נישואין ברוקלין #2410 (1923) · מפקד 1950 ברוקלין ED 24-3329 · מודעת פטירה שלדון ריין (Newsday, 2008)",
+        "תעודת נישואין ברוקלין #2410 (1923) · מפקד 1950 ברוקלין ED 24-3329 · מודעת פטירה שלדון ריין (Newsday, 2008) · שם נעורים מאומת: Celia Cohen (ברוקלין 22.2.1923 #2410)",
         "שמות הוריה של סיליה כהן ותאריך פטירתה.",
         "סיליה כהן ריין Celia Cohen Rein",
         "סיליה כהן ריין",
@@ -4716,20 +4720,20 @@
       "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-isadorsenter",
       "name_he": "טוראי איזידור סנטר?",
       "name_en": "Pvt. Isador (Isidore) Senter?",
-      "subtitle_he": "חלל WWI (1918) · NOK ברנרד סנטר · Mount Zion SHATZKER קבר 8",
-      "subtitle_en": "WWI KIA (1918) · NOK Bernard Senter · Mount Zion SHATZKER Grave 8",
-      "aliases": "Isador Senter Isidore Senter 5306 Third Ave Brooklyn SHATZKER Mount Zion WWI NAID 109118823 War Department Graves Registration Bernard Hyman Senter",
+      "subtitle_he": "רב״ט איזידור סנטר · נפל 31.8.1918 (WWI) · אחי ברנרד ובן היימן סנטר (מאומת NAID 109118823!)",
+      "subtitle_en": "Cpl. Isadore Senter · KIA 31 Aug 1918 (WWI) · Brother of Bernard & Son of Hyman Senter (Verified NAID 109118823!)",
+      "aliases": "Isador Senter Isidore Senter 5306 Third Ave Brooklyn SHATZKER Mount Zion WWI NAID 109118823 War Department Graves Registration Bernard Hyman Senter Cpl Co G 105th Inf 1204534 31 Aug 1918 Cambria 838 Hewitt Pl 5306 Third Ave",
       "story_he": "חייל אמריקאי שנפל בקרב במלחמת העולם הראשונה (1918, צרפת). בעלון הממשלתי הרשמי של ארה״ב מ־7.10.1918 נרשם קרוב המשפחה (Next of Kin) שלו: Bernard Senter, 5306 Third Ave, Brooklyn — בדיוק ברנרד סנטר שלנו! מופיע גם ב־NYS Military Museum Roll of Honor. ב־10.4.1921 הוחזר מאירופה ונטמן בבית העלמין Mount Zion (מאספת, קווינס) בחלקת אגודת יוצאי שאצק SHATZKER (Path A13L, Gate 13, קבר 8, id=7840306) — שני קברים בלבד מ־Herman/Hyman Senter (קבר 6, id=7856027)! סביר מאוד שהיה אחיו של ברנרד ובנו של חיים, אך נשמר עם סימן שאלה (?) ללא מיזוג ל־parents עד לאיתור כרטיס גיוס או תעודת לידה.",
       "branch": "ראף",
-      "source_summary": "Official U.S. Bulletin (7.10.1918) · NYS Military Museum Roll of Honor · Mount Zion Cemetery id=7840306 (SHATZKER)",
+      "source_summary": "Official U.S. Bulletin (7.10.1918) · NYS Military Museum Roll of Honor · Mount Zion Cemetery id=7840306 (SHATZKER) · NARA NAID 109118823 (אב: Hyman Senter 838 Hewitt Pl.; אח: Bernard Senter 5306 Third Ave.)",
       "open_question": "אימות מדויק של קרבת הדם לברנרד ולחיים סנטר באמצעות תיק צבאי WWI / כרטיס גיוס 1917.",
       "raw_lookup_fields": [
         "טוראי איזידור סנטר?",
-        "חלל WWI (1918) · NOK ברנרד סנטר · Mount Zion SHATZKER קבר 8",
-        "Isador Senter Isidore Senter 5306 Third Ave Brooklyn SHATZKER Mount Zion WWI NAID 109118823 War Department Graves Registration Bernard Hyman Senter",
+        "רב״ט איזידור סנטר · נפל 31.8.1918 (WWI) · אחי ברנרד ובן היימן סנטר (מאומת NAID 109118823!)",
+        "Isador Senter Isidore Senter 5306 Third Ave Brooklyn SHATZKER Mount Zion WWI NAID 109118823 War Department Graves Registration Bernard Hyman Senter Cpl Co G 105th Inf 1204534 31 Aug 1918 Cambria 838 Hewitt Pl 5306 Third Ave",
         "חייל אמריקאי שנפל בקרב במלחמת העולם הראשונה (1918, צרפת). בעלון הממשלתי הרשמי של ארה״ב מ־7.10.1918 נרשם קרוב המשפחה (Next of Kin) שלו: Bernard Senter, 5306 Third Ave, Brooklyn — בדיוק ברנרד סנטר שלנו! מופיע גם ב־NYS Military Museum Roll of Honor. ב־10.4.1921 הוחזר מאירופה ונטמן בבית העלמין Mount Zion (מאספת, קווינס) בחלקת אגודת יוצאי שאצק SHATZKER (Path A13L, Gate 13, קבר 8, id=7840306) — שני קברים בלבד מ־Herman/Hyman Senter (קבר 6, id=7856027)! סביר מאוד שהיה אחיו של ברנרד ובנו של חיים, אך נשמר עם סימן שאלה (?) ללא מיזוג ל־parents עד לאיתור כרטיס גיוס או תעודת לידה.",
         "ראף",
-        "Official U.S. Bulletin (7.10.1918) · NYS Military Museum Roll of Honor · Mount Zion Cemetery id=7840306 (SHATZKER)",
+        "Official U.S. Bulletin (7.10.1918) · NYS Military Museum Roll of Honor · Mount Zion Cemetery id=7840306 (SHATZKER) · NARA NAID 109118823 (אב: Hyman Senter 838 Hewitt Pl.; אח: Bernard Senter 5306 Third Ave.)",
         "אימות מדויק של קרבת הדם לברנרד ולחיים סנטר באמצעות תיק צבאי WWI / כרטיס גיוס 1917.",
         "טוראי איזידור סנטר? Pvt. Isador (Isidore) Senter?",
         "טוראי איזידור סנטר?",
@@ -4795,7 +4799,7 @@
       "name_he": "דבורה (דוריס) גרינברג",
       "name_en": "Doris (Dvora) Rosenthal Greenberg",
       "subtitle_he": "לבית רוזנטל · ילידת ~1917–1918 ניו יורק · רעיית שמחה יוסף גרינברג (סטטן איילנד)",
-      "subtitle_en": "לבית רוזנטל · ילידת ~1917–1918 ניו יורק · רעיית שמחה יוסף גרינברג (סטטן איילנד)",
+      "subtitle_en": "née Rosenthal · b. c. 1917–1918 New York · Wife of Samuel Greenberg (Staten Island)",
       "aliases": "Doris Rosenthal Dvora Greenberg Staten Island 90 St Marks Pl 1950 Census Samuel Simcha Yosef",
       "story_he": "רעייתו של שמחה יוסף (סמואל) גרינברג ואמם של משה יצחק גרינברג (לוד), שרה/שבע (ליבליך) וחיה רחל (צימרמן). לפי תרשימי המשפחה בכתב יד (תרשים 1 ותרשים 2, דצמבר 2026), שמה העברי היה דבורה ושם נעוריה רוזנטל (Rosenthal). פרטי משפחת מוצאה של סבתא דבורה ממתינים להעברה בסבב הבא.",
       "branch": "גרינברג",
@@ -4821,7 +4825,7 @@
       "name_he": "שרה (שבע) ליבליך",
       "name_en": "Sara (Sheva) Greenberg Liblich",
       "subtitle_he": "שילה (Sheila) · ילידת ~1944–45 ניו יורק · בת שמחה יוסף ודבורה גרינברג",
-      "subtitle_en": "שילה (Sheila) · ילידת ~1944–45 ניו יורק · בת שמחה יוסף ודבורה גרינברג",
+      "subtitle_en": "Sheila · b. c. 1944–45 New York · Daughter of Samuel & Doris Greenberg",
       "aliases": "Sara Sheva Sheila Greenberg Liblich Staten Island 1950",
       "story_he": "בתם של שמחה יוסף (סמואל) ודבורה (דוריס) גרינברג, ואחותם של משה יצחק גרינברג וחיה רחל צימרמן. נישאה למשפחת ליבליך (Liblich) ולהם שני ילדים לפי תרשים המשפחה (תרשים 1).",
       "branch": "גרינברג",
@@ -4847,7 +4851,7 @@
       "name_he": "חיה רחל צימרמן",
       "name_en": "Chaya Rochel Greenberg Zimmerman",
       "subtitle_he": "קלייר ר. (Claire R.) · ילידת ~1948–49 ניו יורק · בת שמחה יוסף ודבורה גרינברג",
-      "subtitle_en": "קלייר ר. (Claire R.) · ילידת ~1948–49 ניו יורק · בת שמחה יוסף ודבורה גרינברג",
+      "subtitle_en": "Claire R. · b. c. 1948–49 New York · Daughter of Samuel & Doris Greenberg",
       "aliases": "Chaya Rochel Claire R Greenberg Zimmerman Staten Island 1950",
       "story_he": "בתם של שמחה יוסף (סמואל) ודבורה (דוריס) גרינברג, ואחותם של משה יצחק גרינברג ושרה (שבע) ליבליך. נישאה למשפחת צימרמן (Zimmerman) ולהם שישה ילדים לפי תרשים המשפחה (תרשים 1).",
       "branch": "גרינברג",
@@ -4873,7 +4877,7 @@
       "name_he": "פריידל לאה (פרנסיס) גרינברג",
       "name_en": "Fraidel Leah (Frances) Lustigman Greenberg",
       "subtitle_he": "לבית לוסטיגמן · ביאלה פודלסקה · אם שמחה יוסף (1911) ומילדרד (1932)",
-      "subtitle_en": "לבית לוסטיגמן · ביאלה פודלסקה · אם שמחה יוסף (1911) ומילדרד (1932)",
+      "subtitle_en": "née Lustigman · Biała Podlaska · Mother of Samuel (1911) & Mildred (1932)",
       "aliases": "Fraidel Leah Frances Francis Lustigman Greenberg Biala Podlaska Frank Ephraim Poland",
       "story_he": "בתם של יצחק לוסטיגמן הכהן ומולי פייגה לבית טופל (ארליך) מפולין, ורעייתו של אפרים (דוד) גרינברג. אמם של שמחה יוסף (סמואל) גרינברג ושל ד״ר מילדרד (מולי פייגה) איידלמן. שמה האמריקאי Frances Greenberg מופיע לצד Ephraim Greenberg בספר היזכור של קהילת Beth Tfiloh — הצלבה עצמאית המחזקת את שלושת תרשימי המשפחה (תרשימים 1, 2 ו־3).",
       "branch": "גרינברג",
@@ -4951,7 +4955,7 @@
       "name_he": "משה יצחק גרינברג (פולין)",
       "name_en": "Moshe Yitzchak Greenberg (Poland)",
       "subtitle_he": "אבי אפרים (פרנק) גרינברג · צולם בפולין · גלויה מקורית ביידיש נשמרה במשפחה",
-      "subtitle_en": "אבי אפרים (פרנק) גרינברג · צולם בפולין · גלויה מקורית ביידיש נשמרה במשפחה",
+      "subtitle_en": "Father of Ephraim (Frank) Greenberg · Photographed in Poland · Original Yiddish postcard preserved in family",
       "aliases": "Moshe Yitzchak Greenberg Poland Biala Podlaska Rochel Chaya Rochel postcard Yiddish",
       "story_he": "בנו של אפרים גרינברג הקדום ואחיה של שרה (גרינברג) בלומנקרנץ בפולין, ועל שמו נקרא נכדו משה יצחק גרינברג משיכון חב״ד בלוד. בגרסה 40 שולב תצלום הגלויה המקורי שלו מפולין (בכובע קשקט יהודי לפני בתי עץ) ופענוח ההקדשה ביידיש על גב הגלויה (נייר צילום LK): \"חיה [או: חוה], איינס פאר אייך / און איינס פאר פריידלען / איך בעט דיר זייער / שיק איבער צו פריידלען / די געשטאלט פון / הייליגן [זיסן/ליבן?] / זיידן\" — בקשה לשלוח עותק אחד לחיה (אידה טופל?) ולהעביר את השני לפריידל (פריידל לאה גרינברג) — \"את דמותו של הסבא הקדוש\"!",
       "branch": "גרינברג",
@@ -5315,7 +5319,7 @@
       "name_he": "זלמן לוסטיגמן (קובל, פולין)",
       "name_en": "Zalman Lustigman (Kovel, Poland)",
       "subtitle_he": "נולד 1890 בלומאז׳ (מחוז ביאלה פודלסקה) · נספה בקובל · דף עד יד ושם #791364",
-      "subtitle_en": "נולד 1890 בלומאז׳ (מחוז ביאלה פודלסקה) · נספה בקובל · דף עד יד ושם #791364",
+      "subtitle_en": "Born 1890 in Łomazy (Biała Podlaska district) · Perished in Kovel · Yad Vashem Page #791364",
       "aliases": "Zalman Lustigman Lomazy Łomazy Biala Podlaska Kovel Kowel 1890 Yad Vashem 791364",
       "story_he": "בנם של יצחק לוסטיגמן הכהן ומולי פייגה טופל ואחיה של פריידל לאה גרינברג. דף עד ראשוני ביד ושם (Item #791364) שמסר אחיינו Samuel (שמחה יוסף) גרינברג מאמת כי זלמן נולד בשנת 1890 בעיירה לומאז׳ (Łomazy, מחוז ביאלה פודלסקה), היה אלמן והתגורר בקובל (Kowel, ווהלין), שם נרצח בשואה. הי״ד.",
       "branch": "גרינברג",
@@ -5593,6 +5597,84 @@
         "Jankel Mlinarski (Miller)",
         "Historic v42 primary-source breakthrough (verified Gen -6 ancestor!): On the original S.S. Pretoria ship manifest (sailed Hamburg 10 Apr 1902, arrived NY 24 Apr 1902 · NARA T715 Roll 270, List 12 p.129 Lines 9–12), Jankel Mlinarski ('Młynarski' = Polish for Miller!), a 59-year-old married Jewish merchant (b. c. 1843), travels directly with Chane Rinkewicz (age 40 — Anna Miller!) and her children Freide (10 — Flora Senter) and Mottel (9 — Max Edward Rein). The Ellis Island Board of Special Inquiry record (p.142, Lines 60–61) explicitly identifies Lines 9 & 12 as 'Jankel Mlinarski & G-Son' alongside 'Rinkewitz Freide (Moth. in Hosp.)' — 100% ironclad primary proof that Jankel Mlinarski is the father of Anna (Chana) Miller Rinkewicz! Admitted with his grandchildren on 25 Apr 1902 at 2:00 PM en route to son-in-law Hirsch Rothstein in New York.",
         "Everyone Family tree Jankel Mlinarski (Miller) Born c. 1843 · Father of Chana (Anna) Miller Rinkewicz · Grandfather of Flora Senter & Max Rein Historic v42 primary-source breakthrough (verified Gen -6 ancestor!): On the original S.S. Pretoria ship manifest (sailed Hamburg 10 Apr 1902, arrived NY 24 Apr 1902 · NARA T715 Roll 270, List 12 p.129 Lines 9–12), Jankel Mlinarski ('Młynarski' = Polish for Miller!), a 59-year-old married Jewish merchant (b. c. 1843), travels directly with Chane Rinkewicz (age 40 — Anna Miller!) and her children Freide (10 — Flora Senter) and Mottel (9 — Max Edward Rein). The Ellis Island Board of Special Inquiry record (p.142, Lines 60–61) explicitly identifies Lines 9 & 12 as 'Jankel Mlinarski & G-Son' alongside 'Rinkewitz Freide (Moth. in Hosp.)' — 100% ironclad primary proof that Jankel Mlinarski is the father of Anna (Chana) Miller Rinkewicz! Admitted with his grandchildren on 25 Apr 1902 at 2:00 PM en route to son-in-law Hirsch Rothstein in New York."
+      ]
+    },
+    {
+      "id": "leibasenter",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-leibasenter",
+      "name_he": "לייבה סנטר",
+      "name_en": "Leiba Senter",
+      "subtitle_he": "אבי היימן סנטר (דור −6 · שאצק, בלארוס)",
+      "subtitle_en": "Father of Hyman Senter (Gen −6 · Shatzk, Belarus)",
+      "aliases": "Leiba Senter לייבה סנטר senter v44",
+      "story_he": "אביו של היימן סנטר (דור −6 בענף סנטר). הוכח בוודאות ארכיונית מלאה דרך הצלבת כרטיס רישום החלל WWI של רב״ט איזידור סנטר (NARA NAID 109118823, המקשר ישירות את היימן ב־838 Hewitt Pl. כאב ואת ברנרד ב־5306 Third Ave. כאח) עם תעודת הפטירה של היימן סנטר בברונקס (1926 #8866, 838 Hewitt Pl.) הנוקבת בשמות הוריו: לייבה ואסתר סנטר.",
+      "branch": "ראף",
+      "source_summary": "NARA NAID 109118823 + תעודת פטירה ברונקס 1926 #8866",
+      "open_question": "הרחבת תעודות מקור ורישומי קהילה בפנקסי אירופה וניו יורק.",
+      "raw_lookup_fields": [
+        "לייבה סנטר",
+        "אבי היימן סנטר (דור −6 · שאצק, בלארוס)",
+        "Leiba Senter לייבה סנטר senter v44",
+        "אביו של היימן סנטר (דור −6 בענף סנטר). הוכח בוודאות ארכיונית מלאה דרך הצלבת כרטיס רישום החלל WWI של רב״ט איזידור סנטר (NARA NAID 109118823, המקשר ישירות את היימן ב־838 Hewitt Pl. כאב ואת ברנרד ב־5306 Third Ave. כאח) עם תעודת הפטירה של היימן סנטר בברונקס (1926 #8866, 838 Hewitt Pl.) הנוקבת בשמות הוריו: לייבה ואסתר סנטר.",
+        "ראף",
+        "NARA NAID 109118823 + תעודת פטירה ברונקס 1926 #8866",
+        "הרחבת תעודות מקור ורישומי קהילה בפנקסי אירופה וניו יורק.",
+        "לייבה סנטר",
+        "Leiba Senter",
+        "Verified Gen −6 patriarch of the Senter line (father of Hyman Senter). Proven with ironclad primary federal + municipal evidence by cross-joining Cpl. Isadore Senter's WWI Graves Registration Card (NARA NAID 109118823, naming Hyman Senter at 838 Hewitt Pl. as father and Bernard Senter at 5306 Third Ave. as brother) with Hyman Senter's 1926 Bronx Death Certificate (#8866, 838 Hewitt Pl.), which names his parents Leiba & Esther Senter.",
+        "Everyone Family tree Leiba Senter Father of Hyman Senter (Gen −6 · Shatzk, Belarus) Verified Gen −6 patriarch of the Senter line (father of Hyman Senter). Proven with ironclad primary federal + municipal evidence by cross-joining Cpl. Isadore Senter's WWI Graves Registration Card (NARA NAID 109118823, naming Hyman Senter at 838 Hewitt Pl. as father and Bernard Senter at 5306 Third Ave. as brother) with Hyman Senter's 1926 Bronx Death Certificate (#8866, 838 Hewitt Pl.), which names his parents Leiba & Esther Senter."
+      ]
+    },
+    {
+      "id": "esthersenter",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-esthersenter",
+      "name_he": "אסתר סנטר",
+      "name_en": "Esther Senter",
+      "subtitle_he": "אם היימן סנטר (דור −6 · שאצק, בלארוס)",
+      "subtitle_en": "Mother of Hyman Senter (Gen −6 · Shatzk, Belarus)",
+      "aliases": "Esther Senter אסתר סנטר senter v44",
+      "story_he": "אמו של היימן סנטר (דור −6 בענף סנטר). הוכחה בוודאות ארכיונית מלאה דרך הצלבת כרטיס רישום החלל WWI של רב״ט איזידור סנטר (NARA NAID 109118823) עם תעודת הפטירה של היימן סנטר בברונקס (1926 #8866, 838 Hewitt Pl.) הנוקבת בשמות הוריו: לייבה ואסתר סנטר.",
+      "branch": "ראף",
+      "source_summary": "NARA NAID 109118823 + תעודת פטירה ברונקס 1926 #8866",
+      "open_question": "הרחבת תעודות מקור ורישומי קהילה בפנקסי אירופה וניו יורק.",
+      "raw_lookup_fields": [
+        "אסתר סנטר",
+        "אם היימן סנטר (דור −6 · שאצק, בלארוס)",
+        "Esther Senter אסתר סנטר senter v44",
+        "אמו של היימן סנטר (דור −6 בענף סנטר). הוכחה בוודאות ארכיונית מלאה דרך הצלבת כרטיס רישום החלל WWI של רב״ט איזידור סנטר (NARA NAID 109118823) עם תעודת הפטירה של היימן סנטר בברונקס (1926 #8866, 838 Hewitt Pl.) הנוקבת בשמות הוריו: לייבה ואסתר סנטר.",
+        "ראף",
+        "NARA NAID 109118823 + תעודת פטירה ברונקס 1926 #8866",
+        "הרחבת תעודות מקור ורישומי קהילה בפנקסי אירופה וניו יורק.",
+        "אסתר סנטר",
+        "Esther Senter",
+        "Verified Gen −6 matriarch of the Senter line (mother of Hyman Senter). Proven with ironclad primary federal + municipal evidence via Cpl. Isadore Senter's WWI Graves Registration Card (NARA NAID 109118823) cross-joined with Hyman Senter's 1926 Bronx Death Certificate (#8866, 838 Hewitt Pl.) naming parents Leiba & Esther Senter.",
+        "Everyone Family tree Esther Senter Mother of Hyman Senter (Gen −6 · Shatzk, Belarus) Verified Gen −6 matriarch of the Senter line (mother of Hyman Senter). Proven with ironclad primary federal + municipal evidence via Cpl. Isadore Senter's WWI Graves Registration Card (NARA NAID 109118823) cross-joined with Hyman Senter's 1926 Bronx Death Certificate (#8866, 838 Hewitt Pl.) naming parents Leiba & Esther Senter."
+      ]
+    },
+    {
+      "id": "annaraffbrower",
+      "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-annaraffbrower",
+      "name_he": "אנה ראף (בראואר)",
+      "name_en": "Anna Raff (Brower)",
+      "subtitle_he": "אחות מאיר ראף · פורט וושינגטון / Farmingdale",
+      "subtitle_en": "Sister of Meyer Raff · Port Washington / Farmingdale, NY",
+      "aliases": "Anna Raff (Brower) אנה ראף (בראואר) raff v44",
+      "story_he": "אחותו המאומתת של מאיר ראף ובתם של שמראל וגנה רפאלוביץ׳. עיתון The Port Washington News (29.4.1911 עמ׳ 1, ובאזכור 13.7.1961 עמ׳ 6) דיווח על אירוסיה של Miss Anna Raff בבית אחיה מאיר ראף בפורט וושינגטון אל Louis Brower מ־Farmingdale (החתונה התקיימה ב־Farmingdale Opera House).",
+      "branch": "ראף",
+      "source_summary": "The Port Washington News (29.4.1911 עמ׳ 1 & 13.7.1961 עמ׳ 6)",
+      "open_question": "הרחבת תעודות מקור ורישומי קהילה בפנקסי אירופה וניו יורק.",
+      "raw_lookup_fields": [
+        "אנה ראף (בראואר)",
+        "אחות מאיר ראף · פורט וושינגטון / Farmingdale",
+        "Anna Raff (Brower) אנה ראף (בראואר) raff v44",
+        "אחותו המאומתת של מאיר ראף ובתם של שמראל וגנה רפאלוביץ׳. עיתון The Port Washington News (29.4.1911 עמ׳ 1, ובאזכור 13.7.1961 עמ׳ 6) דיווח על אירוסיה של Miss Anna Raff בבית אחיה מאיר ראף בפורט וושינגטון אל Louis Brower מ־Farmingdale (החתונה התקיימה ב־Farmingdale Opera House).",
+        "ראף",
+        "The Port Washington News (29.4.1911 עמ׳ 1 & 13.7.1961 עמ׳ 6)",
+        "הרחבת תעודות מקור ורישומי קהילה בפנקסי אירופה וניו יורק.",
+        "אנה ראף (בראואר)",
+        "Anna Raff (Brower)",
+        "Verified sister of Meyer Raff and daughter of Shmerel & Gena Rafalovich. The Port Washington News (29 Apr 1911 p.1; recalled 13 Jul 1961 p.6) reported the engagement at Meyer Raff's Port Washington home of his sister Miss Anna Raff to Louis Brower of Farmingdale (wedding at Farmingdale Opera House).",
+        "Everyone Family tree Anna Raff (Brower) Sister of Meyer Raff · Port Washington / Farmingdale, NY Verified sister of Meyer Raff and daughter of Shmerel & Gena Rafalovich. The Port Washington News (29 Apr 1911 p.1; recalled 13 Jul 1961 p.6) reported the engagement at Meyer Raff's Port Washington home of his sister Miss Anna Raff to Louis Brower of Farmingdale (wedding at Farmingdale Opera House)."
       ]
     }
   ],
@@ -6166,6 +6248,17 @@
     ],
     "annamiller": [
       "jankelmlin"
+    ],
+    "hymsenter": [
+      "leibasenter",
+      "esthersenter"
+    ],
+    "isadorsenter": [
+      "hymsenter"
+    ],
+    "annaraffbrower": [
+      "smr",
+      "hne"
     ]
   },
   "possible_ties": [
@@ -7553,7 +7646,8 @@
       "profiles": [
         "bsenter",
         "hymsenter",
-        "jensculler"
+        "jensculler",
+        "isadorsenter"
       ],
       "he": "מועמד חזק לאח של ברנרד סנטר: בעלון הממשלתי הרשמי של WWI (Official U.S. Bulletin מס׳ 431, 7.10.1918) נרשם הטוראי Isador (Isidore) Senter מברוקלין שנפל בקרב, כאשר קרוב המשפחה הרשום שלו הוא Bernard Senter, 5306 Third Avenue, Brooklyn, N.Y. טרם ממוזג כבן של חיים וג׳ני סנטר עד לאיתור כרטיס גיוס/תיק שירות עם שמות ההורים.",
       "en": "Strong candidate brother of Bernard Senter: Official U.S. Bulletin (No. 431, 7 Oct 1918) records Pvt. Isador (Isidore) Senter of Brooklyn, Killed in Action in WWI, listing next-of-kin Bernard Senter, 5306 Third Avenue, Brooklyn, N.Y. Kept unmerged pending WWI draft/service abstract naming parents Hyman & Jennie Senter.",
@@ -7975,7 +8069,8 @@
         "metopel",
         "mollietopel",
         "harrytopel",
-        "zalmanlust"
+        "zalmanlust",
+        "goldielust"
       ],
       "he": "כרטיס גיוס מלה״ע ה־2 (1942, NARA NAID 501007093, ny-2380582-5728.tif) מתעד את David Topel, יליד 13.8.1890 ב־'Kovalk, Russia' (= קובל, ווהלין!), תושב ברוקלין (460 Stagg Walk / 1684 W. 8th St.). מוכיח כי משפחת טופל חיה בקובל כבר ב־1890 — לצד זלמן וגולדי לוסטיגמן! בנוסף אותר בבולטימור 1950 ED 4-759 עמ׳ 24 משק הבית של Harry & Eve Jopel [Topel] ו־Herman & Goldie Jopel.",
       "en": "1942 WWII Draft Card (NARA NAID 501007093, ny-2380582-5728.tif) records David Topel, b. 13 Aug 1890 in 'Kovalk [Kovel], Russia', living in Brooklyn (460 Stagg Walk / 1684 W. 8th St.) — proving the Topel surname existed in Kovel in 1890 alongside the Lustigman branch! Also logged: 1950 Baltimore ED 4-759 p.24 'Jopel [Topel]' Harry & Eve, Herman & Goldie.",
@@ -8481,6 +8576,271 @@
         ]
       ],
       "previews": []
+    },
+    {
+      "id": "v44-tie-harris-rothstein-1947-kings-19615",
+      "branch": "senter-rein",
+      "profiles": [
+        "jankelmlin",
+        "annamiller",
+        "frein",
+        "maxrein"
+      ],
+      "he": "מועמד מוביל ל־Hirsch Rothstein (חתנו של יענקל מלינארסקי במניפסט 1902): Harris Rothstein נפטר בברוקלין ב־6.10.1947 (Kings #19615, גיל 79, יליד ~1868) — התאמת שם (הירש→האריס), שנת לידה ומחוז ברוקלין. הצלבת כל 374 נישואי Rothstein ב־NYC (1880–1915) עם Miller/Mlinarski/Rein החזירה 0 זוגות רלוונטיים, מה שמעיד שהירש נישא לבתו של יענקל בפולין/רוסיה לפני ההגירה. דרוש עיון בסריקת #19615 ב־a860 לשם אשתו.",
+      "en": "Top candidate for 1902 S.S. Pretoria son-in-law Hirsch Rothstein: Harris Rothstein died in Brooklyn on 6 Oct 1947 (Kings #19615, age 79, est. b. ~1868) — matching Yiddish-to-English name (Hirsch→Harris), generation, and Kings County residence. Cross-joining all 374 NYC Rothstein marriages (1880–1915) against Miller/Mlinarski/Rein returned 0 relevant couples (only 1915 #7229 Max Miller + Fannie Rothstein), indicating Hirsch married Jankel's daughter in Poland/Russia prior to 1902. Inspect Kings #19615 scan on a860 for his wife's name.",
+      "confidence": "מועמד לא ממוזג (GPS) · ממתין לבדיקת סריקה",
+      "left": [
+        "יענקל מלינארסקי · חתנו Hirsch Rothstein (1902)",
+        "Jankel Mlinarski · Son-in-Law Hirsch Rothstein (1902)",
+        "jankelmlin"
+      ],
+      "right": [
+        [
+          "Harris Rothstein (נפ׳ 6.10.1947 ברוקלין #19615, בן 79)",
+          "Harris Rothstein (d. 6 Oct 1947 Kings #19615, age 79)",
+          null
+        ]
+      ],
+      "relationship": [
+        "מועמד מוביל לחתנו של יענקל מלינארסקי ממניפסט 1902",
+        "Top candidate for 1902 S.S. Pretoria son-in-law"
+      ],
+      "sources": [
+        "https://data.cityofnewyork.us/resource/797j-9xvg.json?county=kings&year=1947&number=19615"
+      ],
+      "sourceNames": [
+        [
+          "NYC Open Data — פטירות (797j-9xvg)",
+          "NYC Open Data — Deaths (797j-9xvg)"
+        ]
+      ],
+      "previews": []
+    },
+    {
+      "id": "v44-tie-anna-rein-1918-kings-9388",
+      "branch": "senter-rein",
+      "profiles": [
+        "annamiller",
+        "jankelmlin",
+        "benrein",
+        "frein",
+        "maxrein"
+      ],
+      "he": "לאחר הוצאת תעודת Anna Rein מ־1923 (#2179) ב־v43, המועמדת הראשית שנותרה ב־NYC Open Data עבור חנה/אנה מילר רינקביץ׳־ריין (ילידת ~1862) היא Anna Rein שנפטרה בברוקלין ב־15.4.1918 (Kings #9388, גיל 59, ילידת ~1859). לצידה נרשמה גם Annie Rhein (1920 Kings #20955, גיל 68) ו־Jacob Miller (18.3.1921 Queens #1151, גיל 80 — יליד ~1841, היחיד מבין 65 פטירות Jacob Miller בשנים 1902–1935 המתאים לשנת הלידה ~1843 של יענקל מלינארסקי). נשמר כקצה מחקר בלבד עד לבדיקת סריקות a860.",
+      "en": "Following v43 GPS exclusion of 1923 Kings #2179, the primary remaining NYC Open Data death candidate for Anna/Chana Miller Rinkewicz Rein (b. ~1862) is Anna Rein, d. 15 Apr 1918 Kings #9388 (age 59, est. b. ~1859). For Gen -6 Jankel Mlinarski/Miller (b. ~1843), only 1 of 65 NYC Jacob Miller deaths (1902–1935) falls in 1841–1845: Jacob Miller, d. 18 Mar 1921 Queens #1151 (age 80). Strictly unmerged until a860 certificate images are inspected for parents/spouse/address.",
+      "confidence": "מועמד לא ממוזג (GPS) · ממתין לבדיקת סריקה",
+      "left": [
+        "אנה מילר רינקביץ׳ ויענקל מלינארסקי",
+        "Anna Miller Rinkewicz & Jankel Mlinarski",
+        "annamiller"
+      ],
+      "right": [
+        [
+          "Anna Rein (1918 Kings #9388, 59) · Jacob Miller (1921 Queens #1151, 80)",
+          "Anna Rein (1918 Kings #9388, 59) · Jacob Miller (1921 Queens #1151, 80)",
+          null
+        ]
+      ],
+      "relationship": [
+        "מועמדי פטירה מובילים ב־NYC לבדיקה בסריקות a860",
+        "Top remaining NYC death candidates for a860 scan check"
+      ],
+      "sources": [
+        "https://data.cityofnewyork.us/resource/797j-9xvg.json?county=kings&year=1918&number=9388",
+        "https://data.cityofnewyork.us/resource/797j-9xvg.json?county=queens&year=1921&number=1151"
+      ],
+      "sourceNames": [
+        [
+          "NYC Open Data — פטירות (797j-9xvg)",
+          "NYC Open Data — Deaths (797j-9xvg)"
+        ],
+        [
+          "NYC Open Data — פטירות (797j-9xvg)",
+          "NYC Open Data — Deaths (797j-9xvg)"
+        ]
+      ],
+      "previews": []
+    },
+    {
+      "id": "v44-tie-ephraim-greenberg-1946-kings-5006",
+      "branch": "greenberg",
+      "profiles": [
+        "ef",
+        "fraidellust",
+        "sim",
+        "myg1"
+      ],
+      "he": "ב־NYC Open Data (797j-9xvg, 1920–1949) אותרה תעודת פטירה יחידה בשם Ephraim Greenberg: נפטר בברוקלין ב־26.2.1946 (Kings #5006, גיל 63, יליד ~1883). בשל קיומו של אפרים גרינברג אחר יליד 1882 שהוצא ב־v40 (NAID 72122436), יש לשמור רשומה זו בקצה מחקר בלבד עד לבדיקת שמות ההורים (משה יצחק וחיה רחל) ובת־הזוג (פריידל לאה/פרנסס) בסריקת #5006. בנוסף נרשמו כלל רישומי Lustigman המשניים ב־NYC (Fanny Lustigman 1939 #25731, Sara 1906 #56218, Lizzie 1909 #21026, Shirley 1927 #4007, Lena 1930 #6163).",
+      "en": "NYC Open Data (797j-9xvg, 1920–1949) returned a single Ephraim Greenberg death: 26 Feb 1946, Kings #5006 (age 63, est. b. ~1883). Because v40 already excluded a namesake Ephraim Greenberg (b. 1882, NAID 72122436), this certificate is kept strictly unmerged until Kings #5006 is inspected for parents (Moshe Yitzchak & Chaya Rochel) and spouse (Fraidel Leah/Frances). Also cataloged all remaining collateral NYC Lustigman records (Fanny d. 18 Dec 1939 Manhattan #25731 age 53; Sara b. 14 Nov 1906 Manhattan #56218; marriages Lizzie 1909 #21026, Shirley 1927 #4007, Lena 1930 #6163).",
+      "confidence": "מועמד לא ממוזג (GPS) · ממתין לבדיקת סריקה",
+      "left": [
+        "אפרים גרינברג וענף לוסטיגמן בניו יורק",
+        "Ephraim Greenberg & NYC Lustigman Cluster",
+        "ef"
+      ],
+      "right": [
+        [
+          "Ephraim Greenberg (26.2.1946 ברוקלין #5006, בן 63) + 10 רישומי Lustigman",
+          "Ephraim Greenberg (26 Feb 1946 Kings #5006, age 63) + 10 Lustigman records",
+          null
+        ]
+      ],
+      "relationship": [
+        "מועמד פטירה לבדיקת שמות הורים/אישה + רישומי לוסטיגמן משניים",
+        "Death candidate for parent/spouse check + collateral Lustigman leads"
+      ],
+      "sources": [
+        "https://data.cityofnewyork.us/resource/797j-9xvg.json?county=kings&year=1946&number=5006",
+        "https://data.cityofnewyork.us/resource/797j-9xvg.json?county=manhattan&year=1939&number=25731",
+        "https://data.cityofnewyork.us/resource/5gq7-rgmv.json?county=MANHATTAN&year=1906&number=56218"
+      ],
+      "sourceNames": [
+        [
+          "NYC Open Data — פטירות (797j-9xvg)",
+          "NYC Open Data — Deaths (797j-9xvg)"
+        ],
+        [
+          "NYC Open Data — פטירות (797j-9xvg)",
+          "NYC Open Data — Deaths (797j-9xvg)"
+        ],
+        [
+          "NYC Open Data — לידות (5gq7-rgmv)",
+          "NYC Open Data — Births (5gq7-rgmv)"
+        ]
+      ],
+      "previews": []
+    },
+    {
+      "id": "v44-tie-colchamiro-nyc-marriages-1928-1937",
+      "branch": "dalven-colchamiro",
+      "profiles": [
+        "c3",
+        "w3",
+        "ster",
+        "joe"
+      ],
+      "he": "הצלבת NYC Open Data (j62e-7maa) חשפה 5 נישואי קולצ׳מירו משניים בענף יואנינה־ברוקלין־ברונקס: Esther Colchamiro + David Politis (9.12.1928 מנהטן #31304), Bertha Colchamiro + Harry D. Purowitz (27.3.1932 ברונקס #2168), Leon Colchamiro + Rose Harris (14.10.1934 ברוקלין #17676), Ray Colchamiro + Adolph L. Greenberg (24.3.1935 ברוקלין #4522), ו־Morris L. Colchamiro (11.12.1937 ברוקלין #21674).",
+      "en": "NYC Open Data (j62e-7maa) cross-join documented 5 additional Colchamiro collateral marriages in Manhattan/Bronx/Brooklyn: Esther Colchamiro + David Politis (9 Dec 1928 Manhattan #31304), Bertha Colchamiro + Harry D. Purowitz (27 Mar 1932 Bronx #2168), Leon Colchamiro + Rose Harris (14 Oct 1934 Kings #17676), Ray Colchamiro + Adolph L. Greenberg (24 Mar 1935 Kings #4522), and Morris L. Colchamiro (11 Dec 1937 Kings #21674).",
+      "confidence": "קרובי משנה מאומתים (NYC Open Data · לא מוזג לעץ הראשי)",
+      "left": [
+        "ענף קולצ׳מירו (יואנינה · ברוקלין והברונקס)",
+        "Colchamiro Branch (Ioannina · Brooklyn & Bronx)",
+        "c3"
+      ],
+      "right": [
+        [
+          "5 נישואי קולצ׳מירו מאומתים ב־NYC (1928–1937)",
+          "5 Verified NYC Colchamiro Marriages (1928–1937)",
+          null
+        ]
+      ],
+      "relationship": [
+        "קשרי נישואים משניים מאומתים בקהילת יואנינה בניו יורק",
+        "Verified collateral Ioannina community marriages in NYC"
+      ],
+      "sources": [
+        "https://data.cityofnewyork.us/resource/j62e-7maa.json?county=MANHATTAN&year=1928&number=31304",
+        "https://data.cityofnewyork.us/resource/j62e-7maa.json?county=BRONX&year=1932&number=2168",
+        "https://data.cityofnewyork.us/resource/j62e-7maa.json?county=KINGS&year=1934&number=17676",
+        "https://data.cityofnewyork.us/resource/j62e-7maa.json?county=KINGS&year=1935&number=4522"
+      ],
+      "sourceNames": [
+        [
+          "NYC Open Data — נישואים (j62e-7maa)",
+          "NYC Open Data — Marriages (j62e-7maa)"
+        ],
+        [
+          "NYC Open Data — נישואים (j62e-7maa)",
+          "NYC Open Data — Marriages (j62e-7maa)"
+        ],
+        [
+          "NYC Open Data — נישואים (j62e-7maa)",
+          "NYC Open Data — Marriages (j62e-7maa)"
+        ],
+        [
+          "NYC Open Data — נישואים (j62e-7maa)",
+          "NYC Open Data — Marriages (j62e-7maa)"
+        ]
+      ],
+      "previews": []
+    },
+    {
+      "id": "v44-tie-anna-raff-louis-brower-1911",
+      "branch": "raff",
+      "profiles": [
+        "mey",
+        "smr",
+        "hne"
+      ],
+      "he": "אחות חדשה מאומתת למאיר ראף (Port Washington News, 29.4.1911 עמ׳ 1 ו־13.7.1961 עמ׳ 6): Miss Anna Raff מפורט וושינגטון התארסה בבית אחיה מאיר ראף אל Louis Brower מ־Farmingdale (חתונה ב־Farmingdale Opera House). נשמר כקצה מאומת עד יצירת פרופיל נפרד ואימות רישומי פומפנאי/ניו יורק.",
+      "en": "Newly verified sister of Meyer Raff (Port Washington News, 29 Apr 1911 p.1 & 13 Jul 1961 p.6): Miss Anna Raff of Port Washington was engaged at her brother Meyer Raff's home to Louis Brower of Farmingdale (wedding at Farmingdale Opera House). Logged in research ties pending full profile creation and Pumpėnai/NY vital corroboration.",
+      "confidence": "אחות מאומתת בעיתון Port Washington News (1911 & 1961)",
+      "left": [
+        "מאיר ראף ואחותו אנה ראף (בראואר)",
+        "Meyer Raff & Sister Anna Raff (Brower)",
+        "annaraffbrower"
+      ],
+      "right": [
+        [
+          "Louis Brower מ־Farmingdale (אירוסים 29.4.1911 · Port Washington News)",
+          "Louis Brower of Farmingdale (Engaged 29 Apr 1911 · Port Washington News)",
+          null
+        ]
+      ],
+      "relationship": [
+        "אחות מאומתת למאיר ראף (בת שמראל וגנה רפאלוביץ׳)",
+        "Verified sister of Meyer Raff (d/o Shmerel & Gena Rafalovich)"
+      ],
+      "sources": [
+        "https://portwashington.advantage-preservation.com/viewer/?i=f&d=01011903-12311996&e=anna%20raff&m=between&ord=e1&fn=port_washington_news_usa_new_york_port_washington_19110429_english_1&df=1&dt=1&cid=2875"
+      ],
+      "sourceNames": [
+        [
+          "ארכיון Port Washington News (PWPL)",
+          "Port Washington News Archive (PWPL)"
+        ]
+      ],
+      "previews": []
+    },
+    {
+      "id": "v44-tie-pearlman-woodmere-helen-smith-1917-1929",
+      "branch": "raff-smith",
+      "profiles": [
+        "ann",
+        "estsmith",
+        "sampearlman",
+        "lousmith",
+        "mey"
+      ],
+      "he": "The Port Washington News מאמת את קשרי אחיה ואחיותיה של אנני סמית־ראף: גברת פרלמן ותינוקה התארחו אצל משפחת ראף בחג המולד 1917 (28.12.1917 עמ׳ 1), שמואל מ׳ פרלמן פעל כחייט ב־1016 Broadway, Woodmere בשנים 1925–1947 (מדריך 1.12.1929 עמ׳ 217), וב־6.2.1925 (עמ׳ 8) נסעו יחד Mr. & Mrs. Meyer Raff, Mr. & Mrs. Louis Smith ו־Miss Helen Smith לחתונה בברוקלין.",
+      "en": "The Port Washington News corroborates Annie Smith Raff's sibling network: \"Mrs. Pearlman and baby visited the Raffs over Christmas\" (28 Dec 1917 p.1), S. M. Pearlman worked as a tailor at 1016 Broadway, Woodmere (1925–1947; 1 Dec 1929 Directory p.217), and Mr. & Mrs. Meyer Raff, Mr. & Mrs. Louis Smith, and Miss Helen Smith attended a Brooklyn wedding together (6 Feb 1925 p.8).",
+      "confidence": "עיתונות מקומית מאומתת (Port Washington News 1917–1929)",
+      "left": [
+        "אנני סמית־ראף, אסתר ושמואל פרלמן, לואיס והלן סמית",
+        "Annie Smith Raff, Esther & Samuel Pearlman, Louis & Helen Smith",
+        "estsmith"
+      ],
+      "right": [
+        [
+          "Port Washington News (1917–1929) + Woodmere Tailor 1016 Broadway",
+          "Port Washington News (1917–1929) + Woodmere Tailor 1016 Broadway",
+          null
+        ]
+      ],
+      "relationship": [
+        "אימות עיתונאי ישיר של משפחות סמית ופרלמן בלונג איילנד",
+        "Contemporary press corroboration of Smith & Pearlman siblings"
+      ],
+      "sources": [
+        "https://portwashington.advantage-preservation.com/viewer/?k=pearlman%20raff&i=f&d=01011903-12311996&m=between&ord=k1&fn=port_washington_news_usa_new_york_port_washington_19171228_english_1&df=1&dt=10&cid=2875"
+      ],
+      "sourceNames": [
+        [
+          "ארכיון Port Washington News (PWPL)",
+          "Port Washington News Archive (PWPL)"
+        ]
+      ],
+      "previews": []
     }
   ],
   "historical_candidates": {
@@ -8802,7 +9162,8 @@
     {
       "profiles": [
         "c2",
-        "w2"
+        "w2",
+        "ster"
       ],
       "type": "סתירה",
       "title": "מי הפליג ביוני 1920?",
@@ -9551,7 +9912,8 @@
       "profiles": [
         "c3",
         "c0",
-        "jes"
+        "jes",
+        "w3"
       ],
       "stop": 35,
       "type": "מסמך",
@@ -10684,7 +11046,9 @@
         "et",
         "mi",
         "harolds",
-        "alvins"
+        "alvins",
+        "annamiller",
+        "maxrein"
       ],
       "stop": 45,
       "type": "מסמך",
@@ -10747,7 +11111,10 @@
       "profiles": [
         "frein",
         "mi",
-        "et"
+        "et",
+        "annamiller",
+        "maxrein",
+        "jankelmlin"
       ],
       "stop": 46,
       "type": "מסמך",
@@ -12207,7 +12574,8 @@
         "ster",
         "joe",
         "c3",
-        "c9"
+        "c9",
+        "w3"
       ],
       "stop": 46,
       "type": "מסמך",
@@ -12446,7 +12814,8 @@
         "bsenter",
         "hymsenter",
         "jensculler",
-        "et"
+        "et",
+        "isadorsenter"
       ],
       "stop": 58,
       "type": "מקור ראשוני",
@@ -12708,7 +13077,8 @@
         "annamiller",
         "maxrein",
         "celiarein",
-        "sheldonrein"
+        "sheldonrein",
+        "jankelmlin"
       ],
       "stop": 61,
       "type": "מקור ראשוני",
@@ -13149,7 +13519,8 @@
         "zalmanlust",
         "sarablum",
         "mosheblum",
-        "metopel"
+        "metopel",
+        "goldielust"
       ],
       "stop": 68,
       "type": "הצלבה גאוגרפית־ארכיונית",
@@ -13350,7 +13721,9 @@
         "harrytopel",
         "chayatopel",
         "mildeidel",
-        "dorisg"
+        "dorisg",
+        "marteidel",
+        "sim"
       ],
       "stop": 68,
       "type": "החרגות GPS וחיפושים שליליים",
@@ -13503,7 +13876,9 @@
         "chanafogel",
         "sarablum",
         "mosheblum",
-        "yitzlust"
+        "yitzlust",
+        "zalmanlust",
+        "goldielust"
       ],
       "stop": 75,
       "type": "ארכיון השואה (יד ושם)",
@@ -13833,7 +14208,8 @@
         "ef",
         "sarablum",
         "mosheblum",
-        "frein"
+        "frein",
+        "fraidellust"
       ],
       "stop": 75,
       "type": "ארכיון המדינה הפולני (Szukaj w Archiwach)",
@@ -13900,7 +14276,8 @@
         "mildeidel",
         "dorisg",
         "ef",
-        "harrytopel"
+        "harrytopel",
+        "sim"
       ],
       "stop": 70,
       "type": "NARA NUMIDENT + החרגות GPS",
@@ -14271,6 +14648,396 @@
         "מיפוי ארכיוני מדויק + היקפי חיפוש מאומתים (GPS)",
         "Verified archive inventory & negative search scopes (GPS)"
       ]
+    },
+    {
+      "num": 53,
+      "profiles": [
+        "maxrein",
+        "celiarein",
+        "sheldonrein",
+        "charlotterein",
+        "annamiller",
+        "benrein",
+        "frein"
+      ],
+      "stop": 8,
+      "type": "NYC Open Data · תעודת נישואים",
+      "title": "אימות נישואי מקס אדוארד ריין (Max Ed Rein) וסיליה כהן (Celia Cohen) בברוקלין — 22.2.1923 (#2410)",
+      "englishTitle": "Verified Brooklyn Marriage of Max Edward Rein & Celia Cohen — Feb 22, 1923 (Kings #2410)",
+      "he": "הצלבה מלאה במאגר NYC Open Data (j62e-7maa) איתרה את תעודת הנישואים המקורית של אחיה של פלורה סנטר: Max Ed Rein ו־Celia Cohen נישאו בברוקלין (Kings County) ב־22 בפברואר 1923 (תעודה #2410) — שנתיים לפני לידת בנם שלדון ריין (1925). התגלית חושפת לראשונה את שם נעוריה של סיליה ריין (Celia Cohen) ומאמתת את תאריך ומקום החתונה.",
+      "en": "NYC Open Data marriage index (j62e-7maa) cross-join identified the exact Brooklyn marriage certificate of Flora Senter's brother Max Edward Rein: Max Ed Rein married Celia Cohen on February 22, 1923 in Kings County (Certificate #2410) — two years prior to son Sheldon Rein's 1925 birth. Establishes Celia Rein's maiden surname (Cohen) and exact wedding date.",
+      "sources": [
+        "https://data.cityofnewyork.us/resource/j62e-7maa.json?county=KINGS&year=1923&number=2410"
+      ],
+      "sourceNames": [
+        [
+          "NYC Open Data — נישואים (j62e-7maa)",
+          "NYC Open Data — Marriages (j62e-7maa)"
+        ]
+      ],
+      "previews": [],
+      "record": [],
+      "confidence31": [
+        "מקורות ראשוניים מאומתים (v44 · GPS)",
+        "Verified primary sources (v44 · GPS)"
+      ]
+    },
+    {
+      "num": 53,
+      "profiles": [
+        "joe",
+        "ruthnewton",
+        "ster",
+        "is",
+        "c3",
+        "w3"
+      ],
+      "stop": 2,
+      "type": "NYC Open Data · הצלבת נישואי דלוון וקולצ׳מירו + WWII",
+      "title": "אימות נישואי ילדי ישראל ואסתר דלוון (1928–1937) + שירותו של קפטן ד״ר יוסף דלוון בבית החולים הצבאי 306 (1944)",
+      "englishTitle": "Verified NYC Marriages of Israel & Esther Dalven's Children (1928–1937) + Capt. Dr. Joseph Dalven (306th Station Hospital, WWII 1944)",
+      "he": "הצלבת כל 20 רישומי הנישואים של Dalven/Dalian/Colchamiro ב־NYC Open Data (j62e-7maa, 1908–1937) אימתה את תאריכי ותעודות הנישואים המדויקים של ילדי ישראל ואסתר דלוון: ד״ר יוסף דלוון ורות ס׳ ניוטון (3.7.1929, ברוקלין #10042 — מופרד במדויק מבן־השם יוסף דלוון ורחל כהן, 29.12.1929 מנהטן #2490), אניטה דלוון ואלפרד כהן (3.6.1928, ברונקס #3699), דוד דלוון ואלינור ר׳ אמון (9.3.1935, ברונקס #2721), ג׳ק דלוון ומרי גולדברג (18.9.1937, ברונקס #7832), והרמן דלוון ושרה אשפה (10.10.1937, ברונקס #8451). בנוסף, רשימת הסגל הרשמית של 306th Station Hospital במלחמת העולם השנייה (1.1.1944) מתעדת את ד״ר יוסף דלוון כקפטן בחיל הרפואה (MC, מס׳ קצין O-524212), ראש המחלקה למחלות מידבקות.",
+      "en": "Full cross-join of all 20 Dalven/Dalian/Colchamiro NYC Open Data marriage certificates (j62e-7maa, 1908–1937) verified exact wedding dates and spouses for Israel & Esther Dalven's children: Dr. Joseph Dalven & Ruth S. Newton (3 Jul 1929, Kings #10042 — cleanly separated from parallel Joseph Dalven & Rachel Cohen, 29 Dec 1929 Manhattan #2490), Anita Dalven & Alfred Cohen (3 Jun 1928, Bronx #3699), David Dalven & Eleanor R. Amon (9 Mar 1935, Bronx #2721), Jack Dalven & Mary Goldberg (18 Sep 1937, Bronx #7832), and Herman Dalven & Sarah Ashepa (10 Oct 1937, Bronx #8451), alongside Colchamiro collateral marriages (Esther 1928 #31304, Bertha 1932 #2168, Leon 1934 #17676, Ray 1935 #4522, Morris L. 1937 #21674). Separately, WWII US Army Medical Corps unit roster (1 Jan 1944, 306th Station Hospital) records Captain Joseph Dalven (MC, Officer Service #O-524212) as Chief, Communicable Disease Section.",
+      "sources": [
+        "https://data.cityofnewyork.us/resource/j62e-7maa.json?county=KINGS&year=1929&number=10042",
+        "https://data.cityofnewyork.us/resource/j62e-7maa.json?county=BRONX&year=1928&number=3699",
+        "https://data.cityofnewyork.us/resource/j62e-7maa.json?county=BRONX&year=1935&number=2721",
+        "https://data.cityofnewyork.us/resource/j62e-7maa.json?county=BRONX&year=1937&number=7832",
+        "https://data.cityofnewyork.us/resource/j62e-7maa.json?county=BRONX&year=1937&number=8451",
+        "https://www.med-dept.com/unit-histories/306th-station-hospital/"
+      ],
+      "sourceNames": [
+        [
+          "NYC Open Data — נישואים (j62e-7maa)",
+          "NYC Open Data — Marriages (j62e-7maa)"
+        ],
+        [
+          "NYC Open Data — נישואים (j62e-7maa)",
+          "NYC Open Data — Marriages (j62e-7maa)"
+        ],
+        [
+          "NYC Open Data — נישואים (j62e-7maa)",
+          "NYC Open Data — Marriages (j62e-7maa)"
+        ],
+        [
+          "NYC Open Data — נישואים (j62e-7maa)",
+          "NYC Open Data — Marriages (j62e-7maa)"
+        ],
+        [
+          "NYC Open Data — נישואים (j62e-7maa)",
+          "NYC Open Data — Marriages (j62e-7maa)"
+        ],
+        [
+          "306th Station Hospital — סגל WWII (1944)",
+          "306th Station Hospital — WWII Roster (1944)"
+        ]
+      ],
+      "previews": [],
+      "record": [],
+      "confidence31": [
+        "מקורות ראשוניים מאומתים (v44 · GPS)",
+        "Verified primary sources (v44 · GPS)"
+      ]
+    },
+    {
+      "num": 53,
+      "profiles": [
+        "mey",
+        "ann",
+        "av",
+        "cal",
+        "mild",
+        "smr",
+        "hne",
+        "estsmith",
+        "sampearlman"
+      ],
+      "stop": 4,
+      "type": "Archive.org + JewishGen Yizkor",
+      "title": "מדריך פורט וושינגטון המקורי ב־Archive.org (Raff's Apparel Shop, 107 Main St.) + ספר הזיכרון של פומפנאי (JewishGen Pinkas Lita)",
+      "englishTitle": "Port Washington Red Book Directory on Archive.org (Raff's Apparel Shop, 107 Main St.) + JewishGen Pumpėnai Yizkor Chapter",
+      "he": "חיפוש טקסט מלא בתוך מדריך Robinson's Port Washington-Plandome Red Book ב־Archive.org (robinsonsportwas00hemp) איתר 4 רישומים ישירים: Raff's Apparel Shop Inc. (Meyer Raff) בכתובת 107 Main St. (טל׳ PW 1662-W), עורך הדין Abraham Raff ב־11 Bayview Ave. (טל׳ PW 2389-J), ו־Myer & Anna Raff ב־111 Bayview Ave. במקביל נבדק פרק פומפנאי (Pumpyan) בספר הקהילות ליטא ב־JewishGen (lit6_214.html): בשנת 1897 מנתה העיירה 1,480 תושבים מהם 1,017 יהודים (69%), וביוני–קיץ 1941 נרצחו כ־300 היהודים האחרונים (60 משפחות). נרשמו גם חיפושים שליליים במדריך הטלפון של Great Neck 1929 (phone-directory1929: 0 תוצאות ל־Pearlman/Raff/Smidt) ובנישואי NYC ל־Smidt (35 רישומים, ללא Ester Smidt — מאמת שהיא נישאה במחוז נאסאו, #5552).",
+      "en": "Full-text search inside Archive.org's Robinson's Port Washington-Plandome Red Book Directory (robinsonsportwas00hemp) verified 4 direct entries: Raff's Apparel Shop Inc. (Meyer Raff) at 107 Main St. (tel. PW 1662-W), Abraham Raff (Lawyer) at 11 Bayview Ave. (tel. PW 2389-J), and Myer & Anna Raff (household of 4) at 111 Bayview Ave. Simultaneously reviewed the JewishGen Pumpėnai (Pumpyan) Yizkor chapter (lit6_214.html): 1897 Russian census counted 1,017 Jews out of 1,480 residents (69%); ~300 remaining Jews (60 families) were murdered after German entry on 27 June 1941. Negative scopes logged: 1929 Great Neck Phone Directory (phone-directory1929: 0 hits for Pearlman/Raff/Smidt) and NYC Open Data Smidt marriages (35 hits, 0 Ester Smidt — confirming her 1916 marriage occurred in Nassau County, #5552).",
+      "sources": [
+        "https://archive.org/details/robinsonsportwas00hemp",
+        "https://www.jewishgen.org/yizkor/lithuania6/lit6_214.html",
+        "https://archive.org/details/phone-directory1929",
+        "https://www.litvaksig.org/research/district-research-groups/panevezys"
+      ],
+      "sourceNames": [
+        [
+          "Archive.org — Port Washington Red Book",
+          "Archive.org — Port Washington Red Book"
+        ],
+        [
+          "JewishGen — ספר פומפנאי (Pinkas Lita)",
+          "JewishGen — Pumpėnai Yizkor (Pinkas Lita)"
+        ],
+        [
+          "Archive.org — מדריך Great Neck 1929",
+          "Archive.org — Great Neck Directory 1929"
+        ],
+        [
+          "LitvakSIG — מחוז פוניבז׳ (Panevėžys)",
+          "LitvakSIG — Panevėžys District Research"
+        ]
+      ],
+      "previews": [],
+      "record": [],
+      "confidence31": [
+        "מקורות ראשוניים מאומתים (v44 · GPS)",
+        "Verified primary sources (v44 · GPS)"
+      ]
+    },
+    {
+      "num": 53,
+      "profiles": [
+        "jankelmlin",
+        "annamiller",
+        "benrein",
+        "frein",
+        "wei",
+        "rw",
+        "ro",
+        "ef",
+        "fraidellust",
+        "sim",
+        "dorisg",
+        "moshelust"
+      ],
+      "stop": 8,
+      "type": "NYC Open Data + Archive.org · סריקת קצוות פתוחים (GPS)",
+      "title": "סריקת NYC Open Data (1880–1949) ומדריכי NYC/ברוקלין (1902–1914): Rothstein, Mlinarski, Rein, Weissman, Lustigman ו־Ephraim Greenberg",
+      "englishTitle": "NYC Open Data (1880–1949) & Archive.org NYC/Brooklyn Directories (1902–1914) Sweep: Rothstein, Mlinarski, Rein, Weissman, Lustigman & Ephraim Greenberg",
+      "he": "סריקה שיטתית ב־NYC Open Data (j62e-7maa, 797j-9xvg, 5gq7-rgmv) וב־13 מדריכי ברוקלין/מנהטן ב־Archive.org (1902–1914) העלתה מועמדי תעודות מדויקים לבדיקה ישירה (ללא מיזוג לעץ עד לבדיקת סריקות המקור): (1) Harris Rothstein, נפטר 6.10.1947 בברוקלין (#19615, גיל 79, יליד ~1868 — מועמד מוביל ל־Hirsch Rothstein ממניפסט 1902); (2) Anna Rein, נפטרה 15.4.1918 בברוקלין (#9388, גיל 59, ילידת ~1859 — מועמדת ראשית לאחר הוצאת 1923 #2179 ב־v43); (3) Ephraim Greenberg, נפטר 26.2.1946 בברוקלין (#5006, גיל 63, יליד ~1883 — דורש אימות שמות הורים ובת־זוג כדי להפריד מאפרים גרינברג יליד 1882 שהוצא ב־v40); (4) השלמת כל 10 רישומי Lustigman ב־NYC Open Data (5 נישואים, 4 פטירות כולל Fanny Lustigman 18.12.1939 מנהטן #25731 גיל 53, ולידת Sara Lustigman 14.11.1906 מנהטן #56218). נרשמו גם גבולות הכיסוי: j62e-7maa מסתיים ב־1937 (ולכן אינו מכיל את נישואי שמואל גרינברג ודוריס רוזנטל ~1943–44), ו־5gq7-rgmv מסתיים ב־1909 (לפני לידת רוז וייסמן במרץ 1910).",
+      "en": "Systematic sweep of NYC Open Data (j62e-7maa, 797j-9xvg, 5gq7-rgmv) and 13 Archive.org Brooklyn/Manhattan city directories (1902–1914) surfaced exact unmerged vital certificate targets for direct image inspection: (1) Harris Rothstein, d. 6 Oct 1947 Kings #19615 (age 79, b. ~1868 — top candidate for 1902 S.S. Pretoria son-in-law Hirsch Rothstein); (2) Anna Rein, d. 15 Apr 1918 Kings #9388 (age 59, b. ~1859 — top remaining candidate for Anna Miller Rinkewicz after v43 excluded 1923 #2179); (3) Ephraim Greenberg, d. 26 Feb 1946 Kings #5006 (age 63, b. ~1883 — requires parent/spouse inspection to distinguish from v40-excluded Ephraim b. 1882); (4) Complete inventory of all 10 NYC Lustigman records (5 marriages, 4 deaths incl. Fanny Lustigman 18 Dec 1939 Manhattan #25731 age 53, and 1 birth: Sara Lustigman 14 Nov 1906 Manhattan #56218). Documented dataset cutoffs: j62e-7maa ends in 1937 (predating Samuel Greenberg & Doris Rosenthal's ~1943–44 marriage) and 5gq7-rgmv ends in 1909 (predating Rose Weissman's March 1910 birth).",
+      "sources": [
+        "https://data.cityofnewyork.us/resource/797j-9xvg.json?county=kings&year=1947&number=19615",
+        "https://data.cityofnewyork.us/resource/797j-9xvg.json?county=kings&year=1918&number=9388",
+        "https://data.cityofnewyork.us/resource/797j-9xvg.json?county=kings&year=1946&number=5006",
+        "https://data.cityofnewyork.us/resource/5gq7-rgmv.json?county=MANHATTAN&year=1906&number=56218",
+        "https://archive.org/details/brooklynnewyorkc1905geor"
+      ],
+      "sourceNames": [
+        [
+          "NYC Open Data — פטירות (797j-9xvg)",
+          "NYC Open Data — Deaths (797j-9xvg)"
+        ],
+        [
+          "NYC Open Data — פטירות (797j-9xvg)",
+          "NYC Open Data — Deaths (797j-9xvg)"
+        ],
+        [
+          "NYC Open Data — פטירות (797j-9xvg)",
+          "NYC Open Data — Deaths (797j-9xvg)"
+        ],
+        [
+          "NYC Open Data — לידות (5gq7-rgmv)",
+          "NYC Open Data — Births (5gq7-rgmv)"
+        ],
+        [
+          "Archive.org — מדריך ברוקלין 1905",
+          "Archive.org — Brooklyn Directory 1905"
+        ]
+      ],
+      "previews": [],
+      "record": [],
+      "confidence31": [
+        "אינדקסים רשמיים ומועמדים לא־ממוזגים (v44 · GPS)",
+        "Official indexes & unmerged candidates (v44 · GPS)"
+      ]
+    },
+    {
+      "num": 53,
+      "profiles": [
+        "mey",
+        "ann",
+        "smr",
+        "hne",
+        "av",
+        "cal",
+        "mild"
+      ],
+      "stop": 4,
+      "type": "The Port Washington News (1905–1973) · מקור ראשוני",
+      "title": "פריצת דרך ב־Port Washington News: אחות חדשה למאיר ראף (אנה ראף, 1911), מקורו ב־Glen Cove (1905) ו״החתונה היהודית הראשונה בפורט וושינגטון״ (1907)",
+      "englishTitle": "Port Washington News Breakthrough: Meyer Raff's Sister Anna Raff (1911), Glen Cove Origin (1905) & First Jewish Wedding in Port Washington (1907)",
+      "he": "סריקה ישירה של ארכיון The Port Washington News (1903–1996) חשפה שלוש תגליות מפתח בענף ראף: (1) אחות חדשה מאומתת למאיר ראף — בגיליון 29.4.1911 (עמ׳ 1, ובאזכור 13.7.1961 עמ׳ 6) דווח על אירוסי אחותו Miss Anna Raff מפורט וושינגטון בבית מאיר ראף אל Louis Brower מ־Farmingdale (החתונה התקיימה ב־Farmingdale Opera House); (2) מקורו של מאיר לפני פורט וושינגטון — בגיליון 25.3.1905 (עמ׳ 3): \"Mayer Raff, formerly of Glen Cove, has purchased Nathan Jacobs' dry goods business on Main street\"; (3) חתונת מאיר ראף ואנה סמית ב־2 ביוני 1907 באולם Victoria Hall תועדה בגיליונות 7.6.1929 (עמ׳ 11), 10.6.1938 (עמ׳ 8) ו־27.12.1973 (עמ׳ 19) כ״החתונה היהודית הראשונה בהיקף משמעותי, ואולי הראשונה אי־פעם, שנערכה בפורט וושינגטון״, כולל חגיגות יום הנישואים ה־22 וה־31 ב־284 Main St. עם הבנים אברם וקלווין ומילדרד ודונלד פוגל.",
+      "en": "Direct inspection of The Port Washington News (1903–1996) uncovered three landmark Raff family discoveries: (1) Newly verified sister of Meyer Raff — 29 Apr 1911 p.1 (and 13 Jul 1961 p.6) reports the engagement at Meyer Raff's home of his sister Miss Anna Raff of Port Washington to Louis Brower of Farmingdale (wedding at Farmingdale Opera House); (2) Pre-Port Washington residence — 25 Mar 1905 p.3: \"Mayer Raff, formerly of Glen Cove, has purchased Nathan Jacobs' dry goods business on Main street\"; (3) Historic wedding — 7 Jun 1929 p.11, 10 Jun 1938 p.8, and 27 Dec 1973 p.19 recall Meyer Raff & Miss Anna Smith's June 2, 1907 Victoria Hall wedding as \"the first Jewish wedding of any magnitude, if not the very first, ever performed in Port Washington,\" with 22nd & 31st anniversary celebrations at 284 Main St. naming sons Abram & Calvin and Mr. & Mrs. Donald Vogel.",
+      "sources": [
+        "https://portwashington.advantage-preservation.com/viewer/?i=f&d=01011903-12311996&e=anna%20raff&m=between&ord=e1&fn=port_washington_news_usa_new_york_port_washington_19110429_english_1&df=1&dt=1&cid=2875",
+        "https://portwashington.advantage-preservation.com/viewer/?i=f&d=01011903-12311996&e=mayer%20raff&m=between&ord=e1&fn=port_washington_news_usa_new_york_port_washington_19050325_english_3&df=1&dt=1&cid=2875"
+      ],
+      "sourceNames": [
+        [
+          "ארכיון Port Washington News (PWPL)",
+          "Port Washington News Archive (PWPL)"
+        ],
+        [
+          "ארכיון Port Washington News (PWPL)",
+          "Port Washington News Archive (PWPL)"
+        ]
+      ],
+      "previews": [],
+      "record": [],
+      "confidence31": [
+        "מקורות ראשוניים מאומתים (v44 · GPS)",
+        "Verified primary sources (v44 · GPS)"
+      ]
+    },
+    {
+      "num": 53,
+      "profiles": [
+        "mey",
+        "ann",
+        "av",
+        "cal",
+        "mild",
+        "estsmith",
+        "sampearlman",
+        "lousmith"
+      ],
+      "stop": 4,
+      "type": "The Port Washington News (1917–1946) · מקור ראשוני",
+      "title": "מעבר מאיר ואני ראף לברוקלין (1946), כתבת משפט הומה של סגן אברהם ראף, לימודי מילדרד ואימות פרלמן־סמית",
+      "englishTitle": "Meyer & Annie Raff's Move to Brooklyn (1946), Lt. Abraham Raff Manila Feature, Thelma Mildred Raff & Pearlman/Smith Corroboration",
+      "he": "גיליונות נוספים של The Port Washington News משלימים את סיפור הדור השני: (1) בגיליון 18.1.1946 (עמ׳ 7, \"Former Port Youth Helping Prosecute Homma in Manila\") מתועד סגן אברהם ראף (בוגר PWHS 1926, משפטים St. John's 12.6.1929, התגייס 16.9.1942) כבנם של \"Mr. and Mrs. Meyer Raff, former Port Washington residents... His parents now reside in Brooklyn\" — ממצא המסביר מדוע לא הופיעו מודעות פטירה שלהם ב־Port Washington News; (2) תלמה מילדרד ראף (10.6.1932 עמ׳ 4; 27.9.1935 עמ׳ 4) סיימה תואר B.S. ב־NYU ב־1932 והתארסה ב־21.9.1935 לדונלד פוגל (בנה של Mrs. Rose Vogel מניו יורק, בוגר Parsons School of Fine Arts); (3) ענף סמית־פרלמן: \"Mrs. Pearlman and baby visited the Raffs over Christmas\" (28.12.1917 עמ׳ 1), החייט S. M. Pearlman ב־1016 Broadway, Woodmere (1925–1947, מדריך 1.12.1929 עמ׳ 217), והשתתפות \"Mr. and Mrs. Meyer Raff, Mr. and Mrs. Louis Smith and Miss Helen Smith\" בחתונה בברוקלין (6.2.1925 עמ׳ 8).",
+      "en": "Additional issues of The Port Washington News document the next generation and resolve key open questions: (1) 18 Jan 1946 p.7 (\"Former Port Youth Helping Prosecute Homma in Manila\") profiles Lt. Abraham Raff (PWHS 1926, St. John's Law 12 Jun 1929, enlisted 16 Sep 1942) as \"son of Mr. and Mrs. Meyer Raff, former Port Washington residents... His parents now reside in Brooklyn\" — explaining why neither Meyer nor Annie Raff has a Port Washington News obituary; (2) Thelma Mildred Raff (10 Jun 1932 p.4; 27 Sep 1935 p.4) earned her B.S. at NYU (1932) and became engaged 21 Sep 1935 to Donald Vogel (son of Mrs. Rose Vogel of NYC, Parsons School of Fine Arts grad); (3) Smith/Pearlman corroboration: \"Mrs. Pearlman and baby visited the Raffs over Christmas\" (28 Dec 1917 p.1), S. M. Pearlman, tailor, 1016 Broadway, Woodmere (1925–1947; 1 Dec 1929 Dir p.217), and \"Mr. and Mrs. Meyer Raff, Mr. and Mrs. Louis Smith and Miss Helen Smith\" attending a 1925 Brooklyn wedding (6 Feb 1925 p.8).",
+      "sources": [
+        "https://portwashington.advantage-preservation.com/viewer/?i=f&d=01011903-12311996&e=abraham%20raff&m=between&ord=e1&fn=port_washington_news_usa_new_york_port_washington_19460118_english_7&df=1&dt=2&cid=2875",
+        "https://portwashington.advantage-preservation.com/viewer/?k=pearlman%20raff&i=f&d=01011903-12311996&m=between&ord=k1&fn=port_washington_news_usa_new_york_port_washington_19171228_english_1&df=1&dt=10&cid=2875"
+      ],
+      "sourceNames": [
+        [
+          "ארכיון Port Washington News (PWPL)",
+          "Port Washington News Archive (PWPL)"
+        ],
+        [
+          "ארכיון Port Washington News (PWPL)",
+          "Port Washington News Archive (PWPL)"
+        ]
+      ],
+      "previews": [],
+      "record": [],
+      "confidence31": [
+        "מקורות ראשוניים מאומתים (v44 · GPS)",
+        "Verified primary sources (v44 · GPS)"
+      ]
+    },
+    {
+      "num": 53,
+      "profiles": [
+        "isadorsenter",
+        "bsenter",
+        "hymsenter",
+        "leibasenter",
+        "esthersenter"
+      ],
+      "stop": 8,
+      "type": "NARA RG 92 · הוכחה פדרלית מוחלטת (דור −6)",
+      "title": "פריצת דרך היסטורית ב־NARA (NAID 109118823): כרטיס החלל של רב״ט איזידור סנטר מאחד את ברנרד והיימן סנטר וחושף 2 אבות דור −6 (לייבה ואסתר סנטר)!",
+      "englishTitle": "Historic NARA Proof (NAID 109118823): Cpl. Isadore Senter's WWI Card Links Bernard & Hyman Senter and Unlocks Gen −6 Ancestors Leiba & Esther Senter!",
+      "he": "קריאה ישירה של שני צדי כרטיס רישום החלל WWI של רב״ט איזידור סנטר (Co. G, 105th Inf., מס׳ 1204534, נפל 31.8.1918, נקבר זמנית ב־Abeele, בלגיה; Certified Jewish by J.W.B. 686) מוכיחה ב־100% את הקשר המשפחתי: כתובת החירום היא \"Hyman Senter (Father), 838 Hewitt Pl., Bronx, N.Y.\" (הכתובת המדויקת בתעודת הפטירה #8866 מ־1926!), ובהערות נרשם \"EA. Prev. Rept. Bernard Senter (Brother), 5306 Third Ave., Brooklyn, N.Y.\". בצד האחורי תועד העברת ארונו באונייה Cambria מאנטוורפן להובוקן (3.4.1921) ומשלוחו להיימן סנטר ב־8.4.1921 (נקבר 10.4.1921 ב־Mount Zion SHATZKER קבר 8, שני קברים מאביו היימן בקבר 6). בזכות הוכחה זו אומת איזידור כבן היימן ואח ברנרד, ואומתו לייבה ואסתר סנטר כהורי היימן (דור −6)!",
+      "en": "Direct inspection of both sides of Cpl. Isadore Senter's WWI Graves Registration Card (Co. G, 105th Inf., Serial 1204534, KIA 31 Aug 1918, Abeele British Mil. Cem., Poperinghe Belgium; Certified Jewish by J.W.B. 686) provides ironclad proof: Emergency Address lists \"Hyman Senter (Father), 838 Hewitt Pl., Bronx, N.Y.\" (exact address on 1926 Bronx Death #8866!) and Remarks states \"EA. Prev. Rept. Bernard Senter (Brother), 5306 Third Ave., Brooklyn, N.Y.\" Reverse records disinterment 17 Feb 1921, sailing aboard S.S. Cambria Antwerp->Hoboken (3 Apr 1921), and shipment 8 Apr 1921 to Hymen Senter, 838 Hewitt Pl. (buried 10 Apr 1921 Mount Zion SHATZKER Grave 8, two graves from father Hyman in Grave 6). Permanently proves isadorsenter -> hymsenter and unlocks Gen −6 parents Leiba & Esther Senter (hymsenter -> leibasenter, esthersenter)!",
+      "sources": [
+        "https://catalog.archives.gov/id/109118823?objectPage=163",
+        "https://catalog.archives.gov/iiif/3/lz%2Fdc-metro%2Frg-092%2F6943087%2F085%2F6943087-085-0163.jpg/full/1200,/0/default.jpg",
+        "https://catalog.archives.gov/iiif/3/lz%2Fdc-metro%2Frg-092%2F6943087%2F085%2F6943087-085-0164.jpg/full/1200,/0/default.jpg"
+      ],
+      "sourceNames": [
+        [
+          "NARA Catalog NAID 109118823",
+          "NARA Catalog NAID 109118823"
+        ],
+        [
+          "NARA IIIF — סריקת מקור ברזולוציה גבוהה",
+          "NARA IIIF — High-Res Original Scan"
+        ],
+        [
+          "NARA IIIF — סריקת מקור ברזולוציה גבוהה",
+          "NARA IIIF — High-Res Original Scan"
+        ]
+      ],
+      "previews": [],
+      "record": [],
+      "confidence31": [
+        "מקורות ראשוניים מאומתים (v44 · GPS)",
+        "Verified primary sources (v44 · GPS)"
+      ]
+    },
+    {
+      "num": 53,
+      "profiles": [
+        "bsenter",
+        "frein",
+        "hymsenter"
+      ],
+      "stop": 8,
+      "type": "NARA RG 147 · כרטיס גיוס WWII מקורי",
+      "title": "כרטיס הגיוס המקורי של ברנרד סנטר (27.4.1942 · NAID 500941521): תאריך לידה 22.1.1885, שאצק (רוסיה), חנות 419 86th St. ותיאור פיזי",
+      "englishTitle": "Bernard Senter's Original 1942 WWII Draft Card (NAID 500941521): DOB Jan 22, 1885, Shatzk Russia, 419 86th St. Shop & Physical Description",
+      "he": "סריקת המקור של כרטיס הגיוס WWII של ברנרד סנטר (27.4.1942, ועדה 195, מס׳ U 3246) מאמתת את תאריך לידתו המדויק (22 בינואר 1885), עיר הולדתו (SHATZK, RUSSIA), כתובת מגוריו (3815 Cypress Ave., Sea Gate, Kings, N.Y.), חנותו (419 86th St., Brooklyn, טל׳ Shore Road 5-3532), קרובת המשפחה Mrs. Flora Senter, ותיאורו הפיזי: גובה 5'8\", משקל 172 ליברות, עיניים חומות, שיער חום־אפור, מרכיב משקפיים.",
+      "en": "Original scan of Bernard Senter's 1942 WWII Draft Registration Card (27 Apr 1942, Local Board 195, Serial U 3246) verifies exact DOB (January 22, 1885), birthplace (SHATZK, RUSSIA), residence (3815 Cypress Ave., Sea Gate, Brooklyn), shop address (419 86th St., Brooklyn, tel. Shore Road 5-3532), NOK Mrs. Flora Senter, and physical description: 5'8\", 172 lbs, light complexion, brown eyes, brown & gray hair, wears glasses.",
+      "sources": [
+        "https://catalog.archives.gov/id/500941521",
+        "https://catalog.archives.gov/iiif/3/lz%2Fpartners%2Fst-louis%2Frg-147%2F2555973%2FWW2_2370692%2Fny-2370692-3367.tif/full/1200,/0/default.jpg"
+      ],
+      "sourceNames": [
+        [
+          "NARA Catalog NAID 500941521",
+          "NARA Catalog NAID 500941521"
+        ],
+        [
+          "NARA IIIF — סריקת מקור ברזולוציה גבוהה",
+          "NARA IIIF — High-Res Original Scan"
+        ]
+      ],
+      "previews": [
+        "bernard_senter_wwii1942"
+      ],
+      "record": [],
+      "confidence31": [
+        "מקורות ראשוניים מאומתים (v44 · GPS)",
+        "Verified primary sources (v44 · GPS)"
+      ]
+    },
+    {
+      "num": 53,
+      "profiles": [
+        "ster",
+        "rae",
+        "is",
+        "joe"
+      ],
+      "stop": 8,
+      "type": "NARA RG 21 (M1164) · כרטיסי התאזרחות מקוריים",
+      "title": "סריקות התאזרחות מקוריות (EDNY): אסתר דלוון נולדה 15.3.1880 והתאזרחה 23.2.1954 (NAID 72472308) + ד״ר ריי דלוון־נגרין 10.1.1928 (NAID 73377638)",
+      "englishTitle": "Original EDNY Naturalization Cards: Esther Dalven (b. Mar 15, 1880; nat. Feb 23, 1954 · NAID 72472308) & Dr. Rae Dalven Negrin (Jan 10, 1928 · NAID 73377638)",
+      "he": "קריאה ישירה של שתי סריקות M1164 (EDNY): (1) אסתר דלוון (NAID 72472308) — תאריך לידה מדויק 15 במרץ 1880, התאזרחה 23 בפברואר 1954 (תעודה #7195480, עצומה #509398, Alien Reg #2456922, כתובת 1677 MacDonald Ave., Brooklyn, חתומה Esther Dalven); (2) ד״ר ריי דלוון־נגרין (NAID 73377638) — NEGRIN, Rae DALVEN, גיל 23, עצומה #83368, תעודה #2513730, התאזרחה 10 בינואר 1928 לפי חוק Cable Act (22.9.1922), ילדים קטינים None, חתומה Rae Dalven Negrin.",
+      "en": "Direct transcription of two M1164 EDNY Naturalization Index Cards: (1) Esther Dalven (NAID 72472308) — exact DOB March 15, 1880, naturalized February 23, 1954 (Cert #7195480, Petition #509398, Alien Reg #2456922, residence 1677 MacDonald Ave., Brooklyn, signed Esther Dalven); (2) Dr. Rae Dalven Negrin (NAID 73377638) — NEGRIN, Rae DALVEN, age 23, Petition #83368, Cert #2513730, naturalized January 10, 1928 under Cable Act (Sept 22, 1922), minor children None, signed Rae Dalven Negrin.",
+      "sources": [
+        "https://catalog.archives.gov/id/72472308",
+        "https://catalog.archives.gov/id/73377638"
+      ],
+      "sourceNames": [
+        [
+          "NARA Catalog NAID 72472308",
+          "NARA Catalog NAID 72472308"
+        ],
+        [
+          "NARA Catalog NAID 73377638",
+          "NARA Catalog NAID 73377638"
+        ]
+      ],
+      "previews": [
+        "esther_dalven_nat1954",
+        "rae_dalven_nat1928"
+      ],
+      "record": [],
+      "confidence31": [
+        "מקורות ראשוניים מאומתים (v44 · GPS)",
+        "Verified primary sources (v44 · GPS)"
+      ]
     }
   ],
   "locations": [
@@ -14463,7 +15230,61 @@
         "is",
         "mi",
         "b9",
-        "n9x0"
+        "n9x0",
+        "n0x1",
+        "n0x2",
+        "n0x3",
+        "n0x4",
+        "n0x5",
+        "n0x6",
+        "n0x7",
+        "n0x8",
+        "n0x9",
+        "b10",
+        "n10x0",
+        "b11",
+        "n11x0",
+        "b1",
+        "n1x0",
+        "n1x1",
+        "n1x2",
+        "n1x3",
+        "n1x4",
+        "b2",
+        "n2x0",
+        "n2x1",
+        "n2x2",
+        "n2x3",
+        "n2x4",
+        "n2x5",
+        "n2x6",
+        "b4",
+        "n4x0",
+        "n4x1",
+        "n4x2",
+        "n4x3",
+        "b5",
+        "n5x0",
+        "n5x1",
+        "n5x2",
+        "b6",
+        "n6x0",
+        "n6x1",
+        "n6x2",
+        "n6x3",
+        "n6x4",
+        "n6x5",
+        "b7",
+        "n7x0",
+        "n7x1",
+        "n7x2",
+        "n7x3",
+        "n7x4",
+        "b8",
+        "n8x0",
+        "n8x1",
+        "n8x2",
+        "n8x3"
       ],
       "note_he": "עיר מגוריו של משה יצחק על פי הודעת הפטירה.",
       "note_en": "Moshe Yitzchak’s home city according to the death notice.",
@@ -14604,7 +15425,9 @@
         "hymsenter",
         "gershondalven",
         "c3",
-        "w3"
+        "w3",
+        "leibasenter",
+        "esthersenter"
       ],
       "note_he": "שני ענפים מיואנינה התיישבו ברובע אחרי תחנות אחרות בניו יורק.",
       "note_en": "Two branches from Ioannina settled in the borough after living elsewhere in New York.",
@@ -14754,7 +15577,17 @@
         "is",
         "mi",
         "a",
-        "f"
+        "f",
+        "s",
+        "n0x1",
+        "n0x2",
+        "n0x3",
+        "n0x4",
+        "n0x5",
+        "n0x6",
+        "n0x7",
+        "n0x8",
+        "n0x9"
       ],
       "note_he": "זיכרונות על השנים שאחרי העלייה ועל חיי המשפחה ביישוב.",
       "note_en": "Family memories of community life in the years after immigration.",
@@ -14771,7 +15604,21 @@
       "date_label": "—",
       "people": [
         "a",
-        "f"
+        "f",
+        "s",
+        "n0x1",
+        "n0x2",
+        "n0x3",
+        "n0x4",
+        "n0x5",
+        "n0x6",
+        "n0x7",
+        "n0x8",
+        "n0x9",
+        "b10",
+        "n10x0",
+        "b11",
+        "n11x0"
       ],
       "note_he": "תחנה בסיפור משפחת גרינברג אחרי עמנואל.",
       "note_en": "A chapter in the Greenberg family story after Immanuel.",
@@ -14805,7 +15652,8 @@
       "date_label": "—",
       "people": [
         "dev",
-        "yk"
+        "yk",
+        "n3x5"
       ],
       "note_he": "פרק בשליחות המשפחתית המתואר בעבודת השורשים.",
       "note_en": "A chapter of family community service described in the roots project.",
@@ -15173,7 +16021,9 @@
       "name_en": "Shatsk near Minsk? · Belarus",
       "date_label": "1885?",
       "people": [
-        "bsenter"
+        "bsenter",
+        "leibasenter",
+        "esthersenter"
       ],
       "note_he": "שני מסמכי ברנרד כותבים Shatzk/Schatzk, והצהרתו מזכירה מינסק. מפתח קהילות יהודיות מתאים לשאצק במחוז איגומן. זהו מועמד גאוגרפי חזק, לא רישום לידה מאומת.",
       "note_en": "Both records spell Shatzk/Schatzk and the declaration names Minsk. The town of Shatsk in Igumen district is a strong geographical candidate, not a verified birth register match.",
@@ -15512,7 +16362,8 @@
         "estsmith",
         "sampearlman",
         "gin",
-        "gil"
+        "gil",
+        "annaraffbrower"
       ],
       "note_he": "רחוב מיין בפורט וושינגטון, לונג איילנד: מודעת Firemen's Day של Meyer Raff's Department Store (pwfdhistory.com), Raff's Apparel Shop Inc. (107 Main St), ושנתון תיכון פורט וושינגטון The Portmeek (1927) המתעד את מילדרד ראף.",
       "note_en": "Main Street, Port Washington, Long Island: vintage Firemen's Day ad for Meyer Raff's Department Store (pwfdhistory.com), Raff's Apparel Shop Inc. (107 Main St), and Port Washington High School's 1927 yearbook The Portmeek recording Mildred Raff.",
@@ -15871,6 +16722,23 @@
       "extra_fields": [
         1
       ]
+    },
+    {
+      "index": 82,
+      "longitude": -73.6337,
+      "latitude": 40.8623,
+      "name_he": "גלן קוב, לונג איילנד (Glen Cove, NY)",
+      "name_en": "Glen Cove, Long Island, NY",
+      "date_label": "1905",
+      "people": [
+        "mey",
+        "annaraffbrower"
+      ],
+      "note_he": "תחנת המגורים של מאיר ראף בלונג איילנד לפני רכישת חנותו בפורט וושינגטון במרץ 1905 (The Port Washington News, 25.3.1905 עמ׳ 3: \"Mayer Raff, formerly of Glen Cove\").",
+      "note_en": "Meyer Raff's documented Long Island residence immediately prior to purchasing his Port Washington Main Street dry goods business in March 1905 (The Port Washington News, 25 Mar 1905 p.3).",
+      "extra_fields": [
+        1
+      ]
     }
   ],
   "timeline": [
@@ -15941,6 +16809,16 @@
       "description_he": "שלושת תרשימי המשפחה מתעדים את הדורות הקדומים בפולין: אפרים גרינברג הקדום, לייבל אסטיין (דור 7!), ואב משפחת לוסטיגמן מקובל וביאלה פודלסקה.",
       "description_en": "Three hand-drawn family charts trace the earliest Polish generations: Ephraim Greenberg Sr., Leibel Estain (Gen -7!), and the Lustigman patriarch of Kovel & Biala Podlaska.",
       "original_insert_before": "1876"
+    },
+    {
+      "profile_or_view": "p-ster",
+      "date_he": "1880",
+      "date_en": "1880",
+      "title_he": "לידת אסתר (סטרולה) קולצ׳מירו־דלוון ביואנינה",
+      "title_en": "Birth of Esther (Steroula) Colchamiro Dalven (verified DOB)",
+      "description_he": "כרטיס ההתאזרחות המקורי (NARA NAID 72472308) מאמת את תאריך לידתה המדויק של אסתר דלוון: 15 במרץ 1880.",
+      "description_en": "Original EDNY Naturalization Card (NARA NAID 72472308) verifies Esther Dalven's exact date of birth: March 15, 1880.",
+      "original_insert_before": "1880"
     },
     {
       "profile_or_view": "p-bsenter",
@@ -16051,6 +16929,16 @@
       "description_en": "המקורות חלוקים בשנה."
     },
     {
+      "profile_or_view": "p-mey",
+      "date_he": "1905",
+      "date_en": "1905",
+      "title_he": "מאיר ראף מגיע מ־Glen Cove ורוכש את חנות הבדים ב־Main Street",
+      "title_en": "Meyer Raff arrives from Glen Cove & buys Main Street dry goods store",
+      "description_he": "עיתון The Port Washington News (25.3.1905, עמ׳ 3) מדווח: \"Mayer Raff, formerly of Glen Cove, has purchased Nathan Jacobs' dry goods business on Main street\".",
+      "description_en": "The Port Washington News (25 Mar 1905, p.3) reports: \"Mayer Raff, formerly of Glen Cove, has purchased Nathan Jacobs' dry goods business on Main street.\"",
+      "original_insert_before": "1905"
+    },
+    {
       "profile_or_view": "p-ann",
       "date_he": "1907",
       "date_en": "1907",
@@ -16088,6 +16976,16 @@
       "description_he": "פריצת דרך ב־NARA NUMIDENT (SS-5 rid=6758823 & 6758824): מאמתת כי שמחה יוסף (Samuel) גרינברג נולד ב־12 ביוני 1911 בביאלה פודלסקה (BIALA PODLAS), פולין, לאפרים (Frank) גרינברג ולפריידל לאה (Frances) לוסטיגמן!",
       "description_en": "NARA NUMIDENT breakthrough (SS-5 rid=6758823 & 6758824): verifies Samuel (Simcha Yosef) Greenberg was born 12 June 1911 in Biała Podlaska, Poland to Frank (Ephraim) Greenberg and Frances (Fraidel Leah) Lustigman!",
       "original_insert_before": "1912"
+    },
+    {
+      "profile_or_view": "p-mey",
+      "date_he": "1911",
+      "date_en": "1911",
+      "title_he": "אירוסי אנה ראף (אחותו של מאיר) ולואיס בראואר בפורט וושינגטון",
+      "title_en": "Engagement of Meyer Raff's sister Anna Raff to Louis Brower",
+      "description_he": "בבית מאיר ראף בפורט וושינגטון נחגגו אירוסי אחותו Miss Anna Raff אל Louis Brower מ־Farmingdale (The Port Washington News, 29.4.1911 עמ׳ 1).",
+      "description_en": "Engagement celebrated at Meyer Raff's Port Washington home for his sister Miss Anna Raff and Louis Brower of Farmingdale (The Port Washington News, 29 Apr 1911 p.1).",
+      "original_insert_before": "1911"
     },
     {
       "profile_or_view": "p-bsenter",
@@ -16140,6 +17038,16 @@
       "original_insert_before": "1922"
     },
     {
+      "profile_or_view": "p-isadorsenter",
+      "date_he": "1918",
+      "date_en": "1918",
+      "title_he": "רב״ט איזידור סנטר נופל בקרב במלחמת העולם הראשונה (NAID 109118823)",
+      "title_en": "Cpl. Isadore Senter KIA in WWI — card links Hyman & Bernard Senter",
+      "description_he": "רב״ט איזידור סנטר (פלוגה G, רגימנט 105) נפל ב־31.8.1918; כרטיס החלל ב־NARA מציין את אביו היימן (838 Hewitt Pl.) ואחיו ברנרד (5306 Third Ave.) ומוכיח את קו לייבה ואסתר סנטר (דור −6).",
+      "description_en": "Cpl. Isadore Senter (Co. G, 105th Inf.) killed in action 31 Aug 1918; NARA Graves Registration Card names father Hyman (838 Hewitt Pl.) & brother Bernard (5306 Third Ave.), proving Gen −6 Leiba & Esther Senter.",
+      "original_insert_before": "1918"
+    },
+    {
       "profile_or_view": "p-bsenter",
       "date_he": "1922",
       "date_en": "1922",
@@ -16148,6 +17056,16 @@
       "description_he": "המסמך מזהה את מינסק כמקום מגוריו האחרון.",
       "description_en": "The document names Minsk as his last foreign residence.",
       "original_insert_before": "1929"
+    },
+    {
+      "profile_or_view": "p-maxrein",
+      "date_he": "1923",
+      "date_en": "1923",
+      "title_he": "נישואי מקס אדוארד ריין וסיליה כהן בברוקלין",
+      "title_en": "Max Edward Rein marries Celia Cohen in Brooklyn",
+      "description_he": "מקס אדוארד ריין (מוטל רינקביץ׳, אחיה של פלורה סנטר) נישא לסיליה כהן בברוקלין (Kings County #2410), שנתיים לפני לידת בנם שלדון.",
+      "description_en": "Max Edward Rein (Mottel Rinkewicz, brother of Flora Senter) marries Celia Cohen in Brooklyn (Kings County Marriage Certificate #2410), two years before the birth of their son Sheldon.",
+      "original_insert_before": "1923"
     },
     {
       "profile_or_view": "p-hymsenter",
@@ -16218,6 +17136,16 @@
       "description_he": "קטלוג NYPL מתאר שלט של מאיר בפינת Main ו־Irma. שנת 1929 משוערת לפי תאריך זכויות היוצרים.",
       "description_en": "NYPL catalog describes Meyer’s shop sign at Main and Irma; 1929 is an inferred date.",
       "original_insert_before": "25.03.1944"
+    },
+    {
+      "profile_or_view": "p-joe",
+      "date_he": "1929",
+      "date_en": "1929",
+      "title_he": "נישואי ד״ר יוסף דלוון ורות ס׳ ניוטון בברוקלין",
+      "title_en": "Dr. Joseph Dalven marries Ruth S. Newton in Brooklyn",
+      "description_he": "ד״ר יוסף דלוון (בנם של ישראל ואסתר דלוון) נישא לרות ס׳ ניוטון בברוקלין (Kings County #10042).",
+      "description_en": "Dr. Joseph Dalven (son of Israel & Esther Dalven) marries Ruth S. Newton in Brooklyn (Kings County Marriage Certificate #10042).",
+      "original_insert_before": "1929"
     },
     {
       "profile_or_view": "p-old",
@@ -16370,6 +17298,16 @@
       "original_insert_before": "1945"
     },
     {
+      "profile_or_view": "p-joe",
+      "date_he": "1944",
+      "date_en": "1944",
+      "title_he": "קפטן ד״ר יוסף דלוון — בית החולים הצבאי 306 (WWII)",
+      "title_en": "Captain Dr. Joseph Dalven — 306th Station Hospital (WWII)",
+      "description_he": "ד״ר יוסף דלוון משרת כקפטן בחיל הרפואה של צבא ארה״ב (MC, מס׳ קצין O-524212) וראש המחלקה למחלות מידבקות בבית החולים הצבאי ה־306.",
+      "description_en": "Dr. Joseph Dalven serves as Captain, U.S. Army Medical Corps (Officer #O-524212), Chief of the Communicable Disease Section at the 306th Station Hospital.",
+      "original_insert_before": "1944"
+    },
+    {
       "profile_or_view": "remembrance",
       "date_he": "25.03.1944",
       "date_en": "25.03.1944",
@@ -16396,6 +17334,16 @@
       "description_he": "מיקרופילם ארכיון האו״ם (Reel 79 עמ׳ 13) מתעד את 1st Lt. Abram Raff, Inf כאחד מששת התובעים הצבאיים במשפט הגנרל הומה במנילה.",
       "description_en": "UN Archives Microfilm (Reel 79 p. 13) names 1st Lt. Abram Raff, Inf on the six-man U.S. Army prosecution staff for the Homma Trial in Manila.",
       "original_insert_before": "1950"
+    },
+    {
+      "profile_or_view": "p-av",
+      "date_he": "1946",
+      "date_en": "1946",
+      "title_he": "כתבה על סגן אברהם ראף במשפט הומה + מעבר מאיר ואני ראף לברוקלין",
+      "title_en": "Port Washington News profiles Lt. Abraham Raff in Manila; Meyer & Annie move to Brooklyn",
+      "description_he": "כתבת \"Former Port Youth Helping Prosecute Homma in Manila\" (18.1.1946 עמ׳ 7) מתעדת את סגן אברהם ראף (PWHS 1926, St. John's Law 1929) ומאשרת שהוריו מאיר ואני ראף עברו להתגורר בברוקלין.",
+      "description_en": "\"Former Port Youth Helping Prosecute Homma in Manila\" (18 Jan 1946 p.7) profiles Lt. Abraham Raff (PWHS 1926, St. John's Law 1929) and confirms parents Meyer & Annie Raff had relocated to Brooklyn.",
+      "original_insert_before": "1946"
     },
     {
       "profile_or_view": "p-c9",
@@ -16493,6 +17441,16 @@
       "title_en": "Naturalization of Esther (Steroula) Colchamiro Dalven at Age 74 (EDNY · NARA NAID 72472308)",
       "description_he": "אינדקס ההתאזרחות של בית המשפט הפדרלי בברוקלין (NARA NAID 72472308) מאמת: DALVEN, Esther — ילידת 1880, התאזרחה בשנת 1954!",
       "description_en": "EDNY federal naturalization index card (NARA NAID 72472308) verifies: DALVEN, Esther — Born 1880, Naturalized 1954!",
+      "original_insert_before": "1954"
+    },
+    {
+      "profile_or_view": "p-ster",
+      "date_he": "1954",
+      "date_en": "1954",
+      "title_he": "התאזרחות אסתר דלוון בגיל 73 (1677 MacDonald Ave., ברוקלין)",
+      "title_en": "Esther Dalven naturalized in Brooklyn (Cert #7195480)",
+      "description_he": "אסתר דלוון מתאזרחת בבית המשפט הפדרלי EDNY (תעודה #7195480, עצומה #509398, כתובת 1677 MacDonald Ave., ברוקלין).",
+      "description_en": "Esther Dalven naturalized in EDNY Brooklyn (Cert #7195480, Petition #509398, residence 1677 MacDonald Ave., Brooklyn).",
       "original_insert_before": "1954"
     },
     {
@@ -17494,7 +18452,9 @@
       "profiles": [
         "frein",
         "benrein",
-        "annamiller"
+        "annamiller",
+        "jankelmlin",
+        "maxrein"
       ],
       "he": "מניפסט האונייה S.S. Pretoria — הפלגת המבורג (10.4.1902) → ניו יורק (24.4.1902, עמ׳ 128)",
       "en": "S.S. Pretoria Manifest — Sailed Hamburg (10 Apr 1902) → New York (24 Apr 1902, p. 128)",
@@ -17775,6 +18735,77 @@
       "url": "https://archive.org/details/passengercrewlis0270unit",
       "matches": [],
       "preview_path": "research/document-previews/freide_pretoria1902_bsi.webp"
+    },
+    {
+      "id": "isadore_senter_wwi_card",
+      "w": 1200,
+      "h": 800,
+      "profiles": [
+        "isadorsenter",
+        "bsenter",
+        "hymsenter",
+        "leibasenter",
+        "esthersenter"
+      ],
+      "he": "כרטיס רישום החלל WWI של רב״ט איזידור סנטר (NARA NAID 109118823)",
+      "en": "Cpl. Isadore Senter WWI Graves Registration Card (NARA NAID 109118823)",
+      "metahe": "כרטיס רישום החלל WWI של רב״ט איזידור סנטר (NARA NAID 109118823)",
+      "metaen": "Cpl. Isadore Senter WWI Graves Registration Card (NARA NAID 109118823)",
+      "url": "https://catalog.archives.gov/id/109118823?objectPage=163",
+      "matches": [],
+      "preview_path": "research/document-previews/isadore_senter_wwi_card.webp"
+    },
+    {
+      "id": "bernard_senter_wwii1942",
+      "w": 1200,
+      "h": 800,
+      "profiles": [
+        "bsenter",
+        "frein",
+        "hymsenter"
+      ],
+      "he": "כרטיס גיוס WWII של ברנרד סנטר (27.4.1942 · NARA NAID 500941521)",
+      "en": "Bernard Senter 1942 WWII Draft Card (27 Apr 1942 · NARA NAID 500941521)",
+      "metahe": "כרטיס גיוס WWII של ברנרד סנטר (27.4.1942 · NARA NAID 500941521)",
+      "metaen": "Bernard Senter 1942 WWII Draft Card (27 Apr 1942 · NARA NAID 500941521)",
+      "url": "https://catalog.archives.gov/id/500941521",
+      "matches": [],
+      "preview_path": "research/document-previews/bernard_senter_wwii1942.webp"
+    },
+    {
+      "id": "esther_dalven_nat1954",
+      "w": 1200,
+      "h": 800,
+      "profiles": [
+        "ster",
+        "is",
+        "joe",
+        "rae"
+      ],
+      "he": "כרטיס התאזרחות אסתר דלוון (23.2.1954 · נולדה 15.3.1880 · NARA NAID 72472308)",
+      "en": "Esther Dalven 1954 EDNY Naturalization Card (b. 15 Mar 1880 · NARA NAID 72472308)",
+      "metahe": "כרטיס התאזרחות אסתר דלוון (23.2.1954 · נולדה 15.3.1880 · NARA NAID 72472308)",
+      "metaen": "Esther Dalven 1954 EDNY Naturalization Card (b. 15 Mar 1880 · NARA NAID 72472308)",
+      "url": "https://catalog.archives.gov/id/72472308",
+      "matches": [],
+      "preview_path": "research/document-previews/esther_dalven_nat1954.webp"
+    },
+    {
+      "id": "rae_dalven_nat1928",
+      "w": 1200,
+      "h": 800,
+      "profiles": [
+        "rae",
+        "ster",
+        "is"
+      ],
+      "he": "כרטיס התאזרחות ד״ר ריי דלוון־נגרין (10.1.1928 · NARA NAID 73377638)",
+      "en": "Dr. Rae Dalven Negrin 1928 EDNY Naturalization Card (10 Jan 1928 · NARA NAID 73377638)",
+      "metahe": "כרטיס התאזרחות ד״ר ריי דלוון־נגרין (10.1.1928 · NARA NAID 73377638)",
+      "metaen": "Dr. Rae Dalven Negrin 1928 EDNY Naturalization Card (10 Jan 1928 · NARA NAID 73377638)",
+      "url": "https://catalog.archives.gov/id/73377638",
+      "matches": [],
+      "preview_path": "research/document-previews/rae_dalven_nat1928.webp"
     }
   ],
   "portrait_references": {

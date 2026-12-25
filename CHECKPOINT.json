@@ -2,7 +2,7 @@
   "project_id": "appgprj_6b2bea2b2d648191824524ceb9bf4801",
   "live_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site",
   "audience": "public (unchanged; existing owner authorization)",
-  "version": 43,
+  "version": 44,
   "version_id": "appgprj_6b2bea2b2d648191824524ceb9bf4801~appgver_c0e49957d3f88191b98fa0fffe5ad3bc",
   "commit_sha": "423cf45f2091ca429a1ee93b21ca34b13fd2d6ba",
   "deployment_id": "appgdep_6b2cfca712208191a8102ed8fb2123b6",
@@ -79,15 +79,19 @@
     "v43_build": "passed (222 profiles, 54 portraits, 146 parent links, 165 journal entries [+5], 62 ties [+4], 82 map stops [+4; 71 core stops, 155+ mapped family members], 84 timeline events [+4], 54 document previews, 168 lazy media assets + full partner/sibling/map sync + Supabase Cloud Sync)",
     "v43_worker_validation": "passed",
     "v43_inline_js_syntax": "passed (all 5 embedded <script> blocks in worker & static)",
-    "v43_live_qa": "passed 4/4 (0 console errors, 0 broken images; #p-ster NAID 72472308 + 10 Colchamiro siblings, #p-rae NAID 73377638, #p-c3 #12463 + w3 Julia, #p-bsenter NAID 109118823/500941521 verified; #atlas 71/71 core stops incl. Ellis Island 1902, Buenos Aires, Michigan & Brazil with 24 relative cards each on Ioannina & Lod and 0 Koenig; #time 79 visible events incl. all 4 new v43 events with 0 Koenig; mobile 360x800 bottom nav & 0 overflow)"
+    "v43_live_qa": "passed 4/4 (0 console errors, 0 broken images; #p-ster NAID 72472308 + 10 Colchamiro siblings, #p-rae NAID 73377638, #p-c3 #12463 + w3 Julia, #p-bsenter NAID 109118823/500941521 verified; #atlas 71/71 core stops incl. Ellis Island 1902, Buenos Aires, Michigan & Brazil with 24 relative cards each on Ioannina & Lod and 0 Koenig; #time 79 visible events incl. all 4 new v43 events with 0 Koenig; mobile 360x800 bottom nav & 0 overflow)",
+    "v44_build": "passed (225 profiles [+3 verified: leibasenter, esthersenter, annaraffbrower], 54 portraits rendered everywhere, 149 parent links [+3 ironclad: hymsenter->leibasenter/esthersenter, isadorsenter->hymsenter, annaraffbrower->smr/hne], 174 journal entries [+9], 68 ties [+6], 83 map stops [+1 Glen Cove NY; 0 unmapped non-Koenig profiles], 93 timeline events [+9; 88 non-Koenig displayed], 58 document previews [+4 crisp 1200px NARA WebP scans], 172 lazy media assets + live Supabase Cloud Sync)",
+    "v44_worker_validation": "passed",
+    "v44_inline_js_syntax": "passed (all 5 embedded <script> blocks in worker & static)",
+    "v44_live_qa": "passed Desktop 1280x900 & Mobile 360x800 (0 console errors, 0 page errors, 0 mobile overflow across all 5 views; calm #home Hero + 4-card Live Infographic above the fold with zero stale counts; clean 5-item header nav + plain-language view subtitles + simplified #kin toolbar with 'עוד ▾'; all 54/54 portraits loaded on #people + archivedPortraits .mast + #atlas + #time + #kin; #p-bsenter WCAG AAA contrast 14.9:1)"
   },
   "counts": {
-    "people": 222,
-    "journal_records": 165,
-    "timeline_events": 84,
-    "map_stops": 82,
-    "document_previews": 54,
-    "possible_ties": 62,
+    "people": 225,
+    "journal_records": 174,
+    "timeline_events": 93,
+    "map_stops": 83,
+    "document_previews": 58,
+    "possible_ties": 68,
     "album_images": 30
   },
   "priority": [
@@ -175,8 +179,8 @@
   "base_version": 30,
   "base_commit_sha": "423cf45f2091ca429a1ee93b21ca34b13fd2d6ba",
   "deployment_status": "succeeded",
-  "updated_at_utc": "2026-12-25T01:15:00Z",
-  "imported_handoff_revision": 43,
+  "updated_at_utc": "2026-12-25T02:41:00Z",
+  "imported_handoff_revision": 44,
   "supabase": {
     "project_id": "obrcddgzttvzcjcyvadc",
     "name": "dalven-raff-family",

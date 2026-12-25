@@ -1383,7 +1383,8 @@
     "profiles": [
       "bsenter",
       "hymsenter",
-      "jensculler"
+      "jensculler",
+      "isadorsenter"
     ],
     "he": "מועמד חזק לאח של ברנרד סנטר: בעלון הממשלתי הרשמי של WWI (Official U.S. Bulletin מס׳ 431, 7.10.1918) נרשם הטוראי Isador (Isidore) Senter מברוקלין שנפל בקרב, כאשר קרוב המשפחה הרשום שלו הוא Bernard Senter, 5306 Third Avenue, Brooklyn, N.Y. טרם ממוזג כבן של חיים וג׳ני סנטר עד לאיתור כרטיס גיוס/תיק שירות עם שמות ההורים.",
     "en": "Strong candidate brother of Bernard Senter: Official U.S. Bulletin (No. 431, 7 Oct 1918) records Pvt. Isador (Isidore) Senter of Brooklyn, Killed in Action in WWI, listing next-of-kin Bernard Senter, 5306 Third Avenue, Brooklyn, N.Y. Kept unmerged pending WWI draft/service abstract naming parents Hyman & Jennie Senter.",
@@ -1805,7 +1806,8 @@
       "metopel",
       "mollietopel",
       "harrytopel",
-      "zalmanlust"
+      "zalmanlust",
+      "goldielust"
     ],
     "he": "כרטיס גיוס מלה״ע ה־2 (1942, NARA NAID 501007093, ny-2380582-5728.tif) מתעד את David Topel, יליד 13.8.1890 ב־'Kovalk, Russia' (= קובל, ווהלין!), תושב ברוקלין (460 Stagg Walk / 1684 W. 8th St.). מוכיח כי משפחת טופל חיה בקובל כבר ב־1890 — לצד זלמן וגולדי לוסטיגמן! בנוסף אותר בבולטימור 1950 ED 4-759 עמ׳ 24 משק הבית של Harry & Eve Jopel [Topel] ו־Herman & Goldie Jopel.",
     "en": "1942 WWII Draft Card (NARA NAID 501007093, ny-2380582-5728.tif) records David Topel, b. 13 Aug 1890 in 'Kovalk [Kovel], Russia', living in Brooklyn (460 Stagg Walk / 1684 W. 8th St.) — proving the Topel surname existed in Kovel in 1890 alongside the Lustigman branch! Also logged: 1950 Baltimore ED 4-759 p.24 'Jopel [Topel]' Harry & Eve, Herman & Goldie.",
@@ -2308,6 +2310,271 @@
       [
         "NYC Open Data פטירות 1944 #11991 & #2166",
         "NYC Open Data Deaths 1944 #11991 & #2166"
+      ]
+    ],
+    "previews": []
+  },
+  {
+    "id": "v44-tie-harris-rothstein-1947-kings-19615",
+    "branch": "senter-rein",
+    "profiles": [
+      "jankelmlin",
+      "annamiller",
+      "frein",
+      "maxrein"
+    ],
+    "he": "מועמד מוביל ל־Hirsch Rothstein (חתנו של יענקל מלינארסקי במניפסט 1902): Harris Rothstein נפטר בברוקלין ב־6.10.1947 (Kings #19615, גיל 79, יליד ~1868) — התאמת שם (הירש→האריס), שנת לידה ומחוז ברוקלין. הצלבת כל 374 נישואי Rothstein ב־NYC (1880–1915) עם Miller/Mlinarski/Rein החזירה 0 זוגות רלוונטיים, מה שמעיד שהירש נישא לבתו של יענקל בפולין/רוסיה לפני ההגירה. דרוש עיון בסריקת #19615 ב־a860 לשם אשתו.",
+    "en": "Top candidate for 1902 S.S. Pretoria son-in-law Hirsch Rothstein: Harris Rothstein died in Brooklyn on 6 Oct 1947 (Kings #19615, age 79, est. b. ~1868) — matching Yiddish-to-English name (Hirsch→Harris), generation, and Kings County residence. Cross-joining all 374 NYC Rothstein marriages (1880–1915) against Miller/Mlinarski/Rein returned 0 relevant couples (only 1915 #7229 Max Miller + Fannie Rothstein), indicating Hirsch married Jankel's daughter in Poland/Russia prior to 1902. Inspect Kings #19615 scan on a860 for his wife's name.",
+    "confidence": "מועמד לא ממוזג (GPS) · ממתין לבדיקת סריקה",
+    "left": [
+      "יענקל מלינארסקי · חתנו Hirsch Rothstein (1902)",
+      "Jankel Mlinarski · Son-in-Law Hirsch Rothstein (1902)",
+      "jankelmlin"
+    ],
+    "right": [
+      [
+        "Harris Rothstein (נפ׳ 6.10.1947 ברוקלין #19615, בן 79)",
+        "Harris Rothstein (d. 6 Oct 1947 Kings #19615, age 79)",
+        null
+      ]
+    ],
+    "relationship": [
+      "מועמד מוביל לחתנו של יענקל מלינארסקי ממניפסט 1902",
+      "Top candidate for 1902 S.S. Pretoria son-in-law"
+    ],
+    "sources": [
+      "https://data.cityofnewyork.us/resource/797j-9xvg.json?county=kings&year=1947&number=19615"
+    ],
+    "sourceNames": [
+      [
+        "NYC Open Data — פטירות (797j-9xvg)",
+        "NYC Open Data — Deaths (797j-9xvg)"
+      ]
+    ],
+    "previews": []
+  },
+  {
+    "id": "v44-tie-anna-rein-1918-kings-9388",
+    "branch": "senter-rein",
+    "profiles": [
+      "annamiller",
+      "jankelmlin",
+      "benrein",
+      "frein",
+      "maxrein"
+    ],
+    "he": "לאחר הוצאת תעודת Anna Rein מ־1923 (#2179) ב־v43, המועמדת הראשית שנותרה ב־NYC Open Data עבור חנה/אנה מילר רינקביץ׳־ריין (ילידת ~1862) היא Anna Rein שנפטרה בברוקלין ב־15.4.1918 (Kings #9388, גיל 59, ילידת ~1859). לצידה נרשמה גם Annie Rhein (1920 Kings #20955, גיל 68) ו־Jacob Miller (18.3.1921 Queens #1151, גיל 80 — יליד ~1841, היחיד מבין 65 פטירות Jacob Miller בשנים 1902–1935 המתאים לשנת הלידה ~1843 של יענקל מלינארסקי). נשמר כקצה מחקר בלבד עד לבדיקת סריקות a860.",
+    "en": "Following v43 GPS exclusion of 1923 Kings #2179, the primary remaining NYC Open Data death candidate for Anna/Chana Miller Rinkewicz Rein (b. ~1862) is Anna Rein, d. 15 Apr 1918 Kings #9388 (age 59, est. b. ~1859). For Gen -6 Jankel Mlinarski/Miller (b. ~1843), only 1 of 65 NYC Jacob Miller deaths (1902–1935) falls in 1841–1845: Jacob Miller, d. 18 Mar 1921 Queens #1151 (age 80). Strictly unmerged until a860 certificate images are inspected for parents/spouse/address.",
+    "confidence": "מועמד לא ממוזג (GPS) · ממתין לבדיקת סריקה",
+    "left": [
+      "אנה מילר רינקביץ׳ ויענקל מלינארסקי",
+      "Anna Miller Rinkewicz & Jankel Mlinarski",
+      "annamiller"
+    ],
+    "right": [
+      [
+        "Anna Rein (1918 Kings #9388, 59) · Jacob Miller (1921 Queens #1151, 80)",
+        "Anna Rein (1918 Kings #9388, 59) · Jacob Miller (1921 Queens #1151, 80)",
+        null
+      ]
+    ],
+    "relationship": [
+      "מועמדי פטירה מובילים ב־NYC לבדיקה בסריקות a860",
+      "Top remaining NYC death candidates for a860 scan check"
+    ],
+    "sources": [
+      "https://data.cityofnewyork.us/resource/797j-9xvg.json?county=kings&year=1918&number=9388",
+      "https://data.cityofnewyork.us/resource/797j-9xvg.json?county=queens&year=1921&number=1151"
+    ],
+    "sourceNames": [
+      [
+        "NYC Open Data — פטירות (797j-9xvg)",
+        "NYC Open Data — Deaths (797j-9xvg)"
+      ],
+      [
+        "NYC Open Data — פטירות (797j-9xvg)",
+        "NYC Open Data — Deaths (797j-9xvg)"
+      ]
+    ],
+    "previews": []
+  },
+  {
+    "id": "v44-tie-ephraim-greenberg-1946-kings-5006",
+    "branch": "greenberg",
+    "profiles": [
+      "ef",
+      "fraidellust",
+      "sim",
+      "myg1"
+    ],
+    "he": "ב־NYC Open Data (797j-9xvg, 1920–1949) אותרה תעודת פטירה יחידה בשם Ephraim Greenberg: נפטר בברוקלין ב־26.2.1946 (Kings #5006, גיל 63, יליד ~1883). בשל קיומו של אפרים גרינברג אחר יליד 1882 שהוצא ב־v40 (NAID 72122436), יש לשמור רשומה זו בקצה מחקר בלבד עד לבדיקת שמות ההורים (משה יצחק וחיה רחל) ובת־הזוג (פריידל לאה/פרנסס) בסריקת #5006. בנוסף נרשמו כלל רישומי Lustigman המשניים ב־NYC (Fanny Lustigman 1939 #25731, Sara 1906 #56218, Lizzie 1909 #21026, Shirley 1927 #4007, Lena 1930 #6163).",
+    "en": "NYC Open Data (797j-9xvg, 1920–1949) returned a single Ephraim Greenberg death: 26 Feb 1946, Kings #5006 (age 63, est. b. ~1883). Because v40 already excluded a namesake Ephraim Greenberg (b. 1882, NAID 72122436), this certificate is kept strictly unmerged until Kings #5006 is inspected for parents (Moshe Yitzchak & Chaya Rochel) and spouse (Fraidel Leah/Frances). Also cataloged all remaining collateral NYC Lustigman records (Fanny d. 18 Dec 1939 Manhattan #25731 age 53; Sara b. 14 Nov 1906 Manhattan #56218; marriages Lizzie 1909 #21026, Shirley 1927 #4007, Lena 1930 #6163).",
+    "confidence": "מועמד לא ממוזג (GPS) · ממתין לבדיקת סריקה",
+    "left": [
+      "אפרים גרינברג וענף לוסטיגמן בניו יורק",
+      "Ephraim Greenberg & NYC Lustigman Cluster",
+      "ef"
+    ],
+    "right": [
+      [
+        "Ephraim Greenberg (26.2.1946 ברוקלין #5006, בן 63) + 10 רישומי Lustigman",
+        "Ephraim Greenberg (26 Feb 1946 Kings #5006, age 63) + 10 Lustigman records",
+        null
+      ]
+    ],
+    "relationship": [
+      "מועמד פטירה לבדיקת שמות הורים/אישה + רישומי לוסטיגמן משניים",
+      "Death candidate for parent/spouse check + collateral Lustigman leads"
+    ],
+    "sources": [
+      "https://data.cityofnewyork.us/resource/797j-9xvg.json?county=kings&year=1946&number=5006",
+      "https://data.cityofnewyork.us/resource/797j-9xvg.json?county=manhattan&year=1939&number=25731",
+      "https://data.cityofnewyork.us/resource/5gq7-rgmv.json?county=MANHATTAN&year=1906&number=56218"
+    ],
+    "sourceNames": [
+      [
+        "NYC Open Data — פטירות (797j-9xvg)",
+        "NYC Open Data — Deaths (797j-9xvg)"
+      ],
+      [
+        "NYC Open Data — פטירות (797j-9xvg)",
+        "NYC Open Data — Deaths (797j-9xvg)"
+      ],
+      [
+        "NYC Open Data — לידות (5gq7-rgmv)",
+        "NYC Open Data — Births (5gq7-rgmv)"
+      ]
+    ],
+    "previews": []
+  },
+  {
+    "id": "v44-tie-colchamiro-nyc-marriages-1928-1937",
+    "branch": "dalven-colchamiro",
+    "profiles": [
+      "c3",
+      "w3",
+      "ster",
+      "joe"
+    ],
+    "he": "הצלבת NYC Open Data (j62e-7maa) חשפה 5 נישואי קולצ׳מירו משניים בענף יואנינה־ברוקלין־ברונקס: Esther Colchamiro + David Politis (9.12.1928 מנהטן #31304), Bertha Colchamiro + Harry D. Purowitz (27.3.1932 ברונקס #2168), Leon Colchamiro + Rose Harris (14.10.1934 ברוקלין #17676), Ray Colchamiro + Adolph L. Greenberg (24.3.1935 ברוקלין #4522), ו־Morris L. Colchamiro (11.12.1937 ברוקלין #21674).",
+    "en": "NYC Open Data (j62e-7maa) cross-join documented 5 additional Colchamiro collateral marriages in Manhattan/Bronx/Brooklyn: Esther Colchamiro + David Politis (9 Dec 1928 Manhattan #31304), Bertha Colchamiro + Harry D. Purowitz (27 Mar 1932 Bronx #2168), Leon Colchamiro + Rose Harris (14 Oct 1934 Kings #17676), Ray Colchamiro + Adolph L. Greenberg (24 Mar 1935 Kings #4522), and Morris L. Colchamiro (11 Dec 1937 Kings #21674).",
+    "confidence": "קרובי משנה מאומתים (NYC Open Data · לא מוזג לעץ הראשי)",
+    "left": [
+      "ענף קולצ׳מירו (יואנינה · ברוקלין והברונקס)",
+      "Colchamiro Branch (Ioannina · Brooklyn & Bronx)",
+      "c3"
+    ],
+    "right": [
+      [
+        "5 נישואי קולצ׳מירו מאומתים ב־NYC (1928–1937)",
+        "5 Verified NYC Colchamiro Marriages (1928–1937)",
+        null
+      ]
+    ],
+    "relationship": [
+      "קשרי נישואים משניים מאומתים בקהילת יואנינה בניו יורק",
+      "Verified collateral Ioannina community marriages in NYC"
+    ],
+    "sources": [
+      "https://data.cityofnewyork.us/resource/j62e-7maa.json?county=MANHATTAN&year=1928&number=31304",
+      "https://data.cityofnewyork.us/resource/j62e-7maa.json?county=BRONX&year=1932&number=2168",
+      "https://data.cityofnewyork.us/resource/j62e-7maa.json?county=KINGS&year=1934&number=17676",
+      "https://data.cityofnewyork.us/resource/j62e-7maa.json?county=KINGS&year=1935&number=4522"
+    ],
+    "sourceNames": [
+      [
+        "NYC Open Data — נישואים (j62e-7maa)",
+        "NYC Open Data — Marriages (j62e-7maa)"
+      ],
+      [
+        "NYC Open Data — נישואים (j62e-7maa)",
+        "NYC Open Data — Marriages (j62e-7maa)"
+      ],
+      [
+        "NYC Open Data — נישואים (j62e-7maa)",
+        "NYC Open Data — Marriages (j62e-7maa)"
+      ],
+      [
+        "NYC Open Data — נישואים (j62e-7maa)",
+        "NYC Open Data — Marriages (j62e-7maa)"
+      ]
+    ],
+    "previews": []
+  },
+  {
+    "id": "v44-tie-anna-raff-louis-brower-1911",
+    "branch": "raff",
+    "profiles": [
+      "mey",
+      "smr",
+      "hne"
+    ],
+    "he": "אחות חדשה מאומתת למאיר ראף (Port Washington News, 29.4.1911 עמ׳ 1 ו־13.7.1961 עמ׳ 6): Miss Anna Raff מפורט וושינגטון התארסה בבית אחיה מאיר ראף אל Louis Brower מ־Farmingdale (חתונה ב־Farmingdale Opera House). נשמר כקצה מאומת עד יצירת פרופיל נפרד ואימות רישומי פומפנאי/ניו יורק.",
+    "en": "Newly verified sister of Meyer Raff (Port Washington News, 29 Apr 1911 p.1 & 13 Jul 1961 p.6): Miss Anna Raff of Port Washington was engaged at her brother Meyer Raff's home to Louis Brower of Farmingdale (wedding at Farmingdale Opera House). Logged in research ties pending full profile creation and Pumpėnai/NY vital corroboration.",
+    "confidence": "אחות מאומתת בעיתון Port Washington News (1911 & 1961)",
+    "left": [
+      "מאיר ראף ואחותו אנה ראף (בראואר)",
+      "Meyer Raff & Sister Anna Raff (Brower)",
+      "annaraffbrower"
+    ],
+    "right": [
+      [
+        "Louis Brower מ־Farmingdale (אירוסים 29.4.1911 · Port Washington News)",
+        "Louis Brower of Farmingdale (Engaged 29 Apr 1911 · Port Washington News)",
+        null
+      ]
+    ],
+    "relationship": [
+      "אחות מאומתת למאיר ראף (בת שמראל וגנה רפאלוביץ׳)",
+      "Verified sister of Meyer Raff (d/o Shmerel & Gena Rafalovich)"
+    ],
+    "sources": [
+      "https://portwashington.advantage-preservation.com/viewer/?i=f&d=01011903-12311996&e=anna%20raff&m=between&ord=e1&fn=port_washington_news_usa_new_york_port_washington_19110429_english_1&df=1&dt=1&cid=2875"
+    ],
+    "sourceNames": [
+      [
+        "ארכיון Port Washington News (PWPL)",
+        "Port Washington News Archive (PWPL)"
+      ]
+    ],
+    "previews": []
+  },
+  {
+    "id": "v44-tie-pearlman-woodmere-helen-smith-1917-1929",
+    "branch": "raff-smith",
+    "profiles": [
+      "ann",
+      "estsmith",
+      "sampearlman",
+      "lousmith",
+      "mey"
+    ],
+    "he": "The Port Washington News מאמת את קשרי אחיה ואחיותיה של אנני סמית־ראף: גברת פרלמן ותינוקה התארחו אצל משפחת ראף בחג המולד 1917 (28.12.1917 עמ׳ 1), שמואל מ׳ פרלמן פעל כחייט ב־1016 Broadway, Woodmere בשנים 1925–1947 (מדריך 1.12.1929 עמ׳ 217), וב־6.2.1925 (עמ׳ 8) נסעו יחד Mr. & Mrs. Meyer Raff, Mr. & Mrs. Louis Smith ו־Miss Helen Smith לחתונה בברוקלין.",
+    "en": "The Port Washington News corroborates Annie Smith Raff's sibling network: \"Mrs. Pearlman and baby visited the Raffs over Christmas\" (28 Dec 1917 p.1), S. M. Pearlman worked as a tailor at 1016 Broadway, Woodmere (1925–1947; 1 Dec 1929 Directory p.217), and Mr. & Mrs. Meyer Raff, Mr. & Mrs. Louis Smith, and Miss Helen Smith attended a Brooklyn wedding together (6 Feb 1925 p.8).",
+    "confidence": "עיתונות מקומית מאומתת (Port Washington News 1917–1929)",
+    "left": [
+      "אנני סמית־ראף, אסתר ושמואל פרלמן, לואיס והלן סמית",
+      "Annie Smith Raff, Esther & Samuel Pearlman, Louis & Helen Smith",
+      "estsmith"
+    ],
+    "right": [
+      [
+        "Port Washington News (1917–1929) + Woodmere Tailor 1016 Broadway",
+        "Port Washington News (1917–1929) + Woodmere Tailor 1016 Broadway",
+        null
+      ]
+    ],
+    "relationship": [
+      "אימות עיתונאי ישיר של משפחות סמית ופרלמן בלונג איילנד",
+      "Contemporary press corroboration of Smith & Pearlman siblings"
+    ],
+    "sources": [
+      "https://portwashington.advantage-preservation.com/viewer/?k=pearlman%20raff&i=f&d=01011903-12311996&m=between&ord=k1&fn=port_washington_news_usa_new_york_port_washington_19171228_english_1&df=1&dt=10&cid=2875"
+    ],
+    "sourceNames": [
+      [
+        "ארכיון Port Washington News (PWPL)",
+        "Port Washington News Archive (PWPL)"
       ]
     ],
     "previews": []

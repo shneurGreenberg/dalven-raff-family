@@ -290,7 +290,8 @@
   {
     "profiles": [
       "c2",
-      "w2"
+      "w2",
+      "ster"
     ],
     "type": "סתירה",
     "title": "מי הפליג ביוני 1920?",
@@ -1039,7 +1040,8 @@
     "profiles": [
       "c3",
       "c0",
-      "jes"
+      "jes",
+      "w3"
     ],
     "stop": 35,
     "type": "מסמך",
@@ -2172,7 +2174,9 @@
       "et",
       "mi",
       "harolds",
-      "alvins"
+      "alvins",
+      "annamiller",
+      "maxrein"
     ],
     "stop": 45,
     "type": "מסמך",
@@ -2235,7 +2239,10 @@
     "profiles": [
       "frein",
       "mi",
-      "et"
+      "et",
+      "annamiller",
+      "maxrein",
+      "jankelmlin"
     ],
     "stop": 46,
     "type": "מסמך",
@@ -3695,7 +3702,8 @@
       "ster",
       "joe",
       "c3",
-      "c9"
+      "c9",
+      "w3"
     ],
     "stop": 46,
     "type": "מסמך",
@@ -3934,7 +3942,8 @@
       "bsenter",
       "hymsenter",
       "jensculler",
-      "et"
+      "et",
+      "isadorsenter"
     ],
     "stop": 58,
     "type": "מקור ראשוני",
@@ -4196,7 +4205,8 @@
       "annamiller",
       "maxrein",
       "celiarein",
-      "sheldonrein"
+      "sheldonrein",
+      "jankelmlin"
     ],
     "stop": 61,
     "type": "מקור ראשוני",
@@ -4637,7 +4647,8 @@
       "zalmanlust",
       "sarablum",
       "mosheblum",
-      "metopel"
+      "metopel",
+      "goldielust"
     ],
     "stop": 68,
     "type": "הצלבה גאוגרפית־ארכיונית",
@@ -4838,7 +4849,9 @@
       "harrytopel",
       "chayatopel",
       "mildeidel",
-      "dorisg"
+      "dorisg",
+      "marteidel",
+      "sim"
     ],
     "stop": 68,
     "type": "החרגות GPS וחיפושים שליליים",
@@ -4991,7 +5004,9 @@
       "chanafogel",
       "sarablum",
       "mosheblum",
-      "yitzlust"
+      "yitzlust",
+      "zalmanlust",
+      "goldielust"
     ],
     "stop": 75,
     "type": "ארכיון השואה (יד ושם)",
@@ -5321,7 +5336,8 @@
       "ef",
       "sarablum",
       "mosheblum",
-      "frein"
+      "frein",
+      "fraidellust"
     ],
     "stop": 75,
     "type": "ארכיון המדינה הפולני (Szukaj w Archiwach)",
@@ -5388,7 +5404,8 @@
       "mildeidel",
       "dorisg",
       "ef",
-      "harrytopel"
+      "harrytopel",
+      "sim"
     ],
     "stop": 70,
     "type": "NARA NUMIDENT + החרגות GPS",
@@ -5758,6 +5775,396 @@
     "confidence31": [
       "מיפוי ארכיוני מדויק + היקפי חיפוש מאומתים (GPS)",
       "Verified archive inventory & negative search scopes (GPS)"
+    ]
+  },
+  {
+    "num": 53,
+    "profiles": [
+      "maxrein",
+      "celiarein",
+      "sheldonrein",
+      "charlotterein",
+      "annamiller",
+      "benrein",
+      "frein"
+    ],
+    "stop": 8,
+    "type": "NYC Open Data · תעודת נישואים",
+    "title": "אימות נישואי מקס אדוארד ריין (Max Ed Rein) וסיליה כהן (Celia Cohen) בברוקלין — 22.2.1923 (#2410)",
+    "englishTitle": "Verified Brooklyn Marriage of Max Edward Rein & Celia Cohen — Feb 22, 1923 (Kings #2410)",
+    "he": "הצלבה מלאה במאגר NYC Open Data (j62e-7maa) איתרה את תעודת הנישואים המקורית של אחיה של פלורה סנטר: Max Ed Rein ו־Celia Cohen נישאו בברוקלין (Kings County) ב־22 בפברואר 1923 (תעודה #2410) — שנתיים לפני לידת בנם שלדון ריין (1925). התגלית חושפת לראשונה את שם נעוריה של סיליה ריין (Celia Cohen) ומאמתת את תאריך ומקום החתונה.",
+    "en": "NYC Open Data marriage index (j62e-7maa) cross-join identified the exact Brooklyn marriage certificate of Flora Senter's brother Max Edward Rein: Max Ed Rein married Celia Cohen on February 22, 1923 in Kings County (Certificate #2410) — two years prior to son Sheldon Rein's 1925 birth. Establishes Celia Rein's maiden surname (Cohen) and exact wedding date.",
+    "sources": [
+      "https://data.cityofnewyork.us/resource/j62e-7maa.json?county=KINGS&year=1923&number=2410"
+    ],
+    "sourceNames": [
+      [
+        "NYC Open Data — נישואים (j62e-7maa)",
+        "NYC Open Data — Marriages (j62e-7maa)"
+      ]
+    ],
+    "previews": [],
+    "record": [],
+    "confidence31": [
+      "מקורות ראשוניים מאומתים (v44 · GPS)",
+      "Verified primary sources (v44 · GPS)"
+    ]
+  },
+  {
+    "num": 53,
+    "profiles": [
+      "joe",
+      "ruthnewton",
+      "ster",
+      "is",
+      "c3",
+      "w3"
+    ],
+    "stop": 2,
+    "type": "NYC Open Data · הצלבת נישואי דלוון וקולצ׳מירו + WWII",
+    "title": "אימות נישואי ילדי ישראל ואסתר דלוון (1928–1937) + שירותו של קפטן ד״ר יוסף דלוון בבית החולים הצבאי 306 (1944)",
+    "englishTitle": "Verified NYC Marriages of Israel & Esther Dalven's Children (1928–1937) + Capt. Dr. Joseph Dalven (306th Station Hospital, WWII 1944)",
+    "he": "הצלבת כל 20 רישומי הנישואים של Dalven/Dalian/Colchamiro ב־NYC Open Data (j62e-7maa, 1908–1937) אימתה את תאריכי ותעודות הנישואים המדויקים של ילדי ישראל ואסתר דלוון: ד״ר יוסף דלוון ורות ס׳ ניוטון (3.7.1929, ברוקלין #10042 — מופרד במדויק מבן־השם יוסף דלוון ורחל כהן, 29.12.1929 מנהטן #2490), אניטה דלוון ואלפרד כהן (3.6.1928, ברונקס #3699), דוד דלוון ואלינור ר׳ אמון (9.3.1935, ברונקס #2721), ג׳ק דלוון ומרי גולדברג (18.9.1937, ברונקס #7832), והרמן דלוון ושרה אשפה (10.10.1937, ברונקס #8451). בנוסף, רשימת הסגל הרשמית של 306th Station Hospital במלחמת העולם השנייה (1.1.1944) מתעדת את ד״ר יוסף דלוון כקפטן בחיל הרפואה (MC, מס׳ קצין O-524212), ראש המחלקה למחלות מידבקות.",
+    "en": "Full cross-join of all 20 Dalven/Dalian/Colchamiro NYC Open Data marriage certificates (j62e-7maa, 1908–1937) verified exact wedding dates and spouses for Israel & Esther Dalven's children: Dr. Joseph Dalven & Ruth S. Newton (3 Jul 1929, Kings #10042 — cleanly separated from parallel Joseph Dalven & Rachel Cohen, 29 Dec 1929 Manhattan #2490), Anita Dalven & Alfred Cohen (3 Jun 1928, Bronx #3699), David Dalven & Eleanor R. Amon (9 Mar 1935, Bronx #2721), Jack Dalven & Mary Goldberg (18 Sep 1937, Bronx #7832), and Herman Dalven & Sarah Ashepa (10 Oct 1937, Bronx #8451), alongside Colchamiro collateral marriages (Esther 1928 #31304, Bertha 1932 #2168, Leon 1934 #17676, Ray 1935 #4522, Morris L. 1937 #21674). Separately, WWII US Army Medical Corps unit roster (1 Jan 1944, 306th Station Hospital) records Captain Joseph Dalven (MC, Officer Service #O-524212) as Chief, Communicable Disease Section.",
+    "sources": [
+      "https://data.cityofnewyork.us/resource/j62e-7maa.json?county=KINGS&year=1929&number=10042",
+      "https://data.cityofnewyork.us/resource/j62e-7maa.json?county=BRONX&year=1928&number=3699",
+      "https://data.cityofnewyork.us/resource/j62e-7maa.json?county=BRONX&year=1935&number=2721",
+      "https://data.cityofnewyork.us/resource/j62e-7maa.json?county=BRONX&year=1937&number=7832",
+      "https://data.cityofnewyork.us/resource/j62e-7maa.json?county=BRONX&year=1937&number=8451",
+      "https://www.med-dept.com/unit-histories/306th-station-hospital/"
+    ],
+    "sourceNames": [
+      [
+        "NYC Open Data — נישואים (j62e-7maa)",
+        "NYC Open Data — Marriages (j62e-7maa)"
+      ],
+      [
+        "NYC Open Data — נישואים (j62e-7maa)",
+        "NYC Open Data — Marriages (j62e-7maa)"
+      ],
+      [
+        "NYC Open Data — נישואים (j62e-7maa)",
+        "NYC Open Data — Marriages (j62e-7maa)"
+      ],
+      [
+        "NYC Open Data — נישואים (j62e-7maa)",
+        "NYC Open Data — Marriages (j62e-7maa)"
+      ],
+      [
+        "NYC Open Data — נישואים (j62e-7maa)",
+        "NYC Open Data — Marriages (j62e-7maa)"
+      ],
+      [
+        "306th Station Hospital — סגל WWII (1944)",
+        "306th Station Hospital — WWII Roster (1944)"
+      ]
+    ],
+    "previews": [],
+    "record": [],
+    "confidence31": [
+      "מקורות ראשוניים מאומתים (v44 · GPS)",
+      "Verified primary sources (v44 · GPS)"
+    ]
+  },
+  {
+    "num": 53,
+    "profiles": [
+      "mey",
+      "ann",
+      "av",
+      "cal",
+      "mild",
+      "smr",
+      "hne",
+      "estsmith",
+      "sampearlman"
+    ],
+    "stop": 4,
+    "type": "Archive.org + JewishGen Yizkor",
+    "title": "מדריך פורט וושינגטון המקורי ב־Archive.org (Raff's Apparel Shop, 107 Main St.) + ספר הזיכרון של פומפנאי (JewishGen Pinkas Lita)",
+    "englishTitle": "Port Washington Red Book Directory on Archive.org (Raff's Apparel Shop, 107 Main St.) + JewishGen Pumpėnai Yizkor Chapter",
+    "he": "חיפוש טקסט מלא בתוך מדריך Robinson's Port Washington-Plandome Red Book ב־Archive.org (robinsonsportwas00hemp) איתר 4 רישומים ישירים: Raff's Apparel Shop Inc. (Meyer Raff) בכתובת 107 Main St. (טל׳ PW 1662-W), עורך הדין Abraham Raff ב־11 Bayview Ave. (טל׳ PW 2389-J), ו־Myer & Anna Raff ב־111 Bayview Ave. במקביל נבדק פרק פומפנאי (Pumpyan) בספר הקהילות ליטא ב־JewishGen (lit6_214.html): בשנת 1897 מנתה העיירה 1,480 תושבים מהם 1,017 יהודים (69%), וביוני–קיץ 1941 נרצחו כ־300 היהודים האחרונים (60 משפחות). נרשמו גם חיפושים שליליים במדריך הטלפון של Great Neck 1929 (phone-directory1929: 0 תוצאות ל־Pearlman/Raff/Smidt) ובנישואי NYC ל־Smidt (35 רישומים, ללא Ester Smidt — מאמת שהיא נישאה במחוז נאסאו, #5552).",
+    "en": "Full-text search inside Archive.org's Robinson's Port Washington-Plandome Red Book Directory (robinsonsportwas00hemp) verified 4 direct entries: Raff's Apparel Shop Inc. (Meyer Raff) at 107 Main St. (tel. PW 1662-W), Abraham Raff (Lawyer) at 11 Bayview Ave. (tel. PW 2389-J), and Myer & Anna Raff (household of 4) at 111 Bayview Ave. Simultaneously reviewed the JewishGen Pumpėnai (Pumpyan) Yizkor chapter (lit6_214.html): 1897 Russian census counted 1,017 Jews out of 1,480 residents (69%); ~300 remaining Jews (60 families) were murdered after German entry on 27 June 1941. Negative scopes logged: 1929 Great Neck Phone Directory (phone-directory1929: 0 hits for Pearlman/Raff/Smidt) and NYC Open Data Smidt marriages (35 hits, 0 Ester Smidt — confirming her 1916 marriage occurred in Nassau County, #5552).",
+    "sources": [
+      "https://archive.org/details/robinsonsportwas00hemp",
+      "https://www.jewishgen.org/yizkor/lithuania6/lit6_214.html",
+      "https://archive.org/details/phone-directory1929",
+      "https://www.litvaksig.org/research/district-research-groups/panevezys"
+    ],
+    "sourceNames": [
+      [
+        "Archive.org — Port Washington Red Book",
+        "Archive.org — Port Washington Red Book"
+      ],
+      [
+        "JewishGen — ספר פומפנאי (Pinkas Lita)",
+        "JewishGen — Pumpėnai Yizkor (Pinkas Lita)"
+      ],
+      [
+        "Archive.org — מדריך Great Neck 1929",
+        "Archive.org — Great Neck Directory 1929"
+      ],
+      [
+        "LitvakSIG — מחוז פוניבז׳ (Panevėžys)",
+        "LitvakSIG — Panevėžys District Research"
+      ]
+    ],
+    "previews": [],
+    "record": [],
+    "confidence31": [
+      "מקורות ראשוניים מאומתים (v44 · GPS)",
+      "Verified primary sources (v44 · GPS)"
+    ]
+  },
+  {
+    "num": 53,
+    "profiles": [
+      "jankelmlin",
+      "annamiller",
+      "benrein",
+      "frein",
+      "wei",
+      "rw",
+      "ro",
+      "ef",
+      "fraidellust",
+      "sim",
+      "dorisg",
+      "moshelust"
+    ],
+    "stop": 8,
+    "type": "NYC Open Data + Archive.org · סריקת קצוות פתוחים (GPS)",
+    "title": "סריקת NYC Open Data (1880–1949) ומדריכי NYC/ברוקלין (1902–1914): Rothstein, Mlinarski, Rein, Weissman, Lustigman ו־Ephraim Greenberg",
+    "englishTitle": "NYC Open Data (1880–1949) & Archive.org NYC/Brooklyn Directories (1902–1914) Sweep: Rothstein, Mlinarski, Rein, Weissman, Lustigman & Ephraim Greenberg",
+    "he": "סריקה שיטתית ב־NYC Open Data (j62e-7maa, 797j-9xvg, 5gq7-rgmv) וב־13 מדריכי ברוקלין/מנהטן ב־Archive.org (1902–1914) העלתה מועמדי תעודות מדויקים לבדיקה ישירה (ללא מיזוג לעץ עד לבדיקת סריקות המקור): (1) Harris Rothstein, נפטר 6.10.1947 בברוקלין (#19615, גיל 79, יליד ~1868 — מועמד מוביל ל־Hirsch Rothstein ממניפסט 1902); (2) Anna Rein, נפטרה 15.4.1918 בברוקלין (#9388, גיל 59, ילידת ~1859 — מועמדת ראשית לאחר הוצאת 1923 #2179 ב־v43); (3) Ephraim Greenberg, נפטר 26.2.1946 בברוקלין (#5006, גיל 63, יליד ~1883 — דורש אימות שמות הורים ובת־זוג כדי להפריד מאפרים גרינברג יליד 1882 שהוצא ב־v40); (4) השלמת כל 10 רישומי Lustigman ב־NYC Open Data (5 נישואים, 4 פטירות כולל Fanny Lustigman 18.12.1939 מנהטן #25731 גיל 53, ולידת Sara Lustigman 14.11.1906 מנהטן #56218). נרשמו גם גבולות הכיסוי: j62e-7maa מסתיים ב־1937 (ולכן אינו מכיל את נישואי שמואל גרינברג ודוריס רוזנטל ~1943–44), ו־5gq7-rgmv מסתיים ב־1909 (לפני לידת רוז וייסמן במרץ 1910).",
+    "en": "Systematic sweep of NYC Open Data (j62e-7maa, 797j-9xvg, 5gq7-rgmv) and 13 Archive.org Brooklyn/Manhattan city directories (1902–1914) surfaced exact unmerged vital certificate targets for direct image inspection: (1) Harris Rothstein, d. 6 Oct 1947 Kings #19615 (age 79, b. ~1868 — top candidate for 1902 S.S. Pretoria son-in-law Hirsch Rothstein); (2) Anna Rein, d. 15 Apr 1918 Kings #9388 (age 59, b. ~1859 — top remaining candidate for Anna Miller Rinkewicz after v43 excluded 1923 #2179); (3) Ephraim Greenberg, d. 26 Feb 1946 Kings #5006 (age 63, b. ~1883 — requires parent/spouse inspection to distinguish from v40-excluded Ephraim b. 1882); (4) Complete inventory of all 10 NYC Lustigman records (5 marriages, 4 deaths incl. Fanny Lustigman 18 Dec 1939 Manhattan #25731 age 53, and 1 birth: Sara Lustigman 14 Nov 1906 Manhattan #56218). Documented dataset cutoffs: j62e-7maa ends in 1937 (predating Samuel Greenberg & Doris Rosenthal's ~1943–44 marriage) and 5gq7-rgmv ends in 1909 (predating Rose Weissman's March 1910 birth).",
+    "sources": [
+      "https://data.cityofnewyork.us/resource/797j-9xvg.json?county=kings&year=1947&number=19615",
+      "https://data.cityofnewyork.us/resource/797j-9xvg.json?county=kings&year=1918&number=9388",
+      "https://data.cityofnewyork.us/resource/797j-9xvg.json?county=kings&year=1946&number=5006",
+      "https://data.cityofnewyork.us/resource/5gq7-rgmv.json?county=MANHATTAN&year=1906&number=56218",
+      "https://archive.org/details/brooklynnewyorkc1905geor"
+    ],
+    "sourceNames": [
+      [
+        "NYC Open Data — פטירות (797j-9xvg)",
+        "NYC Open Data — Deaths (797j-9xvg)"
+      ],
+      [
+        "NYC Open Data — פטירות (797j-9xvg)",
+        "NYC Open Data — Deaths (797j-9xvg)"
+      ],
+      [
+        "NYC Open Data — פטירות (797j-9xvg)",
+        "NYC Open Data — Deaths (797j-9xvg)"
+      ],
+      [
+        "NYC Open Data — לידות (5gq7-rgmv)",
+        "NYC Open Data — Births (5gq7-rgmv)"
+      ],
+      [
+        "Archive.org — מדריך ברוקלין 1905",
+        "Archive.org — Brooklyn Directory 1905"
+      ]
+    ],
+    "previews": [],
+    "record": [],
+    "confidence31": [
+      "אינדקסים רשמיים ומועמדים לא־ממוזגים (v44 · GPS)",
+      "Official indexes & unmerged candidates (v44 · GPS)"
+    ]
+  },
+  {
+    "num": 53,
+    "profiles": [
+      "mey",
+      "ann",
+      "smr",
+      "hne",
+      "av",
+      "cal",
+      "mild"
+    ],
+    "stop": 4,
+    "type": "The Port Washington News (1905–1973) · מקור ראשוני",
+    "title": "פריצת דרך ב־Port Washington News: אחות חדשה למאיר ראף (אנה ראף, 1911), מקורו ב־Glen Cove (1905) ו״החתונה היהודית הראשונה בפורט וושינגטון״ (1907)",
+    "englishTitle": "Port Washington News Breakthrough: Meyer Raff's Sister Anna Raff (1911), Glen Cove Origin (1905) & First Jewish Wedding in Port Washington (1907)",
+    "he": "סריקה ישירה של ארכיון The Port Washington News (1903–1996) חשפה שלוש תגליות מפתח בענף ראף: (1) אחות חדשה מאומתת למאיר ראף — בגיליון 29.4.1911 (עמ׳ 1, ובאזכור 13.7.1961 עמ׳ 6) דווח על אירוסי אחותו Miss Anna Raff מפורט וושינגטון בבית מאיר ראף אל Louis Brower מ־Farmingdale (החתונה התקיימה ב־Farmingdale Opera House); (2) מקורו של מאיר לפני פורט וושינגטון — בגיליון 25.3.1905 (עמ׳ 3): \"Mayer Raff, formerly of Glen Cove, has purchased Nathan Jacobs' dry goods business on Main street\"; (3) חתונת מאיר ראף ואנה סמית ב־2 ביוני 1907 באולם Victoria Hall תועדה בגיליונות 7.6.1929 (עמ׳ 11), 10.6.1938 (עמ׳ 8) ו־27.12.1973 (עמ׳ 19) כ״החתונה היהודית הראשונה בהיקף משמעותי, ואולי הראשונה אי־פעם, שנערכה בפורט וושינגטון״, כולל חגיגות יום הנישואים ה־22 וה־31 ב־284 Main St. עם הבנים אברם וקלווין ומילדרד ודונלד פוגל.",
+    "en": "Direct inspection of The Port Washington News (1903–1996) uncovered three landmark Raff family discoveries: (1) Newly verified sister of Meyer Raff — 29 Apr 1911 p.1 (and 13 Jul 1961 p.6) reports the engagement at Meyer Raff's home of his sister Miss Anna Raff of Port Washington to Louis Brower of Farmingdale (wedding at Farmingdale Opera House); (2) Pre-Port Washington residence — 25 Mar 1905 p.3: \"Mayer Raff, formerly of Glen Cove, has purchased Nathan Jacobs' dry goods business on Main street\"; (3) Historic wedding — 7 Jun 1929 p.11, 10 Jun 1938 p.8, and 27 Dec 1973 p.19 recall Meyer Raff & Miss Anna Smith's June 2, 1907 Victoria Hall wedding as \"the first Jewish wedding of any magnitude, if not the very first, ever performed in Port Washington,\" with 22nd & 31st anniversary celebrations at 284 Main St. naming sons Abram & Calvin and Mr. & Mrs. Donald Vogel.",
+    "sources": [
+      "https://portwashington.advantage-preservation.com/viewer/?i=f&d=01011903-12311996&e=anna%20raff&m=between&ord=e1&fn=port_washington_news_usa_new_york_port_washington_19110429_english_1&df=1&dt=1&cid=2875",
+      "https://portwashington.advantage-preservation.com/viewer/?i=f&d=01011903-12311996&e=mayer%20raff&m=between&ord=e1&fn=port_washington_news_usa_new_york_port_washington_19050325_english_3&df=1&dt=1&cid=2875"
+    ],
+    "sourceNames": [
+      [
+        "ארכיון Port Washington News (PWPL)",
+        "Port Washington News Archive (PWPL)"
+      ],
+      [
+        "ארכיון Port Washington News (PWPL)",
+        "Port Washington News Archive (PWPL)"
+      ]
+    ],
+    "previews": [],
+    "record": [],
+    "confidence31": [
+      "מקורות ראשוניים מאומתים (v44 · GPS)",
+      "Verified primary sources (v44 · GPS)"
+    ]
+  },
+  {
+    "num": 53,
+    "profiles": [
+      "mey",
+      "ann",
+      "av",
+      "cal",
+      "mild",
+      "estsmith",
+      "sampearlman",
+      "lousmith"
+    ],
+    "stop": 4,
+    "type": "The Port Washington News (1917–1946) · מקור ראשוני",
+    "title": "מעבר מאיר ואני ראף לברוקלין (1946), כתבת משפט הומה של סגן אברהם ראף, לימודי מילדרד ואימות פרלמן־סמית",
+    "englishTitle": "Meyer & Annie Raff's Move to Brooklyn (1946), Lt. Abraham Raff Manila Feature, Thelma Mildred Raff & Pearlman/Smith Corroboration",
+    "he": "גיליונות נוספים של The Port Washington News משלימים את סיפור הדור השני: (1) בגיליון 18.1.1946 (עמ׳ 7, \"Former Port Youth Helping Prosecute Homma in Manila\") מתועד סגן אברהם ראף (בוגר PWHS 1926, משפטים St. John's 12.6.1929, התגייס 16.9.1942) כבנם של \"Mr. and Mrs. Meyer Raff, former Port Washington residents... His parents now reside in Brooklyn\" — ממצא המסביר מדוע לא הופיעו מודעות פטירה שלהם ב־Port Washington News; (2) תלמה מילדרד ראף (10.6.1932 עמ׳ 4; 27.9.1935 עמ׳ 4) סיימה תואר B.S. ב־NYU ב־1932 והתארסה ב־21.9.1935 לדונלד פוגל (בנה של Mrs. Rose Vogel מניו יורק, בוגר Parsons School of Fine Arts); (3) ענף סמית־פרלמן: \"Mrs. Pearlman and baby visited the Raffs over Christmas\" (28.12.1917 עמ׳ 1), החייט S. M. Pearlman ב־1016 Broadway, Woodmere (1925–1947, מדריך 1.12.1929 עמ׳ 217), והשתתפות \"Mr. and Mrs. Meyer Raff, Mr. and Mrs. Louis Smith and Miss Helen Smith\" בחתונה בברוקלין (6.2.1925 עמ׳ 8).",
+    "en": "Additional issues of The Port Washington News document the next generation and resolve key open questions: (1) 18 Jan 1946 p.7 (\"Former Port Youth Helping Prosecute Homma in Manila\") profiles Lt. Abraham Raff (PWHS 1926, St. John's Law 12 Jun 1929, enlisted 16 Sep 1942) as \"son of Mr. and Mrs. Meyer Raff, former Port Washington residents... His parents now reside in Brooklyn\" — explaining why neither Meyer nor Annie Raff has a Port Washington News obituary; (2) Thelma Mildred Raff (10 Jun 1932 p.4; 27 Sep 1935 p.4) earned her B.S. at NYU (1932) and became engaged 21 Sep 1935 to Donald Vogel (son of Mrs. Rose Vogel of NYC, Parsons School of Fine Arts grad); (3) Smith/Pearlman corroboration: \"Mrs. Pearlman and baby visited the Raffs over Christmas\" (28 Dec 1917 p.1), S. M. Pearlman, tailor, 1016 Broadway, Woodmere (1925–1947; 1 Dec 1929 Dir p.217), and \"Mr. and Mrs. Meyer Raff, Mr. and Mrs. Louis Smith and Miss Helen Smith\" attending a 1925 Brooklyn wedding (6 Feb 1925 p.8).",
+    "sources": [
+      "https://portwashington.advantage-preservation.com/viewer/?i=f&d=01011903-12311996&e=abraham%20raff&m=between&ord=e1&fn=port_washington_news_usa_new_york_port_washington_19460118_english_7&df=1&dt=2&cid=2875",
+      "https://portwashington.advantage-preservation.com/viewer/?k=pearlman%20raff&i=f&d=01011903-12311996&m=between&ord=k1&fn=port_washington_news_usa_new_york_port_washington_19171228_english_1&df=1&dt=10&cid=2875"
+    ],
+    "sourceNames": [
+      [
+        "ארכיון Port Washington News (PWPL)",
+        "Port Washington News Archive (PWPL)"
+      ],
+      [
+        "ארכיון Port Washington News (PWPL)",
+        "Port Washington News Archive (PWPL)"
+      ]
+    ],
+    "previews": [],
+    "record": [],
+    "confidence31": [
+      "מקורות ראשוניים מאומתים (v44 · GPS)",
+      "Verified primary sources (v44 · GPS)"
+    ]
+  },
+  {
+    "num": 53,
+    "profiles": [
+      "isadorsenter",
+      "bsenter",
+      "hymsenter",
+      "leibasenter",
+      "esthersenter"
+    ],
+    "stop": 8,
+    "type": "NARA RG 92 · הוכחה פדרלית מוחלטת (דור −6)",
+    "title": "פריצת דרך היסטורית ב־NARA (NAID 109118823): כרטיס החלל של רב״ט איזידור סנטר מאחד את ברנרד והיימן סנטר וחושף 2 אבות דור −6 (לייבה ואסתר סנטר)!",
+    "englishTitle": "Historic NARA Proof (NAID 109118823): Cpl. Isadore Senter's WWI Card Links Bernard & Hyman Senter and Unlocks Gen −6 Ancestors Leiba & Esther Senter!",
+    "he": "קריאה ישירה של שני צדי כרטיס רישום החלל WWI של רב״ט איזידור סנטר (Co. G, 105th Inf., מס׳ 1204534, נפל 31.8.1918, נקבר זמנית ב־Abeele, בלגיה; Certified Jewish by J.W.B. 686) מוכיחה ב־100% את הקשר המשפחתי: כתובת החירום היא \"Hyman Senter (Father), 838 Hewitt Pl., Bronx, N.Y.\" (הכתובת המדויקת בתעודת הפטירה #8866 מ־1926!), ובהערות נרשם \"EA. Prev. Rept. Bernard Senter (Brother), 5306 Third Ave., Brooklyn, N.Y.\". בצד האחורי תועד העברת ארונו באונייה Cambria מאנטוורפן להובוקן (3.4.1921) ומשלוחו להיימן סנטר ב־8.4.1921 (נקבר 10.4.1921 ב־Mount Zion SHATZKER קבר 8, שני קברים מאביו היימן בקבר 6). בזכות הוכחה זו אומת איזידור כבן היימן ואח ברנרד, ואומתו לייבה ואסתר סנטר כהורי היימן (דור −6)!",
+    "en": "Direct inspection of both sides of Cpl. Isadore Senter's WWI Graves Registration Card (Co. G, 105th Inf., Serial 1204534, KIA 31 Aug 1918, Abeele British Mil. Cem., Poperinghe Belgium; Certified Jewish by J.W.B. 686) provides ironclad proof: Emergency Address lists \"Hyman Senter (Father), 838 Hewitt Pl., Bronx, N.Y.\" (exact address on 1926 Bronx Death #8866!) and Remarks states \"EA. Prev. Rept. Bernard Senter (Brother), 5306 Third Ave., Brooklyn, N.Y.\" Reverse records disinterment 17 Feb 1921, sailing aboard S.S. Cambria Antwerp->Hoboken (3 Apr 1921), and shipment 8 Apr 1921 to Hymen Senter, 838 Hewitt Pl. (buried 10 Apr 1921 Mount Zion SHATZKER Grave 8, two graves from father Hyman in Grave 6). Permanently proves isadorsenter -> hymsenter and unlocks Gen −6 parents Leiba & Esther Senter (hymsenter -> leibasenter, esthersenter)!",
+    "sources": [
+      "https://catalog.archives.gov/id/109118823?objectPage=163",
+      "https://catalog.archives.gov/iiif/3/lz%2Fdc-metro%2Frg-092%2F6943087%2F085%2F6943087-085-0163.jpg/full/1200,/0/default.jpg",
+      "https://catalog.archives.gov/iiif/3/lz%2Fdc-metro%2Frg-092%2F6943087%2F085%2F6943087-085-0164.jpg/full/1200,/0/default.jpg"
+    ],
+    "sourceNames": [
+      [
+        "NARA Catalog NAID 109118823",
+        "NARA Catalog NAID 109118823"
+      ],
+      [
+        "NARA IIIF — סריקת מקור ברזולוציה גבוהה",
+        "NARA IIIF — High-Res Original Scan"
+      ],
+      [
+        "NARA IIIF — סריקת מקור ברזולוציה גבוהה",
+        "NARA IIIF — High-Res Original Scan"
+      ]
+    ],
+    "previews": [],
+    "record": [],
+    "confidence31": [
+      "מקורות ראשוניים מאומתים (v44 · GPS)",
+      "Verified primary sources (v44 · GPS)"
+    ]
+  },
+  {
+    "num": 53,
+    "profiles": [
+      "bsenter",
+      "frein",
+      "hymsenter"
+    ],
+    "stop": 8,
+    "type": "NARA RG 147 · כרטיס גיוס WWII מקורי",
+    "title": "כרטיס הגיוס המקורי של ברנרד סנטר (27.4.1942 · NAID 500941521): תאריך לידה 22.1.1885, שאצק (רוסיה), חנות 419 86th St. ותיאור פיזי",
+    "englishTitle": "Bernard Senter's Original 1942 WWII Draft Card (NAID 500941521): DOB Jan 22, 1885, Shatzk Russia, 419 86th St. Shop & Physical Description",
+    "he": "סריקת המקור של כרטיס הגיוס WWII של ברנרד סנטר (27.4.1942, ועדה 195, מס׳ U 3246) מאמתת את תאריך לידתו המדויק (22 בינואר 1885), עיר הולדתו (SHATZK, RUSSIA), כתובת מגוריו (3815 Cypress Ave., Sea Gate, Kings, N.Y.), חנותו (419 86th St., Brooklyn, טל׳ Shore Road 5-3532), קרובת המשפחה Mrs. Flora Senter, ותיאורו הפיזי: גובה 5'8\", משקל 172 ליברות, עיניים חומות, שיער חום־אפור, מרכיב משקפיים.",
+    "en": "Original scan of Bernard Senter's 1942 WWII Draft Registration Card (27 Apr 1942, Local Board 195, Serial U 3246) verifies exact DOB (January 22, 1885), birthplace (SHATZK, RUSSIA), residence (3815 Cypress Ave., Sea Gate, Brooklyn), shop address (419 86th St., Brooklyn, tel. Shore Road 5-3532), NOK Mrs. Flora Senter, and physical description: 5'8\", 172 lbs, light complexion, brown eyes, brown & gray hair, wears glasses.",
+    "sources": [
+      "https://catalog.archives.gov/id/500941521",
+      "https://catalog.archives.gov/iiif/3/lz%2Fpartners%2Fst-louis%2Frg-147%2F2555973%2FWW2_2370692%2Fny-2370692-3367.tif/full/1200,/0/default.jpg"
+    ],
+    "sourceNames": [
+      [
+        "NARA Catalog NAID 500941521",
+        "NARA Catalog NAID 500941521"
+      ],
+      [
+        "NARA IIIF — סריקת מקור ברזולוציה גבוהה",
+        "NARA IIIF — High-Res Original Scan"
+      ]
+    ],
+    "previews": [
+      "bernard_senter_wwii1942"
+    ],
+    "record": [],
+    "confidence31": [
+      "מקורות ראשוניים מאומתים (v44 · GPS)",
+      "Verified primary sources (v44 · GPS)"
+    ]
+  },
+  {
+    "num": 53,
+    "profiles": [
+      "ster",
+      "rae",
+      "is",
+      "joe"
+    ],
+    "stop": 8,
+    "type": "NARA RG 21 (M1164) · כרטיסי התאזרחות מקוריים",
+    "title": "סריקות התאזרחות מקוריות (EDNY): אסתר דלוון נולדה 15.3.1880 והתאזרחה 23.2.1954 (NAID 72472308) + ד״ר ריי דלוון־נגרין 10.1.1928 (NAID 73377638)",
+    "englishTitle": "Original EDNY Naturalization Cards: Esther Dalven (b. Mar 15, 1880; nat. Feb 23, 1954 · NAID 72472308) & Dr. Rae Dalven Negrin (Jan 10, 1928 · NAID 73377638)",
+    "he": "קריאה ישירה של שתי סריקות M1164 (EDNY): (1) אסתר דלוון (NAID 72472308) — תאריך לידה מדויק 15 במרץ 1880, התאזרחה 23 בפברואר 1954 (תעודה #7195480, עצומה #509398, Alien Reg #2456922, כתובת 1677 MacDonald Ave., Brooklyn, חתומה Esther Dalven); (2) ד״ר ריי דלוון־נגרין (NAID 73377638) — NEGRIN, Rae DALVEN, גיל 23, עצומה #83368, תעודה #2513730, התאזרחה 10 בינואר 1928 לפי חוק Cable Act (22.9.1922), ילדים קטינים None, חתומה Rae Dalven Negrin.",
+    "en": "Direct transcription of two M1164 EDNY Naturalization Index Cards: (1) Esther Dalven (NAID 72472308) — exact DOB March 15, 1880, naturalized February 23, 1954 (Cert #7195480, Petition #509398, Alien Reg #2456922, residence 1677 MacDonald Ave., Brooklyn, signed Esther Dalven); (2) Dr. Rae Dalven Negrin (NAID 73377638) — NEGRIN, Rae DALVEN, age 23, Petition #83368, Cert #2513730, naturalized January 10, 1928 under Cable Act (Sept 22, 1922), minor children None, signed Rae Dalven Negrin.",
+    "sources": [
+      "https://catalog.archives.gov/id/72472308",
+      "https://catalog.archives.gov/id/73377638"
+    ],
+    "sourceNames": [
+      [
+        "NARA Catalog NAID 72472308",
+        "NARA Catalog NAID 72472308"
+      ],
+      [
+        "NARA Catalog NAID 73377638",
+        "NARA Catalog NAID 73377638"
+      ]
+    ],
+    "previews": [
+      "esther_dalven_nat1954",
+      "rae_dalven_nat1928"
+    ],
+    "record": [],
+    "confidence31": [
+      "מקורות ראשוניים מאומתים (v44 · GPS)",
+      "Verified primary sources (v44 · GPS)"
     ]
   }
 ]
