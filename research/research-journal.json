@@ -6166,5 +6166,110 @@
       "מקורות ראשוניים מאומתים (v44 · GPS)",
       "Verified primary sources (v44 · GPS)"
     ]
+  },
+  {
+    "num": 54,
+    "profiles": [
+      "annaraffbrower",
+      "mey",
+      "smr",
+      "hne"
+    ],
+    "stop": 4,
+    "type": "עדות משפחתית + NYC Open Data (797j-9xvg)",
+    "title": "תיקון משפחתי חשוב (אחות מאיר ראף): קייטי ראף בראואר (ולא אנה) + קצה חוט חם לפטירתה הצעירה ב־1915 (Queens #3341, גיל 29!)",
+    "englishTitle": "Family Correction (Meyer Raff's Sister): Katie Raff Brauer (not Anna) + Prime 1915 Death Lead (Queens #3341, Age 29!)",
+    "he": "עדות ישירה מדודתו של שניאור (דצמבר 2026) מתקנת את שם אחותו של מאיר ראף מ־'אנה' (כפי שנדפס ב־Port Washington News מ־29.4.1911, ככל הנראה בלבול של הכתב עם אשתו של מאיר, Anna Raff) לשם קייטי (Katie Raff), ומאשרת כי נישאה ל־Brauer, נולד להם בן, והיא נפטרה צעירה מאוד. בדיקה מיידית באינדקס הפטירות הרשמי של ניו יורק (797j-9xvg) העלתה מועמדת תואמת להפליא: Katie Brower, נפטרה ב־26 באוגוסט 1915 במחוז קווינס (#3341), בגיל 29 בלבד (ילידת ~1886 — שנתיים בדיוק אחרי מאיר ראף יליד מאי 1884, ו־4 שנים בלבד אחרי החתונה ב־Farmingdale ב־1911!). נשמר כמועמד לא ממוזג עד לפתיחת התעודה המקורית — שעשויה לחשוף ישירות את שמות הוריו של מאיר ראף!",
+    "en": "Direct family testimony from Shneur's aunt (Dec 2026) corrects Meyer Raff's sister's name from 'Anna' (as printed in the 29 Apr 1911 Port Washington News — likely reporter confusion with Meyer's wife Anna Raff) to Katie Raff, confirming she married a Brauer, had a son, and died very young. An immediate check of NYC Death Index (797j-9xvg) surfaced a striking candidate: Katie Brower, died 26 Aug 1915 in Queens (#3341), age 29 (b. ~1886 — just 2 years after Meyer Raff b. May 1884, and only 4 years after the 1911 Farmingdale wedding!). Preserved unmerged pending certificate inspection, which could directly reveal Meyer Raff's parents!",
+    "sources": [
+      "https://data.cityofnewyork.us/resource/797j-9xvg.json",
+      "https://portwashington.advantage-preservation.com/viewer/?i=f&d=01011903-12311996&e=anna%20raff&m=between&ord=e1&fn=port_washington_news_usa_new_york_port_washington_19110429_english_1&df=1&dt=1&cid=2875"
+    ],
+    "sourceNames": [
+      [
+        "NYC Open Data פטירות (797j-9xvg) — Katie Brower (26.8.1915 Queens #3341, גיל 29)",
+        "NYC Open Data Deaths (797j-9xvg) — Katie Brower (26 Aug 1915 Queens #3341, age 29)"
+      ],
+      [
+        "Port Washington News (29.4.1911 עמ׳ 1) — אירוסי אחות מאיר ראף ל־Louis Brower",
+        "Port Washington News (29 Apr 1911 p.1) — Engagement of Meyer Raff's sister to Louis Brower"
+      ]
+    ],
+    "previews": [],
+    "record": [
+      [
+        "Katie Raff Brauer",
+        "Family Testimony (Dec 2026)",
+        "Meyer's sister was Katie (not Anna), married Brauer, had a son, died very young"
+      ],
+      [
+        "Katie Brower (Candidate)",
+        "Queens Death 26 Aug 1915 #3341",
+        "Age 29 (b. ~1886) — top target to verify Shmerel & Hene Raff!"
+      ]
+    ],
+    "confidence31": [
+      "עדות משפחתית ישירה + מועמדת פטירה חמה ב־NYC (ממתין לסריקה)",
+      "Direct family testimony + prime NYC death candidate (awaiting scan)"
+    ]
+  },
+  {
+    "num": 54,
+    "profiles": [
+      "sim",
+      "ef",
+      "fraidellust",
+      "zalmanlust",
+      "goldielust",
+      "yitzlust",
+      "lust0"
+    ],
+    "stop": 68,
+    "type": "ארכיון המדינה הפולני (Szukaj #7112548 & #2189718)",
+    "title": "בדיקה ישירה של ביאלה פודלסקה 1912 (#7112548) ולומאז׳ 1890–1895 (#2189718) — נחשף קצה חוט חדש לעיירה פארצ׳ב (Parczew) בענף לוסטיגמן!",
+    "englishTitle": "Direct Inspection of Biała Podlaska 1912 (#7112548) & Łomazy 1890–1895 (#2189718) — New Parczew Origin Clue for Lustigman!",
+    "he": "הושלמה בדיקה ישירה ומלאה של הסריקות הקיריליות המקוריות בארכיון לובלין (Szukaj w Archiwach): (1) ביאלה פודלסקה 1912 (jednostka/7112548, 89 סריקות, 139 לידות): נבדקו האינדקס האלפביתי המלא (סריקות 37–38) ותעודות מאי–יוני 1912 (סריקות 16–17) — נמצאה רשומת Гринбергъ אחת בלבד (Шейна Гринбергъ #55, בת חיים ורבקה), ו־0 רישומי שמחה יוסף גרינברג (כעת שתי השנים 1911 ו־1912 סגורות במלואן!). (2) לומאז׳ 1890–1895 (jednostka/2189718, 329 סריקות): נבדקו אינדקסי 1890, 1891, 1893, 1894 ו־1895 (1892 חסר אינדקס) — 0 ילדים של יצחק ומולי פייגה טופל, אך בתעודות 1891 #38 (Нисонъ-Зальманъ, יליד 5.4.1890 יוליאני, סריקה 43) ו־#39 (Хана-Перля, ילידת 2.5.1891 יוליאני, סריקה 44) תועד Янкель-Мошко Люстигманъ (בן 23, חייט, אשתו Сура Гольдштейнъ) כתושב קבע של העיר פארצ׳ב (г. Парчевъ, 30 ק״מ מלומאז׳!) המתגורר זמנית בלומאז׳ — כיוון ארכיוני חזק מאוד לענף לוסטיגמן!",
+    "en": "Completed direct inspection of original Russian-Cyrillic Lublin State Archive scans (Szukaj w Archiwach): (1) Biała Podlaska 1912 (jednostka/7112548, 89 scans, 139 births): full alphabetical index (Scans 37–38) and May–June 1912 acts (Scans 16–17) show only one Гринбергъ entry (Шейна Гринбергъ #55, d/o Chaim & Rivka) and 0 Samuel Greenberg entries (both 1911 & 1912 now audited!). (2) Łomazy 1890–1895 (jednostka/2189718, 329 scans): checked 1890, 1891, 1893, 1894, and 1895 indexes (1892 unindexed) — 0 children of Icko & Malka Fajga Topel, BUT 1891 Acts #38 (Нисонъ-Зальманъ, b. 5 Apr 1890 Jul., Scan 43) and #39 (Хана-Перля, b. 2 May 1891 Jul., Scan 44) document Янкель-Мошко Люстигманъ (23, tailor, wife Сура Гольдштейнъ) as a permanent resident of Parczew (г. Парчевъ, 30 km SW of Łomazy!) temporarily living in Łomazy — strong new origin clue for Lustigman!",
+    "sources": [
+      "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/7112548",
+      "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/2189718",
+      "https://www.szukajwarchiwach.gov.pl/skan/-/skan/b3436d26c203b6127f7b369e7298b7bad4d3202261a0338f859f7565a4c929cb",
+      "https://www.szukajwarchiwach.gov.pl/skan/-/skan/74590f96c1f0a530a4080349ff260d7ec9e724d4b9962570fcb0803d46ecd379"
+    ],
+    "sourceNames": [
+      [
+        "Szukaj #7112548 — ביאלה פודלסקה 1912 (נבדק במלואו: 0 שמחה יוסף)",
+        "Szukaj #7112548 — Biała Podlaska 1912 (audited: 0 Samuel Greenberg)"
+      ],
+      [
+        "Szukaj #2189718 — לומאז׳ 1890–1895 (אינדקסי 1890–1895 נבדקו)",
+        "Szukaj #2189718 — Łomazy 1890–1895 (1890–95 indexes audited)"
+      ],
+      [
+        "סריקה 43 — לומאז׳ 1891 #38 (ניסן־זלמן לוסטיגמן · פארצ׳ב)",
+        "Scan 43 — Łomazy 1891 #38 (Nison-Zalman Lustigman · Parczew)"
+      ],
+      [
+        "סריקה 44 — לומאז׳ 1891 #39 (חנה־פרלה לוסטיגמן · פארצ׳ב)",
+        "Scan 44 — Łomazy 1891 #39 (Chana-Perla Lustigman · Parczew)"
+      ]
+    ],
+    "previews": [],
+    "record": [
+      [
+        "Biała Podlaska 1912",
+        "Szukaj #7112548 · 139 Births",
+        "Exhaustive negative scope for Samuel Greenberg (1911 & 1912 both audited)"
+      ],
+      [
+        "Łomazy 1891 #38–39",
+        "Scans 43–44 · Parczew Clue",
+        "Янкель-Мошко Люстигманъ (23, tailor, permanent resident of Parczew) & Сура Гольдштейнъ"
+      ]
+    ],
+    "confidence31": [
+      "בדיקה ישירה של סריקות מקור בארכיון לובלין (GPS)",
+      "Direct original Lublin State Archive scan inspection (GPS)"
+    ]
   }
 ]

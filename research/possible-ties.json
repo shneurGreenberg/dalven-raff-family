@@ -2578,5 +2578,83 @@
       ]
     ],
     "previews": []
+  },
+  {
+    "id": "katie-brower-1915-queens-3341",
+    "branch": "raff",
+    "profiles": [
+      "annaraffbrower",
+      "mey",
+      "smr",
+      "hne"
+    ],
+    "he": "אינדקס הפטירות של ניו יורק (797j-9xvg) מתעד את Katie Brower שנפטרה ב־26.8.1915 במחוז קווינס (#3341) בגיל 29 בלבד (ילידת ~1886) — התאמה מדהימה לעדות דודתו של שניאור כי אחותו של מאיר ראף נקראה קייטי (Katie), נישאה ל־Brauer ונפטרה צעירה מאוד! ממתין לפתיחת התעודה המקורית לאימות שמות ההורים (שמערעל והנה).",
+    "en": "NYC Death Index (797j-9xvg) lists Katie Brower, died 26 Aug 1915 in Queens (#3341), age 29 (b. ~1886) — striking match to family testimony that Meyer Raff's sister was Katie, married a Brauer, and died very young! Pending original certificate inspection to verify parents (Shmerel & Hene).",
+    "confidence": "מועמדת חזקה מאוד (NYC 797j-9xvg + עדות דודה) · ממתין לתעודה",
+    "left": [
+      "קייטי ראף בראואר (אחות מאיר ראף)",
+      "Katie Raff Brauer (Meyer Raff's sister)",
+      "annaraffbrower"
+    ],
+    "right": [
+      [
+        "Katie Brower · פטירה קווינס 26.8.1915 #3341 (גיל 29)",
+        "Katie Brower · Queens Death 26 Aug 1915 #3341 (age 29)",
+        null
+      ]
+    ],
+    "relationship": [
+      "מועמדת מובילה לתעודת הפטירה של קייטי (ושמות הורי מאיר ראף!)",
+      "Top candidate for Katie's death cert (& Meyer Raff's parents!)"
+    ],
+    "sources": [
+      "https://data.cityofnewyork.us/resource/797j-9xvg.json"
+    ],
+    "sourceNames": [
+      [
+        "NYC Open Data פטירות 797j-9xvg (Katie Brower 1915 #3341)",
+        "NYC Open Data Deaths 797j-9xvg (Katie Brower 1915 #3341)"
+      ]
+    ],
+    "previews": []
+  },
+  {
+    "id": "parczew-lustigman-1891-lead",
+    "branch": "greenberg",
+    "profiles": [
+      "yitzlust",
+      "lust0",
+      "zalmanlust",
+      "goldielust"
+    ],
+    "he": "שתי תעודות לידה מקוריות מלומאז׳ 1891 (#38 ניסן־זלמן ו־#39 חנה־פרלה, Szukaj #2189718 סריקות 43–44) מזהות את יענקל־משה לוסטיגמן (בן 23, חייט) כתושב קבע של פארצ׳ב (Parczew, 30 ק״מ מלומאז׳) — יעד מרכזי לסבב הבא לאיתור משפחת יצחק לוסטיגמן ואביו (lust0).",
+    "en": "Two 1891 Łomazy birth acts (#38 Nison-Zalman & #39 Chana-Perla, Szukaj #2189718 Scans 43–44) identify Yankel-Moshko Lustigman (23, tailor) as a permanent resident of Parczew (30 km SW of Łomazy) — prime next-round target for Yitzchok Lustigman & patriarch lust0.",
+    "confidence": "מקור ראשוני פולני (ארכיון לובלין) · קצה חוט לעיירת מוצא",
+    "left": [
+      "ענף לוסטיגמן (לומאז׳ / ביאלה / קובל)",
+      "Lustigman Branch (Łomazy / Biała / Kovel)",
+      "yitzlust"
+    ],
+    "right": [
+      [
+        "פנקסי פארצ׳ב (Parczew) · 1891 #38–39 לוסטיגמן",
+        "Parczew Registers · 1891 #38–39 Lustigman",
+        null
+      ]
+    ],
+    "relationship": [
+      "עיירת מוצא מועמדת למשפחת לוסטיגמן",
+      "Candidate origin town for Lustigman family"
+    ],
+    "sources": [
+      "https://www.szukajwarchiwach.gov.pl/skan/-/skan/b3436d26c203b6127f7b369e7298b7bad4d3202261a0338f859f7565a4c929cb"
+    ],
+    "sourceNames": [
+      [
+        "Szukaj לומאז׳ 1891 #38 (פארצ׳ב)",
+        "Szukaj Łomazy 1891 #38 (Parczew)"
+      ]
+    ],
+    "previews": []
   }
 ]

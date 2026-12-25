@@ -3,7 +3,7 @@
     "project_id": "appgprj_6b2bea2b2d648191824524ceb9bf4801",
     "live_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site",
     "audience": "public (unchanged; existing owner authorization)",
-    "version": 44,
+    "version": 45,
     "version_id": "appgprj_6b2bea2b2d648191824524ceb9bf4801~appgver_c0e49957d3f88191b98fa0fffe5ad3bc",
     "commit_sha": "423cf45f2091ca429a1ee93b21ca34b13fd2d6ba",
     "deployment_id": "appgdep_6b2cfca712208191a8102ed8fb2123b6",
@@ -88,11 +88,11 @@
     },
     "counts": {
       "people": 225,
-      "journal_records": 174,
+      "journal_records": 176,
       "timeline_events": 93,
-      "map_stops": 83,
+      "map_stops": 84,
       "document_previews": 58,
-      "possible_ties": 68,
+      "possible_ties": 70,
       "album_images": 30
     },
     "priority": [
@@ -180,8 +180,8 @@
     "base_version": 30,
     "base_commit_sha": "423cf45f2091ca429a1ee93b21ca34b13fd2d6ba",
     "deployment_status": "succeeded",
-    "updated_at_utc": "2026-12-25T02:41:00Z",
-    "imported_handoff_revision": 44,
+    "updated_at_utc": "2026-12-25T04:08:00Z",
+    "imported_handoff_revision": 45,
     "supabase": {
       "project_id": "obrcddgzttvzcjcyvadc",
       "name": "dalven-raff-family",
@@ -5654,26 +5654,26 @@
     {
       "id": "annaraffbrower",
       "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-annaraffbrower",
-      "name_he": "אנה ראף (בראואר)",
-      "name_en": "Anna Raff (Brower)",
-      "subtitle_he": "אחות מאיר ראף · פורט וושינגטון / Farmingdale",
-      "subtitle_en": "Sister of Meyer Raff · Port Washington / Farmingdale, NY",
-      "aliases": "Anna Raff (Brower) אנה ראף (בראואר) raff v44",
-      "story_he": "אחותו המאומתת של מאיר ראף ובתם של שמראל וגנה רפאלוביץ׳. עיתון The Port Washington News (29.4.1911 עמ׳ 1, ובאזכור 13.7.1961 עמ׳ 6) דיווח על אירוסיה של Miss Anna Raff בבית אחיה מאיר ראף בפורט וושינגטון אל Louis Brower מ־Farmingdale (החתונה התקיימה ב־Farmingdale Opera House).",
+      "name_he": "קייטי ראף בראואר",
+      "name_en": "Katie Raff Brauer (Brower)",
+      "subtitle_he": "ילידת ~1886? · אחות מאיר ראף · נישאה ללואיס בראואר (Farmingdale, 1911) · נפטרה צעירה",
+      "subtitle_en": "b. c. 1886? · Sister of Meyer Raff · m. Louis Brauer (Farmingdale, 1911) · Died very young",
+      "aliases": "Katie Kate Anna Raff Brauer Brower Louis Farmingdale 1911 Queens 1915 3341",
+      "story_he": "אחותו של מאיר ראף ובתם של שמערעל (שמריהו) והנה ראף. לפי עדות דודתו של שניאור (דצמבר 2026): שמה היה קייטי (Katie, ולא אנה כפי שנדפס בטעות ב־Port Washington News מ־29.4.1911 — ככל הנראה בלבול עם אשתו של מאיר, אנה ראף!). היא נישאה ל־Louis Brauer / Brower מ־Farmingdale (החתונה נערכה ב־Farmingdale Opera House ביולי 1911), נולד להם בן, והיא נפטרה צעירה מאוד. קצה חוט חם באינדקס הפטירות של ניו יורק (797j-9xvg): Katie Brower, נפטרה ב־26.8.1915 במחוז קווינס (#3341) בגיל 29 בלבד (ילידת ~1886 — שנתיים אחרי מאיר ראף!). ממתין לבדיקת תעודת הפטירה המקורית לאימות שמות ההורים.",
       "branch": "ראף",
-      "source_summary": "The Port Washington News (29.4.1911 עמ׳ 1 & 13.7.1961 עמ׳ 6)",
-      "open_question": "הרחבת תעודות מקור ורישומי קהילה בפנקסי אירופה וניו יורק.",
+      "source_summary": "עדות משפחתית (דודה, דצמבר 2026) · Port Washington News 29.4.1911 & 13.7.1961 · קצה חוט: NYC Queens Death 1915 #3341",
+      "open_question": "פתיחת תעודת הפטירה המקורית Queens 1915 #3341 של Katie Brower (גיל 29) לאימות שמות הוריה (שמערעל והנה) ושם בנה.",
       "raw_lookup_fields": [
-        "אנה ראף (בראואר)",
-        "אחות מאיר ראף · פורט וושינגטון / Farmingdale",
-        "Anna Raff (Brower) אנה ראף (בראואר) raff v44",
-        "אחותו המאומתת של מאיר ראף ובתם של שמראל וגנה רפאלוביץ׳. עיתון The Port Washington News (29.4.1911 עמ׳ 1, ובאזכור 13.7.1961 עמ׳ 6) דיווח על אירוסיה של Miss Anna Raff בבית אחיה מאיר ראף בפורט וושינגטון אל Louis Brower מ־Farmingdale (החתונה התקיימה ב־Farmingdale Opera House).",
+        "קייטי ראף בראואר",
+        "ילידת ~1886? · אחות מאיר ראף · נישאה ללואיס בראואר (Farmingdale, 1911) · נפטרה צעירה",
+        "Katie Kate Anna Raff Brauer Brower Louis Farmingdale 1911 Queens 1915 3341",
+        "אחותו של מאיר ראף ובתם של שמערעל (שמריהו) והנה ראף. לפי עדות דודתו של שניאור (דצמבר 2026): שמה היה קייטי (Katie, ולא אנה כפי שנדפס בטעות ב־Port Washington News מ־29.4.1911 — ככל הנראה בלבול עם אשתו של מאיר, אנה ראף!). היא נישאה ל־Louis Brauer / Brower מ־Farmingdale (החתונה נערכה ב־Farmingdale Opera House ביולי 1911), נולד להם בן, והיא נפטרה צעירה מאוד. קצה חוט חם באינדקס הפטירות של ניו יורק (797j-9xvg): Katie Brower, נפטרה ב־26.8.1915 במחוז קווינס (#3341) בגיל 29 בלבד (ילידת ~1886 — שנתיים אחרי מאיר ראף!). ממתין לבדיקת תעודת הפטירה המקורית לאימות שמות ההורים.",
         "ראף",
-        "The Port Washington News (29.4.1911 עמ׳ 1 & 13.7.1961 עמ׳ 6)",
-        "הרחבת תעודות מקור ורישומי קהילה בפנקסי אירופה וניו יורק.",
+        "עדות משפחתית (דודה, דצמבר 2026) · Port Washington News 29.4.1911 & 13.7.1961 · קצה חוט: NYC Queens Death 1915 #3341",
+        "פתיחת תעודת הפטירה המקורית Queens 1915 #3341 של Katie Brower (גיל 29) לאימות שמות הוריה (שמערעל והנה) ושם בנה.",
         "אנה ראף (בראואר)",
-        "Anna Raff (Brower)",
-        "Verified sister of Meyer Raff and daughter of Shmerel & Gena Rafalovich. The Port Washington News (29 Apr 1911 p.1; recalled 13 Jul 1961 p.6) reported the engagement at Meyer Raff's Port Washington home of his sister Miss Anna Raff to Louis Brower of Farmingdale (wedding at Farmingdale Opera House).",
+        "Katie Raff Brauer (Brower)",
+        "Sister of Meyer Raff and daughter of Shmerel & Hene Raff. Per family testimony from Shneur's aunt (Dec 2026), her name was Katie (misprinted as \"Miss Anna Raff\" in the 29 Apr 1911 Port Washington News, likely confused with Meyer's wife Anna). She married Louis Brauer/Brower of Farmingdale (July 1911, Farmingdale Opera House), had a son, and died very young. Prime unmerged NYC Death lead: Katie Brower, d. 26 Aug 1915 Queens #3341, age 29 (b. ~1886).",
         "Everyone Family tree Anna Raff (Brower) Sister of Meyer Raff · Port Washington / Farmingdale, NY Verified sister of Meyer Raff and daughter of Shmerel & Gena Rafalovich. The Port Washington News (29 Apr 1911 p.1; recalled 13 Jul 1961 p.6) reported the engagement at Meyer Raff's Port Washington home of his sister Miss Anna Raff to Louis Brower of Farmingdale (wedding at Farmingdale Opera House)."
       ]
     }
@@ -8838,6 +8838,84 @@
         [
           "ארכיון Port Washington News (PWPL)",
           "Port Washington News Archive (PWPL)"
+        ]
+      ],
+      "previews": []
+    },
+    {
+      "id": "katie-brower-1915-queens-3341",
+      "branch": "raff",
+      "profiles": [
+        "annaraffbrower",
+        "mey",
+        "smr",
+        "hne"
+      ],
+      "he": "אינדקס הפטירות של ניו יורק (797j-9xvg) מתעד את Katie Brower שנפטרה ב־26.8.1915 במחוז קווינס (#3341) בגיל 29 בלבד (ילידת ~1886) — התאמה מדהימה לעדות דודתו של שניאור כי אחותו של מאיר ראף נקראה קייטי (Katie), נישאה ל־Brauer ונפטרה צעירה מאוד! ממתין לפתיחת התעודה המקורית לאימות שמות ההורים (שמערעל והנה).",
+      "en": "NYC Death Index (797j-9xvg) lists Katie Brower, died 26 Aug 1915 in Queens (#3341), age 29 (b. ~1886) — striking match to family testimony that Meyer Raff's sister was Katie, married a Brauer, and died very young! Pending original certificate inspection to verify parents (Shmerel & Hene).",
+      "confidence": "מועמדת חזקה מאוד (NYC 797j-9xvg + עדות דודה) · ממתין לתעודה",
+      "left": [
+        "קייטי ראף בראואר (אחות מאיר ראף)",
+        "Katie Raff Brauer (Meyer Raff's sister)",
+        "annaraffbrower"
+      ],
+      "right": [
+        [
+          "Katie Brower · פטירה קווינס 26.8.1915 #3341 (גיל 29)",
+          "Katie Brower · Queens Death 26 Aug 1915 #3341 (age 29)",
+          null
+        ]
+      ],
+      "relationship": [
+        "מועמדת מובילה לתעודת הפטירה של קייטי (ושמות הורי מאיר ראף!)",
+        "Top candidate for Katie's death cert (& Meyer Raff's parents!)"
+      ],
+      "sources": [
+        "https://data.cityofnewyork.us/resource/797j-9xvg.json"
+      ],
+      "sourceNames": [
+        [
+          "NYC Open Data פטירות 797j-9xvg (Katie Brower 1915 #3341)",
+          "NYC Open Data Deaths 797j-9xvg (Katie Brower 1915 #3341)"
+        ]
+      ],
+      "previews": []
+    },
+    {
+      "id": "parczew-lustigman-1891-lead",
+      "branch": "greenberg",
+      "profiles": [
+        "yitzlust",
+        "lust0",
+        "zalmanlust",
+        "goldielust"
+      ],
+      "he": "שתי תעודות לידה מקוריות מלומאז׳ 1891 (#38 ניסן־זלמן ו־#39 חנה־פרלה, Szukaj #2189718 סריקות 43–44) מזהות את יענקל־משה לוסטיגמן (בן 23, חייט) כתושב קבע של פארצ׳ב (Parczew, 30 ק״מ מלומאז׳) — יעד מרכזי לסבב הבא לאיתור משפחת יצחק לוסטיגמן ואביו (lust0).",
+      "en": "Two 1891 Łomazy birth acts (#38 Nison-Zalman & #39 Chana-Perla, Szukaj #2189718 Scans 43–44) identify Yankel-Moshko Lustigman (23, tailor) as a permanent resident of Parczew (30 km SW of Łomazy) — prime next-round target for Yitzchok Lustigman & patriarch lust0.",
+      "confidence": "מקור ראשוני פולני (ארכיון לובלין) · קצה חוט לעיירת מוצא",
+      "left": [
+        "ענף לוסטיגמן (לומאז׳ / ביאלה / קובל)",
+        "Lustigman Branch (Łomazy / Biała / Kovel)",
+        "yitzlust"
+      ],
+      "right": [
+        [
+          "פנקסי פארצ׳ב (Parczew) · 1891 #38–39 לוסטיגמן",
+          "Parczew Registers · 1891 #38–39 Lustigman",
+          null
+        ]
+      ],
+      "relationship": [
+        "עיירת מוצא מועמדת למשפחת לוסטיגמן",
+        "Candidate origin town for Lustigman family"
+      ],
+      "sources": [
+        "https://www.szukajwarchiwach.gov.pl/skan/-/skan/b3436d26c203b6127f7b369e7298b7bad4d3202261a0338f859f7565a4c929cb"
+      ],
+      "sourceNames": [
+        [
+          "Szukaj לומאז׳ 1891 #38 (פארצ׳ב)",
+          "Szukaj Łomazy 1891 #38 (Parczew)"
         ]
       ],
       "previews": []
@@ -15038,6 +15116,111 @@
         "מקורות ראשוניים מאומתים (v44 · GPS)",
         "Verified primary sources (v44 · GPS)"
       ]
+    },
+    {
+      "num": 54,
+      "profiles": [
+        "annaraffbrower",
+        "mey",
+        "smr",
+        "hne"
+      ],
+      "stop": 4,
+      "type": "עדות משפחתית + NYC Open Data (797j-9xvg)",
+      "title": "תיקון משפחתי חשוב (אחות מאיר ראף): קייטי ראף בראואר (ולא אנה) + קצה חוט חם לפטירתה הצעירה ב־1915 (Queens #3341, גיל 29!)",
+      "englishTitle": "Family Correction (Meyer Raff's Sister): Katie Raff Brauer (not Anna) + Prime 1915 Death Lead (Queens #3341, Age 29!)",
+      "he": "עדות ישירה מדודתו של שניאור (דצמבר 2026) מתקנת את שם אחותו של מאיר ראף מ־'אנה' (כפי שנדפס ב־Port Washington News מ־29.4.1911, ככל הנראה בלבול של הכתב עם אשתו של מאיר, Anna Raff) לשם קייטי (Katie Raff), ומאשרת כי נישאה ל־Brauer, נולד להם בן, והיא נפטרה צעירה מאוד. בדיקה מיידית באינדקס הפטירות הרשמי של ניו יורק (797j-9xvg) העלתה מועמדת תואמת להפליא: Katie Brower, נפטרה ב־26 באוגוסט 1915 במחוז קווינס (#3341), בגיל 29 בלבד (ילידת ~1886 — שנתיים בדיוק אחרי מאיר ראף יליד מאי 1884, ו־4 שנים בלבד אחרי החתונה ב־Farmingdale ב־1911!). נשמר כמועמד לא ממוזג עד לפתיחת התעודה המקורית — שעשויה לחשוף ישירות את שמות הוריו של מאיר ראף!",
+      "en": "Direct family testimony from Shneur's aunt (Dec 2026) corrects Meyer Raff's sister's name from 'Anna' (as printed in the 29 Apr 1911 Port Washington News — likely reporter confusion with Meyer's wife Anna Raff) to Katie Raff, confirming she married a Brauer, had a son, and died very young. An immediate check of NYC Death Index (797j-9xvg) surfaced a striking candidate: Katie Brower, died 26 Aug 1915 in Queens (#3341), age 29 (b. ~1886 — just 2 years after Meyer Raff b. May 1884, and only 4 years after the 1911 Farmingdale wedding!). Preserved unmerged pending certificate inspection, which could directly reveal Meyer Raff's parents!",
+      "sources": [
+        "https://data.cityofnewyork.us/resource/797j-9xvg.json",
+        "https://portwashington.advantage-preservation.com/viewer/?i=f&d=01011903-12311996&e=anna%20raff&m=between&ord=e1&fn=port_washington_news_usa_new_york_port_washington_19110429_english_1&df=1&dt=1&cid=2875"
+      ],
+      "sourceNames": [
+        [
+          "NYC Open Data פטירות (797j-9xvg) — Katie Brower (26.8.1915 Queens #3341, גיל 29)",
+          "NYC Open Data Deaths (797j-9xvg) — Katie Brower (26 Aug 1915 Queens #3341, age 29)"
+        ],
+        [
+          "Port Washington News (29.4.1911 עמ׳ 1) — אירוסי אחות מאיר ראף ל־Louis Brower",
+          "Port Washington News (29 Apr 1911 p.1) — Engagement of Meyer Raff's sister to Louis Brower"
+        ]
+      ],
+      "previews": [],
+      "record": [
+        [
+          "Katie Raff Brauer",
+          "Family Testimony (Dec 2026)",
+          "Meyer's sister was Katie (not Anna), married Brauer, had a son, died very young"
+        ],
+        [
+          "Katie Brower (Candidate)",
+          "Queens Death 26 Aug 1915 #3341",
+          "Age 29 (b. ~1886) — top target to verify Shmerel & Hene Raff!"
+        ]
+      ],
+      "confidence31": [
+        "עדות משפחתית ישירה + מועמדת פטירה חמה ב־NYC (ממתין לסריקה)",
+        "Direct family testimony + prime NYC death candidate (awaiting scan)"
+      ]
+    },
+    {
+      "num": 54,
+      "profiles": [
+        "sim",
+        "ef",
+        "fraidellust",
+        "zalmanlust",
+        "goldielust",
+        "yitzlust",
+        "lust0"
+      ],
+      "stop": 68,
+      "type": "ארכיון המדינה הפולני (Szukaj #7112548 & #2189718)",
+      "title": "בדיקה ישירה של ביאלה פודלסקה 1912 (#7112548) ולומאז׳ 1890–1895 (#2189718) — נחשף קצה חוט חדש לעיירה פארצ׳ב (Parczew) בענף לוסטיגמן!",
+      "englishTitle": "Direct Inspection of Biała Podlaska 1912 (#7112548) & Łomazy 1890–1895 (#2189718) — New Parczew Origin Clue for Lustigman!",
+      "he": "הושלמה בדיקה ישירה ומלאה של הסריקות הקיריליות המקוריות בארכיון לובלין (Szukaj w Archiwach): (1) ביאלה פודלסקה 1912 (jednostka/7112548, 89 סריקות, 139 לידות): נבדקו האינדקס האלפביתי המלא (סריקות 37–38) ותעודות מאי–יוני 1912 (סריקות 16–17) — נמצאה רשומת Гринбергъ אחת בלבד (Шейна Гринбергъ #55, בת חיים ורבקה), ו־0 רישומי שמחה יוסף גרינברג (כעת שתי השנים 1911 ו־1912 סגורות במלואן!). (2) לומאז׳ 1890–1895 (jednostka/2189718, 329 סריקות): נבדקו אינדקסי 1890, 1891, 1893, 1894 ו־1895 (1892 חסר אינדקס) — 0 ילדים של יצחק ומולי פייגה טופל, אך בתעודות 1891 #38 (Нисонъ-Зальманъ, יליד 5.4.1890 יוליאני, סריקה 43) ו־#39 (Хана-Перля, ילידת 2.5.1891 יוליאני, סריקה 44) תועד Янкель-Мошко Люстигманъ (בן 23, חייט, אשתו Сура Гольдштейнъ) כתושב קבע של העיר פארצ׳ב (г. Парчевъ, 30 ק״מ מלומאז׳!) המתגורר זמנית בלומאז׳ — כיוון ארכיוני חזק מאוד לענף לוסטיגמן!",
+      "en": "Completed direct inspection of original Russian-Cyrillic Lublin State Archive scans (Szukaj w Archiwach): (1) Biała Podlaska 1912 (jednostka/7112548, 89 scans, 139 births): full alphabetical index (Scans 37–38) and May–June 1912 acts (Scans 16–17) show only one Гринбергъ entry (Шейна Гринбергъ #55, d/o Chaim & Rivka) and 0 Samuel Greenberg entries (both 1911 & 1912 now audited!). (2) Łomazy 1890–1895 (jednostka/2189718, 329 scans): checked 1890, 1891, 1893, 1894, and 1895 indexes (1892 unindexed) — 0 children of Icko & Malka Fajga Topel, BUT 1891 Acts #38 (Нисонъ-Зальманъ, b. 5 Apr 1890 Jul., Scan 43) and #39 (Хана-Перля, b. 2 May 1891 Jul., Scan 44) document Янкель-Мошко Люстигманъ (23, tailor, wife Сура Гольдштейнъ) as a permanent resident of Parczew (г. Парчевъ, 30 km SW of Łomazy!) temporarily living in Łomazy — strong new origin clue for Lustigman!",
+      "sources": [
+        "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/7112548",
+        "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/2189718",
+        "https://www.szukajwarchiwach.gov.pl/skan/-/skan/b3436d26c203b6127f7b369e7298b7bad4d3202261a0338f859f7565a4c929cb",
+        "https://www.szukajwarchiwach.gov.pl/skan/-/skan/74590f96c1f0a530a4080349ff260d7ec9e724d4b9962570fcb0803d46ecd379"
+      ],
+      "sourceNames": [
+        [
+          "Szukaj #7112548 — ביאלה פודלסקה 1912 (נבדק במלואו: 0 שמחה יוסף)",
+          "Szukaj #7112548 — Biała Podlaska 1912 (audited: 0 Samuel Greenberg)"
+        ],
+        [
+          "Szukaj #2189718 — לומאז׳ 1890–1895 (אינדקסי 1890–1895 נבדקו)",
+          "Szukaj #2189718 — Łomazy 1890–1895 (1890–95 indexes audited)"
+        ],
+        [
+          "סריקה 43 — לומאז׳ 1891 #38 (ניסן־זלמן לוסטיגמן · פארצ׳ב)",
+          "Scan 43 — Łomazy 1891 #38 (Nison-Zalman Lustigman · Parczew)"
+        ],
+        [
+          "סריקה 44 — לומאז׳ 1891 #39 (חנה־פרלה לוסטיגמן · פארצ׳ב)",
+          "Scan 44 — Łomazy 1891 #39 (Chana-Perla Lustigman · Parczew)"
+        ]
+      ],
+      "previews": [],
+      "record": [
+        [
+          "Biała Podlaska 1912",
+          "Szukaj #7112548 · 139 Births",
+          "Exhaustive negative scope for Samuel Greenberg (1911 & 1912 both audited)"
+        ],
+        [
+          "Łomazy 1891 #38–39",
+          "Scans 43–44 · Parczew Clue",
+          "Янкель-Мошко Люстигманъ (23, tailor, permanent resident of Parczew) & Сура Гольдштейнъ"
+        ]
+      ],
+      "confidence31": [
+        "בדיקה ישירה של סריקות מקור בארכיון לובלין (GPS)",
+        "Direct original Lublin State Archive scan inspection (GPS)"
+      ]
     }
   ],
   "locations": [
@@ -16736,6 +16919,25 @@
       ],
       "note_he": "תחנת המגורים של מאיר ראף בלונג איילנד לפני רכישת חנותו בפורט וושינגטון במרץ 1905 (The Port Washington News, 25.3.1905 עמ׳ 3: \"Mayer Raff, formerly of Glen Cove\").",
       "note_en": "Meyer Raff's documented Long Island residence immediately prior to purchasing his Port Washington Main Street dry goods business in March 1905 (The Port Washington News, 25 Mar 1905 p.3).",
+      "extra_fields": [
+        1
+      ]
+    },
+    {
+      "index": 83,
+      "longitude": 22.9006,
+      "latitude": 51.6361,
+      "name_he": "פארצ׳ב (Parczew), פולין · קצה חוט מוצא לוסטיגמן (1891 · #38–39)",
+      "name_en": "Parczew, Poland · Lustigman Origin Clue (1891 Acts #38–39)",
+      "date_label": "1891",
+      "people": [
+        "yitzlust",
+        "lust0",
+        "zalmanlust",
+        "goldielust"
+      ],
+      "note_he": "פארצ׳ב (30 ק״מ דרומית־מערבית ללומאז׳): רישומי הלידה מלומאז׳ 1891 (#38 ו־#39) מציינים את יענקל־משה לוסטיגמן כתושב קבע של פארצ׳ב — כיוון מפתח לאיתור מוצא משפחת לוסטיגמן.",
+      "note_en": "Parczew (30 km SW of Łomazy): 1891 Łomazy birth acts #38–39 identify Yankel-Moshko Lustigman as a permanent resident of Parczew — key lead for Lustigman origins.",
       "extra_fields": [
         1
       ]

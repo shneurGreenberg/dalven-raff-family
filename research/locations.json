@@ -1697,5 +1697,24 @@
     "extra_fields": [
       1
     ]
+  },
+  {
+    "index": 83,
+    "longitude": 22.9006,
+    "latitude": 51.6361,
+    "name_he": "פארצ׳ב (Parczew), פולין · קצה חוט מוצא לוסטיגמן (1891 · #38–39)",
+    "name_en": "Parczew, Poland · Lustigman Origin Clue (1891 Acts #38–39)",
+    "date_label": "1891",
+    "people": [
+      "yitzlust",
+      "lust0",
+      "zalmanlust",
+      "goldielust"
+    ],
+    "note_he": "פארצ׳ב (30 ק״מ דרומית־מערבית ללומאז׳): רישומי הלידה מלומאז׳ 1891 (#38 ו־#39) מציינים את יענקל־משה לוסטיגמן כתושב קבע של פארצ׳ב — כיוון מפתח לאיתור מוצא משפחת לוסטיגמן.",
+    "note_en": "Parczew (30 km SW of Łomazy): 1891 Łomazy birth acts #38–39 identify Yankel-Moshko Lustigman as a permanent resident of Parczew — key lead for Lustigman origins.",
+    "extra_fields": [
+      1
+    ]
   }
 ]

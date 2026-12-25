@@ -2,7 +2,7 @@
   "project_id": "appgprj_6b2bea2b2d648191824524ceb9bf4801",
   "live_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site",
   "audience": "public (unchanged; existing owner authorization)",
-  "version": 44,
+  "version": 45,
   "version_id": "appgprj_6b2bea2b2d648191824524ceb9bf4801~appgver_c0e49957d3f88191b98fa0fffe5ad3bc",
   "commit_sha": "423cf45f2091ca429a1ee93b21ca34b13fd2d6ba",
   "deployment_id": "appgdep_6b2cfca712208191a8102ed8fb2123b6",
@@ -87,11 +87,11 @@
   },
   "counts": {
     "people": 225,
-    "journal_records": 174,
+    "journal_records": 176,
     "timeline_events": 93,
-    "map_stops": 83,
+    "map_stops": 84,
     "document_previews": 58,
-    "possible_ties": 68,
+    "possible_ties": 70,
     "album_images": 30
   },
   "priority": [
@@ -179,8 +179,8 @@
   "base_version": 30,
   "base_commit_sha": "423cf45f2091ca429a1ee93b21ca34b13fd2d6ba",
   "deployment_status": "succeeded",
-  "updated_at_utc": "2026-12-25T02:41:00Z",
-  "imported_handoff_revision": 44,
+  "updated_at_utc": "2026-12-25T04:08:00Z",
+  "imported_handoff_revision": 45,
   "supabase": {
     "project_id": "obrcddgzttvzcjcyvadc",
     "name": "dalven-raff-family",

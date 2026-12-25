@@ -1,3 +1,9 @@
+## v45 (2026-12-25) — Fan-Default & Full-Family Tree Overhaul + Wikipedia-Style Profiles + Instant Upload Default Portrait & Archival Fallbacks + Universal Search + Katie Raff Brauer (`Queens 1915 #3341` Lead) + Biała Podlaska 1912 & Parczew Lustigman Clue!
+- **Date / agent / base SHA:** 2026-12-25 · Antigravity · built cleanly on `v44` (`87ebb2a`).
+- **UX Overhaul (`V45-PLAN.md`):** Fan Chart (`◔ מניפת אבות`) as default `#kin` view + Full Family Tree (`🌳 עץ משפחתי מלא`) showing spouses/siblings inside nodes; removed legacy `#tree` small-cube view, Chronicle clutter, branch-filter buttons, and `"מה הקשר ביניהם"`; Wikipedia-style calm `#p-*` profiles; instant default portrait on family Supabase upload; automatic real archival document fallbacks for people without personal portraits; universal quick-search bar in header.
+- **Data & Research (strict GPS):** Renamed `annaraffbrower` to **Katie Raff Brauer (`קייטי ראף בראואר`)** per aunt's testimony + logged prime candidate **`Queens Death 1915 #3341` (`Katie Brower`, age 29)**; integrated Biała Podlaska 1912 (`#7112548`) & Łomazy 1890–1895 (`#2189718`) audits + new **Parczew** Lustigman lead (`1891 Acts #38–39`) & Parczew map stop (`84` total stops).
+- **Counts:** **225 profiles** | **149 parent links** | **176 journal records (+2)** | **70 ties (+2)** | **84 map stops (+1 Parczew)** | **93 timeline events** | **58 previews** | **172 lazy media assets**.
+
 ## v44 (2026-12-25) — Calm Family UX & All 54 Portraits Everywhere + 3 Brand-New Verified Profiles (`Leiba & Esther Senter` Gen −6, `Anna Raff Brower`) & 3 Ironclad Parent Links + 4 Primary NARA Scans + *Port Washington News* (`1903–1996`) + 100% Core Map & Graph Sync!
 - **Date / agent / base SHA:** 2026-12-25 · Antigravity · built cleanly on `v43` / Sites v30 base SHA `423cf45f2091ca429a1ee93b21ca34b13fd2d6ba`.
 - **Major Calm Family UX & Portrait Overhaul (`v44_ux_module.py`):**
