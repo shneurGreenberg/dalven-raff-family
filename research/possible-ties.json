@@ -2656,5 +2656,82 @@
       ]
     ],
     "previews": []
+  },
+  {
+    "id": "lomazy-1878-icko-lustigman-malia-fejga-erlich",
+    "branch": "greenberg",
+    "profiles": [
+      "yitzlust",
+      "lust0",
+      "mollietopel",
+      "fraidellust"
+    ],
+    "he": "תעודת נישואין מקורית מלומאז׳ (5.12.1878, אקט #8 · Szukaj #2189699 סריקות 227–228) מתעדת את יצחק לוסטיגמאן (בן 19, פישצ׳ץ, בן יוסף לוסטיגמאן והעניא לבית צוקוביץ׳) נושא את מאליע פייגע ערליך (בת 18, לומאז׳, בת מרדכי אבא ערליך ודבורה לבית גרינשפן)! התאמה מדהימה לשמות, לתאריכים ולעיירות — ממתין לבדיקת לידות פישצ׳ץ 1879–1895 לבירור פער טופל/ערליך.",
+    "en": "Original 1878 Łomazy Marriage Act #8 (5 Dec 1878 · Szukaj #2189699 Scans 227–228) records Icko Lustigman (19, Piszczac, s/o Iosel Lustigman & Genia Czukowicz) marrying Malia Fejga Erlich (18, Łomazy, d/o Motko Aba Erlich & Dwoira Grynszpan)! Remarkable match — pending Piszczac 1879–1895 births check to resolve Topel vs Erlich.",
+    "confidence": "מקור ראשוני סרוק 1878 עם חתימות עבריות · יעד #1 להוכחת דור −6",
+    "left": [
+      "יצחק ומולי פייגה לוסטיגמן (לומאז׳/פישצ׳ץ)",
+      "Yitzchok & Mollie Faiga Lustigman (Łomazy/Piszczac)",
+      "yitzlust"
+    ],
+    "right": [
+      [
+        "נישואי 1878 #8: יוסף והעניא צוקוביץ׳ / מרדכי אבא ודבורה גרינשפן",
+        "1878 Act #8: Iosel & Genia Czukowicz / Motko Aba & Dwoira Grynszpan",
+        null
+      ]
+    ],
+    "relationship": [
+      "מועמד חזק ביותר לתעודת הנישואין והורי יצחק ומולי פייגה",
+      "Prime candidate for marriage act & Gen -6 parents"
+    ],
+    "sources": [
+      "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/2189699"
+    ],
+    "sourceNames": [
+      [
+        "Szukaj #2189699 — לומאז׳ 1878 אקט #8 (סריקות 227–228)",
+        "Szukaj #2189699 — Łomazy 1878 Act #8 (Scans 227–228)"
+      ]
+    ],
+    "previews": []
+  },
+  {
+    "id": "farhi-preveza-joseph-amelia-dalian-siblings",
+    "branch": "dalven",
+    "profiles": [
+      "old",
+      "gershondalven",
+      "ster"
+    ],
+    "he": "מאגר farhi.org (I197333) מתעד את מוריס דליאן/דלוון (פרבזה ~1860, בן יוסף ואמיליה דליאן) ומונה בין אחיו את ישראל דלוון, גרשון, חנה, סופיה ורגינה דליאן — מחזק את הקשר המשוער בין ישראל דלוון לגרשון דלוון בפרבזה (נשמר ללא מיזוג עד לתעודה ראשונית מיוון/1929 #10438).",
+    "en": "farhi.org (I197333) lists Morris Dalian/Dalven (b. ~1860 Preveza, s/o Joseph & Amelia Dalian) with siblings Israel Dalven, Gershon, Hannah, Sophia & Regina — corroborating the candidate Preveza sibling link (kept unmerged pending Greek vital record / 1929 #10438).",
+    "confidence": "עץ מלוקט (farhi.org) · קצה חוט מקביל (לא מוזג)",
+    "left": [
+      "ישראל דלוון וגרשון דלוון (פרבזה)",
+      "Israel Dalven & Gershon Dalven (Preveza)",
+      "old"
+    ],
+    "right": [
+      [
+        "יוסף ואמיליה דליאן + 6 אחים (farhi.org I197333)",
+        "Joseph & Amelia Dalian + 6 Siblings (farhi.org I197333)",
+        null
+      ]
+    ],
+    "relationship": [
+      "קצה חוט למשפחת המוצא בפרבזה",
+      "Candidate Preveza family of origin"
+    ],
+    "sources": [
+      "https://www.farhi.org/genealogy/getperson.php?personID=I197333&tree=Farhi"
+    ],
+    "sourceNames": [
+      [
+        "farhi.org I197333 (Morris/Israel/Gershon Dalian)",
+        "farhi.org I197333 (Morris/Israel/Gershon Dalian)"
+      ]
+    ],
+    "previews": []
   }
 ]

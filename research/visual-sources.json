@@ -1153,5 +1153,25 @@
     "url": "https://catalog.archives.gov/id/73377638",
     "matches": [],
     "preview_path": "research/document-previews/rae_dalven_nat1928.webp"
+  },
+  {
+    "id": "bernard_senter_pet1927",
+    "w": 1400,
+    "h": 2100,
+    "profiles": [
+      "bsenter",
+      "frein",
+      "et",
+      "harolds",
+      "alvins",
+      "maxrein"
+    ],
+    "he": "עצומת ההתאזרחות המלאה של ברנרד סנטר (20.5.1927 · EDNY Petition #76483 · NARA NAID 122866255) — תאריכי הלידה המדויקים של פלורה והילדים הרולד, אוולין ואלווין!",
+    "en": "Bernard Senter Full Naturalization Petition (20 May 1927 · EDNY Petition #76483 · NARA NAID 122866255) — Exact Birthdates of Flora & Children Harold, Evelyn & Alvin!",
+    "metahe": "מקור פדרלי ראשוני (NARA RG 21, Roll 384 Img 716): ברנרד סנטר (5306 3 Ave ברוקלין, תכשיטן, יליד 22.1.1885 שאצק רוסיה, הגיע 4.6.1904 ב־S.S. St. Paul); אשתו פלורה (ילידת 15.10.1890 רוסיה); ילדים: הרולד (30.11.1914), אוולין/עטל (13.4.1917), אלווין (29.8.1921); עדים: מקס אדוארד ריין ואלכסנדר שפטל; אזרחות 25.8.1927 #2520816.",
+    "metaen": "Primary federal record (NARA RG 21, Roll 384 Img 716): Bernard Senter (5306 3rd Ave Brooklyn, jeweler, b. 22 Jan 1885 Shatzk Russia, arr. 4 Jun 1904 S.S. St. Paul); wife Flora (b. 15 Oct 1890 Russia); children Harold (30 Nov 1914), Evelyn (13 Apr 1917), Alvin (29 Aug 1921); witnesses Max Edward Rein & Alexander Scheftel; naturalized 25 Aug 1927 Cert #2520816.",
+    "url": "https://catalog.archives.gov/id/122866255?objectPage=716",
+    "matches": [],
+    "preview_path": "research/document-previews/bernard_senter_pet1927.webp"
   }
 ]

@@ -3,7 +3,7 @@
     "project_id": "appgprj_6b2bea2b2d648191824524ceb9bf4801",
     "live_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site",
     "audience": "public (unchanged; existing owner authorization)",
-    "version": 46,
+    "version": 47,
     "version_id": "appgprj_6b2bea2b2d648191824524ceb9bf4801~appgver_c0e49957d3f88191b98fa0fffe5ad3bc",
     "commit_sha": "423cf45f2091ca429a1ee93b21ca34b13fd2d6ba",
     "deployment_id": "appgdep_6b2cfca712208191a8102ed8fb2123b6",
@@ -88,11 +88,11 @@
     },
     "counts": {
       "people": 225,
-      "journal_records": 176,
-      "timeline_events": 93,
+      "journal_records": 179,
+      "timeline_events": 95,
       "map_stops": 84,
-      "document_previews": 58,
-      "possible_ties": 70,
+      "document_previews": 59,
+      "possible_ties": 72,
       "album_images": 30
     },
     "priority": [
@@ -180,8 +180,8 @@
     "base_version": 30,
     "base_commit_sha": "423cf45f2091ca429a1ee93b21ca34b13fd2d6ba",
     "deployment_status": "succeeded",
-    "updated_at_utc": "2026-12-25T05:35:00Z",
-    "imported_handoff_revision": 46,
+    "updated_at_utc": "2026-12-25T06:24:00Z",
+    "imported_handoff_revision": 47,
     "supabase": {
       "project_id": "obrcddgzttvzcjcyvadc",
       "name": "dalven-raff-family",
@@ -724,7 +724,7 @@
       "name_en": "Evelyn (Ethel) Raff",
       "subtitle_he": "לבית סנטר · 1917–2000 · אמה של מריל",
       "subtitle_en": "Née Senter · 1917–2000 · Meryl’s mother",
-      "aliases": "Evelyn Senter Center Sentor Raff עטל רף אוולין סנטר Evelyn Raff Mennen Senter",
+      "aliases": "Evelyn Senter Center Sentor Raff עטל רף אוולין סנטר Evelyn Raff Mennen Senter Apr 13 1917 Petition 76483 NAID 122866255",
       "story_he": "דובלה זיהה את עטל בשם Evelyn ומסר ששם נעוריה היה סנטר. לדבריו, סבה כתב זיכרונות. עדיין לא ידוע איזה משני הסבים היה המחבר, ולכן לא נוסף דור משוער.//אסתר מספרת שהחתונה נערכה במהירות עד שעטל לא הספיקה למצוא שמלה לבנה ונישאה בשמלה צבעונית. מרים סיפרה שבבגרותה התחתנה באותו בית כנסת שבו נישאו הוריה.//בגיל עשרים נסעה מרים לישראל עם אחותה ביוזמת אמן. בשנים הראשונות של מרים וישראל כזוג העניקו להם הוריה עזרה רבה, ומרים עבדה בחנות המשפחתית.//בוויטרינה של עטל עמדה רקדנית חרסינה עם תחרה עדינה. בביקור במישיגן זיהתה אסתר את הבובה ושמעה שעברה בין כמה דורות של ילדות שנהגו למשש את התחרה.//כתבת הפטירה מ־2000 מתעדת את נישואיה לאברהם בשנת 1944 ואת עסק התכשיטים B. Senter. עדות משפחתית נוספת מצביעה על ברנרד סנטר כאביה האפשרי. פלורה ריין מועמדת לאם, לפי תעודה 3770 משנת 1914; עדיין אין תעודת הורות.//מפקד האוכלוסין הפדרלי של ארצות הברית, 9 באפריל 1940, ברוקלין, ED 24-1916, דף 11B, שורות 43–45, מתעד ב־3815 Cypress Avenue את ברנרד סנטר (בן 54, יליד רוסיה, ראש משק בית, אופטומטריסט), פלורה (בת 45, ילידת רוסיה, אשתו) ואוולין (בת 22, ילידת ניו יורק, בתם). כל השלושה גרו באותו מקום ב־1935 לפי המפקד. מפתח הנישואים משנת 1914 מקשר את שם הנעורים Rein לפלורה; הודעת הפטירה מ־2000 תומכת בזיהוי אוולין. לכן הוריה של עטל הוכנסו לעץ המאומת. מקום הלידה המדויק של ההורים ברוסיה אינו ידוע.//בקשת פלורה 1930 מציינת לידה באפריל 1918; המפקד תואם בקירוב, אך תעתיק הקבורה מציין 1917.//בקשת ברנרד המקורית 1927 מציינת תאריך לידה 13.4.1917, התואם לשנת הפטירה/הקבורה ולגיל במפקד; בבקשת פלורה 1930 נכתב 1918. הפער נשמר.//מפתח NARA RG 47 NUMIDENT ומצבתה ב־Fairview Memorial Park באלבקרקי (B’Nai Israel Sec. 66, Lot 88, Space 2; Find a Grave #28203272) מאמתים את כל ארבעת שמותיה (Evelyn Senter · Evelyn Raff · Evelyn Raff Mennen), לידה ב־13 באפריל 1917 בברוקלין, פטירה ב־8 בנובמבר 2000, והוריה Bernard Senter ו־Flora R. Rein. במפקד 1940 (3815 Cypress Ave) היא רשומה כסטודנטית בשנתה השלישית בקולג׳ (C3). במפקד 1950 המקורי (ED 24-2492, גיליון 29 שורות 23–26, 5.4.1950) היא מתועדת בקומה ה־3 ב־3815 Cypress Ave עם אברהם (עורך דין), יוג׳יני (ג׳יני, בת 4) וגילברט (בן שנה). כתבת הפטירה משנת 2000 מציינת שנישאו ב־1944 בעת שירותו במלה״ע ה־2 (והופרד ממנה עת הוצב במנילה לבית הדין של בטאן) וניהלו יחד את חנות התכשיטים B. Senter במשך 30 שנה.//בקשת ה־SS-5 של Evelyn Senter ב־NARA RG 47 NUMIDENT (ref 65160329954, AAD dt=3434 rid=1970268) מאמתת תאריך לידה 13 באפריל 1917 בברוקלין, הורים Bernard Senter ו־Flora R. Rein.",
       "branch": "ראף",
       "source_summary": "דובלה דלוון · הודעה משפחתית מ־23 בדצמבר 2026, 20:16–20:18 כיוון חיפוש בלבד · האיות Senter מופיע לצד השם Evelyn Raff ברשומה מ־1986. בגוף הרשומה מופיע גם Sentor. אין זיהוי מאומת עם המשפחה",
@@ -732,7 +732,7 @@
       "raw_lookup_fields": [
         "עטל אוולין ראף",
         "לבית סנטר · 1917–2000 · אמה של מריל",
-        "Evelyn Senter Center Sentor Raff עטל רף אוולין סנטר Evelyn Raff Mennen Senter",
+        "Evelyn Senter Center Sentor Raff עטל רף אוולין סנטר Evelyn Raff Mennen Senter Apr 13 1917 Petition 76483 NAID 122866255",
         "דובלה זיהה את עטל בשם Evelyn ומסר ששם נעוריה היה סנטר. לדבריו, סבה כתב זיכרונות. עדיין לא ידוע איזה משני הסבים היה המחבר, ולכן לא נוסף דור משוער.//אסתר מספרת שהחתונה נערכה במהירות עד שעטל לא הספיקה למצוא שמלה לבנה ונישאה בשמלה צבעונית. מרים סיפרה שבבגרותה התחתנה באותו בית כנסת שבו נישאו הוריה.//בגיל עשרים נסעה מרים לישראל עם אחותה ביוזמת אמן. בשנים הראשונות של מרים וישראל כזוג העניקו להם הוריה עזרה רבה, ומרים עבדה בחנות המשפחתית.//בוויטרינה של עטל עמדה רקדנית חרסינה עם תחרה עדינה. בביקור במישיגן זיהתה אסתר את הבובה ושמעה שעברה בין כמה דורות של ילדות שנהגו למשש את התחרה.//כתבת הפטירה מ־2000 מתעדת את נישואיה לאברהם בשנת 1944 ואת עסק התכשיטים B. Senter. עדות משפחתית נוספת מצביעה על ברנרד סנטר כאביה האפשרי. פלורה ריין מועמדת לאם, לפי תעודה 3770 משנת 1914; עדיין אין תעודת הורות.//מפקד האוכלוסין הפדרלי של ארצות הברית, 9 באפריל 1940, ברוקלין, ED 24-1916, דף 11B, שורות 43–45, מתעד ב־3815 Cypress Avenue את ברנרד סנטר (בן 54, יליד רוסיה, ראש משק בית, אופטומטריסט), פלורה (בת 45, ילידת רוסיה, אשתו) ואוולין (בת 22, ילידת ניו יורק, בתם). כל השלושה גרו באותו מקום ב־1935 לפי המפקד. מפתח הנישואים משנת 1914 מקשר את שם הנעורים Rein לפלורה; הודעת הפטירה מ־2000 תומכת בזיהוי אוולין. לכן הוריה של עטל הוכנסו לעץ המאומת. מקום הלידה המדויק של ההורים ברוסיה אינו ידוע.//בקשת פלורה 1930 מציינת לידה באפריל 1918; המפקד תואם בקירוב, אך תעתיק הקבורה מציין 1917.//בקשת ברנרד המקורית 1927 מציינת תאריך לידה 13.4.1917, התואם לשנת הפטירה/הקבורה ולגיל במפקד; בבקשת פלורה 1930 נכתב 1918. הפער נשמר.//מפתח NARA RG 47 NUMIDENT ומצבתה ב־Fairview Memorial Park באלבקרקי (B’Nai Israel Sec. 66, Lot 88, Space 2; Find a Grave #28203272) מאמתים את כל ארבעת שמותיה (Evelyn Senter · Evelyn Raff · Evelyn Raff Mennen), לידה ב־13 באפריל 1917 בברוקלין, פטירה ב־8 בנובמבר 2000, והוריה Bernard Senter ו־Flora R. Rein. במפקד 1940 (3815 Cypress Ave) היא רשומה כסטודנטית בשנתה השלישית בקולג׳ (C3). במפקד 1950 המקורי (ED 24-2492, גיליון 29 שורות 23–26, 5.4.1950) היא מתועדת בקומה ה־3 ב־3815 Cypress Ave עם אברהם (עורך דין), יוג׳יני (ג׳יני, בת 4) וגילברט (בן שנה). כתבת הפטירה משנת 2000 מציינת שנישאו ב־1944 בעת שירותו במלה״ע ה־2 (והופרד ממנה עת הוצב במנילה לבית הדין של בטאן) וניהלו יחד את חנות התכשיטים B. Senter במשך 30 שנה.//בקשת ה־SS-5 של Evelyn Senter ב־NARA RG 47 NUMIDENT (ref 65160329954, AAD dt=3434 rid=1970268) מאמתת תאריך לידה 13 באפריל 1917 בברוקלין, הורים Bernard Senter ו־Flora R. Rein.",
         "ראף",
         "דובלה דלוון · הודעה משפחתית מ־23 בדצמבר 2026, 20:16–20:18 כיוון חיפוש בלבד · האיות Senter מופיע לצד השם Evelyn Raff ברשומה מ־1986. בגוף הרשומה מופיע גם Sentor. אין זיהוי מאומת עם המשפחה",
@@ -1849,8 +1849,8 @@
       "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-c1",
       "name_he": "שמחה קולצ׳מירו",
       "name_en": "Simcha Colchamiro",
-      "subtitle_he": "יואנינה · 1867 · Simcha",
-      "subtitle_en": "Ioannina · 1867 · Simcha",
+      "subtitle_he": "יואנינה · 1869–1936 · Simcha (m. Moishe Negrin)",
+      "subtitle_en": "יואנינה · 1869–1936 · Simcha (m. Moishe Negrin)",
       "aliases": "Simcha Colchamiro",
       "story_he": "נישאה למנחם נגרין. ששת ילדיהם נולדו ביואנינה. לאחר שהתאלמנה בשנת 1903 עברה לניו יורק ולבסוף התיישבה בברונקס.",
       "branch": "קולצ׳מירו",
@@ -1858,7 +1858,7 @@
       "open_question": "אילו תעודות או זיכרונות נותרו בידי צאצאי הענף?",
       "raw_lookup_fields": [
         "שמחה קולצ׳מירו",
-        "יואנינה · 1867 · Simcha",
+        "יואנינה · 1869–1936 · Simcha (m. Moishe Negrin)",
         "Simcha Colchamiro",
         "נישאה למנחם נגרין. ששת ילדיהם נולדו ביואנינה. לאחר שהתאלמנה בשנת 1903 עברה לניו יורק ולבסוף התיישבה בברונקס.",
         "קולצ׳מירו",
@@ -1873,8 +1873,8 @@
       "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-c2",
       "name_he": "אשר קולצ׳מירו",
       "name_en": "Asser Colchamiro",
-      "subtitle_he": "יואנינה · 1872 · Asser",
-      "subtitle_en": "Ioannina · 1872 · Asser",
+      "subtitle_he": "יואנינה · 1872–1932 · Asser / Sterula",
+      "subtitle_en": "יואנינה · 1872–1932 · Asser / Sterula",
       "aliases": "Asser Colchamiro",
       "story_he": "נפטר ב־1919 והותיר את אשתו סטרולה ושבעה ילדים. במהלך חייו עבד באלבניה. סטרולה והילדים היגרו לניו יורק ב־1920 ונעזרו בליאון.",
       "branch": "קולצ׳מירו",
@@ -1882,7 +1882,7 @@
       "open_question": "אילו תעודות או זיכרונות נותרו בידי צאצאי הענף?",
       "raw_lookup_fields": [
         "אשר קולצ׳מירו",
-        "יואנינה · 1872 · Asser",
+        "יואנינה · 1872–1932 · Asser / Sterula",
         "Asser Colchamiro",
         "נפטר ב־1919 והותיר את אשתו סטרולה ושבעה ילדים. במהלך חייו עבד באלבניה. סטרולה והילדים היגרו לניו יורק ב־1920 ונעזרו בליאון.",
         "קולצ׳מירו",
@@ -1922,8 +1922,8 @@
       "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-c4",
       "name_he": "מלכה קולצ׳מירו",
       "name_en": "Malka Colchamiro",
-      "subtitle_he": "יואנינה · 1874 · Malka",
-      "subtitle_en": "Ioannina · 1874 · Malka",
+      "subtitle_he": "יואנינה · 1874–1933 · Malka (m. Judah Ezra)",
+      "subtitle_en": "יואנינה · 1874–1933 · Malka (m. Judah Ezra)",
       "aliases": "Malka Colchamiro",
       "story_he": "נישאה ליהודה עזרא. חמישה מששת ילדיהם נולדו ביואנינה והצעיר בארצות הברית. החוברת מתארת התיישבות במנהטן ב־1913 ועבודה של יהודה אצל האחים גניס.",
       "branch": "קולצ׳מירו",
@@ -1931,7 +1931,7 @@
       "open_question": "אילו תעודות או זיכרונות נותרו בידי צאצאי הענף?",
       "raw_lookup_fields": [
         "מלכה קולצ׳מירו",
-        "יואנינה · 1874 · Malka",
+        "יואנינה · 1874–1933 · Malka (m. Judah Ezra)",
         "Malka Colchamiro",
         "נישאה ליהודה עזרא. חמישה מששת ילדיהם נולדו ביואנינה והצעיר בארצות הברית. החוברת מתארת התיישבות במנהטן ב־1913 ועבודה של יהודה אצל האחים גניס.",
         "קולצ׳מירו",
@@ -1946,8 +1946,8 @@
       "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-c5",
       "name_he": "דינה קולצ׳מירו",
       "name_en": "Dinoula (Dina) Colchamiro",
-      "subtitle_he": "יואנינה · 1874 · Dinoula / Dinah",
-      "subtitle_en": "Ioannina · 1874 · Dinoula / Dinah",
+      "subtitle_he": "יואנינה · 1878–1933 · Dinah (m. Ezra Bacola)",
+      "subtitle_en": "יואנינה · 1878–1933 · Dinah (m. Ezra Bacola)",
       "aliases": "Dinoula / Dinah Colchamiro",
       "story_he": "נישאה לעזרא בקולה ונפטרה ב־1931. בין ילדיה ששרדו את השואה היו ציון, שהיה במחתרת, ובימבו, שהסתתרה באתונה. שנת הלידה מופיעה בחוברת גם אצל מלכה. מקס עבר לארצות הברית ב־1914.",
       "branch": "קולצ׳מירו",
@@ -1955,7 +1955,7 @@
       "open_question": "אילו תעודות או זיכרונות נותרו בידי צאצאי הענף?",
       "raw_lookup_fields": [
         "דינה קולצ׳מירו",
-        "יואנינה · 1874 · Dinoula / Dinah",
+        "יואנינה · 1878–1933 · Dinah (m. Ezra Bacola)",
         "Dinoula / Dinah Colchamiro",
         "נישאה לעזרא בקולה ונפטרה ב־1931. בין ילדיה ששרדו את השואה היו ציון, שהיה במחתרת, ובימבו, שהסתתרה באתונה. שנת הלידה מופיעה בחוברת גם אצל מלכה. מקס עבר לארצות הברית ב־1914.",
         "קולצ׳מירו",
@@ -1971,8 +1971,8 @@
       "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-c7",
       "name_he": "חנולה קולצ׳מירו",
       "name_en": "Hanoula Colchamiro",
-      "subtitle_he": "יואנינה · 1881 · Hanoula",
-      "subtitle_en": "Ioannina · 1881 · Hanoula",
+      "subtitle_he": "יואנינה · 1881–1976 · Hanoula (m. Isaac Cohen)",
+      "subtitle_en": "יואנינה · 1881–1976 · Hanoula (m. Isaac Cohen)",
       "aliases": "Hanoula Colchamiro",
       "story_he": "נישאה ליצחק כהן מקסטוריה. מסורת המשפחה מתארת נסיעה עם אחיה אליאס לאמריקה. לפי החוברת היא ויצחק היו הורים לתשעה ילדים. אחותה רפקו נישאה לאחיו חיים.",
       "branch": "קולצ׳מירו",
@@ -1980,7 +1980,7 @@
       "open_question": "אילו תעודות או זיכרונות נותרו בידי צאצאי הענף?",
       "raw_lookup_fields": [
         "חנולה קולצ׳מירו",
-        "יואנינה · 1881 · Hanoula",
+        "יואנינה · 1881–1976 · Hanoula (m. Isaac Cohen)",
         "Hanoula Colchamiro",
         "נישאה ליצחק כהן מקסטוריה. מסורת המשפחה מתארת נסיעה עם אחיה אליאס לאמריקה. לפי החוברת היא ויצחק היו הורים לתשעה ילדים. אחותה רפקו נישאה לאחיו חיים.",
         "קולצ׳מירו",
@@ -1997,8 +1997,8 @@
       "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-c8",
       "name_he": "מולי מזל טוב קולצ׳מירו",
       "name_en": "Mollie Mazal Tov Colchamiro",
-      "subtitle_he": "יואנינה · 1882 · Mollie / Mazalto",
-      "subtitle_en": "Ioannina · 1882 · Mollie / Mazalto",
+      "subtitle_he": "יואנינה · 1885–1963 · Mollie / Mazalto (m. David Kaplan)",
+      "subtitle_en": "יואנינה · 1885–1963 · Mollie / Mazalto (m. David Kaplan)",
       "aliases": "Mollie / Mazalto Colchamiro",
       "story_he": "הגיעה לארצות הברית כדי להינשא לדוד קפלן בשנת 1904. בני הזוג היו הורים לתשעה ילדים.",
       "branch": "קולצ׳מירו",
@@ -2006,7 +2006,7 @@
       "open_question": "אילו תעודות או זיכרונות נותרו בידי צאצאי הענף?",
       "raw_lookup_fields": [
         "מולי מזל טוב קולצ׳מירו",
-        "יואנינה · 1882 · Mollie / Mazalto",
+        "יואנינה · 1885–1963 · Mollie / Mazalto (m. David Kaplan)",
         "Mollie / Mazalto Colchamiro",
         "הגיעה לארצות הברית כדי להינשא לדוד קפלן בשנת 1904. בני הזוג היו הורים לתשעה ילדים.",
         "קולצ׳מירו",
@@ -2021,8 +2021,8 @@
       "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-c9",
       "name_he": "אליאס קולצ׳מירו",
       "name_en": "Elias Colchamiro",
-      "subtitle_he": "יואנינה · 1886 · Elias",
-      "subtitle_en": "Ioannina · 1886 · Elias",
+      "subtitle_he": "יואנינה · 10.5.1886 – 27.7.1947 · Elias (m. Nancy Matza 1908)",
+      "subtitle_en": "יואנינה · 10.5.1886 – 27.7.1947 · Elias (m. Nancy Matza 1908)",
       "aliases": "Elias Colchamiro מפתח הנישואין הרשמי של ארכיון עיריית ניו יורק (j62e-7maa) מתעד את נישואי אליאס ג׳ קולחמירו (Elias G. Colchamiro) ל־Sparandza Matza ביום 16 באוקטובר 1908 במנהטן, תעודה מס׳ 18897.",
       "story_he": "ניגן בבוזוקי. נישא לספרנצה מאצה בניו יורק. לפי צאצאיו הגיע עם חנולה ב־1903 באונייה מולטקה. הוא וספרנצה גידלו תשעה ילדים. צאצאיהם פרסמו סרטים, תצלומים והקלטות.//תעודת הנישואין המקורית במנהטן (#18897, 16.10.1908, ב־309 Grand St אצל הרב שמואל פרידמן) מאמתת את נישואי Elias G. Colchamiro (בן 23, איש עסקים, יליד טורקיה) ו־Sparandza S. Matza (ספרנצה מצא, בת 21, 94 Rivington St, בת Sam Matza ו־Bechole Bakola). אביו נרשם Jeshula Colchamiro (ישולה), ואילו שם נעורי אמו נרשם Rachael Pesack — פער מול Rachel Galano שבתעודת הפטירה של ליאון (1933) המתועד במפורש כפער ארכיוני. הערה: רישיון פקיד העירייה #18897 (view/11168284) שייך לזוג לא קשור (מספור נפרד) והוצא מהמחקר.//מאגר בית העלמין הר הכרמל (Brotherhood of Janina) מאמת את פטירתו ב־27.7.1947 (חלקה 2-8-3-12-5, id=7183740) לצד רעייתו ננסי / ספרנצה מצא (Nancy Colchamiro, נפטרה 15.8.1956, חלקה 2-8-3-12-6, id=7183789). פטירתו אינה מופיעה ב־NYC Open Data (797j-9xvg) בתאריכים 26–28.7.1947 (ייתכן שנפטר מחוץ ל־NYC או באיות משובש).",
       "branch": "קולצ׳מירו",
@@ -2030,7 +2030,7 @@
       "open_question": "אילו תעודות או זיכרונות נותרו בידי צאצאי הענף?",
       "raw_lookup_fields": [
         "אליאס קולצ׳מירו",
-        "יואנינה · 1886 · Elias",
+        "יואנינה · 10.5.1886 – 27.7.1947 · Elias (m. Nancy Matza 1908)",
         "Elias Colchamiro מפתח הנישואין הרשמי של ארכיון עיריית ניו יורק (j62e-7maa) מתעד את נישואי אליאס ג׳ קולחמירו (Elias G. Colchamiro) ל־Sparandza Matza ביום 16 באוקטובר 1908 במנהטן, תעודה מס׳ 18897.",
         "ניגן בבוזוקי. נישא לספרנצה מאצה בניו יורק. לפי צאצאיו הגיע עם חנולה ב־1903 באונייה מולטקה. הוא וספרנצה גידלו תשעה ילדים. צאצאיהם פרסמו סרטים, תצלומים והקלטות.//תעודת הנישואין המקורית במנהטן (#18897, 16.10.1908, ב־309 Grand St אצל הרב שמואל פרידמן) מאמתת את נישואי Elias G. Colchamiro (בן 23, איש עסקים, יליד טורקיה) ו־Sparandza S. Matza (ספרנצה מצא, בת 21, 94 Rivington St, בת Sam Matza ו־Bechole Bakola). אביו נרשם Jeshula Colchamiro (ישולה), ואילו שם נעורי אמו נרשם Rachael Pesack — פער מול Rachel Galano שבתעודת הפטירה של ליאון (1933) המתועד במפורש כפער ארכיוני. הערה: רישיון פקיד העירייה #18897 (view/11168284) שייך לזוג לא קשור (מספור נפרד) והוצא מהמחקר.//מאגר בית העלמין הר הכרמל (Brotherhood of Janina) מאמת את פטירתו ב־27.7.1947 (חלקה 2-8-3-12-5, id=7183740) לצד רעייתו ננסי / ספרנצה מצא (Nancy Colchamiro, נפטרה 15.8.1956, חלקה 2-8-3-12-6, id=7183789). פטירתו אינה מופיעה ב־NYC Open Data (797j-9xvg) בתאריכים 26–28.7.1947 (ייתכן שנפטר מחוץ ל־NYC או באיות משובש).",
         "קולצ׳מירו",
@@ -2047,8 +2047,8 @@
       "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-c10",
       "name_he": "רפקו קולצ׳מירו",
       "name_en": "Refku Colchamiro",
-      "subtitle_he": "יואנינה · 1892 · Refku",
-      "subtitle_en": "Ioannina · 1892 · Refku",
+      "subtitle_he": "יואנינה · 1892–1969 · Refko (m. Hymie Cohen)",
+      "subtitle_en": "יואנינה · 1892–1969 · Refko (m. Hymie Cohen)",
       "aliases": "Refku Colchamiro",
       "story_he": "בת הזקונים. נישאה לחיים כהן. המשפחה חיה בין יוון לארצות הברית. המשפחה עברה לקסטוריה וחזרה ברובה לארצות הברית ב־1935. הבן ג׳ולס יצא ב־1941.",
       "branch": "קולצ׳מירו",
@@ -2056,7 +2056,7 @@
       "open_question": "אילו תעודות או זיכרונות נותרו בידי צאצאי הענף?",
       "raw_lookup_fields": [
         "רפקו קולצ׳מירו",
-        "יואנינה · 1892 · Refku",
+        "יואנינה · 1892–1969 · Refko (m. Hymie Cohen)",
         "Refku Colchamiro",
         "בת הזקונים. נישאה לחיים כהן. המשפחה חיה בין יוון לארצות הברית. המשפחה עברה לקסטוריה וחזרה ברובה לארצות הברית ב־1935. הבן ג׳ולס יצא ב־1941.",
         "קולצ׳מירו",
@@ -3864,7 +3864,7 @@
       "name_en": "Flora R. Rein",
       "subtitle_he": "אם אוולין · אוגוסטוב 1891 – 1970",
       "subtitle_en": "Evelyn’s mother · Augustów 1891 – 1970",
-      "aliases": "Flora R Rein Freide Rinkewicz Freida Augustov Augustów מפתח הנישואין הרשמי של ארכיון עיריית ניו יורק (j62e-7maa) מאמת שאחיה מקס אדוארד ריין (Max Ed Rein) נישא ל־Celia Cohen ביום 22 בפברואר 1923 בברוקלין (Kings County), תעודה מס׳ 2410. Jankel Mlinarski Chane Mottel Rinkewicz Pretoria List 12 1902 Hirsch Rothstein",
+      "aliases": "Flora R Rein Freide Rinkewicz Freida Augustov Augustów מפתח הנישואין הרשמי של ארכיון עיריית ניו יורק (j62e-7maa) מאמת שאחיה מקס אדוארד ריין (Max Ed Rein) נישא ל־Celia Cohen ביום 22 בפברואר 1923 בברוקלין (Kings County), תעודה מס׳ 2410. Jankel Mlinarski Chane Mottel Rinkewicz Pretoria List 12 1902 Hirsch Rothstein 15 Oct 1890 NAID 73710340 3738 Maple Ave",
       "story_he": "אמה המאומתת של אוולין. בקשת ההתאזרחות החתומה מ־1930 מציינת שנולדה ב־15 באוקטובר 1891 באוגוסטוב (Augustov, Russia), כיום Augustów בפולין. הגיעה לארה״ב מהמבורג באונייה Pretoria ב־24 באפריל 1902 בשם Freide Rinkewicz, המאומת גם בתעודת ההגעה. שם הנעורים Rein מופיע במפתח הנישואים. בדיווח 1930 תאריך הנישואים 29.3.1913, אך המפתח העירוני מציין 29.3.1914. פערי תאריכים וגיל נשמרים במפורש. הוריה טרם זוהו.//בקשת ברנרד מ־1927 מציינת את שנת לידתה 1890 לעומת 1891 בבקשה החתומה שלה. העדויות מוצגות כמחלוקת.//במפקד 1940 (3815 Cypress Ave, בית בבעלות המשפחה בשווי $12,000) שימשה פלורה עצמה כמוסרת המידע לפוקד. במפקד 1950 המקורי (ברוקלין, ED 24-2492, גיליון 74 שורה 16) מופיעה פלורה בקומה הראשונה כאלמנה וראש משק בית — ומנהלת בעצמה את עסק התכשיטים הקמעונאי (proprietor, retail jewelry, own business), בעוד בתה אוולין וחתנה אברהם ראף התגוררו בקומה השלישית של אותו בית. על פי SSA Death Master File נפטרה ביוני 1970 (לידה 15.10.1891).//תעודת הנישואין המקורית (ברוקלין, 29.3.1914, #3770) מאמתת את הוריה: בנימין (Benjamin) ואנה מילר (Anna Miller), כתובת מגוריה 438 Linwood St ומקום לידתה Suwalk, Russia. תעודת הנישואין של אחיה מקס אדוארד ריין (ברוקלין, 22.2.1923, #2410) מצליבה באופן זהה את אותם הורים (Benjamin & Anna Miller) ומקום לידה Suwalk, Russia. רישומי NARA RG 47 NUMIDENT (SS-5) של ילדיה הרולד בנימין, אוולין ואלווין מאמתים כולם את שם הנעורים Flora (R.) Rein.//עדכון v34: אותר מניפסט ההפלגה של S.S. Pretoria ב־Archive.org (T715 roll 270 עמ׳ 128, המבורג 10.4.1902 → ניו יורק 24.4.1902; השורה האישית טרם זוהתה). במפקד 1950 המקורי (ברוקלין ED 24-3329 גיליון 1) אומת אחיה Max Rein (58, עסקי אופטיקה), רעייתו Celia (62) ובנם Sheldon (24) ב־126 Fountain Ave.",
       "branch": "ראף",
       "source_summary": "U.S. Census 1940 · NARA · ED 24-1916 · 11B",
@@ -3872,7 +3872,7 @@
       "raw_lookup_fields": [
         "פלורה ר׳ ריין",
         "אם אוולין · אוגוסטוב 1891 – 1970",
-        "Flora R Rein Freide Rinkewicz Freida Augustov Augustów מפתח הנישואין הרשמי של ארכיון עיריית ניו יורק (j62e-7maa) מאמת שאחיה מקס אדוארד ריין (Max Ed Rein) נישא ל־Celia Cohen ביום 22 בפברואר 1923 בברוקלין (Kings County), תעודה מס׳ 2410. Jankel Mlinarski Chane Mottel Rinkewicz Pretoria List 12 1902 Hirsch Rothstein",
+        "Flora R Rein Freide Rinkewicz Freida Augustov Augustów מפתח הנישואין הרשמי של ארכיון עיריית ניו יורק (j62e-7maa) מאמת שאחיה מקס אדוארד ריין (Max Ed Rein) נישא ל־Celia Cohen ביום 22 בפברואר 1923 בברוקלין (Kings County), תעודה מס׳ 2410. Jankel Mlinarski Chane Mottel Rinkewicz Pretoria List 12 1902 Hirsch Rothstein 15 Oct 1890 NAID 73710340 3738 Maple Ave",
         "אמה המאומתת של אוולין. בקשת ההתאזרחות החתומה מ־1930 מציינת שנולדה ב־15 באוקטובר 1891 באוגוסטוב (Augustov, Russia), כיום Augustów בפולין. הגיעה לארה״ב מהמבורג באונייה Pretoria ב־24 באפריל 1902 בשם Freide Rinkewicz, המאומת גם בתעודת ההגעה. שם הנעורים Rein מופיע במפתח הנישואים. בדיווח 1930 תאריך הנישואים 29.3.1913, אך המפתח העירוני מציין 29.3.1914. פערי תאריכים וגיל נשמרים במפורש. הוריה טרם זוהו.//בקשת ברנרד מ־1927 מציינת את שנת לידתה 1890 לעומת 1891 בבקשה החתומה שלה. העדויות מוצגות כמחלוקת.//במפקד 1940 (3815 Cypress Ave, בית בבעלות המשפחה בשווי $12,000) שימשה פלורה עצמה כמוסרת המידע לפוקד. במפקד 1950 המקורי (ברוקלין, ED 24-2492, גיליון 74 שורה 16) מופיעה פלורה בקומה הראשונה כאלמנה וראש משק בית — ומנהלת בעצמה את עסק התכשיטים הקמעונאי (proprietor, retail jewelry, own business), בעוד בתה אוולין וחתנה אברהם ראף התגוררו בקומה השלישית של אותו בית. על פי SSA Death Master File נפטרה ביוני 1970 (לידה 15.10.1891).//תעודת הנישואין המקורית (ברוקלין, 29.3.1914, #3770) מאמתת את הוריה: בנימין (Benjamin) ואנה מילר (Anna Miller), כתובת מגוריה 438 Linwood St ומקום לידתה Suwalk, Russia. תעודת הנישואין של אחיה מקס אדוארד ריין (ברוקלין, 22.2.1923, #2410) מצליבה באופן זהה את אותם הורים (Benjamin & Anna Miller) ומקום לידה Suwalk, Russia. רישומי NARA RG 47 NUMIDENT (SS-5) של ילדיה הרולד בנימין, אוולין ואלווין מאמתים כולם את שם הנעורים Flora (R.) Rein.//עדכון v34: אותר מניפסט ההפלגה של S.S. Pretoria ב־Archive.org (T715 roll 270 עמ׳ 128, המבורג 10.4.1902 → ניו יורק 24.4.1902; השורה האישית טרם זוהתה). במפקד 1950 המקורי (ברוקלין ED 24-3329 גיליון 1) אומת אחיה Max Rein (58, עסקי אופטיקה), רעייתו Celia (62) ובנם Sheldon (24) ב־126 Fountain Ave.",
         "ראף",
         "U.S. Census 1940 · NARA · ED 24-1916 · 11B",
@@ -4252,8 +4252,8 @@
       "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-harolds",
       "name_he": "הרולד סנטר",
       "name_en": "Harold Senter",
-      "subtitle_he": "אחיה של אוולין · מתועד בבקשת 1930",
-      "subtitle_en": "Brother of Evelyn · 1930 petition",
+      "subtitle_he": "נולד 30.11.1914 ניו יורק · אחיה הבכור של אוולין · עצומת ברנרד 1927",
+      "subtitle_en": "Born 30 Nov 1914 NY · Elder brother of Evelyn · Bernard 1927 Petition",
       "aliases": "Harold Senter",
       "story_he": "פלורה מפרטת בבקשת ההתאזרחות החתומה משנת 1930 את בנה הרולד, שנולד בברוקלין לפי המסמך ב־30 בנובמבר 1913. כתבת הפטירה של אוולין מזכירה אח בשם הרולד. זהו כרטיס היסטורי המבוסס על הרשומה; לא נוספו פרטים מודרניים.//הטופס של ברנרד משנת 1927 מציין 30.11.1914, בעוד פלורה ציינה 1913. רשומות נוספות נדרשות לאימות.//בקשת ה־SS-5 של Harold Benjamin Senter ב־NARA RG 47 NUMIDENT (ref 67303101660, AAD dt=3434 rid=1970690) מכריעה את פער תאריך הלידה: 30 בנובמבר 1914 בברוקלין (תואם לבקשת ברנרד מ־1927), הורים Bernard Senter ו־Flora Rein.",
       "branch": "ראף",
@@ -4261,7 +4261,7 @@
       "open_question": "חפשו את תעודת המקור",
       "raw_lookup_fields": [
         "הרולד סנטר",
-        "אחיה של אוולין · מתועד בבקשת 1930",
+        "נולד 30.11.1914 ניו יורק · אחיה הבכור של אוולין · עצומת ברנרד 1927",
         "Harold Senter",
         "פלורה מפרטת בבקשת ההתאזרחות החתומה משנת 1930 את בנה הרולד, שנולד בברוקלין לפי המסמך ב־30 בנובמבר 1913. כתבת הפטירה של אוולין מזכירה אח בשם הרולד. זהו כרטיס היסטורי המבוסס על הרשומה; לא נוספו פרטים מודרניים.//הטופס של ברנרד משנת 1927 מציין 30.11.1914, בעוד פלורה ציינה 1913. רשומות נוספות נדרשות לאימות.//בקשת ה־SS-5 של Harold Benjamin Senter ב־NARA RG 47 NUMIDENT (ref 67303101660, AAD dt=3434 rid=1970690) מכריעה את פער תאריך הלידה: 30 בנובמבר 1914 בברוקלין (תואם לבקשת ברנרד מ־1927), הורים Bernard Senter ו־Flora Rein.",
         "ראף",
@@ -4278,8 +4278,8 @@
       "profile_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site/#p-alvins",
       "name_he": "אלווין סנטר",
       "name_en": "Alvin Senter",
-      "subtitle_he": "אחיה של אוולין · מתועד בבקשת 1930",
-      "subtitle_en": "Brother of Evelyn · 1930 petition",
+      "subtitle_he": "נולד 29.8.1921 ניו יורק · אחיה הצעיר של אוולין · עצומת ברנרד 1927",
+      "subtitle_en": "Born 29 Aug 1921 NY · Younger brother of Evelyn · Bernard 1927 Petition",
       "aliases": "Alvin Senter",
       "story_he": "פלורה מפרטת בבקשת ההתאזרחות החתומה משנת 1930 את בנה אלווין, שנולד בברוקלין בשנת 1921 לפי המסמך. כתבת הפטירה של אוולין מזכירה אח בשם אלווין. אין מידע מודרני או תאריך פטירה מאומת בכרטיס זה.//בקשת ה־SS-5 של Alvin Senter ב־NARA RG 47 NUMIDENT (ref 65220524214, AAD dt=3434 rid=1970698) מאמתת תאריך לידה 29 באוגוסט 1921 בברוקלין, הורים Bernard Senter ו־Flora Rein.",
       "branch": "ראף",
@@ -4287,7 +4287,7 @@
       "open_question": "חפשו את תעודת המקור",
       "raw_lookup_fields": [
         "אלווין סנטר",
-        "אחיה של אוולין · מתועד בבקשת 1930",
+        "נולד 29.8.1921 ניו יורק · אחיה הצעיר של אוולין · עצומת ברנרד 1927",
         "Alvin Senter",
         "פלורה מפרטת בבקשת ההתאזרחות החתומה משנת 1930 את בנה אלווין, שנולד בברוקלין בשנת 1921 לפי המסמך. כתבת הפטירה של אוולין מזכירה אח בשם אלווין. אין מידע מודרני או תאריך פטירה מאומת בכרטיס זה.//בקשת ה־SS-5 של Alvin Senter ב־NARA RG 47 NUMIDENT (ref 65220524214, AAD dt=3434 rid=1970698) מאמתת תאריך לידה 29 באוגוסט 1921 בברוקלין, הורים Bernard Senter ו־Flora Rein.",
         "ראף",
@@ -5242,7 +5242,7 @@
       "name_en": "Yitzchok Lustigman HaKohen",
       "subtitle_he": "אבי פריידל לאה (פרנסיס) גרינברג · סבו של שמחה יוסף · קובל, פולין",
       "subtitle_en": "Father of Fraidel Leah (Frances) Greenberg · Grandfather of Simcha Yosef · Kovel, Poland",
-      "aliases": "Yitzchok Lustigman HaKohen Kohen Lomazy Łomazy Biala Podlaska Kovel Poland",
+      "aliases": "Yitzchok Lustigman HaKohen Kohen Lomazy Łomazy Biala Podlaska Kovel Poland Icko Lustigman 1878 Lomazy Piszczac Iosel Genia Czukowicz Malia Fejga Erlich",
       "story_he": "אביה של פריידל לאה (פרנסיס) גרינברג וסבו מצד האם של שמחה יוסף גרינברג (תרשים 2 ותרשים 3 — מסומן במפורש 'HaKohen / Kohen'!). נשא את מולי פייגה לבית טופל (ארליך). אחיו: הרשל (ישראל), בריל (ישראל), אליעזר (חיפה), משה (ברונקס) וחיה לוסטיגמן. ילדיו של יצחק ומולי פייגה: גולדי/סוניה (קובל), זלמן (קובל, פולין), חיה הניה פרידמן (ביאלה פודלסקה), פריידל לאה (פרנסיס) גרינברג, פריידה ליבליך ובת נוספת שנפטרה.",
       "branch": "גרינברג",
       "source_summary": "יד ושם דף עד #791364 (אביו של זלמן, לומאז׳ 1890) · תרשימי משפחה 2–3",
@@ -5250,7 +5250,7 @@
       "raw_lookup_fields": [
         "יצחק לוסטיגמן הכהן",
         "אבי פריידל לאה (פרנסיס) גרינברג · סבו של שמחה יוסף · קובל, פולין",
-        "Yitzchok Lustigman HaKohen Kohen Lomazy Łomazy Biala Podlaska Kovel Poland",
+        "Yitzchok Lustigman HaKohen Kohen Lomazy Łomazy Biala Podlaska Kovel Poland Icko Lustigman 1878 Lomazy Piszczac Iosel Genia Czukowicz Malia Fejga Erlich",
         "אביה של פריידל לאה (פרנסיס) גרינברג וסבו מצד האם של שמחה יוסף גרינברג (תרשים 2 ותרשים 3 — מסומן במפורש 'HaKohen / Kohen'!). נשא את מולי פייגה לבית טופל (ארליך). אחיו: הרשל (ישראל), בריל (ישראל), אליעזר (חיפה), משה (ברונקס) וחיה לוסטיגמן. ילדיו של יצחק ומולי פייגה: גולדי/סוניה (קובל), זלמן (קובל, פולין), חיה הניה פרידמן (ביאלה פודלסקה), פריידל לאה (פרנסיס) גרינברג, פריידה ליבליך ובת נוספת שנפטרה.",
         "גרינברג",
         "יד ושם דף עד #791364 (אביו של זלמן, לומאז׳ 1890) · תרשימי משפחה 2–3",
@@ -5294,7 +5294,7 @@
       "name_en": "Lustigman Patriarch (Poland)",
       "subtitle_he": "אבי יצחק, משה (ברונקס), אליעזר (חיפה), בריל, הרשל וחיה לוסטיגמן",
       "subtitle_en": "Father of Yitzchok, Moshe (Bronx), Eliezer (Haifa), Beryl, Hershel & Chaya Lustigman",
-      "aliases": "Lustigman Poland Kovel Haifa Bronx",
+      "aliases": "Lustigman Poland Kovel Haifa Bronx Iosel Yosef Lustigman Genia Czukowicz Piszczac 1878 Lomazy",
       "story_he": "האב המייסד בראש תרשים 2 ('Fraidel Leah's Father's Side — Lustigman', דור 6 מעל שניאור). משישה מילדיו התפצלה המשפחה מפולין לישראל (חיפה), לניו יורק (ברונקס) ולקולורדו: יצחק הכהן, הרשל, בריל, אליעזר, משה וחיה לוסטיגמן.",
       "branch": "גרינברג",
       "source_summary": "תרשים משפחת לוסטיגמן בכתב יד (תרשים 2, דצמבר 2026)",
@@ -5302,7 +5302,7 @@
       "raw_lookup_fields": [
         "אב משפחת לוסטיגמן (פולין)",
         "אבי יצחק, משה (ברונקס), אליעזר (חיפה), בריל, הרשל וחיה לוסטיגמן",
-        "Lustigman Poland Kovel Haifa Bronx",
+        "Lustigman Poland Kovel Haifa Bronx Iosel Yosef Lustigman Genia Czukowicz Piszczac 1878 Lomazy",
         "האב המייסד בראש תרשים 2 ('Fraidel Leah's Father's Side — Lustigman', דור 6 מעל שניאור). משישה מילדיו התפצלה המשפחה מפולין לישראל (חיפה), לניו יורק (ברונקס) ולקולורדו: יצחק הכהן, הרשל, בריל, אליעזר, משה וחיה לוסטיגמן.",
         "גרינברג",
         "תרשים משפחת לוסטיגמן בכתב יד (תרשים 2, דצמבר 2026)",
@@ -8916,6 +8916,83 @@
         [
           "Szukaj לומאז׳ 1891 #38 (פארצ׳ב)",
           "Szukaj Łomazy 1891 #38 (Parczew)"
+        ]
+      ],
+      "previews": []
+    },
+    {
+      "id": "lomazy-1878-icko-lustigman-malia-fejga-erlich",
+      "branch": "greenberg",
+      "profiles": [
+        "yitzlust",
+        "lust0",
+        "mollietopel",
+        "fraidellust"
+      ],
+      "he": "תעודת נישואין מקורית מלומאז׳ (5.12.1878, אקט #8 · Szukaj #2189699 סריקות 227–228) מתעדת את יצחק לוסטיגמאן (בן 19, פישצ׳ץ, בן יוסף לוסטיגמאן והעניא לבית צוקוביץ׳) נושא את מאליע פייגע ערליך (בת 18, לומאז׳, בת מרדכי אבא ערליך ודבורה לבית גרינשפן)! התאמה מדהימה לשמות, לתאריכים ולעיירות — ממתין לבדיקת לידות פישצ׳ץ 1879–1895 לבירור פער טופל/ערליך.",
+      "en": "Original 1878 Łomazy Marriage Act #8 (5 Dec 1878 · Szukaj #2189699 Scans 227–228) records Icko Lustigman (19, Piszczac, s/o Iosel Lustigman & Genia Czukowicz) marrying Malia Fejga Erlich (18, Łomazy, d/o Motko Aba Erlich & Dwoira Grynszpan)! Remarkable match — pending Piszczac 1879–1895 births check to resolve Topel vs Erlich.",
+      "confidence": "מקור ראשוני סרוק 1878 עם חתימות עבריות · יעד #1 להוכחת דור −6",
+      "left": [
+        "יצחק ומולי פייגה לוסטיגמן (לומאז׳/פישצ׳ץ)",
+        "Yitzchok & Mollie Faiga Lustigman (Łomazy/Piszczac)",
+        "yitzlust"
+      ],
+      "right": [
+        [
+          "נישואי 1878 #8: יוסף והעניא צוקוביץ׳ / מרדכי אבא ודבורה גרינשפן",
+          "1878 Act #8: Iosel & Genia Czukowicz / Motko Aba & Dwoira Grynszpan",
+          null
+        ]
+      ],
+      "relationship": [
+        "מועמד חזק ביותר לתעודת הנישואין והורי יצחק ומולי פייגה",
+        "Prime candidate for marriage act & Gen -6 parents"
+      ],
+      "sources": [
+        "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/2189699"
+      ],
+      "sourceNames": [
+        [
+          "Szukaj #2189699 — לומאז׳ 1878 אקט #8 (סריקות 227–228)",
+          "Szukaj #2189699 — Łomazy 1878 Act #8 (Scans 227–228)"
+        ]
+      ],
+      "previews": []
+    },
+    {
+      "id": "farhi-preveza-joseph-amelia-dalian-siblings",
+      "branch": "dalven",
+      "profiles": [
+        "old",
+        "gershondalven",
+        "ster"
+      ],
+      "he": "מאגר farhi.org (I197333) מתעד את מוריס דליאן/דלוון (פרבזה ~1860, בן יוסף ואמיליה דליאן) ומונה בין אחיו את ישראל דלוון, גרשון, חנה, סופיה ורגינה דליאן — מחזק את הקשר המשוער בין ישראל דלוון לגרשון דלוון בפרבזה (נשמר ללא מיזוג עד לתעודה ראשונית מיוון/1929 #10438).",
+      "en": "farhi.org (I197333) lists Morris Dalian/Dalven (b. ~1860 Preveza, s/o Joseph & Amelia Dalian) with siblings Israel Dalven, Gershon, Hannah, Sophia & Regina — corroborating the candidate Preveza sibling link (kept unmerged pending Greek vital record / 1929 #10438).",
+      "confidence": "עץ מלוקט (farhi.org) · קצה חוט מקביל (לא מוזג)",
+      "left": [
+        "ישראל דלוון וגרשון דלוון (פרבזה)",
+        "Israel Dalven & Gershon Dalven (Preveza)",
+        "old"
+      ],
+      "right": [
+        [
+          "יוסף ואמיליה דליאן + 6 אחים (farhi.org I197333)",
+          "Joseph & Amelia Dalian + 6 Siblings (farhi.org I197333)",
+          null
+        ]
+      ],
+      "relationship": [
+        "קצה חוט למשפחת המוצא בפרבזה",
+        "Candidate Preveza family of origin"
+      ],
+      "sources": [
+        "https://www.farhi.org/genealogy/getperson.php?personID=I197333&tree=Farhi"
+      ],
+      "sourceNames": [
+        [
+          "farhi.org I197333 (Morris/Israel/Gershon Dalian)",
+          "farhi.org I197333 (Morris/Israel/Gershon Dalian)"
         ]
       ],
       "previews": []
@@ -15221,6 +15298,177 @@
         "בדיקה ישירה של סריקות מקור בארכיון לובלין (GPS)",
         "Direct original Lublin State Archive scan inspection (GPS)"
       ]
+    },
+    {
+      "num": 55,
+      "profiles": [
+        "yitzlust",
+        "lust0",
+        "mollietopel",
+        "fraidellust",
+        "zalmanlust",
+        "goldielust",
+        "efg0"
+      ],
+      "stop": 75,
+      "type": "ארכיון המדינה הפולני (Szukaj #2189699 · 1878!)",
+      "title": "פריצת דרך דור −6 בארכיון לובלין: תעודת הנישואין מלומאז׳ 1878 (#8) — יצחק לוסטיגמאן (מפישצ׳ץ, בן יוסף והעניא צוקוביץ׳) × מאליע פייגע ערליך (בת מרדכי אבא ודבורה גרינשפן)!",
+      "englishTitle": "Gen -6 Lublin Archive Breakthrough: 1878 Łomazy Marriage Act #8 — Icko Lustigman (Piszczac, s/o Iosel & Genia Czukowicz) × Malia Fejga Erlich (d/o Motko Aba & Dwoira Grynszpan)!",
+      "he": "בדיקה ישירה של פנקס הנישואין היהודי של לומאז׳ 1853–1895 (Archiwum Państwowe w Lublinie, Sygn. 35/1756/0/1/40 · Szukaj #2189699, סריקות 227–228/453) חשפה תעודה נדירה בת 148 שנה עם חתימות עבריות מקוריות: אקט #8 מ־5 בדצמבר 1878 (יוליאני) — החתן Ицко Люстигманъ (חתום בעברית: 'יצחק לוסטיגמאן'), בן 19 (יליד ~1859), רווק, תושב פישצ׳ץ (Piszczac), בן Іосель Люстигманъ (חתום: 'יוסף לוסטיגמאן') ו־Геня съ Цуковичей (העניא צוקוביץ׳); הכלה Маля Фейга Эрлихъ (מאליע פייגע ערליך!), בת 18 (ילידת ~1860), תושבת לומאז׳, בת Мотко Аба Эрлихъ (חתום: 'מרדכי אבא ערליך') ו־Двойра съ Гриншпановъ (דבורה גרינשפן). הרב המסדר: Dawid Szternfeld, לאחר 3 הכרזות בבתי הכנסת של לומאז׳ ופישצ׳ץ! הערת GPS שקופה: השמות יצחק ומאליע פייגע (כולל הציון '(Erlich)' בתרשים 2!), העיירות לומאז׳ ופישצ׳ץ ושנות הלידה (~1859–60) מתאימים להפליא; נשמר כקשר מחקר חזק מאוד (ללא שינוי הורי מולי פייגה בגרף) עד לאימות פער שם המשפחה (Topel בתרשים 3 vs Erlich בתעודת 1878) בפנקסי פישצ׳ץ 1879–1895. בנוסף נמצאה בלומאז׳ 1886 (אקט #2, סריקה 286) חתונת Янкель Гринбергъ (בן Фроимъ Гершъ Гринбергъ!), ונסגרו בדיקות שליליות מלאות של פארצ׳ב 1883–1896 (Zespół 4501, 28 יחידות) ושל נישואי ביאלה פודלסקה 1903–1915 (#30180515).",
+      "en": "Direct inspection of Łomazy Jewish Marriages 1853–1895 (Lublin State Archive 35/1756/0/1/40 · Szukaj #2189699, Scans 227–228/453) uncovered a remarkable 1878 marriage act with original Hebrew signatures: Act #8 (5 Dec 1878 Julian) — Groom Icko Lustigman (signed 'יצחק לוסטיגמאן'), age 19 (b. ~1859), bachelor of Piszczac, son of Iosel Lustigman (signed 'יוסף לוסטיגמאן') & Genia née Czukowicz; Bride Malia Fejga Erlich, age 18 (b. ~1860), of Łomazy, daughter of Motko Aba Erlich (signed 'מרדכי אבא ערליך') & Dwoira née Grynszpan; officiant Acting Rabbi Dawid Szternfeld after banns in both Łomazy & Piszczac synagogues! Strict GPS note: names, '(Erlich)' note on Chart 2, and Łomazy/Piszczac geography converge dramatically; preserved in ties32 pending Piszczac 1879–1895 birth verification to resolve the Topel (Chart 3) vs Erlich (1878 Act #8) maternal discrepancy. Also logged 1886 Łomazy Act #2 (Yankel Grynberg, s/o Froim Hersh Grynberg) and negative scopes for Parczew 1883–1896 (Zespół 4501, 28 units) & Biała Podlaska 1903–1915 Marriages (#30180515).",
+      "sources": [
+        "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/2189699",
+        "https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/4501",
+        "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/30180515"
+      ],
+      "sourceNames": [
+        [
+          "Szukaj #2189699 — נישואי לומאז׳ 1853–1895 (1878 אקט #8, סריקות 227–228!)",
+          "Szukaj #2189699 — Łomazy Marriages 1853–1895 (1878 Act #8, Scans 227–228!)"
+        ],
+        [
+          "Szukaj Zespół 4501 — פארצ׳ב (28 יחידות · נבדקו 1883–1896: 0 לוסטיגמן)",
+          "Szukaj Fond 4501 — Parczew (28 units · 1883–1896 audited: 0 Lustigman)"
+        ],
+        [
+          "Szukaj #30180515 — נישואי ביאלה פודלסקה 1891–1915 (נבדקו 1903–1915)",
+          "Szukaj #30180515 — Biała Podlaska Marriages 1891–1915 (1903–1915 audited)"
+        ]
+      ],
+      "previews": [],
+      "record": [
+        [
+          "1878 Łomazy Act #8",
+          "Scans 227–228 · 5 Dec 1878",
+          "Icko Lustigman (19, Piszczac, s/o Iosel & Genia Czukowicz) × Malia Fejga Erlich (18, d/o Motko Aba & Dwoira Grynszpan)"
+        ],
+        [
+          "1886 Łomazy Act #2",
+          "Scan 286 · Apr 1886",
+          "Yankel Grynberg × Chana Frejga Berman — father signed Froim Hersh Grynberg!"
+        ]
+      ],
+      "confidence31": [
+        "מקור ראשוני סרוק מ־1878 עם חתימות בעברית · תואם מובהק (ממתין להשלמת פישצ׳ץ)",
+        "Primary 1878 scanned act with Hebrew signatures · prime match (pending Piszczac check)"
+      ]
+    },
+    {
+      "num": 55,
+      "profiles": [
+        "bsenter",
+        "frein",
+        "et",
+        "harolds",
+        "alvins",
+        "maxrein",
+        "hymsenter"
+      ],
+      "stop": 58,
+      "type": "מקור ראשוני פדרלי סרוק (NARA RG 21)",
+      "title": "עצומת ההתאזרחות המלאה של ברנרד סנטר (20.5.1927 · Petition #76483 · NAID 122866255) — תאריכי הלידה המדויקים של פלורה והילדים + הבחנת חיים סנטר בברוקלין",
+      "englishTitle": "Bernard Senter Full 1927 Naturalization Petition (#76483 · NAID 122866255) — Exact Birthdates of Flora & Children + Brooklyn Hyman Senter Disambiguation",
+      "he": "פתיחת הסריקות המקוריות של סלילי ההתאזרחות ב־EDNY (NARA RG 21) הניבה את עצומת ההתאזרחות המלאה של ברנרד סנטר (NAID 122866255, Roll 384, תמונות 715–716, Petition #76483, הוטמעה באתר!): ברנרד סנטר (5306 3 Ave ברוקלין, תכשיטן, נולד 22.1.1885 בשאצק רוסיה, מגורים אחרונים מינסק, הפליג מסאות׳המפטון 23.5.1904 והגיע 4.6.1904 ב־S.S. St. Paul); אשתו פלורה (ילידת 15.10.1890 רוסיה · כרטיסיית ההתאזרחות שלה ב־1930: NAID 73710340, כתובת 3738 Maple Ave ברוקלין); תאריכי הלידה המדויקים של כל שלושת הילדים: הרולד (30.11.1914), אוולין/עטל (13.4.1917), אלווין (29.8.1921)! עדים: מקס אדוארד ריין (515 82 St ברוקלין) ואלכסנדר שפטל (438 86 St); תעודת אזרחות #2520816 מ־25.8.1927. בנוסף נבדקו NAID 123071884 (ברנרד כעד עבור Leon Chanukoff ב־24.4.1929 מכתובת Maple Ave, Sea Gate) ו־NAID 123227548 (חיים סנטר אחר בברוקלין, 576 Hegeman Ave, כובען, כעד ב־13.1.1926 — מובחן בבירור מחיים סנטר המורה בברונקס 838 Hewitt Pl.).",
+      "en": "Direct inspection of EDNY Naturalization Petition Rolls (NARA RG 21) recovered Bernard Senter's complete 1927 petition (NAID 122866255, Roll 384, Images 715–716, Petition #76483, embedded!): Bernard Senter (5306 3rd Ave Brooklyn, jeweler, b. 22 Jan 1885 Shatzk Russia, last residence Minsk, sailed Southampton 23 May 1904, arr. NY 4 Jun 1904 S.S. St. Paul); wife Flora (b. 15 Oct 1890 Russia; her 1930 M1164 card NAID 73710340 at 3738 Maple Ave Brooklyn); exact birthdates of all 3 children: Harold (30 Nov 1914), Evelyn (13 Apr 1917), Alvin (29 Aug 1921); witnesses Max Edward Rein (515 82nd St.) & Alexander Scheftel (438 86th St.); naturalized 25 Aug 1927 Cert #2520816. Also audited NAID 123071884 (Bernard as witness for Leon Chanukoff, 24 Apr 1929, Maple Ave Sea Gate) and NAID 123227548 (distinct Brooklyn milliner Hyman Senter, 576 Hegeman Ave, Jan 1926 witness).",
+      "sources": [
+        "https://catalog.archives.gov/id/122866255?objectPage=716",
+        "https://catalog.archives.gov/id/123071884",
+        "https://catalog.archives.gov/id/123227548?objectPage=329"
+      ],
+      "sourceNames": [
+        [
+          "NARA NAID 122866255 — עצומת ברנרד סנטר 1927 (#76483, תמונה 716)",
+          "NARA NAID 122866255 — Bernard Senter 1927 Petition (#76483, Img 716)"
+        ],
+        [
+          "NARA NAID 123071884 — ברנרד סנטר כעד ב־1929 (Sea Gate)",
+          "NARA NAID 123071884 — Bernard Senter 1929 Witness (Sea Gate)"
+        ],
+        [
+          "NARA NAID 123227548 — הבחנת חיים סנטר בברוקלין (576 Hegeman Ave)",
+          "NARA NAID 123227548 — Disambiguation: Brooklyn Hyman Senter (576 Hegeman Ave)"
+        ]
+      ],
+      "previews": [
+        "bernard_senter_pet1927"
+      ],
+      "record": [
+        [
+          "Bernard Senter Petition #76483",
+          "EDNY 20 May 1927 · Cert #2520816",
+          "b. 22 Jan 1885 Shatzk; arr. 4 Jun 1904 St. Paul; Flora b. 15 Oct 1890; Harold 30.11.1914, Evelyn 13.4.1917, Alvin 29.8.1921"
+        ],
+        [
+          "Witnesses & Sea Gate",
+          "Max Edward Rein (515 82 St)",
+          "Also witnessed Leon Chanukoff 1929 from Maple Ave, Sea Gate"
+        ]
+      ],
+      "confidence31": [
+        "מקור ראשוני פדרלי סרוק · מאומת ב־100%",
+        "Primary scanned federal petition · 100% verified"
+      ]
+    },
+    {
+      "num": 55,
+      "profiles": [
+        "jes",
+        "rg",
+        "ster",
+        "old",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c7",
+        "c8",
+        "c9",
+        "c10",
+        "annaraffbrower"
+      ],
+      "stop": 0,
+      "type": "עץ משפחה קולצ׳מירו + Farhi + NYC HVR",
+      "title": "השלמת שנות החיים של כל 11 ילדי ישולה ורחל קולצ׳מירו (colchamiro.net PDF) + קצה חוט פרבזה (farhi.org I197333) + קישור ישיר לתעודת קייטי בראואר 1915",
+      "englishTitle": "Complete Lifespans of All 11 Colchamiro Children (colchamiro.net PDF) + Preveza Siblings Lead (farhi.org I197333) + Direct Link to 1915 Katie Brower Death Cert",
+      "he": "בדיקת ה־PDF המקורי של עץ משפחת קולצ׳מירו (colchamiro.net) השלימה את שנות החיים המדויקות של כל 11 ילדי ישולה קולצ׳מירו (מתתיה, 1840–1906) ורחל גלאנוס (1842–1917, נישאו 1865 ביואנינה): Sarina (1866–1946 + Mathew Levy), Simcha (1869–1936 + Moishe Negrin), Sterula (1872–1932 + Asser Eliezer), Leon/Julia Matza (1873–1933), Malka/Judah Ezra (1874–1933), Dinah (1878–1933 + Ezra Bacola), Esther (1880–1967 + Israel Dalven), Hanoula (1881–1976 + Isaac Cohen), Mollie (1885–1963 + David Kaplan), Elias (10.5.1886 – 27.7.1947 + Nancy Matza 1908), Refko (1892–1969 + Hymie Cohen). באתר farhi.org (I197333) מתועד מוריס דליאן/דלוון (פרבזה ~1860, בן יוסף דליאן ואמיליה) כאחיהם של ישראל דלוון, גרשון, חנה, סופיה ורגינה דליאן (נשמר כקצה חוט משוער). בנוסף אותר הקישור הישיר לתעודת הפטירה של Katie Brower מ־1915 (Queens #3341 · view/4923525) לבדיקה ישירה בדפדפן.",
+      "en": "Inspection of the original colchamiro.net Family Tree PDF completed exact lifespans for all 11 children of Yesula Colchamiro/Matathias (1840–1906) & Rachel Galanos (1842–1917, m. 1865 Ioannina): Sarina (1866–1946), Simcha (1869–1936), Sterula (1872–1932), Leon (1873–1933), Malka (1874–1933), Dinah (1878–1933), Esther (1880–1967), Hanoula (1881–1976), Mollie (1885–1963), Elias (10 May 1886–27 Jul 1947), Refko (1892–1969). farhi.org (I197333) lists Morris Dalian/Dalven (b. ~1860 Preveza, s/o Joseph Dalian & Amelia) with siblings Israel Dalven, Gershon, Hannah, Sophia & Regina (kept strictly unmerged). Also located direct portal URL for Katie Brower 1915 Queens Death #3341 (view/4923525).",
+      "sources": [
+        "https://www.colchamiro.net/_files/ugd/666023_61f6181fc38c489a818693812d2337ea.pdf",
+        "https://www.farhi.org/genealogy/getperson.php?personID=I197333&tree=Farhi",
+        "https://a860-historicalvitalrecords.nyc.gov/view/4923525"
+      ],
+      "sourceNames": [
+        [
+          "עץ משפחת קולצ׳מירו (colchamiro.net PDF — כל 11 הילדים)",
+          "Colchamiro Family Tree PDF (colchamiro.net — all 11 children)"
+        ],
+        [
+          "farhi.org I197333 — ענף דליאן/דלוון פרבזה (יוסף ואמיליה)",
+          "farhi.org I197333 — Preveza Dalian/Dalven Siblings (Joseph & Amelia)"
+        ],
+        [
+          "NYC HVR view/4923525 — תעודת פטירה Katie Brower (Queens 1915 #3341)",
+          "NYC HVR view/4923525 — Katie Brower Death Cert (Queens 1915 #3341)"
+        ]
+      ],
+      "previews": [],
+      "record": [
+        [
+          "Colchamiro 11 Children",
+          "1866–1976 Lifespans",
+          "All 11 children of Yesula (1840–1906) & Rachel Galanos (1842–1917)"
+        ],
+        [
+          "Katie Brower 1915 #3341",
+          "view/4923525 (Queens)",
+          "Direct official NYC portal link ready to open in browser"
+        ]
+      ],
+      "confidence31": [
+        "עץ משפחתי מקורי + קישור פורטל ניו יורק רשמי (GPS)",
+        "Original family tree PDF + official NYC portal link (GPS)"
+      ]
     }
   ],
   "locations": [
@@ -17013,6 +17261,16 @@
       "original_insert_before": "1876"
     },
     {
+      "profile_or_view": "p-yitzlust",
+      "date_he": "1878",
+      "date_en": "1878",
+      "title_he": "נישואי יצחק לוסטיגמאן (מפישצ׳ץ) ומאליע פייגע ערליך בלומאז׳ (5.12.1878 · #8)",
+      "title_en": "Marriage of Icko Lustigman (Piszczac) & Malia Fejga Erlich in Łomazy (5 Dec 1878 · #8)",
+      "description_he": "תעודה מקורית מלומאז׳ (Szukaj #2189699 סריקות 227–228) חתומה בעברית ע״י יצחק לוסטיגמאן, אביו יוסף לוסטיגמאן (ואשתו העניא צוקוביץ׳) ומרדכי אבא ערליך (ואשתו דבורה גרינשפן).",
+      "description_en": "Original Łomazy act (Szukaj #2189699 Scans 227–228) signed in Hebrew by Icko Lustigman, father Iosel Lustigman (& Genia Czukowicz), and Motko Aba Erlich (& Dwoira Grynszpan).",
+      "original_insert_before": "1878"
+    },
+    {
       "profile_or_view": "p-ster",
       "date_he": "1880",
       "date_en": "1880",
@@ -17298,6 +17556,16 @@
       "description_he": "שנתון תיכון פורט וושינגטון The Portmeek (1927) מתעד את מילדרד ראף כתלמידת Post-Graduate, וארכיון מכבי האש (pwfdhistory.com) משמר מודעה של Meyer Raff's Department Store ברחוב מיין.",
       "description_en": "Port Washington High School's 1927 yearbook The Portmeek documents Mildred Raff, while Firemen's Day archives (pwfdhistory.com) preserve an ad for Meyer Raff's Department Store on Main Street.",
       "original_insert_before": "1928"
+    },
+    {
+      "profile_or_view": "p-bsenter",
+      "date_he": "1927",
+      "date_en": "1927",
+      "title_he": "התאזרחות ברנרד סנטר בברוקלין (EDNY #76483 · 25.8.1927 · עד: מקס ריין)",
+      "title_en": "Naturalization of Bernard Senter in Brooklyn (EDNY #76483 · 25 Aug 1927 · Witness: Max Rein)",
+      "description_he": "עצומה #76483 (NAID 122866255) מתעדת את ברנרד (5306 3 Ave), אשתו פלורה (ילידת 15.10.1890) וילדיהם הרולד (1914), אוולין (1917) ואלווין (1921).",
+      "description_en": "Petition #76483 (NAID 122866255) documents Bernard (5306 3rd Ave), wife Flora (b. 15 Oct 1890) and children Harold (1914), Evelyn (1917) & Alvin (1921).",
+      "original_insert_before": "1927"
     },
     {
       "profile_or_view": "p-myg1",
@@ -19008,6 +19276,26 @@
       "url": "https://catalog.archives.gov/id/73377638",
       "matches": [],
       "preview_path": "research/document-previews/rae_dalven_nat1928.webp"
+    },
+    {
+      "id": "bernard_senter_pet1927",
+      "w": 1400,
+      "h": 2100,
+      "profiles": [
+        "bsenter",
+        "frein",
+        "et",
+        "harolds",
+        "alvins",
+        "maxrein"
+      ],
+      "he": "עצומת ההתאזרחות המלאה של ברנרד סנטר (20.5.1927 · EDNY Petition #76483 · NARA NAID 122866255) — תאריכי הלידה המדויקים של פלורה והילדים הרולד, אוולין ואלווין!",
+      "en": "Bernard Senter Full Naturalization Petition (20 May 1927 · EDNY Petition #76483 · NARA NAID 122866255) — Exact Birthdates of Flora & Children Harold, Evelyn & Alvin!",
+      "metahe": "מקור פדרלי ראשוני (NARA RG 21, Roll 384 Img 716): ברנרד סנטר (5306 3 Ave ברוקלין, תכשיטן, יליד 22.1.1885 שאצק רוסיה, הגיע 4.6.1904 ב־S.S. St. Paul); אשתו פלורה (ילידת 15.10.1890 רוסיה); ילדים: הרולד (30.11.1914), אוולין/עטל (13.4.1917), אלווין (29.8.1921); עדים: מקס אדוארד ריין ואלכסנדר שפטל; אזרחות 25.8.1927 #2520816.",
+      "metaen": "Primary federal record (NARA RG 21, Roll 384 Img 716): Bernard Senter (5306 3rd Ave Brooklyn, jeweler, b. 22 Jan 1885 Shatzk Russia, arr. 4 Jun 1904 S.S. St. Paul); wife Flora (b. 15 Oct 1890 Russia); children Harold (30 Nov 1914), Evelyn (13 Apr 1917), Alvin (29 Aug 1921); witnesses Max Edward Rein & Alexander Scheftel; naturalized 25 Aug 1927 Cert #2520816.",
+      "url": "https://catalog.archives.gov/id/122866255?objectPage=716",
+      "matches": [],
+      "preview_path": "research/document-previews/bernard_senter_pet1927.webp"
     }
   ],
   "portrait_references": {
