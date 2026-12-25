@@ -2136,5 +2136,180 @@
       ]
     ],
     "previews": []
+  },
+  {
+    "id": "senter-wwi-naid109118823-bernard-hyman",
+    "branch": "senter",
+    "profiles": [
+      "bsenter",
+      "hymsenter",
+      "isadorsenter",
+      "et"
+    ],
+    "he": "יחידת התיקים הפדרלית NARA NAID 109118823 (Card Register of Burials of Deceased American Soldiers, Box 85 Sellers–Sherrell) עולה בחיפוש מדויק גם עבור 'Bernard Senter' וגם עבור 'Hyman Senter' — הוכחה לכך ששני שמותיהם מופיעים יחד בתיק הקבורה הצבאי של טוראי איזידור סנטר (חלל WWI 1918)! בנוסף אותר סליל התאזרחות EDNY Roll 319 (NAID 123227548) עבור 'Hyman Senter' ו־2 סלילים עבור 'Bernard Senter' (NAID 122866255 ו־123071884) + כרטיס הגיוס של ברנרד 1942 (NAID 500941521). ממתין לקריאת הסריקה המדויקת לפני איחוד הורות סופי.",
+    "en": "NARA File Unit NAID 109118823 (War Dept. Graves Registration Service, Box 85 Sellers–Sherrell) matches BOTH 'Bernard Senter' AND 'Hyman Senter' in exact-phrase search — linking both men inside WWI KIA Pvt. Isidore Senter's burial card register! Paired with EDNY Petition Rolls NAID 123227548 (Hyman), 122866255 & 123071884 (Bernard) and 1942 WWII Draft Card NAID 500941521. Retained unmerged pending direct scan transcription.",
+    "confidence": "קצה חוט פדרלי חזק מאוד (NARA RG 92 & RG 21) · ממתין לקריאת תמונה",
+    "left": [
+      "ברנרד וחיים סנטר + טוראי איזידור סנטר",
+      "Bernard & Hyman Senter + Pvt. Isidore Senter",
+      "bsenter"
+    ],
+    "right": [
+      [
+        "תיק קבורה WWI NAID 109118823 + 3 סלילי EDNY",
+        "WWI Burial Register NAID 109118823 + 3 EDNY Rolls",
+        null
+      ]
+    ],
+    "relationship": [
+      "חיבור צבאי־פדרלי ישיר בין ברנרד, חיים ואיזידור סנטר",
+      "Direct federal WWI card linking Bernard, Hyman & Isidore"
+    ],
+    "sources": [
+      "https://catalog.archives.gov/id/109118823",
+      "https://catalog.archives.gov/id/500941521",
+      "https://catalog.archives.gov/id/123227548"
+    ],
+    "sourceNames": [
+      [
+        "NARA NAID 109118823 (WWI Graves Reg. Box 85)",
+        "NARA NAID 109118823 (WWI Graves Reg. Box 85)"
+      ],
+      [
+        "NARA NAID 500941521 (1942 Draft Kings Co.)",
+        "NARA NAID 500941521 (1942 Draft Kings Co.)"
+      ],
+      [
+        "NARA NAID 123227548 (EDNY Roll 319 Hyman Senter)",
+        "NARA NAID 123227548 (EDNY Roll 319 Hyman Senter)"
+      ]
+    ],
+    "previews": []
+  },
+  {
+    "id": "senter-shatzker-gussie-daniel-nyc",
+    "branch": "senter",
+    "profiles": [
+      "hymsenter",
+      "bsenter",
+      "frein",
+      "isadorsenter"
+    ],
+    "he": "אינדקס הפטירות של ניו יורק (797j-9xvg) מתעד את Gussie Senter (נפטרה 12.2.1944 ברונקס #1924 בגיל 83, ילידת ~1861 — קבורה בחלקת SHATZKER ב־Mount Zion, מועמדת ראשית לאלמנת חיים סנטר!), Helen Senter (1941 ברונקס #7029, גיל 70), Meyer Senter (1945 ברונקס #1914, גיל 52, נישא לאידה סירקין 1922 #27965), ואת התינוק Daniel Senter (6.12.1915 ברוקלין #22764, גיל שעתיים — 20 חודשים בלבד לאחר נישואי ברנרד ופלורה סנטר בברוקלין!). כולם מועמדים לא ממוזגים עד לצפייה בתעודות המקור.",
+    "en": "NYC Death Index (797j-9xvg) identifies Gussie Senter (d. 12 Feb 1944 Bronx #1924, age 83, b. ~1861 — buried Mount Zion SHATZKER, prime candidate widow of Hyman Senter!), Helen Senter (1941 Bronx #7029, age 70), Meyer Senter (1945 Bronx #1914, age 52, m. Ida Sirkin 1922 #27965), and infant Daniel Senter (6 Dec 1915 Kings #22764, age 2h — 20 months after Bernard & Flora married in Brooklyn!). Kept strictly unmerged pending certificate inspection.",
+    "confidence": "אינדקס פטירות רשמי ניו יורק + חלקת SHATZKER · לבדיקת תעודות",
+    "left": [
+      "משפחת סנטר (אגודת SHATZKER · ברונקס וברוקלין)",
+      "Senter Family (SHATZKER Society · Bronx & Brooklyn)",
+      "hymsenter"
+    ],
+    "right": [
+      [
+        "Gussie (1944 #1924), Helen (#7029), Meyer (#1914), Daniel (1915 #22764)",
+        "Gussie (1944 #1924), Helen (#7029), Meyer (#1914), Daniel (1915 #22764)",
+        null
+      ]
+    ],
+    "relationship": [
+      "מועמדים לבני משפחה גרעינית בקבוצת SHATZKER",
+      "Candidate immediate family in SHATZKER cluster"
+    ],
+    "sources": [
+      "https://data.cityofnewyork.us/resource/797j-9xvg.json"
+    ],
+    "sourceNames": [
+      [
+        "NYC Open Data פטירות 797j-9xvg (Senter)",
+        "NYC Open Data Deaths 797j-9xvg (Senter)"
+      ]
+    ],
+    "previews": []
+  },
+  {
+    "id": "dalven-esther-rae-nara-naturalizations",
+    "branch": "dalven",
+    "profiles": [
+      "ster",
+      "rae",
+      "joe",
+      "old"
+    ],
+    "he": "שתי כרטיסיות התאזרחות דיגיטליות ב־NARA RG 21 (EDNY) מחכות לצפייה ישירה בסריקה המלאה (כתובת, תאריך הגעה ועדים!): NAID 72472308 (Esther Dalven, ילידת 1880, התאזרחה 1954) ו־NAID 73377638 (Rae Dalven Negrin, התאזרחה 1928 בגיל 23), לצד NAID 482865828 & 62200619 (Joseph Dalven) ו־NAID 61597085/61597083 (Herman & Anita Dalven).",
+    "en": "Two digitized NARA RG 21 (EDNY) naturalization index cards ready for direct image inspection (addresses, arrival dates & witnesses!): NAID 72472308 (Esther Dalven, b. 1880, nat. 1954) and NAID 73377638 (Rae Dalven Negrin, nat. 1928 age 23), plus NAID 482865828/62200619 (Joseph Dalven) and 61597085/61597083 (Herman & Anita Dalven).",
+    "confidence": "כרטיסיות NARA מאומתות · פתוח לקריאת פרטי הגעה ועדים",
+    "left": [
+      "אסתר דלוון וד״ר רחל דלוון (EDNY)",
+      "Esther Dalven & Dr. Rae Dalven (EDNY)",
+      "ster"
+    ],
+    "right": [
+      [
+        "NARA NAID 72472308 (1954) & NAID 73377638 (1928)",
+        "NARA NAID 72472308 (1954) & NAID 73377638 (1928)",
+        null
+      ]
+    ],
+    "relationship": [
+      "תיקי התאזרחות פדרליים מאומתים",
+      "Verified federal naturalization index cards"
+    ],
+    "sources": [
+      "https://catalog.archives.gov/id/72472308",
+      "https://catalog.archives.gov/id/73377638"
+    ],
+    "sourceNames": [
+      [
+        "NARA NAID 72472308 (Esther Dalven 1954)",
+        "NARA NAID 72472308 (Esther Dalven 1954)"
+      ],
+      [
+        "NARA NAID 73377638 (Rae Dalven Negrin 1928)",
+        "NARA NAID 73377638 (Rae Dalven Negrin 1928)"
+      ]
+    ],
+    "previews": []
+  },
+  {
+    "id": "lustigman-hersh-yetta-nyc-1922-1944",
+    "branch": "greenberg",
+    "profiles": [
+      "moshelust",
+      "yitzlust",
+      "lust0"
+    ],
+    "he": "NYC Open Data מחבר את Hersh Lustigman (עצומה SDNY #31600, אלמן בן 54 ב־2725 Barker Ave ברונקס 1950) אל Yetta Lustigman (SDNY #367832) דרך נישואיהם ב־19.12.1922 במנהטן (#8198, Yetta Applebaum) ופטירתה ב־8.12.1944 בברונקס (#11991, גיל 47), לצד Abe (1944 #2166) ו־Herman (1931 #4833) בברונקס — קצה חוט מקביל חזק לבירור שם אבי משפחת לוסטיגמן (lust0).",
+    "en": "NYC Open Data connects Hersh Lustigman (SDNY Petition #31600; 1950 Bronx widower at 2725 Barker Ave.) to Yetta Lustigman (SDNY #367832) via their 19 Dec 1922 Manhattan marriage (#8198, Yetta Applebaum) and her 8 Dec 1944 Bronx death (#11991, age 47), alongside Bronx deaths Abe (1944 #2166) & Herman (1931 #4833) — strong parallel target to recover the Lustigman patriarch's name (lust0).",
+    "confidence": "רשומות ניו יורק מאומתות · ענף לוסטיגמן מקביל (לא מוזג)",
+    "left": [
+      "ענף לוסטיגמן (הברונקס · משה ויצחק)",
+      "Lustigman Branch (Bronx · Moshe & Yitzchok)",
+      "moshelust"
+    ],
+    "right": [
+      [
+        "Hersh × Yetta Applebaum (1922 #8198 / 1944 #11991) & Abe (#2166)",
+        "Hersh × Yetta Applebaum (1922 #8198 / 1944 #11991) & Abe (#2166)",
+        null
+      ]
+    ],
+    "relationship": [
+      "קצה חוט מרכזי בברונקס לאיתור שם האב lust0",
+      "Prime Bronx cluster target for patriarch lust0"
+    ],
+    "sources": [
+      "https://data.cityofnewyork.us/resource/j62e-7maa.json",
+      "https://data.cityofnewyork.us/resource/797j-9xvg.json"
+    ],
+    "sourceNames": [
+      [
+        "NYC Open Data נישואין 1922 #8198",
+        "NYC Open Data Marriage 1922 #8198"
+      ],
+      [
+        "NYC Open Data פטירות 1944 #11991 & #2166",
+        "NYC Open Data Deaths 1944 #11991 & #2166"
+      ]
+    ],
+    "previews": []
   }
 ]

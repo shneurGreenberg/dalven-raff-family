@@ -2,7 +2,7 @@
   "project_id": "appgprj_6b2bea2b2d648191824524ceb9bf4801",
   "live_url": "https://family-album-dg-six.drawnbroth24.chatgpt.site",
   "audience": "public (unchanged; existing owner authorization)",
-  "version": 42,
+  "version": 43,
   "version_id": "appgprj_6b2bea2b2d648191824524ceb9bf4801~appgver_c0e49957d3f88191b98fa0fffe5ad3bc",
   "commit_sha": "423cf45f2091ca429a1ee93b21ca34b13fd2d6ba",
   "deployment_id": "appgdep_6b2cfca712208191a8102ed8fb2123b6",
@@ -75,15 +75,19 @@
     "v42_build": "passed (222 profiles [+1 Gen -6 Jankel Mlinarski], 54 portraits, 146 verified/chart parent links [+1 annamiller->jankelmlin], 160 journal entries, 54 visual previews incl. 1902 S.S. Pretoria List 12 & Ellis Island BSI, 58 ties, 78 map stops / 67 core stops incl. Gomel Belarus, 80 timeline events, 168 lazy media assets + Supabase sync)",
     "v42_worker_validation": "passed",
     "v42_inline_js_syntax": "passed (all 5 embedded <script> blocks in worker & static)",
-    "v42_live_qa": "passed 4/4 (0 console errors, 0 broken images; #p-frein v42 callout + 1902 S.S. Pretoria List 12 & Ellis Island BSI scans + enlargement modals verified; #p-frein Tree & #kin Gen -6 show Jankel Mlinarski as verified father of Anna Miller; #p-jankelmlin HE/EN verified; #p-goldielust #549861 Gomel & #p-marteidel 1930-1971 verified; #atlas 67/67 core stops incl. Gomel with 0 Koenig; mobile 360x800 bottom nav & 0 overflow)"
+    "v42_live_qa": "passed 4/4 (0 console errors, 0 broken images; #p-frein v42 callout + 1902 S.S. Pretoria List 12 & Ellis Island BSI scans + enlargement modals verified; #p-frein Tree & #kin Gen -6 show Jankel Mlinarski as verified father of Anna Miller; #p-jankelmlin HE/EN verified; #p-goldielust #549861 Gomel & #p-marteidel 1930-1971 verified; #atlas 67/67 core stops incl. Gomel with 0 Koenig; mobile 360x800 bottom nav & 0 overflow)",
+    "v43_build": "passed (222 profiles, 54 portraits, 146 parent links, 165 journal entries [+5], 62 ties [+4], 82 map stops [+4; 71 core stops, 155+ mapped family members], 84 timeline events [+4], 54 document previews, 168 lazy media assets + full partner/sibling/map sync + Supabase Cloud Sync)",
+    "v43_worker_validation": "passed",
+    "v43_inline_js_syntax": "passed (all 5 embedded <script> blocks in worker & static)",
+    "v43_live_qa": "passed 4/4 (0 console errors, 0 broken images; #p-ster NAID 72472308 + 10 Colchamiro siblings, #p-rae NAID 73377638, #p-c3 #12463 + w3 Julia, #p-bsenter NAID 109118823/500941521 verified; #atlas 71/71 core stops incl. Ellis Island 1902, Buenos Aires, Michigan & Brazil with 24 relative cards each on Ioannina & Lod and 0 Koenig; #time 79 visible events incl. all 4 new v43 events with 0 Koenig; mobile 360x800 bottom nav & 0 overflow)"
   },
   "counts": {
     "people": 222,
-    "journal_records": 160,
-    "timeline_events": 80,
-    "map_stops": 78,
+    "journal_records": 165,
+    "timeline_events": 84,
+    "map_stops": 82,
     "document_previews": 54,
-    "possible_ties": 58,
+    "possible_ties": 62,
     "album_images": 30
   },
   "priority": [
@@ -98,7 +102,7 @@
       "id": "GREENBERG-BIALA-01",
       "status": "open",
       "priority": "highest",
-      "next": "v42 BREAKTHROUGH: Mapped 20,950+ free online Polish State Archives (Lublin) scans on szukajwarchiwach.gov.pl! Next (v43 #1): READ the actual digitized scans of Biała Podlaska 1911 B/M/D (Unit #7112536, 97 scans — Samuel Greenberg 12 Jun 1911 birth act!), Biała Podlaska 1891–1915 Rabbinic Marriages (#30180515, 226 scans — Ephraim & Fraidel Leah!), Łomazy 1890–1895 Births (#2189718, 329 scans — Zalman 1890 & Golda 1895!), and Łomazy 1853–1895 Marriages (#2189699, 453 scans — Yitzchok Lustigman & Mollie Faiga Topel!) to directly extract Ephraim/Frank's age/father & Yitzchok Lustigman's father (lust0)!"
+      "next": "v43 INSPECTED ALL 97 SCANS OF BIAŁA PODLASKA 1911 (#7112536: 178 births + index Scans 48-50 + 1911 marriages + 94 deaths) -> 0 June 1911 Simcha Yosef/Samuel Grynberg birth! Crucial GPS pivot: check Biała Podlaska 1912 register (matches Samuel's ORIGINAL Mar 1952 SS-5 birthdate 12 Jun 1912!) + Łomazy 1890–1895 Births (#2189718, 329 scans — Zalman 1890 & Golda 1895!) & Łomazy 1853–1895 Marriages (#2189699) to recover Ephraim's father & Yitzchok Lustigman's father (lust0)!"
     },
     {
       "id": "SENTER-AUG-01",
@@ -133,8 +137,8 @@
     {
       "id": "SENTER-MINSK-01",
       "status": "open",
-      "priority": "high",
-      "next": "MAJOR v34 BREAKTHROUGH: Mount Zion Cemetery SHATZKER Society (A13L-13-264) buries Herman/Hyman Senter (id=7856027, Grave 6, 22 Dec 1926, matching Bronx #8866 view/5737003) just two graves from WWI KIA Isidore Senter (id=7840306, Grave 8, 10 Apr 1921, NOK Bernard Senter at 5306 Third Ave!), plus Gussie (1944, 7894940), Helen (1941, 7889937), Meyer (1933, 7872589). Pull Isidore Senter WWI abstract & 1920 Census (5306 Third Ave & 838 Hewitt Pl) to confirm direct proof linking 1926 Hyman to 1914 officiant Hyman (view/8602220)."
+      "priority": "highest",
+      "next": "MAJOR v43 BREAKTHROUGH: NARA WWI Graves Registration Card Register NAID 109118823 (Box 85 Sellers-Sherrell) matches BOTH 'Bernard Senter' & 'Hyman Senter' on the same file unit! Plus Bernard 1942 WWII Draft Card NAID 500941521, 3 EDNY Petition Rolls (122866255, 123071884 Bernard; 123227548 Hyman), and NYC Open Data SHATZKER Bronx deaths (Helen 1941 #7029, Gussie 1944 #1924 age 83, Meyer 1945 #1914, Daniel 1915 Kings #22764). Next (v44 #1): Open the digitized images of NAID 109118823, NAID 500941521, NAID 123227548 & Bronx #1924 (Gussie) to lock in Bernard->Hyman parent proof!"
     },
     {
       "id": "WEISSMAN-1915",
@@ -151,8 +155,8 @@
     {
       "id": "DALVEN-1929",
       "status": "open",
-      "priority": "high",
-      "next": "v33 verified 1903 S.S. Moltke manifest (Elie Matathia / Hanoula Coen) and colchamiro.net tree (Rachel Galanos d. 1917, Esther d. 1967, Sophie + Morris Hazan) plus farhi.org parallel Preveza lead (Joseph Dalian + Amelia). Next: inspect 1930 Census at 43-09 47th Ave LIC (widowed Esther Dalven), find Israel & Esther 1905/1909 Patras/Preveza ship manifests, and check Bronx Dalven marriages (1928 #3699, 1935 #2721, 1937 #7832, #8451) to resolve Gershon Dalven kinship."
+      "priority": "highest",
+      "next": "MAJOR v43 BREAKTHROUGH: Located Esther Dalven's digitized EDNY Naturalization Index Card (NARA NAID 72472308: Born 1880, Naturalized 1954!) + Dr. Rae Dalven Negrin (NAID 73377638: 1928, age 23!) + Joseph/Herman/Anita Dalven NAIDs (482865828, 62200619, 61597085, 61597083) + NYC Open Data Rabbi Leon (1933 Kings #12463) & Julia Colchamiro (1944 Bronx #4409) & Rachel (1907 #19567)/Jesula (1909 #53785) births! Next (v44 #2): Inspect the digitized image inside NAID 72472308 & NAID 73377638 for exact arrival ships, addresses & witnesses!"
     },
     {
       "id": "ODESSA-RAHEL",
@@ -171,8 +175,8 @@
   "base_version": 30,
   "base_commit_sha": "423cf45f2091ca429a1ee93b21ca34b13fd2d6ba",
   "deployment_status": "succeeded",
-  "updated_at_utc": "2026-12-24T18:45:00Z",
-  "imported_handoff_revision": 42,
+  "updated_at_utc": "2026-12-25T01:15:00Z",
+  "imported_handoff_revision": 43,
   "supabase": {
     "project_id": "obrcddgzttvzcjcyvadc",
     "name": "dalven-raff-family",

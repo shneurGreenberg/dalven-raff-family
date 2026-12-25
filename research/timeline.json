@@ -315,6 +315,16 @@
     "original_insert_before": "1929"
   },
   {
+    "profile_or_view": "p-rae",
+    "date_he": "1928",
+    "date_en": "1928",
+    "title_he": "התאזרחות ד״ר רחל (Rae) דלוון־נגרין בניו יורק (EDNY · NAID 73377638)",
+    "title_en": "Naturalization of Dr. Rae Dalven Negrin in New York (EDNY · NAID 73377638)",
+    "description_he": "כרטיסיית ההתאזרחות הפדרלית בברוקלין (NARA NAID 73377638) מתעדת את NEGRIN, Rae DALVEN בהתאזרחותה בשנת 1928 בגיל 23.",
+    "description_en": "EDNY federal naturalization index card (NARA NAID 73377638) documents NEGRIN, Rae DALVEN naturalized in 1928 at age 23.",
+    "original_insert_before": "1928"
+  },
+  {
     "profile_or_view": "p-old",
     "date_he": "1929",
     "date_en": "1929",
@@ -388,6 +398,16 @@
     "profile_or_view": "p-c3",
     "date_he": "1933",
     "date_en": "1933",
+    "title_he": "פטירת הרב לאון קולצ׳מירו, מייסד קהילה קדושה יאנינה (9.6.1933 · ברוקלין #12463)",
+    "title_en": "Passing of Rabbi Leon Colchamiro, Founder of Kehila Kedosha Janina (9 Jun 1933 · Kings #12463)",
+    "description_he": "תעודת פטירה ברוקלין #12463 (גיל 60) וקבורתו ב־Mount Carmel (חלקה 1-D-2-L-19, Brotherhood of Janina), לצד רעייתו ג׳וליה (נפטרה 23.4.1944 ברונקס #4409).",
+    "description_en": "Kings County Death #12463 (age 60) & burial at Mount Carmel (1-D-2-L-19, Brotherhood of Janina), beside wife Julia (d. 23 Apr 1944 Bronx #4409).",
+    "original_insert_before": "1933"
+  },
+  {
+    "profile_or_view": "p-c3",
+    "date_he": "1933",
+    "date_en": "1933",
     "title_he": "פטירת ליאון קולצ׳מירו בברוקלין",
     "title_en": "Leon Colchamiro death in Brooklyn",
     "description_he": "9 ביוני 1933 ב־2037 64th St (#12463); הורים Jesse Colchamiro ו־Rachel Galano, חתום כרופא מטפל אחיינו ד״ר ג׳וזף דלוון.",
@@ -453,6 +473,16 @@
     "description_he": "לפי תרשים 1 נספו בשואה אחיותיו של אפרים גרינברג: חנה פוגל, פראדל אלבוים (פרידמן) ובנה חיים לייב אלבוים. יהי זכרם ברוך.",
     "description_en": "Per Chart 1, Ephraim Greenberg's sisters Chana Fogel and Fradel Elbaum (Friedman) and her son Chaim Leib Elbaum perished in the Holocaust in Poland.",
     "original_insert_before": "1943"
+  },
+  {
+    "profile_or_view": "p-bsenter",
+    "date_he": "1942",
+    "date_en": "1942",
+    "title_he": "כרטיס הגיוס של ברנרד סנטר ב־WWII (ברוקלין · NARA NAID 500941521)",
+    "title_en": "Bernard Senter 1942 WWII Fourth Registration Draft Card (Brooklyn · NARA NAID 500941521)",
+    "description_he": "רישום גיוס רביעי (Old Man's Draft) במחוז קינגס (NARA RG 147 NAID 500941521), לצד תיק הקבורה הצבאי WWI NAID 109118823 הקושר את ברנרד וחיים סנטר.",
+    "description_en": "Fourth Registration Draft Card in Kings County (NARA RG 147 NAID 500941521), alongside WWI Graves Registration NAID 109118823 matching both Bernard & Hyman Senter.",
+    "original_insert_before": "1942"
   },
   {
     "profile_or_view": "p-et",
@@ -579,6 +609,16 @@
     "description_he": "תיק התאזרחות פדרלי NARA 608741207 מתעד את Moshe Lustigman (יליד 3.5.1905 פולין, הגיע לניו יורק 1.9.1954, התאזרח 28.12.1959) — יעד FOIA מוביל לשחזור הורי ענף לוסטיגמן בברונקס (לא מוזג).",
     "description_en": "Federal Alien Case File NARA 608741207 records Moshe Lustigman (b. 3 May 1905 Poland, arrived NY 1 Sep 1954, naturalized 28 Dec 1959) — top FOIA target to recover the Bronx Lustigman parents (unmerged).",
     "original_insert_before": "1955"
+  },
+  {
+    "profile_or_view": "p-ster",
+    "date_he": "1954",
+    "date_en": "1954",
+    "title_he": "התאזרחות אסתר (סטרולה) קולצ׳מירו דלוון בגיל 74 (EDNY · NARA NAID 72472308)",
+    "title_en": "Naturalization of Esther (Steroula) Colchamiro Dalven at Age 74 (EDNY · NARA NAID 72472308)",
+    "description_he": "אינדקס ההתאזרחות של בית המשפט הפדרלי בברוקלין (NARA NAID 72472308) מאמת: DALVEN, Esther — ילידת 1880, התאזרחה בשנת 1954!",
+    "description_en": "EDNY federal naturalization index card (NARA NAID 72472308) verifies: DALVEN, Esther — Born 1880, Naturalized 1954!",
+    "original_insert_before": "1954"
   },
   {
     "profile_or_view": "p-ch",
