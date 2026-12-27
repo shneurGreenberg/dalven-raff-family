@@ -12,14 +12,21 @@
 - **Live Website (GitHub Pages):** `https://shneurgreenberg.github.io/dalven-raff-family/`
 - **Git Repo:** `https://github.com/shneurGreenberg/dalven-raff-family` (branch `main`)
 - **Local Repo Path:** `/home/shneur-linux/.gemini/antigravity/scratch/dalven-raff-family/dalven-raff`
-- **Current Version:** **`v107`** (2026-12-27; see `git log -1`)
-- **Live Counts:** `464` people (+3 primary-sourced candidates: `isaacgalanos107`, `estherlevygalanos107`, `abbamatathias107`), `299` parent entries, `248` Research Blog chapters (#247–#248), `158` visual assets (+4 primary WebP scans), `132` candidate ties, `464` directory cards. 13 inline JS checks pass.
+- **Current Version:** **`v108`** (2026-12-27; see `git log -1`)
+- **Live Counts:** `468` people (+4 primary-sourced profiles: `roseharriscolch108`, `youdaleonmatathia108`, `estherganismatathia108`, `josephnegrin108`), `299` parent entries, `250` Research Blog chapters (#249–#250), `163` visual assets (+5 primary WebP scans), `134` candidate ties, `468` directory cards. 13 inline JS checks pass.
 - **Live Cloud Sync (Supabase):** Project `dalven-raff-family` (`https://obrcddgzttvzcjcyvadc.supabase.co`, table `public.family_contributions`, bucket `family-photos`). **NEVER** drop the Supabase `api()` block or the `github.io` `offline=true` patch when generating static `index.html`!
-- **Reference Build Script Template:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/scratch/apply_v107.py` (copy for v108, fresh synced worker backup `worker_v107.js`, bump version). Do not reapply v107 or earlier transforms.
+- **Reference Build Script Template:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/scratch/apply_v108.py` (copy for v109, fresh synced worker backup `worker_v108.js`, bump version). Do not reapply v108 or earlier transforms.
 
 ---
 
-## 2. Next Queue — `v108`
+## 2. Next Queue — `v109` (in flight: Senter/Galanos/Rafalowitz NYC marriages)
+
+### v108 completed — 5 Directly Downloaded Primary NYC Certs (Matathia–Bacolas, Rose Colchamiro, Gen −6 Joseph Negrin)
+- **`Morris Matathia` (`Manh 4 Dec 1916 #29101`) = `Morris Matthews` (`Bronx 15 Oct 1945 #9918`):** Proved identical man via matching mother **`Esther Ganis`** on both certs! Born ~1893–1894 Janina, Greece, s/o **`Youda/Leon Matathia` & `Esther Ganis`**, buried Mt. Carmel (`2-8-3-6-16`). Added `youdaleonmatathia108`, `estherganismatathia108`, tie `t108_youdaleon_matathia`, chapter `#249`, scans `v108_morrismatathia1916` & `v108_morrismatthews1945`.
+- **`Emanuel Bacolas × Mildred Matathia` (`Manh 18 Apr 1924 #11543`):** Both Greece (`114 Eldridge St.`), groom s/o `Leon Bacolas & Mazaltov Levy`, bride d/o `Matathia & Ida Bacolas`, witness `Nathan Negrin`. Scan `v108_bacolasmatathia1924`.
+- **`Rose Harris Colchamiro` (`Brooklyn 10 Jul 1937 #15331`):** b. `16 Nov 1909` USA, d/o `Louis Harris & Hannah Abrahams`, wife of `Leon Colchamiro`, informant `(Brother-in-Law) Gabriel Colchamiro` (`c0_gab`), buried Mt. Carmel (`2-8-3-3-48`, right beside Matthew & Sarah Colchamiro `3-49/50`)! Added `roseharriscolch108`, chapter `#250`, scan `v108_rosecolchamiro1937`.
+- **`Ezdra Negrin` (`Brooklyn 20 Dec 1935 #25159`):** Age 92 (b. ~1843 Turkey), husband of `Stella Negrin`, buried Mt. Carmel by Louis Diamond; proves Gen −6 parents **`Joseph Negrin` & `Ida`** (Turkey) — parallel Gen −6 Negrin branch alongside `Elia Negrin & Hanna Levy`. Added `josephnegrin108`, tie `t108_joseph_negrin`, scan `v108_ezdranegrin1935`.
+- Exhaustive negative search confirmed neither `Matthew Colchamiro` (1946) nor `Elias Colchamiro` (1947) appears in NYC's digitized 1946–1947 death index (likely died outside NYC and brought to Mt. Carmel).
 
 ### v107 completed — Direct NYC Vital Records Downloads (4/4 PDFs) + KKJ Mount Carmel Plot Corroboration
 - **Direct browser download works cleanly on `a860-historicalvitalrecords.nyc.gov` (0 CAPTCHA)!** Downloaded & transcribed all 4 primary certs:
