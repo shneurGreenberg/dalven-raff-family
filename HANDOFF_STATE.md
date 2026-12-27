@@ -12,14 +12,20 @@
 - **Live Website (GitHub Pages):** `https://shneurgreenberg.github.io/dalven-raff-family/`
 - **Git Repo:** `https://github.com/shneurGreenberg/dalven-raff-family` (branch `main`)
 - **Local Repo Path:** `/home/shneur-linux/.gemini/antigravity/scratch/dalven-raff-family/dalven-raff`
-- **Current Version:** **`v115`** (2026-12-27; see `git log -1`)
-- **Live Counts:** `478` people, `301+` parent entries, `262` Research Blog chapters (#262), `193` visual assets (+5 primary WebP scans), `140` candidate ties, `478` directory cards. 13 inline JS checks pass.
+- **Current Version:** **`v116`** (2026-12-27; see `git log -1`)
+- **Live Counts:** `481` people, `302+` parent entries, `263` Research Blog chapters (#263), `198` visual assets (+5 primary WebP scans), `141` candidate ties, `481` directory cards. 13 inline JS checks pass.
 - **Live Cloud Sync (Supabase):** Project `dalven-raff-family` (`https://obrcddgzttvzcjcyvadc.supabase.co`, table `public.family_contributions`, bucket `family-photos`). **NEVER** drop the Supabase `api()` block or the `github.io` `offline=true` patch when generating static `index.html`!
-- **Reference Build Script Template:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/scratch/apply_v115.py` (copy for v116, fresh synced worker backup `worker_v115.js`, bump version). Do not reapply v115 or earlier transforms.
+- **Reference Build Script Template:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/scratch/apply_v116.py` (copy for v117, fresh synced worker backup `worker_v116.js`, bump version). Do not reapply v116 or earlier transforms.
 
 ---
 
-## 2. Next Queue — `v116` (Batch 10 downloading: Gen −5/−6 Raffs `Pincus/Barnett/Benjamin`, `Fanny & Max Sculler`, `Lena Strongen`, `Charles M Colchamino`)
+## 2. Next Queue — `v117` (Batch 11 downloading: Ida/Mates/Sarah Raff, Amelia Topel 1945, Mendel Smidt 1924, Minnie & Rose Strongen 1911/1914)
+
+### v116 completed — 7 Directly Downloaded NYC Certs (Charles s/o Rabbi Leon Colchamiro `#5940`, Lena d/o `Wolf Strongen & Zelda Leikin` `#13811`, Gen −7/−6 Russian Raffs `Henry` ~1815 & `Hyman` ~1825)
+- **`Charles M. Colchamiro × Betty Ellias` (`Bronx 3 Aug 1933 #5940`, `/view/9911886`):** DIRECT VERIFIED SON of Rabbi `Leon Colchamiro` (`c3`) & `Julia Matza` (`w3`), b. ~1903 Greece, witness brother `Jess M. Colchamiro`. Added `charlescolch116` with canonical `parents['charlescolch116'] = ['c3', 'w3']`, scan `v116_charlescolch1933`.
+- **`Max Kopensky × Lena Strongen` (`Manh 22 Jun 1910 #13811`, `/view/8455419`):** Exact `Strongen` spelling! d/o **`Wolf Strongen` & `Zelda Leikin`** — connects directly to `Wolff Strongin` (`1917 #9626`). Scan `v116_lenastrongen1910`.
+- **Two Early Russian-Jewish Raff Patriarchs (`?`):** `Benjamin Raff` (`Bklyn 1911 #21484`, b. **`25 Mar 1842`** Russia, s/o **`Henry Raff`** b. ~1815–1820 & `Rose Levine`, `henryraff116`) & `Barnett Raff` (`Bklyn 1927 #20866`, b. **`10 Oct 1853`** Russia, s/o **`Hyman Raff`** b. ~1825 & `Miriam Korn`, Mt. Zion, `hymanraff116`). `Pincus Raff` (`1920 #7665`, Hungary) GPS excluded. Tie `t116_early_raff_patriarchs`, chapter `#263`.
+- **Sculler/Skuller Audit:** `Fanny Sculler` (`Bklyn 1938 #4310`, b. 1880 Russia, wife of `Barney Sculler`, Montefiore Cem., `v116_fannysculler1938`); `Max Skuller` (`1913 #3400`, Galicia Austria) GPS excluded.
 
 ### v115 completed — 7-for-7 Ioannina/Preveza Romaniote Goldmine (Dr. Joseph Dalven 1929 Marriage `#10042`!, Ray & Esther Colchamiro Marriages, 4 KKJ Mt. Carmel Solomons)
 - **`Dr. Joseph Dalven × Ruth S. Newton` (`Bklyn 3 Jul 1929 #10042`, `/view/9550024`):** DIRECT FAMILY RECORD! Proves Dr. Joseph Dalven's birthplace **`Preveza, Greece`**, Physician, parents `Israel` & `Esther Calchamiro`, and wife `Ruth S. Newton` (`Ogdensburg, N.Y.`, d/o `William` & `Agnes Warren`). Chapter `#261`, scan `v115_josephdalven1929`.
