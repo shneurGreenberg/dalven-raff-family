@@ -12,14 +12,20 @@
 - **Live Website (GitHub Pages):** `https://shneurgreenberg.github.io/dalven-raff-family/`
 - **Git Repo:** `https://github.com/shneurGreenberg/dalven-raff-family` (branch `main`)
 - **Local Repo Path:** `/home/shneur-linux/.gemini/antigravity/scratch/dalven-raff-family/dalven-raff`
-- **Current Version:** **`v124`** (2026-12-27; see `git log -1`)
-- **Live Counts:** `489` people, `302+` parent entries, `271` Research Blog chapters (#271), `218` visual assets (+3 primary WebP scans), `145` schema-verified candidate ties, `489` directory cards. 13 inline JS checks pass.
+- **Current Version:** **`v125`** (2026-12-27; see `git log -1`)
+- **Live Counts:** `490` people, `302+` parent entries, `272` Research Blog chapters (#272), `223` visual assets (+5 primary WebP scans), `147` schema-verified candidate ties, `490` directory cards. 13 inline JS checks pass.
 - **Live Cloud Sync (Supabase):** Project `dalven-raff-family` (`https://obrcddgzttvzcjcyvadc.supabase.co`, table `public.family_contributions`, bucket `family-photos`). **NEVER** drop the Supabase `api()` block or the `github.io` `offline=true` patch when generating static `index.html`!
-- **Reference Build Script Template:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/scratch/apply_v124.py` (copy for v125, fresh synced worker backup `worker_v124.js`, bump version). **IMPORTANT:** Every `ties32` entry MUST have canonical keys `{id, branch, profiles, he, en, confidence, left, right, relationship, sources, sourceNames, previews}`!
+- **Reference Build Script Template:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/scratch/apply_v125.py` (copy for v126, fresh synced worker backup `worker_v125.js`, bump version). **IMPORTANT:** Every `ties32` entry MUST have canonical keys `{id, branch, profiles, he, en, confidence, left, right, relationship, sources, sourceNames, previews}`!
 
 ---
 
-## 2. Next Queue — `v125` (Continue deep Gen −6/−7 archival sweep + cross-check `Irving Jack Weissman` 1917 & `Frances Weissman Klein` 1912 + externalize `worker/index.js` media before approaching 75 MB)
+## 2. Next Queue — `v126` (Trace `Ray E. Weissman` `3323 Decatur Ave.` in 1940 census & follow up on family answers from mother's side + continue deep Gen −6/−7 archival sweep)
+
+### v125 completed — 6 Primary NYC Certs + `Ray E. Weissman` 1950 Census Scan (Minsk `Suller` Proven `#3458`, `Isidor Strongin` Brother of `Minnie Strongen`, Polish `Blumenkrantz`)
+- **`Herman Suller × Elsie Lerner` (`Bklyn 22 Feb 1936 #3458`, `/view/10112200`):** PROVES `Suller` surname originated in **`Minsk, Russia`**! `129 Kingston Ave.` (Crown Heights), s/o **`David Suller`** & `Bella Landow` — corroborates `Jennett Suller` (`jensculler`). Added `davidsuller125`, canonical tie `t125_minsk_suller`, scan `v125_hermansuller1936`.
+- **`Isidor Strongin × Ida Chernoff` (`Bklyn 6 Nov 1915 #12704`, `/view/8709411`):** 100% proven brother of `Minnie Strongen` (`1911 #5622`) — same parents (`Aaron & Reekla/Ratchel`), same Rabbi `B. Sherman`, same witness `Max Laskin`! Scan `v125_isidorstrongin1915`.
+- **`Ray E. Weissman` (`1950 US Census`, Bronx ED 3-1993, `3323 Decatur Ave., Apt. 1E`):** Age 65 (b. ~1884–1885), Widowed, born **`Roumania`**, Naturalized — strongest 1950 candidate yet for `Rachel/Ray Greenberg Weissman` (`rw`). Canonical tie `t125_ray_weissman_1950`, scan `v125_rayweissman1950`.
+- **Polish `Blumenkrantz` + 2 GPS Exclusions:** `Beckie Blumenkrantz` (`1948 #8015`, Poland, New Montefiore) & `Isaac Eli Blumenkrantz` (`1930 #3208`, Beth David); `Anna Strongin` (Odessa) & `Morris Topel` (Germany, s/o Felix Topel) excluded. Chapter `#272`.
 
 ### v124 completed — 6 Directly Downloaded NYC Certs (Samuel s/o Gershon Topel `#10176`, Celia d/o Barnett Sculler & Fannie Lakowitz `#620`, Gen −6 `Beila Skuller` `#8020` & 3 GPS Exclusions)
 - **`Samuel Topel` (`Bronx 3 Nov 1940 #10176`, `/view/6845384`):** b. 1884 Russia, husband of `Zelda Topel`, s/o **`Gershon Topel`** (`#15831`!) & **`Gitel Seplowitz`**, informant son `Gabriel Topel`, Mt. Hebron Cem. Scan `v124_samueltopel1940`.
