@@ -12,14 +12,21 @@
 - **Live Website (GitHub Pages):** `https://shneurgreenberg.github.io/dalven-raff-family/`
 - **Git Repo:** `https://github.com/shneurGreenberg/dalven-raff-family` (branch `main`)
 - **Local Repo Path:** `/home/shneur-linux/.gemini/antigravity/scratch/dalven-raff-family/dalven-raff`
-- **Current Version:** **`v108`** (2026-12-27; see `git log -1`)
-- **Live Counts:** `468` people (+4 primary-sourced profiles: `roseharriscolch108`, `youdaleonmatathia108`, `estherganismatathia108`, `josephnegrin108`), `299` parent entries, `250` Research Blog chapters (#249–#250), `163` visual assets (+5 primary WebP scans), `134` candidate ties, `468` directory cards. 13 inline JS checks pass.
+- **Current Version:** **`v109`** (2026-12-27; see `git log -1`)
+- **Live Counts:** `469` people (+1 verified direct family spouse `samuelchenkin109`), `299+` parent entries, `252` Research Blog chapters (#251–#252), `168` visual assets (+5 primary WebP scans), `134` candidate ties, `469` directory cards. 13 inline JS checks pass.
 - **Live Cloud Sync (Supabase):** Project `dalven-raff-family` (`https://obrcddgzttvzcjcyvadc.supabase.co`, table `public.family_contributions`, bucket `family-photos`). **NEVER** drop the Supabase `api()` block or the `github.io` `offline=true` patch when generating static `index.html`!
-- **Reference Build Script Template:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/scratch/apply_v108.py` (copy for v109, fresh synced worker backup `worker_v108.js`, bump version). Do not reapply v108 or earlier transforms.
+- **Reference Build Script Template:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/scratch/apply_v109.py` (copy for v110, fresh synced worker backup `worker_v109.js`, bump version). Do not reapply v109 or earlier transforms.
 
 ---
 
-## 2. Next Queue — `v109` (in flight: Senter/Galanos/Rafalowitz NYC marriages)
+## 2. Next Queue — `v110`
+
+### v109 completed — 6 Directly Downloaded NYC Marriage Certs (Mollie Senter Signed by Hyman Senter!, Minsk Senters, Galanos Children & Rafalowitz Exclusion)
+- **`Samuel Chenkin × Mollie Senter` (`Bronx 2 Sep 1917 #3510`, `/view/8934219`):** DIRECT FAMILY PROOF! Mollie/Malke Senter (`malkesenter`, age 26, `838 Hewitt Pl.`) d/o `Herman [Senter]` (`hymsenter`) & `Hannah Schuler` (`jensculler`), married at `838 Hewitt Pl.` **officiated and hand-signed by her father `Hyman Senter`!** Added verified spouse `samuelchenkin109` (s/o Morris Chenkin & Sarah Berman), ensured `malkesenter` parent & partner links, embedded scan `v109_molliesenter1917`, chapter `#251`.
+- **`Barnet Micholov × Shendel Senter` (`Bklyn 23 Dec 1916 #15559`, `/view/8976277`):** Minsk-born Shendel Senter (age 23, `589 Snediker Ave.`) d/o `Zalmon [Senter]` & `Gitte Gold` — collateral Minsk Senter branch. Scan `v109_shendelsenter1916`.
+- **`Meyer Senter × Ida Sirkin` (`Manh 5 Nov 1922 #27965`, `/view/9420869`):** Shatsk-born Meyer Senter (age 29) s/o `Samuel` & `Gussie Turetzky` — corroborates `#1914` & `#1924`. Scan `v109_meyersenter1922`.
+- **`Isaac S. Galanos × Regina Shabos` (`Manh 21 Jan 1921 #11327`, `/view/9248426`) & `Harry Mattis Levy × Esther Solomon Galanos` (`Manh 22 Sep 1918 #25856`, `/view/8778534`):** Proves both Isaac & Esther are children of `Solomon Galanos` (`#6659`) & `Anna [Moses Shabo]` (`#12209`) from Janina, Turkey (`Rabbi David Davidson` officiated Esther's wedding at `133 Eldridge St.`; `Annie Galanos` signed Isaac's cert as witness!). Chapter `#252`, scans `v109_isaacgalanos1921` & `v109_esthergalanos1918`.
+- **`Solomon Lebovitz × Yettie Rafalowitz` (`Manh 9 Sep 1906 #22040`, `/view/8278187`):** Both born in Romania (Newark, NJ; d/o `Solomon` & `Ethel Marcus`) — clean GPS exclusion from Lithuanian Pumpėnai Raff/Rafalovich line.
 
 ### v108 completed — 5 Directly Downloaded Primary NYC Certs (Matathia–Bacolas, Rose Colchamiro, Gen −6 Joseph Negrin)
 - **`Morris Matathia` (`Manh 4 Dec 1916 #29101`) = `Morris Matthews` (`Bronx 15 Oct 1945 #9918`):** Proved identical man via matching mother **`Esther Ganis`** on both certs! Born ~1893–1894 Janina, Greece, s/o **`Youda/Leon Matathia` & `Esther Ganis`**, buried Mt. Carmel (`2-8-3-6-16`). Added `youdaleonmatathia108`, `estherganismatathia108`, tie `t108_youdaleon_matathia`, chapter `#249`, scans `v108_morrismatathia1916` & `v108_morrismatthews1945`.
