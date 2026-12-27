@@ -12,14 +12,20 @@
 - **Live Website (GitHub Pages):** `https://shneurgreenberg.github.io/dalven-raff-family/`
 - **Git Repo:** `https://github.com/shneurGreenberg/dalven-raff-family` (branch `main`)
 - **Local Repo Path:** `/home/shneur-linux/.gemini/antigravity/scratch/dalven-raff-family/dalven-raff`
-- **Current Version:** **`v123`** (2026-12-27; see `git log -1`)
-- **Live Counts:** `488` people, `302+` parent entries, `270` Research Blog chapters (#270), `215` visual assets, `144` schema-verified candidate ties, `488` directory cards. 13 inline JS checks pass.
+- **Current Version:** **`v124`** (2026-12-27; see `git log -1`)
+- **Live Counts:** `489` people, `302+` parent entries, `271` Research Blog chapters (#271), `218` visual assets (+3 primary WebP scans), `145` schema-verified candidate ties, `489` directory cards. 13 inline JS checks pass.
 - **Live Cloud Sync (Supabase):** Project `dalven-raff-family` (`https://obrcddgzttvzcjcyvadc.supabase.co`, table `public.family_contributions`, bucket `family-photos`). **NEVER** drop the Supabase `api()` block or the `github.io` `offline=true` patch when generating static `index.html`!
-- **Reference Build Script Template:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/scratch/apply_v123.py` (copy for v124, fresh synced worker backup `worker_v123.js`, bump version). **IMPORTANT:** Every `ties32` entry MUST have canonical keys `{id, branch, profiles, he, en, confidence, left, right, relationship, sources, sourceNames, previews}`!
+- **Reference Build Script Template:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/scratch/apply_v124.py` (copy for v125, fresh synced worker backup `worker_v124.js`, bump version). **IMPORTANT:** Every `ties32` entry MUST have canonical keys `{id, branch, profiles, he, en, confidence, left, right, relationship, sources, sourceNames, previews}`!
 
 ---
 
-## 2. Next Queue — `v124` (Cross-check `Irving Jack Weissman` 1917 & `Frances Weissman Klein` 1912 in 1920/1930 censuses against `Rose Dalven` 14 Mar 1910 + continue deep Gen −6/−7 archival sweep)
+## 2. Next Queue — `v125` (Continue deep Gen −6/−7 archival sweep + cross-check `Irving Jack Weissman` 1917 & `Frances Weissman Klein` 1912 + externalize `worker/index.js` media before approaching 75 MB)
+
+### v124 completed — 6 Directly Downloaded NYC Certs (Samuel s/o Gershon Topel `#10176`, Celia d/o Barnett Sculler & Fannie Lakowitz `#620`, Gen −6 `Beila Skuller` `#8020` & 3 GPS Exclusions)
+- **`Samuel Topel` (`Bronx 3 Nov 1940 #10176`, `/view/6845384`):** b. 1884 Russia, husband of `Zelda Topel`, s/o **`Gershon Topel`** (`#15831`!) & **`Gitel Seplowitz`**, informant son `Gabriel Topel`, Mt. Hebron Cem. Scan `v124_samueltopel1940`.
+- **`Harry Beck × Celia Sculler` (`Manh 6 Jan 1923 #620`, `/view/9139032`):** Direct daughter of **`Barnett [Barney] Sculler`** & **`Fannie Lakowitz`** (`#4310` from `v116`). Scan `v124_celiasculler1923`.
+- **`Katie Skuller` (`Bklyn 8 Apr 1944 #8020`, `/view/7151405`):** b. 2 Apr 1884 Russia, wife of `Benjamin Skuller`, d/o `Abraham Stein` & **`Beila Skuller`** (Russia, Gen −6 matriarch candidate `beilaskuller124`, canonical tie `t124_sculler_skuller_cluster`, scan `v124_katieskuller1944`).
+- **3 Clean GPS Exclusions:** `Fanny Blumenkranz` (`#13200`, Austria), `Rachel Blumenkranz` (`#22975`, Austria), `#4155` (`Patrakes × Bush`, index mismatch). Chapter `#271`.
 
 ### v123 completed — Hotfix: Restored `#kin` Family Tree & Fan Chart
 - Fixed 7 malformed `ties32` entries added in `v114`–`v122` (`t114_chait_cohort`, `t115_ioannina_solomon`, `t116_early_raff_patriarchs`, `t117_cherry_st_strongen`, `t118_ioannina_matza_patriarchs`, `t120_strongin_patriarchs`, `t122_numident_weissman_greenberg`) that lacked canonical `profiles`/`left`/`right`/`relationship` keys and crashed the `#kin` tree renderer. All 144 `ties32` entries now pass strict schema validation.
