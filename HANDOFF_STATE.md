@@ -12,14 +12,23 @@
 - **Live Website (GitHub Pages):** `https://shneurgreenberg.github.io/dalven-raff-family/`
 - **Git Repo:** `https://github.com/shneurGreenberg/dalven-raff-family` (branch `main`)
 - **Local Repo Path:** `/home/shneur-linux/.gemini/antigravity/scratch/dalven-raff-family/dalven-raff`
-- **Current Version:** **`v105`** (2026-12-27; published by Antigravity from Codex's locally validated v105 build; see `git log -1`)
-- **Live Counts:** `457` people (+6 ancient candidate profiles), `299` parent entries, `244` Research Blog chapters (#242–#244), `151` visual assets (+4 new scans in `media/`), `128` candidate ties, `457` directory cards. 13 inline JS checks pass. Added dedicated `?` candidate-ancestors zone in the tree UI (separate from verified parent edges). All 6 desktop/mobile tree checks passed.
+- **Current Version:** **`v106`** (2026-12-27; see `git log -1`)
+- **Live Counts:** `461` people (+4 primary-sourced candidates: `davidgalamus106`, `colamirocohen106`, `saraheliezer106`, `sophiamatathia106`), `299` parent entries, `246` Research Blog chapters (#245–#246), `154` visual assets (+3 primary WebP scans), `130` candidate ties, `461` directory cards. 13 inline JS checks pass.
 - **Live Cloud Sync (Supabase):** Project `dalven-raff-family` (`https://obrcddgzttvzcjcyvadc.supabase.co`, table `public.family_contributions`, bucket `family-photos`). **NEVER** drop the Supabase `api()` block or the `github.io` `offline=true` patch when generating static `index.html`!
-- **Reference Build Script Template:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/scratch/apply_v105.py` (copy for v106, fresh synced worker backup `worker_v105.js`, bump version). Do not reapply v105 or earlier transforms.
+- **Reference Build Script Template:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/scratch/apply_v106.py` (copy for v107, fresh synced worker backup `worker_v106.js`, bump version). Do not reapply v106 or earlier transforms.
 
 ---
 
-## 2. Next Queue — `v106` (v105 published!)
+## 2. Next Queue — `v107`
+
+### v106 completed — Gen −6 Galanos Primary Breakthrough (Sarah Eliezer `#14051`) & 4-Cert Back-Page Audit
+- **Sarah Eliezer (`Brooklyn Death 28 Jun 1936 #14051`, front + back visually inspected + embedded WebP scans):** Refutes the unverified Geni claim that Sarah Eliezer (née Galanos) was Rachel Galanos Colchamiro's full sister (d/o Eliahu Jacob Galanos & Chana Solomon). Original cert names Sarah's parents as **`David Galamus` [Galanos]** (Greece) and **`Colamiro [Kalomira] Cohen`** (Greece), buried at **Mt. Carmel Cemetery** by **Louis Diamond** (`252 Broome St.`), with son **`Isaac Eliezer`** (`2895 Grand Concourse`) signing the back page! Added 3 primary-sourced candidate profiles (`davidgalamus106`, `colamirocohen106`, `saraheliezer106`), tie `t106_galamus_eliezer`, chapter `#245`, and 2 scans.
+- **Back-Page (`To Undertakers`) Audit of 4 Key NYC Certs (#246):**
+  - `Israel Matathia` (`Manh 1924 #15519` back): Louis Diamond employed by **`Sophia Matathia` (`Daughter`)** — directly links to v104 GGG naturalization leads (`Sophie Matathia` SDNY `215853` 1926 & EDNY `259358` 1937)! Added `sophiamatathia106`, tie `t106_matathia_sophia`, and back-page scan.
+  - `Moses Negrin` (`Manh 1925 #11564` back): Employed by **`Jack Negrin` (`Son`)** — primary corroboration.
+  - `Israel Dalven` (`Manh 1929 #10438` back): Employed by **`Mrs. Dalven` (`wife`)** (undertaker wrote `Joseph Dalven` by clerical slip on reverse line; front is `Israel Dalven`).
+  - `Mary S. Dalian` (`Manh 1930 #8240` back): Actually **`Mary S. Hallam`** (sister `Mrs. Mollie Hallam`) — misindexed as Dalian, clean GPS exclusion.
+- **Next v107 Priority Download/Research Queue:** Original NYC certs for `Solomon Calanos` (`Manh 1938 #6659`, age 75 — could be Rachel Galanos's brother!), `Anna Galanos` (`Manh 1939 #12209`, age 63), `David Matathias × Simcular Calamaro` (`Manh 1908 #6785`), `Lena Matathias` (`Bronx 1944 #6825`), plus `Meyer Raff × Annie Smith` (`North Hempstead 2 Jun 1907 #10533`) and `LVIA 768/1/72 ff.88–89` / `NIAB Fond 333`.
 
 ### v105 completed — Ancient Ancestor Candidates, Rachel–Leon–Dr. Joseph Dalven Bridge & Tree Candidate Zone
 - **Rachel Colchamiro (1917 `#14442`) + Leon Colchamiro (1933 `#12463`) Cross-Corroboration (#242):** Back of Rachel's 1917 death cert names her son Leon; Leon's 1933 death cert names father Jessoula & mother Rachel Galano, and the certifying physician is **Dr. Joseph Dalven**! Ties our certificates directly to the family while preserving the open father-name contradiction (`Moses Kalchamiro` vs `Eliahu Jacob Galanos`) for v106 investigation.
