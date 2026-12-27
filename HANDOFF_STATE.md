@@ -12,15 +12,20 @@
 - **Live Website (GitHub Pages):** `https://shneurgreenberg.github.io/dalven-raff-family/`
 - **Git Repo:** `https://github.com/shneurGreenberg/dalven-raff-family` (branch `main`)
 - **Local Repo Path:** `/home/shneur-linux/.gemini/antigravity/scratch/dalven-raff-family/dalven-raff`
-- **Current Version:** **`v98`** (2026-12-27; see `git log -1`)
-- **Live Counts:** `394` people in `lookup`, `285` parent entries, `223` Research Blog chapters, `122` externalized scans/photos, `116` candidate ties, `394` directory cards. 12 inline JS checks; mobile 390×844 Hebrew/English album and profile deep links, 19 rendered album cards, no horizontal overflow or JS exceptions. v97 adds bilingual Raff album view `#raffalbum97` and 15 individual profile summaries with source-specific crops, stable document/portrait frames, and mobile layouts.
+- **Current Version:** **`v99`** (2026-12-27; see `git log -1`)
+- **Live Counts:** `421` people in `lookup`, `294` parent entries, `226` Research Blog chapters, `141` externalized scans/photos, `116` candidate ties, `421` directory cards and 38 Raff gallery items. 13 inline JS checks. v99 adds Russian primary interface; source documents and historically spelled names remain in original/English. Descendants root at right, generations left, fit-all/zoom/pan; verified portraits/initials in ancestor, fan, descendants, chronicle and related tree modes. Independently checked 1280×900 and 390×844, all three locales, 69 Meyer descendant nodes, 27 photo elements, 18 spouse badges; all-fit within viewport, no runtime exceptions. All canonical arrays preserved exactly.
 - **Live Cloud Sync (Supabase):** Project `dalven-raff-family` (`https://obrcddgzttvzcjcyvadc.supabase.co`, table `public.family_contributions`, bucket `family-photos`). **NEVER** drop the Supabase `api()` block or the `github.io` `offline=true` patch when generating static `index.html`!
-- **Reference Build Script Template:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/scratch/apply_v98.py` (copy & adapt for `apply_v99.py`, use a fresh synced worker backup as `worker_v98.js` and bump version to v99). Do not rerun v98 content mutators, which add profiles and photos already present. Preserve gallery enhancements and Supabase static-build assertions.
+- **Reference Build Script Template:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/scratch/apply_v99.py` (copy for v100, fresh synced worker backup `worker_v99.js`, bump version). Do not rerun UI transforms `ru_v99.py` and `tree_v99.py` or v98 mutators. Preserve v99 UI, gallery, Supabase static-build assertions and canonical datasets.
 - **Citizenship & European Archive Tracker:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/citizenship_and_outreach_guide.md`
 
 ---
 
-## 2. Next Queue — `v99` (v98 expanded album processed)
+## 2. Next Queue — `v100` (v99 UI enhancements processed)
+
+### v99 completed — Russian interface and tree improvements
+- Russian primary navigation, home, search, person headings, main trees and controls. Russian is LTR; language persisted in URL/localStorage. Historical documents and profile details may retain original/English; Russian fallback note explains. Russian surname search aliases incl Рафф→Raff. Hebrew/English unchanged.
+- Descendants tree uses generation columns right-to-left, root on right, curves extend left, fit-all default and explicit `כל העץ / Fit entire tree / Всё дерево` control, zoom/pan/fullscreen retained. Large charts fit at reduced size, enlarge for reading. Partner thumbnails and child counts when known; actual archival portraits/initials, not document scans as portraits. Existing pedigree, fan, chronicle and radial views retain portrait support; fan gains images and keyboard accessible profile navigation. Legacy override hiding descendant/chronicle buttons fixed.
+- Independent QA 1280×900/390×844 HE/EN/RU, Meyer Raff descendants 69 nodes, 27 portrait elements and 18 spouse badges; root right, bounds fit. Shneur ancestor 51 cards, fan 50 slices including 13 image elements, chronicle 50 cards. RU поиск Рафф 62 results, language persistence, fallback source material, no horizontal overflow/JS exceptions. Canon data `lookup`, `parents`, `docs23`, `visualAssets32`, `ties32`, `explicitPartners34`, `archivedPortraits`, `portraitAssets` unchanged. npm build, validate, node worker, 13 inline scripts all pass. No Geni changes. Next v100 resume original archival proof queue; no reapplication of v99 UI transforms.
 
 ### v98 completed — expanded family album
 - User explicitly authorized publication of the family album photos, names and history. 27 new named profiles (family testimony, not independently verified); 9 parent entries attributed to album; adoption is a separately labeled relationship and does not create biological parent edges. 7 spouse pairs, reciprocal contextual links for friends, cousins and other album relations. Unnamed persons and unverified half-brother's parent not invented.
@@ -160,3 +165,5 @@ Focus strictly on **upward ancestors** (Dalven/Colchamiro/Galanos, Raff/Chait/Sm
 - **`v97` (2026-12-27):** Raff album: 394 people / 285 parent entries, 223 journal chapters, 122 assets, 116 tentative ties. New Abraham ancestor; letter and family photos, bilingual gallery and per-profile album summaries. All required build and inline script checks.
 
 - **`v98` (2026-12-27):** expanded Raff album: 421 people / 294 parent entries / 226 journal entries / 141 visual assets / 116 tentative ties, 38 album images. Family testimony explicitly labeled, 19 more crops, 27 profiles, bilingual mobile QA and all required build checks passed.
+
+- **`v99` (2026-12-27):** Russian UI + right-to-left descendant tree, fit-all and portraits in tree modes; six independent desktop/mobile locale checks; all canonical datasets unchanged (421/294/226/141/116).
