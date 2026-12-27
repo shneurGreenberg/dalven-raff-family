@@ -12,15 +12,23 @@
 - **Live Website (GitHub Pages):** `https://shneurgreenberg.github.io/dalven-raff-family/`
 - **Git Repo:** `https://github.com/shneurGreenberg/dalven-raff-family` (branch `main`)
 - **Local Repo Path:** `/home/shneur-linux/.gemini/antigravity/scratch/dalven-raff-family/dalven-raff`
-- **Current Version:** **`v97`** (2026-12-27; see `git log -1`)
+- **Current Version:** **`v98`** (2026-12-27; see `git log -1`)
 - **Live Counts:** `394` people in `lookup`, `285` parent entries, `223` Research Blog chapters, `122` externalized scans/photos, `116` candidate ties, `394` directory cards. 12 inline JS checks; mobile 390×844 Hebrew/English album and profile deep links, 19 rendered album cards, no horizontal overflow or JS exceptions. v97 adds bilingual Raff album view `#raffalbum97` and 15 individual profile summaries with source-specific crops, stable document/portrait frames, and mobile layouts.
 - **Live Cloud Sync (Supabase):** Project `dalven-raff-family` (`https://obrcddgzttvzcjcyvadc.supabase.co`, table `public.family_contributions`, bucket `family-photos`). **NEVER** drop the Supabase `api()` block or the `github.io` `offline=true` patch when generating static `index.html`!
-- **Reference Build Script Template:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/scratch/apply_v97.py` (copy & adapt for `apply_v98.py`, updating `WORKER_IN` to `worker_v97.js` and bumping `v97` -> `v98`; always take synced WORKER as base). The v97 build imports `raff_album_v97_content.py` only for this round; do NOT rerun the album mutators in v98. Use synced worker as input and preserve its gallery. V91 restores cloud API on static build when old localStorage block differs: do not skip this assertion.
+- **Reference Build Script Template:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/scratch/apply_v98.py` (copy & adapt for `apply_v99.py`, use a fresh synced worker backup as `worker_v98.js` and bump version to v99). Do not rerun v98 content mutators, which add profiles and photos already present. Preserve gallery enhancements and Supabase static-build assertions.
 - **Citizenship & European Archive Tracker:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/citizenship_and_outreach_guide.md`
 
 ---
 
-## 2. Next Queue — `v98` (v97 album processed)
+## 2. Next Queue — `v99` (v98 expanded album processed)
+
+### v98 completed — expanded family album
+- User explicitly authorized publication of the family album photos, names and history. 27 new named profiles (family testimony, not independently verified); 9 parent entries attributed to album; adoption is a separately labeled relationship and does not create biological parent edges. 7 spouse pairs, reciprocal contextual links for friends, cousins and other album relations. Unnamed persons and unverified half-brother's parent not invented.
+- 19 additional WebP scans and family photos from pp14–27 (38 gallery items total): gatherings, Israel and Sarah gravestones, cropped census, historic newspaper ads and notices, uncaptioned photos (context only), captioned 1940s and p27 groups. No inferred face identification; no SSN, private contacts, restricted index screenshots, or full album PDF.
+- 3 new research chapters #224–226, source captions and links in both languages, historic profile biography additions. Counts: 421 people, 294 parent entries, 226 chapters, 141 visuals, 116 candidate ties. Preserve Supabase cloud sync; 12 inline scripts syntax checked.
+- Durable rebuild script: `scratch/apply_v98.py` and `scratch/raff98_content.py`; image working files `scratch/v98_certs`. Root independently reviewed canonical arrays, media paths, new profile source labels and counts; bilingual 390×844 mobile gallery and profile links passed with zero JS errors. No Geni changes.
+- Next: independently verify collateral Smith/Jacobs/Pearlman/Brower relationships through original census/marriage/death documents; original 1907 marriage #10533, 1911 Brower marriage, Lithuanian KRA/I-140 registers. Identify Lois and Howard only with independent caption/record corroboration.
+
 
 ### v97 completed — new family album (32 scanned pages)
 - Family-supplied *Photo Album Meyer and Annie Raff(1).pdf*, Downloads (original retained privately). Visually reviewed all 32 pages; selected historical excerpts only, no full album PDF or recent photographs/potentially living descendants published. 19 new WebP visual assets, 15 profile summaries, #221–223, 4 candidate ties, one new sourced ancestor `abrahamsznitt`; add parent edges only Ann and Louis Smith → Abraham. Gravestones p14 (Yehuda Leib son of Abraham, died Dec10 1934) and p29 (Chana daughter of R. Abraham) independently name father; contemporary 1907 wedding report calls them siblings. No confirmed surname, no mother, no dates. Esther and Kalman are candidates, not canonical parent edges.
@@ -150,3 +158,5 @@ Focus strictly on **upward ancestors** (Dalven/Colchamiro/Galanos, Raff/Chait/Sm
 - **`v96` (2026-12-27):** death #972 Vaysman original candidate, Matathia/Bacolas NYC marriage cluster and death/burial match, 1 scan, 2 candidate ties, #220. 393 people/283 parent entries unchanged.
 
 - **`v97` (2026-12-27):** Raff album: 394 people / 285 parent entries, 223 journal chapters, 122 assets, 116 tentative ties. New Abraham ancestor; letter and family photos, bilingual gallery and per-profile album summaries. All required build and inline script checks.
+
+- **`v98` (2026-12-27):** expanded Raff album: 421 people / 294 parent entries / 226 journal entries / 141 visual assets / 116 tentative ties, 38 album images. Family testimony explicitly labeled, 19 more crops, 27 profiles, bilingual mobile QA and all required build checks passed.
