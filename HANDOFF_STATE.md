@@ -12,14 +12,21 @@
 - **Live Website (GitHub Pages):** `https://shneurgreenberg.github.io/dalven-raff-family/`
 - **Git Repo:** `https://github.com/shneurGreenberg/dalven-raff-family` (branch `main`)
 - **Local Repo Path:** `/home/shneur-linux/.gemini/antigravity/scratch/dalven-raff-family/dalven-raff`
-- **Current Version:** **`v110`** (2026-12-27; see `git log -1`)
-- **Live Counts:** `472` people (+3 primary-sourced candidates: `idabacolamatathia110`, `morrismatathia110`, `isaacchait110`), `299+` parent entries, `254` Research Blog chapters (#253–#254), `173` visual assets (+5 primary WebP scans), `136` candidate ties, `472` directory cards. 13 inline JS checks pass.
+- **Current Version:** **`v111`** (2026-12-27; see `git log -1`)
+- **Live Counts:** `472` people, `299+` parent entries, `256` Research Blog chapters (#255–#256), `177` visual assets (+4 primary WebP scans), `137` candidate ties, `472` directory cards. 13 inline JS checks pass.
 - **Live Cloud Sync (Supabase):** Project `dalven-raff-family` (`https://obrcddgzttvzcjcyvadc.supabase.co`, table `public.family_contributions`, bucket `family-photos`). **NEVER** drop the Supabase `api()` block or the `github.io` `offline=true` patch when generating static `index.html`!
-- **Reference Build Script Template:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/scratch/apply_v110.py` (copy for v111, fresh synced worker backup `worker_v110.js`, bump version). Do not reapply v110 or earlier transforms.
+- **Reference Build Script Template:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/scratch/apply_v111.py` (copy for v112, fresh synced worker backup `worker_v111.js`, bump version). Do not reapply v111 or earlier transforms.
 
 ---
 
-## 2. Next Queue — `v111`
+## 2. Next Queue — `v112` (6 NYC Births downloaded, decoding now!)
+
+### v111 completed — 8 Directly Downloaded Primary NYC Certs (Reciprocal Hyman Senter ↔ Samuel Senter Shatsk Interlock, Anna Matathias Birth `#31471`, 4 Rafalovitz Audits)
+- **`Benjamin Rumanowsky × Annie Senter` (`Manh 26 Mar 1910 #6929`, `/view/8483399`):** MAJOR SHATSK SENTER INTERLOCK! Bride Annie Senter (age 21, d/o `S. L. Senter` [Samuel] & `G. Senter` [Gussie Turetzky], witness `M. Turetzky`) **officiated by `Hyman Senter` (`26 Jefferson St.`) himself!** And groom `Benjamin Rumanowsky` later served as **witness** at Hyman Senter's daughter Mollie Senter's wedding (`1917 #3510`)! Added high-confidence tie `t111_hyman_samuel_senter_interlock`, chapter `#255`, scan `v111_anniesenter1910`.
+- **`Max Samilowitz × Rose Senter` (`Manh 10 Jun 1916 #14116`, `/view/8840010`):** Minsk-born Rose Senter (d/o Samuel & Ruth Handman), also officiated by `Hyman Senter` (`838 Hewitt Pl.`). Scan `v111_rosesenter1916`.
+- **`Sam Senter × Ruth Handler` (`Bronx 30 Apr 1919 #1969`, `/view/8958425`):** 4th documented child of `Samuel & Gussie Turetzky` (witnesses `Bella & Louis Turetzkin`). Scan `v111_samsenter1919`.
+- **`Anna Matathias` Birth (`Manh 1 Jul 1909 #31471`, `/view/2187821`):** Confirms v104 hypothesis! Born at `1489 Fifth Ave.` to `David Matathias` (age 34, Turkey) & `Simcha Matathias` née `S. Calhamaros` (age 21, Turkey, 1st child). Chapter `#256`, scan `v111_annamatathias1909`.
+- **4 Early `Rafalovitz`/`Rafalowitz` NYC Marriages Audited:** `Max Rafalovitz` (`1896 #10469`, Rus. Polen, s/o `Abraham` & `Schaine Hirsch`), `Eva Rafalowitz` (`1921 #1497`, Poland, d/o `Harry` & `Sora`), and Romanian GPS exclusions `Paul Rafalovitz` (`1896 #9717`) & `Martin Rafalowitz` (`1902 #1656`).
 
 ### v110 completed — 6 Directly Downloaded Primary NYC Certs (Israel Matathia & Ida Bacola Reconstructed, 118th St. Matathia–Negrin, Shatsk Esther Senter & Chait Cohort)
 - **`Hyman David × Mollie Matathia` (`Bronx 26 Nov 1932 #8108`, `/view/9852899`):** Proves `Israel Matathia` (`#15519`) & **`Ida Bacola`** (Janina, Greece) were the parents of THREE NYC sisters: `Mildred Matathia` (`#11543`), `Mollie Matathia` (`#8108`), and `Sophia Matathia` (back of `#15519`)! Added `idabacolamatathia110`, tie `t110_matathia_bacola_family`, chapter `#253`, scan `v110_molliematathia1932`.
