@@ -12,14 +12,17 @@
 - **Live Website (GitHub Pages):** `https://shneurgreenberg.github.io/dalven-raff-family/`
 - **Git Repo:** `https://github.com/shneurGreenberg/dalven-raff-family` (branch `main`)
 - **Local Repo Path:** `/home/shneur-linux/.gemini/antigravity/scratch/dalven-raff-family/dalven-raff`
-- **Current Version:** **`v122`** (2026-12-27; see `git log -1`)
-- **Live Counts:** `488` people, `302+` parent entries, `270` Research Blog chapters (#270), `215` visual assets, `145` candidate ties, `488` directory cards. 13 inline JS checks pass.
+- **Current Version:** **`v123`** (2026-12-27; see `git log -1`)
+- **Live Counts:** `488` people, `302+` parent entries, `270` Research Blog chapters (#270), `215` visual assets, `144` schema-verified candidate ties, `488` directory cards. 13 inline JS checks pass.
 - **Live Cloud Sync (Supabase):** Project `dalven-raff-family` (`https://obrcddgzttvzcjcyvadc.supabase.co`, table `public.family_contributions`, bucket `family-photos`). **NEVER** drop the Supabase `api()` block or the `github.io` `offline=true` patch when generating static `index.html`!
-- **Reference Build Script Template:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/scratch/apply_v122.py` (copy for v123, fresh synced worker backup `worker_v122.js`, bump version). Do not reapply v122 or earlier transforms.
+- **Reference Build Script Template:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/scratch/apply_v123.py` (copy for v124, fresh synced worker backup `worker_v123.js`, bump version). **IMPORTANT:** Every `ties32` entry MUST have canonical keys `{id, branch, profiles, he, en, confidence, left, right, relationship, sources, sourceNames, previews}`!
 
 ---
 
-## 2. Next Queue — `v123` (Cross-check `Irving Jack Weissman` 1917 & `Frances Weissman Klein` 1912 in 1920/1930 censuses against `Rose Dalven` 14 Mar 1910 + continue deep Gen −6/−7 archival sweep)
+## 2. Next Queue — `v124` (Cross-check `Irving Jack Weissman` 1917 & `Frances Weissman Klein` 1912 in 1920/1930 censuses against `Rose Dalven` 14 Mar 1910 + continue deep Gen −6/−7 archival sweep)
+
+### v123 completed — Hotfix: Restored `#kin` Family Tree & Fan Chart
+- Fixed 7 malformed `ties32` entries added in `v114`–`v122` (`t114_chait_cohort`, `t115_ioannina_solomon`, `t116_early_raff_patriarchs`, `t117_cherry_st_strongen`, `t118_ioannina_matza_patriarchs`, `t120_strongin_patriarchs`, `t122_numident_weissman_greenberg`) that lacked canonical `profiles`/`left`/`right`/`relationship` keys and crashed the `#kin` tree renderer. All 144 `ties32` entries now pass strict schema validation.
 
 ### v122 completed — Major NARA NUMIDENT Breakthrough for Rachel Greenberg Weissman (`rw`) & Rose Dalven (`ro`) (#270)
 - **`Rose Dalven` (`ro`) Official NARA NUMIDENT Records:** Claim (`dt=3441&rid=48456`, Hackensack NJ, Mar 1972) & Death (`dt=3401&rid=4060196`, Feb 1994, Paramus NJ `07652`) confirm exact DOB **`March 14, 1910`** and explain blank parent fields (`Conversion Code A` — paper SS-5 orderable via SSA FOIA).
