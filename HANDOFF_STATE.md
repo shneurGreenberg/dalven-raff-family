@@ -12,14 +12,22 @@
 - **Live Website (GitHub Pages):** `https://shneurgreenberg.github.io/dalven-raff-family/`
 - **Git Repo:** `https://github.com/shneurGreenberg/dalven-raff-family` (branch `main`)
 - **Local Repo Path:** `/home/shneur-linux/.gemini/antigravity/scratch/dalven-raff-family/dalven-raff`
-- **Current Version:** **`v106`** (2026-12-27; see `git log -1`)
-- **Live Counts:** `461` people (+4 primary-sourced candidates: `davidgalamus106`, `colamirocohen106`, `saraheliezer106`, `sophiamatathia106`), `299` parent entries, `246` Research Blog chapters (#245–#246), `154` visual assets (+3 primary WebP scans), `130` candidate ties, `461` directory cards. 13 inline JS checks pass.
+- **Current Version:** **`v107`** (2026-12-27; see `git log -1`)
+- **Live Counts:** `464` people (+3 primary-sourced candidates: `isaacgalanos107`, `estherlevygalanos107`, `abbamatathias107`), `299` parent entries, `248` Research Blog chapters (#247–#248), `158` visual assets (+4 primary WebP scans), `132` candidate ties, `464` directory cards. 13 inline JS checks pass.
 - **Live Cloud Sync (Supabase):** Project `dalven-raff-family` (`https://obrcddgzttvzcjcyvadc.supabase.co`, table `public.family_contributions`, bucket `family-photos`). **NEVER** drop the Supabase `api()` block or the `github.io` `offline=true` patch when generating static `index.html`!
-- **Reference Build Script Template:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/scratch/apply_v106.py` (copy for v107, fresh synced worker backup `worker_v106.js`, bump version). Do not reapply v106 or earlier transforms.
+- **Reference Build Script Template:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/scratch/apply_v107.py` (copy for v108, fresh synced worker backup `worker_v107.js`, bump version). Do not reapply v107 or earlier transforms.
 
 ---
 
-## 2. Next Queue — `v107`
+## 2. Next Queue — `v108`
+
+### v107 completed — Direct NYC Vital Records Downloads (4/4 PDFs) + KKJ Mount Carmel Plot Corroboration
+- **Direct browser download works cleanly on `a860-historicalvitalrecords.nyc.gov` (0 CAPTCHA)!** Downloaded & transcribed all 4 primary certs:
+  - **`Solomon Galanos` (`Manh 24 Mar 1938 #6659`, age 75, b. ~1863 Turkey, 78 Clinton St., Mt. Carmel `2-8-3-2-16`):** Misindexed as `Calanos`; proves parents **`Isaac Galanos` & `Esther Levy`** (Turkey) — third primary-documented Gen −6 Galanos couple from Ioannina! Added `isaacgalanos107`, `estherlevygalanos107`, tie `t107_isaac_galanos`, chapter `#247`, scan `v107_solomongalanos1938`.
+  - **`Anna Galanos` (`Manh 27 May 1939 #12209`, age 63, b. ~1876 Greece, 76 Clinton St., New Mt. Carmel `2-8-3-3-37`):** Widow of Solomon Galanos; parents **`Moses Shabo` & `Esther Kabali`**; informant son **`David Galanos`** (KKJ plot `2-8-3-10-43`, d. 8 Sep 1955). Scan `v107_annagalanos1939`.
+  - **`David Matathias × Simcula Calamaro` (`Manh 5 Apr 1908 #6785`) + `Lena Matathias` (`Bronx 4 Jul 1944 #6825`):** Resolves Codex's v104 question! Proves `Simcula Calamaro` = `Lena Matathias` (b. 1 Jan 1890 Janina, d/o Michael Calamaro & Rebecca Judah/Samuels, informant daughter Betty David, Mt. Carmel), husband David Matathias (b. ~1876 Yanina, s/o **`Abba Matathias` & `Hannah Dosti`**), wedding witnesses **`Ezra Bakola` & `Solomon Coffina`**! Added `abbamatathias107`, tie `t107_abba_matathias`, chapter `#248`, scans `v107_davidmatathias1908` & `v107_lenamatathias1944`.
+  - **KKJ Mount Carmel Burial List (`kkj_burial_list.pdf`):** Confirmed adjacent plot pairs: `MATATHIA, ELIAS` (`11-17`, 4 Jun 1956) next to `MATATHIA, SOPHIE` (`11-18`, 24 Sep 1998); `COLCHAMIRO, ELIAS` (`12-5`, 27 Jul 1947) next to `NANCY` (`12-6`, 15 Aug 1956); `SOLOMON, SION` (`11-5`, 16 Aug 1949) next to `SARAH` (`11-6`, 5 Oct 1988).
+- **Next v108 Queue:** Download directly via browser subagent: `Mildred Matathia × Emanuel Bacolas` (`Manh 1924 #11543` & `#17246`), `M. Matathia × Esther Zaccar` (`Manh 1916 #29101`), `Morris Matthews` (`Bronx 1945 #9918`), `Elias Colchamiro` (`1947` death cert for exact parents!), `Matthew Colchamiro` (`1946` death cert!), `Rose Colchamiro` (`Bklyn 1937 #15331`), plus Raff/Strongen/Weissman archival tracks.
 
 ### v106 completed — Gen −6 Galanos Primary Breakthrough (Sarah Eliezer `#14051`) & 4-Cert Back-Page Audit
 - **Sarah Eliezer (`Brooklyn Death 28 Jun 1936 #14051`, front + back visually inspected + embedded WebP scans):** Refutes the unverified Geni claim that Sarah Eliezer (née Galanos) was Rachel Galanos Colchamiro's full sister (d/o Eliahu Jacob Galanos & Chana Solomon). Original cert names Sarah's parents as **`David Galamus` [Galanos]** (Greece) and **`Colamiro [Kalomira] Cohen`** (Greece), buried at **Mt. Carmel Cemetery** by **Louis Diamond** (`252 Broome St.`), with son **`Isaac Eliezer`** (`2895 Grand Concourse`) signing the back page! Added 3 primary-sourced candidate profiles (`davidgalamus106`, `colamirocohen106`, `saraheliezer106`), tie `t106_galamus_eliezer`, chapter `#245`, and 2 scans.
