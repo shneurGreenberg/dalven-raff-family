@@ -12,14 +12,19 @@
 - **Live Website (GitHub Pages):** `https://shneurgreenberg.github.io/dalven-raff-family/`
 - **Git Repo:** `https://github.com/shneurGreenberg/dalven-raff-family` (branch `main`)
 - **Local Repo Path:** `/home/shneur-linux/.gemini/antigravity/scratch/dalven-raff-family/dalven-raff`
-- **Current Version:** **`v117`** (2026-12-27; see `git log -1`)
-- **Live Counts:** `481` people, `302+` parent entries, `264` Research Blog chapters (#264), `202` visual assets (+4 primary WebP scans), `142` candidate ties, `481` directory cards. 13 inline JS checks pass.
+- **Current Version:** **`v118`** (2026-12-27; see `git log -1`)
+- **Live Counts:** `483` people, `302+` parent entries, `265` Research Blog chapters (#265), `206` visual assets (+4 primary WebP scans), `143` candidate ties, `483` directory cards. 13 inline JS checks pass.
 - **Live Cloud Sync (Supabase):** Project `dalven-raff-family` (`https://obrcddgzttvzcjcyvadc.supabase.co`, table `public.family_contributions`, bucket `family-photos`). **NEVER** drop the Supabase `api()` block or the `github.io` `offline=true` patch when generating static `index.html`!
-- **Reference Build Script Template:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/scratch/apply_v117.py` (copy for v118, fresh synced worker backup `worker_v117.js`, bump version). Do not reapply v117 or earlier transforms.
+- **Reference Build Script Template:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/scratch/apply_v118.py` (copy for v119, fresh synced worker backup `worker_v118.js`, bump version). Do not reapply v118 or earlier transforms.
 
 ---
 
-## 2. Next Queue — `v118` (Batch 12 downloading: **Elias G Colchamiro × Sparandza Matza 1908 Marriage `#18897`!** + 4 early Matza deaths)
+## 2. Next Queue — `v119` (Next deep Gen −5/−6/−7 archival targets: `Weissman`/`Greenberg`/`Lustigman`/`Topel` Poland/Romania/Odesa + remaining `Strongin`/`Suller`/`Colchamiro`/`Matza` primary certs + externalize `worker/index.js` media if approaching 75 MB)
+
+### v118 completed — 5-for-5 Ioannina Romaniote Goldmine (Elias Colchamiro × Speranza Matza 1908 Marriage `#18897` + `Bechole Bakola` Maiden Name + Dr. Joseph Dalven's Signed Matza Cert `#23637`!)
+- **`Elias G. Colchamiro × Sparandza S. Matza` (`Manh 16 Oct 1908 #18897`, `/view/8422623`):** DIRECT FAMILY BREAKTHROUGH! Solves open research question on `w9`! Groom `Elias G. Colchamiro` (`c9`, `309 Grand St.`, s/o `Jeshula Colchamiro & Rachael Jesack`) × Bride `Sparandza S. Matza` (`w9`, `94 Rivington St.`, d/o `Sam Matza` & **`Bechole Bakola`** — proves `bakulamatza`'s maiden name was **`Bakola`** / Bacola!). Scan `v118_eliascolch1908`.
+- **`Haim Menachem Matza` (`Bklyn 1 Dec 1935 #23637`, `/view/6329448`):** Certified & hand-signed by **`Joseph Dalven, M.D.`** (`6701 19 Ave., Bklyn`)! Born Feb 1867 Turkey, s/o **`Menachem Matza`** (b. ~1840) & `Anna Abraham Yeni`, Mt. Carmel. Added Gen −6 candidate `menachemmatza118`, scan `v118_haimmatza1935`.
+- **`Sam Matza` (`Bronx 26 Apr 1932 #3873`, `Janina Greece`, s/o `Abraham Matza & Ida Nikokiri`), `Haido Matza` (`Bronx 10 Oct 1932 #8294`, `865 Fox St.`), & `Eliasoff Matza` (`Manh 31 May 1922 #15852`, s/o `Michael Matza & Eva Isaac`):** Added Gen −6 candidate `abrahammatza118`, tie `t118_ioannina_matza_patriarchs`, chapter `#265`, scans `v118_sammatza1932` & `v118_haidomatza1932`.
 
 ### v117 completed — 7 Directly Downloaded NYC Certs (Cherry St. Minsk Strongen Cluster, Russian Raff Matriarchs 1843/1851 & 3 Geographic GPS Exclusions)
 - **Cherry Street Minsk `Strongen` Cluster:** `Rose Strongen` (`Manh 13 May 1914 #13815`, `272 Cherry St.`, born **`Minsk, Russia`**, d/o `Morris` & `Annie Barker`) & `Minnie Strongen` (`Manh 25 Feb 1911 #5622`, `342 Cherry St.`, Russia, d/o `Aaron` & `Ratchel`) — both officiated by **Rabbi `B. Sherman`** and living on the same Cherry St. block as `Lena Strongen` (`370 Cherry St.`) and the Minsk Senters (`220 Cherry St.`)! Added tie `t117_cherry_st_strongen`, chapter `#264`, scans `v117_rosestrongen1914` & `v117_minniestrongen1911`.
