@@ -12,14 +12,20 @@
 - **Live Website (GitHub Pages):** `https://shneurgreenberg.github.io/dalven-raff-family/`
 - **Git Repo:** `https://github.com/shneurGreenberg/dalven-raff-family` (branch `main`)
 - **Local Repo Path:** `/home/shneur-linux/.gemini/antigravity/scratch/dalven-raff-family/dalven-raff`
-- **Current Version:** **`v114`** (2026-12-27; see `git log -1`)
-- **Live Counts:** `475` people, `300+` parent entries, `260` Research Blog chapters (#260), `188` visual assets (+3 primary WebP scans), `139` candidate ties, `475` directory cards. 13 inline JS checks pass.
+- **Current Version:** **`v115`** (2026-12-27; see `git log -1`)
+- **Live Counts:** `478` people, `301+` parent entries, `262` Research Blog chapters (#262), `193` visual assets (+5 primary WebP scans), `140` candidate ties, `478` directory cards. 13 inline JS checks pass.
 - **Live Cloud Sync (Supabase):** Project `dalven-raff-family` (`https://obrcddgzttvzcjcyvadc.supabase.co`, table `public.family_contributions`, bucket `family-photos`). **NEVER** drop the Supabase `api()` block or the `github.io` `offline=true` patch when generating static `index.html`!
-- **Reference Build Script Template:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/scratch/apply_v114.py` (copy for v115, fresh synced worker backup `worker_v114.js`, bump version). Do not reapply v114 or earlier transforms.
+- **Reference Build Script Template:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/scratch/apply_v115.py` (copy for v116, fresh synced worker backup `worker_v115.js`, bump version). Do not reapply v115 or earlier transforms.
 
 ---
 
-## 2. Next Queue — `v115` (Batch 9 downloading: Dr. Joseph Dalven 1929 Marriage `#10042`!, 4 KKJ Mt. Carmel Solomons `#6281/#25137/#20477/#22066`, Esther & Ray Colchamiro marriages)
+## 2. Next Queue — `v116` (Batch 10 downloading: Gen −5/−6 Raffs `Pincus/Barnett/Benjamin`, `Fanny & Max Sculler`, `Lena Strongen`, `Charles M Colchamino`)
+
+### v115 completed — 7-for-7 Ioannina/Preveza Romaniote Goldmine (Dr. Joseph Dalven 1929 Marriage `#10042`!, Ray & Esther Colchamiro Marriages, 4 KKJ Mt. Carmel Solomons)
+- **`Dr. Joseph Dalven × Ruth S. Newton` (`Bklyn 3 Jul 1929 #10042`, `/view/9550024`):** DIRECT FAMILY RECORD! Proves Dr. Joseph Dalven's birthplace **`Preveza, Greece`**, Physician, parents `Israel` & `Esther Calchamiro`, and wife `Ruth S. Newton` (`Ogdensburg, N.Y.`, d/o `William` & `Agnes Warren`). Chapter `#261`, scan `v115_josephdalven1929`.
+- **`Jack Eisenstark × Ray Calchamiro` (`Bklyn 18 Mar 1934 #4128`, `/view/9959209`):** Verified daughter of `Elias Colchamiro` (`c9`) & `Nancy Matzos` (`w9`); witnesses `Esther & Jesse Calchamiro`. Added `raycolch115` with canonical `parents['raycolch115'] = ['c9', 'w9']`, scan `v115_raycolch1934`.
+- **`David Politis × Esther Colchamiro` (`Manh 9 Dec 1928 #31304`, `/view/9386968`):** Daughter of `Matthew Colchamiro` & `Sarah Levy` (`#6037`), b. ~1905 Greece, `1311 Morrison Ave.`. Added `esthercolch115`, scan `v115_esthercolch1928`.
+- **4 KKJ Mt. Carmel Ioannina Solomon Death Certs (all Louis Diamond, `252 Broome St.`):** `Mary Solomon` (`#6281`, `279 Broome St.`, Mt. Carmel `2-8-3-2-15` beside Solomon Galanos!), `Haim Solomon` (`#25137`, b. 1879 Turkey, s/o `Solomon Solomon & Pauline David`), `Soloman Ovadia Soloman` (`#20477`, b. 20 Mar 1880 Turkey, s/o **`Ovadia Soloman` & `Fanny Cohen`**), `David Solomon` (`#22066`, `122 Orchard St.`). Added Gen −6 candidate `ovadiasoloman115`, tie `t115_ioannina_solomon`, chapter `#262`, scans `v115_marysolomon1938` & `v115_solomanovadia1931`.
 
 ### v114 completed — 6 Directly Downloaded NYC Certs (Gen −6 Chait/Chaiet Cohort: `Shonon B. Chait`, `Leah Matle Chait` widow of `Efroem Chait`, `Chaia Chaiet` & 3 Clean GPS Exclusions)
 - **`Schmaie Chait` (`Bronx 8 Jun 1930 #4842`, `/view/6143426`):** Born `1858` Russia (age 72, Daughters of Jacob, `146 Norfolk St.`), Mt. Zion Cem.; parents **`Shonon B. Chait`** & **`Annie Lewis`** (Russia). Added Gen −6 candidate `shononchait114`, tie `t114_chait_cohort`, chapter `#260`, scan `v114_schmaiechait1930`.
