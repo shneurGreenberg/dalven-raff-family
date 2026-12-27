@@ -12,15 +12,20 @@
 - **Live Website (GitHub Pages):** `https://shneurgreenberg.github.io/dalven-raff-family/`
 - **Git Repo:** `https://github.com/shneurGreenberg/dalven-raff-family` (branch `main`)
 - **Local Repo Path:** `/home/shneur-linux/.gemini/antigravity/scratch/dalven-raff-family/dalven-raff`
-- **Current Version:** **`v99`** (2026-12-27; see `git log -1`)
-- **Live Counts:** `421` people in `lookup`, `294` parent entries, `226` Research Blog chapters, `141` externalized scans/photos, `116` candidate ties, `421` directory cards and 38 Raff gallery items. 13 inline JS checks. v99 adds Russian primary interface; source documents and historically spelled names remain in original/English. Descendants root at right, generations left, fit-all/zoom/pan; verified portraits/initials in ancestor, fan, descendants, chronicle and related tree modes. Independently checked 1280×900 and 390×844, all three locales, 69 Meyer descendant nodes, 27 photo elements, 18 spouse badges; all-fit within viewport, no runtime exceptions. All canonical arrays preserved exactly.
+- **Current Version:** **`v100`** (2026-12-27; see `git log -1`)
+- **Live Counts:** `421` people, `294` parent entries, `226` Research Blog chapters, `141` visual assets, `116` candidate ties, `421` directory cards and 38 Raff gallery items. 13 inline JS checks. v100 descendant cards 184px wide (v99 282px), measured adaptive heights 55–111px instead of 164px fixed, smaller gaps; right-to-left fit-all with photos and partners retained. New visible home shortcut and direct `#descendants`, consistent first-entry tree buttons in all 3 languages; legacy #tree routes to #kin. All canonical data preserved exactly.
 - **Live Cloud Sync (Supabase):** Project `dalven-raff-family` (`https://obrcddgzttvzcjcyvadc.supabase.co`, table `public.family_contributions`, bucket `family-photos`). **NEVER** drop the Supabase `api()` block or the `github.io` `offline=true` patch when generating static `index.html`!
-- **Reference Build Script Template:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/scratch/apply_v99.py` (copy for v100, fresh synced worker backup `worker_v99.js`, bump version). Do not rerun UI transforms `ru_v99.py` and `tree_v99.py` or v98 mutators. Preserve v99 UI, gallery, Supabase static-build assertions and canonical datasets.
+- **Reference Build Script Template:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/scratch/apply_v100.py` (copy for v101, fresh synced worker backup `worker_v100.js`, bump version). Do not reapply v100/v99 transforms or v98 mutators. Preserve UI/gallery and Supabase static-build assertions and canonical datasets.
 - **Citizenship & European Archive Tracker:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/citizenship_and_outreach_guide.md`
 
 ---
 
-## 2. Next Queue — `v100` (v99 UI enhancements processed)
+## 2. Next Queue — `v101` (v100 UI fixes processed)
+
+### v100 completed — compact descendant layout and first-entry navigation
+- User reported wide blank descendant cards and descendant button not appearing until returning from regular tree. Compact 184px width (35% narrower than v99), measured actual wrapped content, adaptive 55–111px heights, 42px horizontal and 9px sibling gap; nonoverlapping subtree layout and recomputed edge curves. No clipping, no collisions, root right, fit-all/zoom preserved.
+- First-entry controls forced visible and stable, descendant mode accessible for leaf/zero children with localized guidance, direct home button and `#descendants` route selecting descendants immediately; legacy `#tree` normalizes to main tree, stale fan auto-override prevented. Three locales preserved. Exact original missing-button symptom was not reproduced in baseline Chrome, but inconsistent labels and legacy paths fixed.
+- Independent 6 desktop/mobile × HE/EN/RU first home navigation and mode click tests, 18 additional fresh direct-link combinations, 6 leaf-mode tests, zero runtime exceptions. Meyer 69 nodes, 27 photo elements, 18 spouse badges, fit true, no clipped cards/overlap. All canonical arrays unchanged; npm build, validate, 13 inline JS and worker syntax pass. No Geni changes. Next v101 resume archival proof queue; do not reapply UI transforms.
 
 ### v99 completed — Russian interface and tree improvements
 - Russian primary navigation, home, search, person headings, main trees and controls. Russian is LTR; language persisted in URL/localStorage. Historical documents and profile details may retain original/English; Russian fallback note explains. Russian surname search aliases incl Рафф→Raff. Hebrew/English unchanged.
@@ -167,3 +172,5 @@ Focus strictly on **upward ancestors** (Dalven/Colchamiro/Galanos, Raff/Chait/Sm
 - **`v98` (2026-12-27):** expanded Raff album: 421 people / 294 parent entries / 226 journal entries / 141 visual assets / 116 tentative ties, 38 album images. Family testimony explicitly labeled, 19 more crops, 27 profiles, bilingual mobile QA and all required build checks passed.
 
 - **`v99` (2026-12-27):** Russian UI + right-to-left descendant tree, fit-all and portraits in tree modes; six independent desktop/mobile locale checks; all canonical datasets unchanged (421/294/226/141/116).
+
+- **`v100` (2026-12-27):** compact RTL descendant cards, direct home/descendants route and first-entry control hardening. 421/294/226/141/116 data unchanged, all build and navigation checks passed.
