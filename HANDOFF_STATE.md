@@ -12,14 +12,21 @@
 - **Live Website (GitHub Pages):** `https://shneurgreenberg.github.io/dalven-raff-family/`
 - **Git Repo:** `https://github.com/shneurGreenberg/dalven-raff-family` (branch `main`)
 - **Local Repo Path:** `/home/shneur-linux/.gemini/antigravity/scratch/dalven-raff-family/dalven-raff`
-- **Current Version:** **`v109`** (2026-12-27; see `git log -1`)
-- **Live Counts:** `469` people (+1 verified direct family spouse `samuelchenkin109`), `299+` parent entries, `252` Research Blog chapters (#251–#252), `168` visual assets (+5 primary WebP scans), `134` candidate ties, `469` directory cards. 13 inline JS checks pass.
+- **Current Version:** **`v110`** (2026-12-27; see `git log -1`)
+- **Live Counts:** `472` people (+3 primary-sourced candidates: `idabacolamatathia110`, `morrismatathia110`, `isaacchait110`), `299+` parent entries, `254` Research Blog chapters (#253–#254), `173` visual assets (+5 primary WebP scans), `136` candidate ties, `472` directory cards. 13 inline JS checks pass.
 - **Live Cloud Sync (Supabase):** Project `dalven-raff-family` (`https://obrcddgzttvzcjcyvadc.supabase.co`, table `public.family_contributions`, bucket `family-photos`). **NEVER** drop the Supabase `api()` block or the `github.io` `offline=true` patch when generating static `index.html`!
-- **Reference Build Script Template:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/scratch/apply_v109.py` (copy for v110, fresh synced worker backup `worker_v109.js`, bump version). Do not reapply v109 or earlier transforms.
+- **Reference Build Script Template:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/scratch/apply_v110.py` (copy for v111, fresh synced worker backup `worker_v110.js`, bump version). Do not reapply v110 or earlier transforms.
 
 ---
 
-## 2. Next Queue — `v110`
+## 2. Next Queue — `v111`
+
+### v110 completed — 6 Directly Downloaded Primary NYC Certs (Israel Matathia & Ida Bacola Reconstructed, 118th St. Matathia–Negrin, Shatsk Esther Senter & Chait Cohort)
+- **`Hyman David × Mollie Matathia` (`Bronx 26 Nov 1932 #8108`, `/view/9852899`):** Proves `Israel Matathia` (`#15519`) & **`Ida Bacola`** (Janina, Greece) were the parents of THREE NYC sisters: `Mildred Matathia` (`#11543`), `Mollie Matathia` (`#8108`), and `Sophia Matathia` (back of `#15519`)! Added `idabacolamatathia110`, tie `t110_matathia_bacola_family`, chapter `#253`, scan `v110_molliematathia1932`.
+- **`Abraham Hyman × Rose Matathia` (`Manh 30 May 1915 #11701`, `/view/8708820`):** Janina Matathia–Negrin triangle (`68 E. 118 St.` — 5 doors from Moses Negrin `w1` at `63 E. 118 St.`!): bride d/o **`Morris Matathia` & `Esther Negrin`**, groom s/o `Hyman Borouch` & `Rebecca Negrin`. Added `morrismatathia110`, scan `v110_rosematathia1915`.
+- **`Benjamin Fox × Esther Senter` (`Bronx 19 Nov 1925 #7337`, `/view/9139659`):** d/o `Samuel Senter & Gussie Turetzky` (sister of Shatsk-born Meyer Senter `#1914`/`#27965`). Scan `v110_esthersenter1925`.
+- **`Meyer Chait` (`Bronx 19 Jul 1934 #6423`, `/view/6256647`, b. 1853 Russia, age 81, s/o `Isaac` & `Yetta Chait`) & `Efroem Chait` (`Bronx 23 May 1936 #5330`, `/view/6351899`, b. 1853 Russia, age 83, s/o `Philip` & `Gertrude`):** Added Gen −6 candidate `isaacchait110`, tie `t110_isaac_chait`, chapter `#254`, scans `v110_meyerchait1934` & `v110_efroemchait1936`.
+- **`Molly Chayet` (`Manh 2 Jan 1927 #203`, `/view/5852100`, age 78, Austria, d/o `Wolf Levnoksky`):** Clean GPS exclusion from Lithuanian Chait/Kayet line.
 
 ### v109 completed — 6 Directly Downloaded NYC Marriage Certs (Mollie Senter Signed by Hyman Senter!, Minsk Senters, Galanos Children & Rafalowitz Exclusion)
 - **`Samuel Chenkin × Mollie Senter` (`Bronx 2 Sep 1917 #3510`, `/view/8934219`):** DIRECT FAMILY PROOF! Mollie/Malke Senter (`malkesenter`, age 26, `838 Hewitt Pl.`) d/o `Herman [Senter]` (`hymsenter`) & `Hannah Schuler` (`jensculler`), married at `838 Hewitt Pl.` **officiated and hand-signed by her father `Hyman Senter`!** Added verified spouse `samuelchenkin109` (s/o Morris Chenkin & Sarah Berman), ensured `malkesenter` parent & partner links, embedded scan `v109_molliesenter1917`, chapter `#251`.
