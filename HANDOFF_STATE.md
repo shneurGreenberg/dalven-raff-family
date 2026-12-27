@@ -12,14 +12,20 @@
 - **Live Website (GitHub Pages):** `https://shneurgreenberg.github.io/dalven-raff-family/`
 - **Git Repo:** `https://github.com/shneurGreenberg/dalven-raff-family` (branch `main`)
 - **Local Repo Path:** `/home/shneur-linux/.gemini/antigravity/scratch/dalven-raff-family/dalven-raff`
-- **Current Version:** **`v113`** (2026-12-27; see `git log -1`)
-- **Live Counts:** `474` people, `300+` parent entries, `259` Research Blog chapters (#259), `185` visual assets (+5 primary WebP scans), `138` candidate ties, `474` directory cards. 13 inline JS checks pass.
+- **Current Version:** **`v114`** (2026-12-27; see `git log -1`)
+- **Live Counts:** `475` people, `300+` parent entries, `260` Research Blog chapters (#260), `188` visual assets (+3 primary WebP scans), `139` candidate ties, `475` directory cards. 13 inline JS checks pass.
 - **Live Cloud Sync (Supabase):** Project `dalven-raff-family` (`https://obrcddgzttvzcjcyvadc.supabase.co`, table `public.family_contributions`, bucket `family-photos`). **NEVER** drop the Supabase `api()` block or the `github.io` `offline=true` patch when generating static `index.html`!
-- **Reference Build Script Template:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/scratch/apply_v113.py` (copy for v114, fresh synced worker backup `worker_v113.js`, bump version). Do not reapply v113 or earlier transforms.
+- **Reference Build Script Template:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/scratch/apply_v114.py` (copy for v115, fresh synced worker backup `worker_v114.js`, bump version). Do not reapply v114 or earlier transforms.
 
 ---
 
-## 2. Next Queue — `v114` (Batch 8 downloading: Chait/Chaiet Gen −5/−6 & 1907 George/Henry Senter marriages)
+## 2. Next Queue — `v115` (Batch 9 downloading: Dr. Joseph Dalven 1929 Marriage `#10042`!, 4 KKJ Mt. Carmel Solomons `#6281/#25137/#20477/#22066`, Esther & Ray Colchamiro marriages)
+
+### v114 completed — 6 Directly Downloaded NYC Certs (Gen −6 Chait/Chaiet Cohort: `Shonon B. Chait`, `Leah Matle Chait` widow of `Efroem Chait`, `Chaia Chaiet` & 3 Clean GPS Exclusions)
+- **`Schmaie Chait` (`Bronx 8 Jun 1930 #4842`, `/view/6143426`):** Born `1858` Russia (age 72, Daughters of Jacob, `146 Norfolk St.`), Mt. Zion Cem.; parents **`Shonon B. Chait`** & **`Annie Lewis`** (Russia). Added Gen −6 candidate `shononchait114`, tie `t114_chait_cohort`, chapter `#260`, scan `v114_schmaiechait1930`.
+- **`Leah Matle Chait` (`Bronx 15 May 1938 #4609`, `/view/6686005`):** Directly proves widow of **`Efroem Chait`** (`#5330` from `v110`), b. May 1859 Russia, d/o `Isaac Somer` & `Gertrude ?`, informant son **`Philip Chait`**, Riverside Cem. Scan `v114_leahchait1938`.
+- **`Chaia Chaiet` (`Manh 2 Feb 1930 #3067`, `/view/6404239`):** b. ~1855 Russia (age 75), d/o `Aaron Lauenstein` & `Leia Friedman`, Mt. Carmel Cem. Scan `v114_chaiachaiet1930`.
+- **3 Clean GPS Exclusions:** `#18494` (microfilm shift to `#18493 Rose Lovullo`, Italy), `#25682` (`George A. Senter`, Catholic, Rondout NY), `#25773` (`Henry Senter`, St. Louis).
 
 ### v113 completed — 6 Directly Downloaded NYC Certs (Direct Brother Solomon Senter × Florence Stecker `#3606` + `Jennett Suller` Spelling!, 5th Shatsk Senter Child, Anna & Rachel Negrin Mt. Carmel)
 - **`Solomon Senter × Florence Stecker` (`Bklyn 27 Mar 1923 #3606`, `/view/9675431`):** HUGE DIRECT FAMILY BREAKTHROUGH! Proves a newly verified brother of Bernard Senter: **`Solomon Senter`** (`solomonsenter113`, age 29, b. ~1894 `Minsk, Russia`, residence **`838 Hewitt Pl.`**), s/o `Herman` (`hymsenter`) & **`Jennett Suller`** (`jensculler` — **EXACT `Suller` spelling!**), married **`Florence Stecker`** (`florencestecker113`, d/o `Benjamin Stecker & Dora Sattler`). Added verified profiles + parent/partner links, chapter `#258`, scan `v113_solomonsenter1923`.
