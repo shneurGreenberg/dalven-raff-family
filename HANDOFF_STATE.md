@@ -12,14 +12,18 @@
 - **Live Website (GitHub Pages):** `https://shneurgreenberg.github.io/dalven-raff-family/`
 - **Git Repo:** `https://github.com/shneurGreenberg/dalven-raff-family` (branch `main`)
 - **Local Repo Path:** `/home/shneur-linux/.gemini/antigravity/scratch/dalven-raff-family/dalven-raff`
-- **Current Version:** **`v118`** (2026-12-27; see `git log -1`)
-- **Live Counts:** `483` people, `302+` parent entries, `265` Research Blog chapters (#265), `206` visual assets (+4 primary WebP scans), `143` candidate ties, `483` directory cards. 13 inline JS checks pass.
+- **Current Version:** **`v119`** (2026-12-27; see `git log -1`)
+- **Live Counts:** `483` people, `302+` parent entries, `266` Research Blog chapters (#266), `207` visual assets (+1 primary 1950 Census WebP scan), `143` candidate ties, `483` directory cards. 13 inline JS checks pass.
 - **Live Cloud Sync (Supabase):** Project `dalven-raff-family` (`https://obrcddgzttvzcjcyvadc.supabase.co`, table `public.family_contributions`, bucket `family-photos`). **NEVER** drop the Supabase `api()` block or the `github.io` `offline=true` patch when generating static `index.html`!
-- **Reference Build Script Template:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/scratch/apply_v118.py` (copy for v119, fresh synced worker backup `worker_v118.js`, bump version). Do not reapply v118 or earlier transforms.
+- **Reference Build Script Template:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/scratch/apply_v119.py` (copy for v120, fresh synced worker backup `worker_v119.js`, bump version). Do not reapply v119 or earlier transforms.
 
 ---
 
-## 2. Next Queue — `v119` (Next deep Gen −5/−6/−7 archival targets: `Weissman`/`Greenberg`/`Lustigman`/`Topel` Poland/Romania/Odesa + remaining `Strongin`/`Suller`/`Colchamiro`/`Matza` primary certs + externalize `worker/index.js` media if approaching 75 MB)
+## 2. Next Queue — `v120` (Batch 14 downloading: `Samuel Weissman` & `Rebecca Weissman` NYC deaths to continue hunting Rachel Greenberg Weissman `rw` & Samuel Leib Weissman `wei`)
+
+### v119 completed — Focused Investigation of Rachel Greenberg Weissman (`rw`) + Charles & Rose Dalven 1950 US Census (`140 Ocean Pkwy`)
+- **1950 US Federal Census (`Kings ED 24-1696`, Sheets 10–11, `140 Ocean Parkway, Apt. 2F`):** Directly retrieved primary NARA IIIF scan confirming `Charles Dalven` (39, NY, Stationery Supply Salesman), `Rose Dalven` (`ro`, 39, NY, **`Bacteriologist — Dept. of Health`**), and `Paul I. Dalven` (`is`, 4, NY). Embedded scan `v119_dalven1950census`, chapter `#266`.
+- **100% Exhaustive NYC `Rachel Weissman` Death Audit (1910–1948):** Downloaded & visually inspected all 5 remaining NYC certs (`#8041` 1924, `#4392` 1925, `#3096` 1926, `#3457` 1930, `#7276` 1940) — completing all 8/8 NYC `Rachel Weissman` deaths through 1948 (100% excluded by father's surname) plus 3 remaining `Louis Weissman` deaths (`#11889`, `#10335`, `#2009`, all excluded). Proves Rachel Greenberg Weissman did not die in NYC as `Rachel Weissman` before 1949.
 
 ### v118 completed — 5-for-5 Ioannina Romaniote Goldmine (Elias Colchamiro × Speranza Matza 1908 Marriage `#18897` + `Bechole Bakola` Maiden Name + Dr. Joseph Dalven's Signed Matza Cert `#23637`!)
 - **`Elias G. Colchamiro × Sparandza S. Matza` (`Manh 16 Oct 1908 #18897`, `/view/8422623`):** DIRECT FAMILY BREAKTHROUGH! Solves open research question on `w9`! Groom `Elias G. Colchamiro` (`c9`, `309 Grand St.`, s/o `Jeshula Colchamiro & Rachael Jesack`) × Bride `Sparandza S. Matza` (`w9`, `94 Rivington St.`, d/o `Sam Matza` & **`Bechole Bakola`** — proves `bakulamatza`'s maiden name was **`Bakola`** / Bacola!). Scan `v118_eliascolch1908`.
