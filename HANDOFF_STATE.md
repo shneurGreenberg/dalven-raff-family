@@ -12,14 +12,21 @@
 - **Live Website (GitHub Pages):** `https://shneurgreenberg.github.io/dalven-raff-family/`
 - **Git Repo:** `https://github.com/shneurGreenberg/dalven-raff-family` (branch `main`)
 - **Local Repo Path:** `/home/shneur-linux/.gemini/antigravity/scratch/dalven-raff-family/dalven-raff`
-- **Current Version:** **`v121`** (2026-12-27; see `git log -1`)
-- **Live Counts:** `486` people, `302+` parent entries, `269` Research Blog chapters (#269), `215` visual assets (+4 primary WebP scans), `144` candidate ties, `486` directory cards. 13 inline JS checks pass.
+- **Current Version:** **`v122`** (2026-12-27; see `git log -1`)
+- **Live Counts:** `488` people, `302+` parent entries, `270` Research Blog chapters (#270), `215` visual assets, `145` candidate ties, `488` directory cards. 13 inline JS checks pass.
 - **Live Cloud Sync (Supabase):** Project `dalven-raff-family` (`https://obrcddgzttvzcjcyvadc.supabase.co`, table `public.family_contributions`, bucket `family-photos`). **NEVER** drop the Supabase `api()` block or the `github.io` `offline=true` patch when generating static `index.html`!
-- **Reference Build Script Template:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/scratch/apply_v121.py` (copy for v122, fresh synced worker backup `worker_v121.js`, bump version). Do not reapply v121 or earlier transforms.
+- **Reference Build Script Template:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/scratch/apply_v122.py` (copy for v123, fresh synced worker backup `worker_v122.js`, bump version). Do not reapply v122 or earlier transforms.
 
 ---
 
-## 2. Next Queue — `v122` (Integrate NARA NUMIDENT Application Files results for `Louis/Samuel Weissman` × `Rachel Greenberg` children + Rose Dalven's FOIA SS-5 guide SSN `050-01-9671`)
+## 2. Next Queue — `v123` (Cross-check `Irving Jack Weissman` 1917 & `Frances Weissman Klein` 1912 in 1920/1930 censuses against `Rose Dalven` 14 Mar 1910 + continue deep Gen −6/−7 archival sweep)
+
+### v122 completed — Major NARA NUMIDENT Breakthrough for Rachel Greenberg Weissman (`rw`) & Rose Dalven (`ro`) (#270)
+- **`Rose Dalven` (`ro`) Official NARA NUMIDENT Records:** Claim (`dt=3441&rid=48456`, Hackensack NJ, Mar 1972) & Death (`dt=3401&rid=4060196`, Feb 1994, Paramus NJ `07652`) confirm exact DOB **`March 14, 1910`** and explain blank parent fields (`Conversion Code A` — paper SS-5 orderable via SSA FOIA).
+- **Exhaustive 50+ Record NARA NUMIDENT Application Sweep (`WEISSMAN/WEISMAN + GREENBERG`) Revealed Two Exact NY-Born Children of `LOUIS WEISSMAN` & `RACHEL / RAY GREENBERG` (added with `?` pending census household verification):**
+  - **`Irving Jack Weissman` (`irvingweissman122`, `?`):** Born **`6 Jan 1917`**, NYC, original May 1938 SS-5 (`dt=3435&rid=2650104`), parents **`LOUIS WEISSMAN`** & **`RACHEL GREENBERG`**!
+  - **`Frances Weissman Klein` (`francesweissman122`, `?`):** Born **`11 May 1912`**, NY (2 yrs after Rose!), maiden `Frances Weissman` (`dt=3430&rid=1585573`), parents **`LOUIS WEISSMAN`** & **`RAY GREENBERG`** (confirming **`Ray`** as Rachel's English alias!).
+  - Added tie `t122_numident_weissman_greenberg`, chapter `#270`.
 
 ### v121 completed — 5 Primary NYC Certs (Max Strongin Brother of Lena Strongen on Cherry St. `#9127`, Gen −6 `Israel Strongin` `#5422` & Gen −6 `Zelig Rafalowitz` `#8811`)
 - **`Max Strongin × Ida Jankofsky` (`Bklyn 25 Sep 1910 #9127`, `/view/8537955`):** Proven brother of `Lena Strongen` (`#13811`)! `456 Cherry St.`, s/o `William` [Wolf] & `Ida Liken` [Zelda Leikin]. Scan `v121_maxstrongin1910`.
