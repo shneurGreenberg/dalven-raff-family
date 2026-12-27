@@ -12,14 +12,20 @@
 - **Live Website (GitHub Pages):** `https://shneurgreenberg.github.io/dalven-raff-family/`
 - **Git Repo:** `https://github.com/shneurGreenberg/dalven-raff-family` (branch `main`)
 - **Local Repo Path:** `/home/shneur-linux/.gemini/antigravity/scratch/dalven-raff-family/dalven-raff`
-- **Current Version:** **`v111`** (2026-12-27; see `git log -1`)
-- **Live Counts:** `472` people, `299+` parent entries, `256` Research Blog chapters (#255–#256), `177` visual assets (+4 primary WebP scans), `137` candidate ties, `472` directory cards. 13 inline JS checks pass.
+- **Current Version:** **`v112`** (2026-12-27; see `git log -1`)
+- **Live Counts:** `472` people, `299+` parent entries, `257` Research Blog chapters (#257), `180` visual assets (+3 primary WebP birth scans), `137` candidate ties, `472` directory cards. 13 inline JS checks pass.
 - **Live Cloud Sync (Supabase):** Project `dalven-raff-family` (`https://obrcddgzttvzcjcyvadc.supabase.co`, table `public.family_contributions`, bucket `family-photos`). **NEVER** drop the Supabase `api()` block or the `github.io` `offline=true` patch when generating static `index.html`!
-- **Reference Build Script Template:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/scratch/apply_v111.py` (copy for v112, fresh synced worker backup `worker_v111.js`, bump version). Do not reapply v111 or earlier transforms.
+- **Reference Build Script Template:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/scratch/apply_v112.py` (copy for v113, fresh synced worker backup `worker_v112.js`, bump version). Do not reapply v112 or earlier transforms.
 
 ---
 
-## 2. Next Queue — `v112` (6 NYC Births downloaded, decoding now!)
+## 2. Next Queue — `v113` (6 Senter & Negrin certs downloaded, decoding now!)
+
+### v112 completed — 6 Directly Downloaded NYC Birth Certs (Rachel Colchamiro 1907 `#19567`, Gussie Senter 1909, Israel Rafalowitz 1901 & 3 GPS Exclusions)
+- **`Rachel Colchamiro` Birth (`Manh 31 Mar 1907 #19567`, `/view/1870911`):** DIRECT FAMILY RECORD! Born at **`101 Allen St.`** to Rabbi **`Leon Colchamiro`** (`c3`, age 35, Turkey, Peddler) & **`Julia Colchamiro` née `Julia Matza`** (`w3`, age 25, Turkey; 4 previous children, 3 living). Scan `v112_rachelcolchamiro1907`, chapter `#257`.
+- **`Gussie Senter` Birth (`Bklyn 2 Jan 1909 #1265`, `/view/2108886`):** `431 Powell St.`, `Max Senter` (age 23, Russia, Plasterer) & `Lena Dutche` (age 20, Russia). Scan `v112_gussiesenter1909`.
+- **`Israel Rafalowitz` Birth (`Bklyn 22 Jun 1901 #10976`, `/view/1305930`):** `403 Central Ave.`, `Max Rafalowitz` (age 25, Russia, Tailor) & `Esther Kohan` (age 23, Russia). Scan `v112_israelrafalowitz1901`.
+- **3 Clean GPS Exclusions:** `#53785` (misindexed as `Jesula Colchamiro` — actual cert is `Leah Klausner`, Austria), `#36094` (`Dora Kalchemi`, Austria/Hungary), `#5337` (`Milteathe Galanos`, Andros Greece / Hungary).
 
 ### v111 completed — 8 Directly Downloaded Primary NYC Certs (Reciprocal Hyman Senter ↔ Samuel Senter Shatsk Interlock, Anna Matathias Birth `#31471`, 4 Rafalovitz Audits)
 - **`Benjamin Rumanowsky × Annie Senter` (`Manh 26 Mar 1910 #6929`, `/view/8483399`):** MAJOR SHATSK SENTER INTERLOCK! Bride Annie Senter (age 21, d/o `S. L. Senter` [Samuel] & `G. Senter` [Gussie Turetzky], witness `M. Turetzky`) **officiated by `Hyman Senter` (`26 Jefferson St.`) himself!** And groom `Benjamin Rumanowsky` later served as **witness** at Hyman Senter's daughter Mollie Senter's wedding (`1917 #3510`)! Added high-confidence tie `t111_hyman_samuel_senter_interlock`, chapter `#255`, scan `v111_anniesenter1910`.
