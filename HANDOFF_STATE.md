@@ -12,14 +12,19 @@
 - **Live Website (GitHub Pages):** `https://shneurgreenberg.github.io/dalven-raff-family/`
 - **Git Repo:** `https://github.com/shneurGreenberg/dalven-raff-family` (branch `main`)
 - **Local Repo Path:** `/home/shneur-linux/.gemini/antigravity/scratch/dalven-raff-family/dalven-raff`
-- **Current Version:** **`v116`** (2026-12-27; see `git log -1`)
-- **Live Counts:** `481` people, `302+` parent entries, `263` Research Blog chapters (#263), `198` visual assets (+5 primary WebP scans), `141` candidate ties, `481` directory cards. 13 inline JS checks pass.
+- **Current Version:** **`v117`** (2026-12-27; see `git log -1`)
+- **Live Counts:** `481` people, `302+` parent entries, `264` Research Blog chapters (#264), `202` visual assets (+4 primary WebP scans), `142` candidate ties, `481` directory cards. 13 inline JS checks pass.
 - **Live Cloud Sync (Supabase):** Project `dalven-raff-family` (`https://obrcddgzttvzcjcyvadc.supabase.co`, table `public.family_contributions`, bucket `family-photos`). **NEVER** drop the Supabase `api()` block or the `github.io` `offline=true` patch when generating static `index.html`!
-- **Reference Build Script Template:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/scratch/apply_v116.py` (copy for v117, fresh synced worker backup `worker_v116.js`, bump version). Do not reapply v116 or earlier transforms.
+- **Reference Build Script Template:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/scratch/apply_v117.py` (copy for v118, fresh synced worker backup `worker_v117.js`, bump version). Do not reapply v117 or earlier transforms.
 
 ---
 
-## 2. Next Queue — `v117` (Batch 11 downloading: Ida/Mates/Sarah Raff, Amelia Topel 1945, Mendel Smidt 1924, Minnie & Rose Strongen 1911/1914)
+## 2. Next Queue — `v118` (Batch 12 downloading: **Elias G Colchamiro × Sparandza Matza 1908 Marriage `#18897`!** + 4 early Matza deaths)
+
+### v117 completed — 7 Directly Downloaded NYC Certs (Cherry St. Minsk Strongen Cluster, Russian Raff Matriarchs 1843/1851 & 3 Geographic GPS Exclusions)
+- **Cherry Street Minsk `Strongen` Cluster:** `Rose Strongen` (`Manh 13 May 1914 #13815`, `272 Cherry St.`, born **`Minsk, Russia`**, d/o `Morris` & `Annie Barker`) & `Minnie Strongen` (`Manh 25 Feb 1911 #5622`, `342 Cherry St.`, Russia, d/o `Aaron` & `Ratchel`) — both officiated by **Rabbi `B. Sherman`** and living on the same Cherry St. block as `Lena Strongen` (`370 Cherry St.`) and the Minsk Senters (`220 Cherry St.`)! Added tie `t117_cherry_st_strongen`, chapter `#264`, scans `v117_rosestrongen1914` & `v117_minniestrongen1911`.
+- **Russian-Jewish Raff Matriarchs (Washington Cem., Gutterman `49 Orchard St.`):** `Sarah Raff` (`Manh 1923 #28483`, age 80, b. ~1843 Russia, d/o `Mordechai Shalet`) & `Ida Raff` (`Bklyn 1915 #6565`, b. 30 Mar 1851 Russia, d/o `Moses Burck` & `Rachel Silverman`). Scans `v117_sarahraff1923` & `v117_idaraff1915`.
+- **3 Clean Geographic GPS Exclusions:** `Mates Raff` (`#28604`, Austria), `Mendel Smidt` (`#11310`, Austria), `Amelia Topel` (`#10959`, Germany).
 
 ### v116 completed — 7 Directly Downloaded NYC Certs (Charles s/o Rabbi Leon Colchamiro `#5940`, Lena d/o `Wolf Strongen & Zelda Leikin` `#13811`, Gen −7/−6 Russian Raffs `Henry` ~1815 & `Hyman` ~1825)
 - **`Charles M. Colchamiro × Betty Ellias` (`Bronx 3 Aug 1933 #5940`, `/view/9911886`):** DIRECT VERIFIED SON of Rabbi `Leon Colchamiro` (`c3`) & `Julia Matza` (`w3`), b. ~1903 Greece, witness brother `Jess M. Colchamiro`. Added `charlescolch116` with canonical `parents['charlescolch116'] = ['c3', 'w3']`, scan `v116_charlescolch1933`.
