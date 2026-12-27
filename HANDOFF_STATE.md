@@ -12,14 +12,19 @@
 - **Live Website (GitHub Pages):** `https://shneurgreenberg.github.io/dalven-raff-family/`
 - **Git Repo:** `https://github.com/shneurGreenberg/dalven-raff-family` (branch `main`)
 - **Local Repo Path:** `/home/shneur-linux/.gemini/antigravity/scratch/dalven-raff-family/dalven-raff`
-- **Current Version:** **`v120`** (2026-12-27; see `git log -1`)
-- **Live Counts:** `484` people, `302+` parent entries, `268` Research Blog chapters (#268), `211` visual assets (+4 primary WebP scans), `144` candidate ties, `484` directory cards. 13 inline JS checks pass.
+- **Current Version:** **`v121`** (2026-12-27; see `git log -1`)
+- **Live Counts:** `486` people, `302+` parent entries, `269` Research Blog chapters (#269), `215` visual assets (+4 primary WebP scans), `144` candidate ties, `486` directory cards. 13 inline JS checks pass.
 - **Live Cloud Sync (Supabase):** Project `dalven-raff-family` (`https://obrcddgzttvzcjcyvadc.supabase.co`, table `public.family_contributions`, bucket `family-photos`). **NEVER** drop the Supabase `api()` block or the `github.io` `offline=true` patch when generating static `index.html`!
-- **Reference Build Script Template:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/scratch/apply_v120.py` (copy for v121, fresh synced worker backup `worker_v120.js`, bump version). Do not reapply v120 or earlier transforms.
+- **Reference Build Script Template:** `/home/shneur-linux/.gemini/antigravity/brain/e6a6d36a-42df-43a6-88f3-fe299600e32e/scratch/apply_v121.py` (copy for v122, fresh synced worker backup `worker_v121.js`, bump version). Do not reapply v121 or earlier transforms.
 
 ---
 
-## 2. Next Queue — `v121` (Awaiting NARA NUMIDENT result for Rose Dalven 1910–1994 to unlock Rachel Greenberg Weissman `rw` + continuing deep Gen −5/−6/−7 archival sweep)
+## 2. Next Queue — `v122` (Integrate NARA NUMIDENT Application Files results for `Louis/Samuel Weissman` × `Rachel Greenberg` children + Rose Dalven's FOIA SS-5 guide SSN `050-01-9671`)
+
+### v121 completed — 5 Primary NYC Certs (Max Strongin Brother of Lena Strongen on Cherry St. `#9127`, Gen −6 `Israel Strongin` `#5422` & Gen −6 `Zelig Rafalowitz` `#8811`)
+- **`Max Strongin × Ida Jankofsky` (`Bklyn 25 Sep 1910 #9127`, `/view/8537955`):** Proven brother of `Lena Strongen` (`#13811`)! `456 Cherry St.`, s/o `William` [Wolf] & `Ida Liken` [Zelda Leikin]. Scan `v121_maxstrongin1910`.
+- **`Louis Strongin × Esther Weinstein` (`Manh 24 Mar 1901 #5422`, `/view/8381911`) & `Sarah Strongin` (`Manh 1907 #26850`):** Earliest NYC Strongin marriage — b. ~1867 Russia, s/o **`Israel Strongin`** (b. ~1840) & `Dvosha Gerin`. Added Gen −6 candidate `israelstrongin121`, scans `v121_louisstrongin1901` & `v121_sarahstrongin1907`.
+- **`Max Rafalowitz` (`Bklyn 13 Apr 1936 #8811`, `/view/6381493`):** b. ~1871 Russia, s/o **`Zelig [Rafalowitz]`** (b. ~1845) & `Rose Cohen`, Montefiore Cem. Added Gen −6 candidate `zeligrafalowitz121`, scan `v121_maxrafalowitz1936`. `Matilda Rafalowitz` (`#5286`, Romania) GPS excluded. Chapter `#269`.
 
 ### v120 completed — 13 Primary NYC Certs (7-Cert `Samuel/Rebecca Weissman` GPS Audit + Strongin Brothers `Gershon Strongin × Sarah Minkowitz` + Mt. Carmel Matzas & `Sarah Rafalowitz`)
 - **Focused `Rachel Greenberg Weissman` / `Samuel Leib Weissman` Audit (#267):** Visually inspected & cleanly excluded 4 `Samuel Weissman` deaths (`#25079`, `#15218`, `#4899`, `#13271`) and 3 `Rebecca Weissman/Weisman` deaths (`#17674`, `#22209`, `#12880`) — over 20 NYC Weissman deaths through 1948 now ruled out.
